@@ -270,6 +270,96 @@
       "ergebnis": "1b) $E \\approx 3{,}8 \\cdot 10^{4}\\,\\frac{\\text{V}}{\\text{m}}$, $C \\approx 30\\,\\text{pF}$, $Q \\approx 6{,}8\\,\\text{nC}$; 1d) $\\varphi_P \\approx 153\\,\\text{V}$; 2a) negativ; 2c) $|q| \\approx 4{,}8 \\cdot 10^{-19}\\,\\text{C} \\approx 3e$; 3a) $e \\approx 1{,}60 \\cdot 10^{-19}\\,\\text{C}$; 4a) schwebt weiter, mit Quelle sinkt es; 4b) falsch, die Energie steigt auf das 1,5-Fache.",
       "bild": "physik/ph8-a03-kondensator.svg",
       "quelle": "Eigene Aufgabe zu Physik_Abitur_Zusammenfassung.pdf, S. 2, 5–6, 8, 10 und 12"
+    },
+    {
+      "id": "ph8-abituraufgaben-a04",
+      "titel": "Kalibrierung einer Hall-Sonde",
+      "aufgabe": "Ein Hersteller von E-Bike-Motoren will Magnetfelder mit einer Hall-Sonde überwachen. Vor dem Einsatz wird die Sonde in einer langen Spule ohne Eisenkern kalibriert, deren Feld man berechnen kann. Zur Kontrolle misst man das Feld zusätzlich über die Kraft auf ein Leiterstück.\n\nMaterialien:\nM1: Spule im Längsschnitt mit eingebrachtem Leiterstück, $\\vec{B}$ zeigt nach rechts\nM2: Kraft $F$ auf das Leiterstück bei verschiedenen Stromstärken $I_L$ im Leiterstück\nM3: Plättchen der Hall-Sonde\nM4: Hallspannung, wenn die Sonde längs der Spulenachse verschoben wird ($x = 0$ ist die Spulenmitte)\n\n1 Feld der Spule\n1a) Beschreiben Sie das Magnetfeld im Inneren und an den Enden der stromdurchflossenen Spule. (3 BE)\n1b) Berechnen Sie die Flussdichte in der Mitte der Spule. [Kontrollwert: $6{,}7\\,\\text{mT}$] (2 BE)\n1c) Begründen Sie mithilfe von M4, in welchem Bereich die Formel aus 1b) verwendet werden darf und wo nicht. (3 BE)\n\n2 Kraft auf ein Leiterstück\n2a) Im waagerechten Leiterstück (M1) fließen die Elektronen aus der Zeichenebene heraus auf den Betrachter zu. Geben Sie die Richtung der Kraft an und begründen Sie. (3 BE)\n2b) Leiten Sie aus $F = B \\cdot I_L \\cdot s$ die Lorentzkraft auf ein einzelnes Elektron her. (4 BE)\n2c) Analysieren Sie die Messwerte in M2, bestimmen Sie daraus die Flussdichte und vergleichen Sie mit 1b). (4 BE)\n\n3 Hall-Sonde\n3a) Erklären Sie Schritt für Schritt, wie in M3 die Hallspannung entsteht und warum sie einen festen Wert annimmt. Geben Sie an, welcher Rand negativ wird. (5 BE)\n3b) Berechnen Sie die Hallspannung in der Spulenmitte mit $U_H = \\frac{1}{n_e \\cdot e} \\cdot \\frac{B \\cdot I}{d}$. Berechnen Sie außerdem die Geschwindigkeit der Elektronen im Plättchen. (4 BE)\n3c) Erklären Sie, warum man für die Sonde einen Halbleiter und kein Kupfer verwendet. In Kupfer ist die Elektronendichte etwa $8{,}5 \\cdot 10^{28}\\,\\text{m}^{-3}$. (3 BE)\n\n4 Beurteilung der Verfahren\n4a) Während einer Messung sinkt die Anzeige der Sonde auf die Hälfte. Ein Mitarbeiter schließt daraus: „Das Magnetfeld ist nur noch halb so stark.“ Beurteilen Sie diesen Schluss. (4 BE)\n4b) Das Feld am Spulenende soll genau ausgemessen werden. Beurteilen Sie, ob dafür die Kraftmessung am $4{,}0\\,\\text{cm}$ langen Leiterstück oder die Hall-Sonde besser geeignet ist. (5 BE)",
+      "gegeben": "Spule: $n = 800$ Windungen, $l = 60\\,\\text{cm}$, $I = 4{,}0\\,\\text{A}$, $\\mu_0 = 1{,}257 \\cdot 10^{-6}\\,\\frac{\\text{V s}}{\\text{A m}}$; Leiterstück: $s = 4{,}0\\,\\text{cm}$; Sonde: Elektronendichte $n_e = 1{,}5 \\cdot 10^{21}\\,\\text{m}^{-3}$, Höhe $h = 4{,}0\\,\\text{mm}$, Dicke $d = 0{,}20\\,\\text{mm}$, Sondenstrom $I = 10\\,\\text{mA}$; $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "1a) Feld einer langen Spule (3 BE)",
+          "inhalt": "Im Inneren verlaufen die Feldlinien gerade und parallel zur Achse, das Feld ist dort homogen. An den Enden laufen sie auseinander, das Feld wird schwächer und ist nicht mehr homogen. Außen ist es viel schwächer als innen. BE: 1 BE für die parallelen Feldlinien, 1 BE für das homogene Feld innen, 1 BE für die Enden."
+        },
+        {
+          "titel": "1b) Flussdichte der Spule (2 BE)",
+          "inhalt": "Formel für die lange Spule ohne Kern. BE: 1 BE für den Ansatz, 1 BE für das Ergebnis.",
+          "formel": "B = \\mu_0 \\cdot n \\cdot \\frac{I}{l} = 1{,}257 \\cdot 10^{-6}\\,\\frac{\\text{V s}}{\\text{A m}} \\cdot 800 \\cdot \\frac{4{,}0\\,\\text{A}}{0{,}60\\,\\text{m}} \\approx 6{,}7 \\cdot 10^{-3}\\,\\text{T}"
+        },
+        {
+          "titel": "1c) Gültigkeit der Spulenformel (3 BE)",
+          "inhalt": "Die Formel setzt eine lange, schlanke Spule und ein homogenes Feld voraus. Mit 60 cm Länge und 5 cm Durchmesser ist die Spule schlank. M4 zeigt bis etwa 20 cm von der Mitte eine praktisch konstante Hallspannung, dort ist $B$ konstant und die Formel gilt. Am Spulenende bei 30 cm ist die Spannung nur noch halb so groß, dort liefert die Formel einen viel zu großen Wert. BE: 1 BE für die Voraussetzung, 1 BE für den gültigen Bereich, 1 BE für das Spulenende."
+        },
+        {
+          "titel": "2a) Kraftrichtung am Leiterstück (3 BE)",
+          "inhalt": "Auf die bewegten Elektronen wirkt die Lorentzkraft. Linke Hand, weil Elektronen negativ sind: Daumen zum Betrachter hin, Zeigefinger nach rechts in Richtung von $\\vec{B}$, der Mittelfinger zeigt nach unten. Das Leiterstück wird also nach unten gezogen. BE: 1 BE für die Lorentzkraft als Ursache, 1 BE für die Anwendung der Regel, 1 BE für die Richtung.",
+          "formel": "\\vec{F}_L = -e \\cdot (\\vec{v} \\times \\vec{B})"
+        },
+        {
+          "titel": "2b) Lorentzkraft auf ein Elektron (4 BE), Teil 1",
+          "inhalt": "Im Leiterstück der Länge $s$ befinden sich $N$ bewegliche Elektronen mit der Ladung $N \\cdot e$ (Betrag). Sie wandern mit der Driftgeschwindigkeit $v$ und durchlaufen das Stück in der Zeit $t = \\frac{s}{v}$. BE: 1 BE für die Ladung, 1 BE für die Zeit.",
+          "formel": "I_L = \\frac{Q}{t} = \\frac{N \\cdot e \\cdot v}{s}"
+        },
+        {
+          "titel": "2b) Lorentzkraft auf ein Elektron (4 BE), Teil 2",
+          "inhalt": "Einsetzen, die Länge $s$ kürzt sich. Teilen durch die Zahl der Elektronen ergibt die Kraft auf eines. BE: 1 BE für das Einsetzen, 1 BE für die Kraft auf ein Elektron.",
+          "formel": "F = B \\cdot \\frac{N \\cdot e \\cdot v}{s} \\cdot s = N \\cdot e \\cdot v \\cdot B \\;\\Rightarrow\\; F_L = e \\cdot v \\cdot B"
+        },
+        {
+          "titel": "2c) Auswertung der Kraftmessung (4 BE), Teil 1",
+          "inhalt": "Die Quotienten $\\frac{F}{I_L}$ sind 0,265; 0,270; 0,267; 0,269; 0,267 (in mN pro A), also nahezu konstant. $F$ ist proportional zu $I_L$, der Mittelwert ist $0{,}268\\,\\frac{\\text{mN}}{\\text{A}}$. BE: 1 BE für die Quotienten, 1 BE für die Proportionalität."
+        },
+        {
+          "titel": "2c) Auswertung der Kraftmessung (4 BE), Teil 2",
+          "inhalt": "Der Wert stimmt mit dem berechneten Wert von 6,7 mT überein. BE: 1 BE für die Flussdichte, 1 BE für den Vergleich.",
+          "formel": "B = \\frac{F}{I_L \\cdot s} = \\frac{0{,}268 \\cdot 10^{-3}\\,\\frac{\\text{N}}{\\text{A}}}{0{,}040\\,\\text{m}} \\approx 6{,}7 \\cdot 10^{-3}\\,\\text{T}"
+        },
+        {
+          "titel": "3a) Entstehung der Hallspannung (5 BE), Teil 1",
+          "inhalt": "Die Elektronen bewegen sich nach rechts, $\\vec{B}$ zeigt in die Zeichenebene hinein. Nach der Drei-Finger-Regel der linken Hand wirkt die Lorentzkraft nach unten. Am unteren Rand sammeln sich Elektronen, er wird negativ, der obere Rand wird durch den Mangel positiv. BE: 1 BE für die Lorentzkraft nach unten, 1 BE für die Ladungstrennung, 1 BE für den negativen unteren Rand."
+        },
+        {
+          "titel": "3a) Entstehung der Hallspannung (5 BE), Teil 2",
+          "inhalt": "Die getrennten Ladungen erzeugen ein elektrisches Feld von oben nach unten. Es übt auf die Elektronen eine Kraft nach oben aus, die mit jeder weiteren Ladung wächst. Sobald sie so groß ist wie die Lorentzkraft, fließen die Elektronen geradeaus weiter und die Spannung bleibt konstant. BE: 1 BE für das elektrische Gegenfeld, 1 BE für das Kräftegleichgewicht.",
+          "formel": "e \\cdot \\frac{U_H}{h} = e \\cdot v \\cdot B"
+        },
+        {
+          "titel": "3b) Hallspannung und Geschwindigkeit (4 BE), Teil 1",
+          "inhalt": "Werte der Sonde einsetzen. BE: 1 BE für das Einsetzen, 1 BE für das Ergebnis. Das passt zu M4.",
+          "formel": "U_H = \\frac{6{,}7 \\cdot 10^{-3}\\,\\text{T} \\cdot 0{,}010\\,\\text{A}}{1{,}5 \\cdot 10^{21}\\,\\text{m}^{-3} \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 2{,}0 \\cdot 10^{-4}\\,\\text{m}} \\approx 1{,}4 \\cdot 10^{-3}\\,\\text{V} = 1{,}4\\,\\text{mV}"
+        },
+        {
+          "titel": "3b) Hallspannung und Geschwindigkeit (4 BE), Teil 2",
+          "inhalt": "Aus dem Kräftegleichgewicht folgt $U_H = v \\cdot B \\cdot h$. BE: 1 BE für den Ansatz, 1 BE für das Ergebnis.",
+          "formel": "v = \\frac{U_H}{B \\cdot h} = \\frac{1{,}4 \\cdot 10^{-3}\\,\\text{V}}{6{,}7 \\cdot 10^{-3}\\,\\text{T} \\cdot 4{,}0 \\cdot 10^{-3}\\,\\text{m}} \\approx 52\\,\\frac{\\text{m}}{\\text{s}}"
+        },
+        {
+          "titel": "3c) Wahl des Materials (3 BE)",
+          "inhalt": "Bei gleicher Stromstärke bewegen sich die Elektronen umso langsamer, je mehr es davon gibt. Langsame Elektronen erfahren nur eine kleine Lorentzkraft, dann genügt schon eine winzige Hallspannung für das Gleichgewicht. In Kupfer ist die Elektronendichte fast $10^{8}$-mal so groß, die Hallspannung läge bei nur etwa $2{,}5 \\cdot 10^{-11}\\,\\text{V}$ und wäre praktisch nicht messbar. BE: 1 BE für die kleinere Geschwindigkeit, 1 BE für die kleinere Lorentzkraft, 1 BE für die Folge für die Messung.",
+          "formel": "U_H \\sim \\frac{1}{n_e}"
+        },
+        {
+          "titel": "4a) Beurteilung einer Anzeige (4 BE), Teil 1",
+          "inhalt": "Der Schluss ist nur zulässig, wenn sich sonst nichts geändert hat. Es gilt $U_H \\sim B \\cdot I$, und für $B$ zählt nur der Anteil senkrecht zum Plättchen. Die Anzeige halbiert sich zum Beispiel auch, wenn die Sonde um 60° gedreht wird oder der Sondenstrom auf die Hälfte sinkt. BE: 1 BE für den Anteil senkrecht zum Plättchen, 1 BE für ein Gegenbeispiel, 1 BE für die Rolle des Sondenstroms.",
+          "formel": "\\cos 60^\\circ = 0{,}5"
+        },
+        {
+          "titel": "4a) Beurteilung einer Anzeige (4 BE), Teil 2",
+          "inhalt": "Urteil: Der Schluss ist voreilig. Man muss den Sondenstrom prüfen und die Sonde drehen, bis die Anzeige maximal ist. Erst dieser Wert ist ein Maß für $B$. BE: 1 BE für das Urteil mit Prüfvorschlag."
+        },
+        {
+          "titel": "4b) Vergleich der Messverfahren (5 BE), Teil 1",
+          "inhalt": "Am Spulenende ist das Feld nicht homogen, seine Stärke und Richtung ändern sich schon auf wenigen Zentimetern. $F = B \\cdot I_L \\cdot s$ gilt aber nur, wenn $\\vec{B}$ auf dem ganzen Leiterstück gleich und senkrecht zu ihm ist. Die Kraftmessung liefert dort höchstens einen Mittelwert, außerdem sind die Kräfte mit wenigen Millinewton klein. BE: 1 BE für das inhomogene Feld, 1 BE für die verletzte Voraussetzung, 1 BE für den Mittelwert."
+        },
+        {
+          "titel": "4b) Vergleich der Messverfahren (5 BE), Teil 2",
+          "inhalt": "Das Hall-Plättchen ist nur wenige Millimeter groß und misst fast punktförmig, das Feld ist darin nahezu homogen. Nachteil: Die Sonde muss vorher kalibriert und richtig ausgerichtet werden. Urteil: Für das Spulenende ist die Hall-Sonde besser geeignet, die Kraftmessung eignet sich zur Kontrolle im homogenen Bereich. BE: 1 BE für die Vor- und Nachteile der Sonde, 1 BE für das Urteil."
+        }
+      ],
+      "ergebnis": "1b) $B \\approx 6{,}7\\,\\text{mT}$; 2a) nach unten; 2c) $B \\approx 6{,}7\\,\\text{mT}$; 3a) unterer Rand negativ; 3b) $U_H \\approx 1{,}4\\,\\text{mV}$, $v \\approx 52\\,\\frac{\\text{m}}{\\text{s}}$; 4a) voreilig, auch Drehung oder Sondenstrom möglich; 4b) Hall-Sonde.",
+      "bild": "physik/ph8-a04-magnetfeld.svg",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Zusammenfassung.pdf, S. 4 und 13–15"
     }
   ]
 }
