@@ -1,0 +1,208 @@
+{
+  "id": "sw1-schwingungen",
+  "titel": "Harmonische Schwingungen",
+  "bereich": "Schwingungen und Wellen",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "sw1-schwingungen-k01",
+      "frage": "Ein Körper schwingt an einer Feder. Woran erkennst du an der Kraft, dass die Schwingung harmonisch ist?",
+      "antwort": "Die Rückstellkraft ist proportional zur Elongation $s$ und zeigt immer zur Ruhelage zurück. Doppelte Auslenkung bedeutet also doppelte Kraft. Das Minuszeichen steht für die Richtung: Kraft und Elongation sind entgegengesetzt.",
+      "formel": "F = -D \\cdot s",
+      "tags": [
+        "Harmonische Schwingung",
+        "Kräfte"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 2"
+    },
+    {
+      "id": "sw1-schwingungen-k02",
+      "frage": "Ein waagerechter Federschwinger ist rechts von der Ruhelage und bewegt sich weiter nach rechts. Wohin zeigen Kraft und Beschleunigung, und was macht die Geschwindigkeit?",
+      "antwort": "Kraft und Beschleunigung zeigen nach links, denn die gedehnte Feder zieht zur Ruhelage zurück. Sie wirken damit gegen die Bewegung, der Körper wird langsamer. Die Kraft wächst dabei, weil die Auslenkung zunimmt.",
+      "bild": "physik/sw1-federschwinger.svg",
+      "tags": [
+        "Federschwinger",
+        "Kräfte"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 2"
+    },
+    {
+      "id": "sw1-schwingungen-k03",
+      "frage": "An welcher Stelle ist ein Federschwinger am schnellsten, obwohl dort gar keine Rückstellkraft wirkt?",
+      "antwort": "In der Ruhelage. Bis dorthin zeigt die Kraft in Bewegungsrichtung und macht ihn immer schneller, danach zeigt sie gegen die Bewegung und bremst. Genau dazwischen ist die Geschwindigkeit am größten.",
+      "formel": "v_{max} = \\hat s \\cdot \\omega",
+      "bild": "physik/sw1-federschwinger.svg",
+      "tags": [
+        "Federschwinger",
+        "Kräfte",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 2"
+    },
+    {
+      "id": "sw1-schwingungen-k04",
+      "frage": "Typischer Fehler: „Am Umkehrpunkt steht der Körper kurz still, also wirkt dort keine Kraft.“ Was ist falsch?",
+      "antwort": "Am Umkehrpunkt ist die Auslenkung am größten, also auch die Rückstellkraft. Null ist dort nur die Geschwindigkeit. Gerade weil eine Kraft wirkt, kehrt der Körper um, statt stehen zu bleiben.",
+      "formel": "a_{max} = \\hat s \\cdot \\omega^2",
+      "bild": "physik/sw1-federschwinger.svg",
+      "tags": [
+        "Federschwinger",
+        "Kräfte",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 2"
+    },
+    {
+      "id": "sw1-schwingungen-k05",
+      "frage": "Ein Schwinger startet bei $t = 0$ in der Ruhelage in positive Richtung. Wie liegen die Zeitkurven von $v$ und $a$ zur Kurve von $s$?",
+      "antwort": "$v$ erreicht ihr Maximum eine Viertelperiode vor $s$, denn $v$ ist die Steigung der $s$-Kurve. $a$ verläuft gegenphasig zu $s$, weil die Rückstellkraft immer entgegengesetzt zur Auslenkung zeigt.",
+      "formel": "s = \\hat s \\sin(\\omega t), \\quad v = \\hat s\\,\\omega \\cos(\\omega t), \\quad a = -\\hat s\\,\\omega^2 \\sin(\\omega t)",
+      "bild": "physik/sw1-diagramm.svg",
+      "tags": [
+        "Harmonische Schwingung",
+        "Phase"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 2"
+    },
+    {
+      "id": "sw1-schwingungen-k06",
+      "frage": "Ein Federschwinger bewegt sich reibungsfrei vom Umkehrpunkt zur Ruhelage. Was passiert mit seiner Energie?",
+      "antwort": "Die Spannenergie der Feder wird in Bewegungsenergie umgewandelt. In der Ruhelage ist die gesamte Energie Bewegungsenergie. Einzeln ändern sich beide ständig, konstant ist nur ihre Summe.",
+      "formel": "\\frac{1}{2} D s^2 + \\frac{1}{2} m v^2 = \\text{konst.}",
+      "tags": [
+        "Energie",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 2"
+    },
+    {
+      "id": "sw1-schwingungen-k07",
+      "frage": "Du lenkst einen Federschwinger doppelt so weit aus. Was passiert mit der Periodendauer?",
+      "antwort": "Sie bleibt gleich. Der Weg ist zwar doppelt so lang, aber überall ist auch die Kraft und damit die Geschwindigkeit doppelt so groß. Das gilt, solange die Feder dem linearen Kraftgesetz folgt.",
+      "formel": "T = 2\\pi \\sqrt{\\frac{m}{D}}",
+      "tags": [
+        "Periodendauer",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 2 (Bedingung ergänzt)"
+    },
+    {
+      "id": "sw1-schwingungen-k08",
+      "frage": "Vergleiche Federschwinger und elektrischen Schwingkreis: Welche Größen entsprechen der Elongation $s$, der Geschwindigkeit $v$ und der Masse $m$?",
+      "antwort": "Der Elongation entspricht die Ladung $Q$, der Geschwindigkeit die Stromstärke $I = \\dot Q$ und der Masse die Induktivität $L$. Der Grund ist, dass beide Differentialgleichungen dieselbe Form haben. Die Spule macht den Strom träge, so wie die Masse den Körper.",
+      "formel": "m \\ddot s = -D \\cdot s \\quad \\leftrightarrow \\quad L \\ddot Q = -\\frac{1}{C} \\cdot Q",
+      "tags": [
+        "Schwingkreis",
+        "Analogie"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 4"
+    },
+    {
+      "id": "sw1-schwingungen-k09",
+      "frage": "Ein Wagen hängt zwischen zwei gespannten Federn und wird nach rechts ausgelenkt. Warum addieren sich die Federkonstanten?",
+      "antwort": "Die linke Feder wird stärker gedehnt und zieht mehr nach links, die rechte wird entlastet und zieht weniger nach rechts. Beide Änderungen wirken also nach links, zur Ruhelage. Das gilt, solange beide Federn gespannt bleiben.",
+      "formel": "F = -(D_1 + D_2) \\cdot s",
+      "bild": "physik/sw1-zwei-federn.svg",
+      "tags": [
+        "Federschwinger",
+        "Kräfte"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 2 (Bedingung ergänzt)"
+    },
+    {
+      "id": "sw1-schwingungen-k10",
+      "frage": "Ein Fadenpendel ist nach rechts ausgelenkt. Welche Kraft treibt es zurück, obwohl die Gewichtskraft senkrecht nach unten zeigt?",
+      "antwort": "Der Teil der Gewichtskraft, der entlang der Bahn zeigt: Er zieht das Pendel nach links unten zur Ruhelage. Der andere Teil zeigt in Fadenrichtung und spannt nur den Faden, er ändert das Tempo nicht.",
+      "formel": "F = m g \\cdot \\sin\\varphi",
+      "bild": "physik/sw1-fadenpendel.svg",
+      "tags": [
+        "Fadenpendel",
+        "Kräfte"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 3"
+    },
+    {
+      "id": "sw1-schwingungen-k11",
+      "frage": "Wann darfst du die Periodendauer eines Fadenpendels mit $T = 2\\pi\\sqrt{\\frac{l}{g}}$ berechnen?",
+      "antwort": "Nur bei kleiner Auslenkung, denn nur dann ist die Rückstellkraft proportional zur Auslenkung ($\\sin\\varphi \\approx \\varphi = \\frac{s}{l}$ im Bogenmaß). Bei großen Winkeln wächst die Kraft langsamer als die Auslenkung und die echte Periodendauer ist größer. Außerdem muss der Faden leicht und der Körper klein gegenüber $l$ sein.",
+      "formel": "F \\approx -\\frac{m g}{l} \\cdot s",
+      "tags": [
+        "Fadenpendel",
+        "Formelwahl"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 3 (Bedingung ergänzt)"
+    },
+    {
+      "id": "sw1-schwingungen-k12",
+      "frage": "Du hängst an ein Fadenpendel einen doppelt so schweren Körper. Warum ändert sich die Periodendauer nicht?",
+      "antwort": "Die Rückstellkraft kommt von der Gewichtskraft und verdoppelt sich mit der Masse. Gleichzeitig ist der Körper doppelt so träge. Beides hebt sich auf, anders als beim Federschwinger, wo die Kraft nicht von der Masse abhängt.",
+      "formel": "T = 2\\pi \\sqrt{\\frac{m}{D}} = 2\\pi \\sqrt{\\frac{m \\cdot l}{m \\cdot g}} = 2\\pi \\sqrt{\\frac{l}{g}}",
+      "tags": [
+        "Fadenpendel",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 3"
+    },
+    {
+      "id": "sw1-schwingungen-k13",
+      "frage": "Ein geladener Kondensator wird mit einer Spule verbunden. Was passiert, bis er zum ersten Mal leer ist?",
+      "antwort": "Der Kondensator entlädt sich über die Spule, sein elektrisches Feld wird schwächer. Der Strom steigt wegen der Selbstinduktion nur allmählich und baut in der Spule ein Magnetfeld auf. Ist der Kondensator leer, steckt die ganze Energie im Magnetfeld und der Strom ist maximal.",
+      "bild": "physik/sw1-schwingkreis.svg",
+      "tags": [
+        "Schwingkreis",
+        "Vorgang",
+        "Energie"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 4"
+    },
+    {
+      "id": "sw1-schwingungen-k14",
+      "frage": "Im Schwingkreis ist der Kondensator gerade leer. Warum hört der Strom jetzt nicht auf?",
+      "antwort": "Sobald der Strom abnimmt, wird das Magnetfeld schwächer und in der Spule entsteht eine Induktionsspannung. Nach der lenzschen Regel hält sie den Strom in derselben Richtung aufrecht. Dadurch lädt sich der Kondensator mit umgekehrter Polung wieder auf.",
+      "bild": "physik/sw1-schwingkreis.svg",
+      "tags": [
+        "Schwingkreis",
+        "Vorgang",
+        "Lenzsche Regel"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 4"
+    },
+    {
+      "id": "sw1-schwingungen-k15",
+      "frage": "Wann darfst du die Periodendauer eines Schwingkreises mit $T = 2\\pi\\sqrt{LC}$ berechnen, und was passiert in einem echten Kreis?",
+      "antwort": "Die Formel gilt ohne ohmschen Widerstand und in guter Näherung, wenn er klein ist. In einem echten Kreis wandelt der Widerstand der Spule ständig Energie in Wärme um. Die Amplitude wird deshalb immer kleiner, die Schwingung ist gedämpft.",
+      "formel": "\\omega = \\frac{1}{\\sqrt{LC}}",
+      "tags": [
+        "Schwingkreis",
+        "Formelwahl",
+        "Dämpfung"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 4 (Bedingung ergänzt)"
+    }
+  ],
+  "aufgaben": [],
+  "versuche": [
+    {
+      "id": "sw1-schwingungen-v01",
+      "titel": "Entladung eines Kondensators über eine Spule",
+      "ziel": "Zeigen, dass die Energie in einem Schwingkreis zwischen Kondensator und Spule hin und her pendelt.",
+      "aufbau": [
+        "Kondensator",
+        "Spule",
+        "Spannungsquelle zum Aufladen"
+      ],
+      "ablauf": [
+        "Der Kondensator wird an der Quelle geladen. Die ganze Energie steckt im elektrischen Feld.",
+        "Er wird von der Quelle getrennt und mit der Spule verbunden. Er entlädt sich, das elektrische Feld wird schwächer. Der entstehende Strom baut in der Spule ein Magnetfeld auf.",
+        "Der Kondensator ist leer. Die Energie steckt jetzt im Magnetfeld, die Stromstärke ist maximal.",
+        "Die Stromstärke nimmt ab. Die Induktionsspannung der Spule hält den Strom aufrecht und lädt den Kondensator mit umgekehrter Polung auf.",
+        "Der Vorgang läuft in Gegenrichtung ab und wiederholt sich."
+      ],
+      "beobachtung": "Spannung und Stromstärke wechseln regelmäßig ihr Vorzeichen, die Amplitude wird mit der Zeit kleiner.",
+      "ergebnis": "Es entsteht eine elektromagnetische Schwingung. Der ohmsche Widerstand der Spule wandelt Energie in Wärme um, deshalb ist sie gedämpft.",
+      "formel": "T = 2\\pi \\sqrt{L \\cdot C}",
+      "bild": "physik/sw1-schwingkreis.svg",
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 4"
+    }
+  ]
+}
