@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 520" width="660" height="520" font-family="Arial, Helvetica, sans-serif" font-size="18">
+<rect width="660" height="520" fill="#fff"/>
+<text x="10.0" y="24.0" fill="#222" text-anchor="start" font-size="19" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">M1  Entspiegelte Linse</text>
+<rect x="20" y="105" width="290" height="55" fill="#dcebfa"/><rect x="20" y="160" width="290" height="70" fill="#c9d3dd"/>
+<line x1="20.0" y1="105.0" x2="310.0" y2="105.0" stroke="#222" stroke-width="2"/>
+<line x1="20.0" y1="160.0" x2="310.0" y2="160.0" stroke="#222" stroke-width="2"/>
+<text x="30.0" y="70.0" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Luft, n = 1,00</text>
+<text x="30.0" y="138.0" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Schicht, n = 1,38</text>
+<text x="30.0" y="205.0" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Glas, n = 1,52</text>
+<line x1="190.0" y1="40.0" x2="190.0" y2="91.0" stroke="#7b1fa2" stroke-width="3"/>
+<polygon points="190.0,102.0 184.5,91.0 195.5,91.0" fill="#7b1fa2"/>
+<text x="182.0" y="56.0" fill="#7b1fa2" text-anchor="end" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Licht</text>
+<line x1="290.0" y1="132.5" x2="290.0" y2="115.0" stroke="#777" stroke-width="1.6"/>
+<polygon points="290.0,107.0 294.0,115.0 286.0,115.0" fill="#777"/>
+<line x1="290.0" y1="132.5" x2="290.0" y2="150.0" stroke="#777" stroke-width="1.6"/>
+<polygon points="290.0,158.0 286.0,150.0 294.0,150.0" fill="#777"/>
+<text x="278.0" y="138.0" fill="#777" text-anchor="middle" font-size="18" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">d</text>
+<line x1="190.0" y1="105.0" x2="190.0" y2="215.0" stroke="#7b1fa2" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="20.0" y="252.0" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Das Licht trifft senkrecht auf.</text>
+<text x="350.0" y="24.0" fill="#222" text-anchor="start" font-size="19" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">M2  Kamera am See</text>
+<rect x="350" y="170" width="295" height="60" fill="#dcebfa"/>
+<line x1="350.0" y1="170.0" x2="645.0" y2="170.0" stroke="#222" stroke-width="2"/>
+<text x="360.0" y="215.0" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Wasser, n = 1,33</text>
+<line x1="450.0" y1="60.0" x2="450.0" y2="195.0" stroke="#777" stroke-width="1.3" stroke-dasharray="5 4"/>
+<line x1="358.0" y1="101.0" x2="439.2" y2="161.4" stroke="#7b1fa2" stroke-width="2.6"/>
+<polygon points="448.0,168.0 435.9,165.8 442.5,157.0" fill="#7b1fa2"/>
+<line x1="450.0" y1="170.0" x2="541.2" y2="101.6" stroke="#c62828" stroke-width="2.6"/>
+<polygon points="550.0,94.9 544.5,106.0 537.9,97.2" fill="#c62828"/>
+<path d="M450.0 128.0 A42 42 0 0 0 416.4 144.8" fill="none" stroke="#777" stroke-width="1.8"/>
+<text x="432.0" y="120.0" fill="#777" text-anchor="middle" font-size="18" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">α</text>
+<text x="350.0" y="80.0" fill="#7b1fa2" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Sonne</text>
+<g transform="translate(574.0 76.9) rotate(-36.9)"><rect x="-19" y="-20" width="7" height="40" fill="#c8e6c9" stroke="#1b7f3b" stroke-width="2"/><rect x="-6" y="-17" width="44" height="34" fill="#555"/></g>
+<text x="545.0" y="150.0" fill="#1b7f3b" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Filter</text>
+<text x="650.0" y="40.0" fill="#222" text-anchor="end" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Kamera</text>
+<text x="350.0" y="252.0" fill="#222" text-anchor="start" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">drehbarer Polarisationsfilter vor der Linse</text>
+<text x="10.0" y="290.0" fill="#222" text-anchor="start" font-size="19" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">M3  Messung der Linsenverschiebung</text>
+<rect x="40.0" y="384.0" width="84.0" height="32.0" fill="#eee" stroke="#222" stroke-width="2"/>
+<text x="82.0" y="406.0" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Laser</text>
+<line x1="246.0" y1="376.0" x2="294.0" y2="424.0" stroke="#1b7f3b" stroke-width="4"/>
+<text x="300.0" y="440.0" fill="#1b7f3b" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Strahlteiler</text>
+<line x1="124.0" y1="400.0" x2="268.0" y2="400.0" stroke="#7b1fa2" stroke-width="2.4"/>
+<line x1="272.0" y1="400.0" x2="440.0" y2="400.0" stroke="#c62828" stroke-width="2.4"/>
+<line x1="270.0" y1="404.0" x2="270.0" y2="472.0" stroke="#1557b0" stroke-width="2.4"/>
+<line x1="270.0" y1="396.0" x2="270.0" y2="325.0" stroke="#7b1fa2" stroke-width="2.4"/>
+<rect x="440.0" y="374.0" width="10.0" height="52.0" fill="#bbb" stroke="#222" stroke-width="2"/>
+<text x="462.0" y="406.0" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">fester Spiegel S₂</text>
+<rect x="244.0" y="472.0" width="52.0" height="10.0" fill="#bbb" stroke="#222" stroke-width="2"/>
+<text x="306.0" y="484.0" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Spiegel S₁, an der Linse befestigt</text>
+<line x1="228.0" y1="477.0" x2="228.0" y2="468.0" stroke="#777" stroke-width="1.6"/>
+<polygon points="228.0,460.0 232.0,468.0 224.0,468.0" fill="#777"/>
+<line x1="228.0" y1="477.0" x2="228.0" y2="486.0" stroke="#777" stroke-width="1.6"/>
+<polygon points="228.0,494.0 224.0,486.0 232.0,486.0" fill="#777"/>
+<line x1="220.0" y1="322.0" x2="320.0" y2="322.0" stroke="#222" stroke-width="5"/>
+<text x="330.0" y="328.0" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Lichtsensor</text>
+</svg>

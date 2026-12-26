@@ -256,6 +256,88 @@
       "ergebnis": "1c) $\\lambda \\approx 8{,}55\\,\\text{mm}$, $c \\approx 342\\,\\frac{\\text{m}}{\\text{s}}$; 1d) Schnelleknoten, Druckbauch; 2b) $\\lambda \\approx 8{,}6\\,\\text{mm}$; 2d) Minimum in M; 3b) $\\lambda \\approx 650\\,\\text{nm}$; 4a) $662\\,\\text{nm}$ und $706\\,\\text{nm}$, nur beim Doppelspalt zulässig; 4b) so nicht brauchbar, erst mit $a \\le 0{,}80\\,\\text{m}$.",
       "bild": "physik/sw-a03-wellenlaengen.svg",
       "quelle": "Eigene Aufgabe zu Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 5–10"
+    },
+    {
+      "id": "sw-abituraufgaben-a04",
+      "titel": "Wahlpflicht: Optik einer Kamera",
+      "aufgabe": "Ein Hersteller stellt eine neue Kamera vor. Ihre Linsen sind entspiegelt, vor der Linse sitzt ein drehbarer Polarisationsfilter, und die Bewegung der Linse beim Scharfstellen wird mit einem Michelson-Interferometer gemessen. Alle drei Techniken nutzen, dass Licht eine Welle ist.\n\nMaterialien:\nM1: Glaslinse mit einer dünnen, durchsichtigen Schicht\nM2: Kamera mit Polarisationsfilter vor einer Wasserfläche\nM3: Interferometer zur Messung der Linsenverschiebung\n\n1 Entspiegelung\n1a) Beschreiben Sie, welche reflektierten Wellen sich in M1 überlagern und wodurch sie sich in ihrer Phase unterscheiden können. (3 BE)\n1b) Geben Sie für beide Grenzflächen an, ob bei der Reflexion ein Phasensprung auftritt, und welche Folge das für die Phasendifferenz hat. (3 BE)\n1c) Leiten Sie die kleinste Schichtdicke her, bei der sich die reflektierten Wellen für die Wellenlänge $\\lambda$ auslöschen, und berechnen Sie sie für grünes Licht. Begründen Sie, warum dabei $s = 2d$ verwendet werden darf. (5 BE)\n1d) Erklären Sie, warum die Linse trotz der Schicht rotes und blaues Licht noch schwach reflektiert. (3 BE)\n\n2 Polarisationsfilter\n2a) Beschreiben Sie, was man unter linear polarisiertem Licht versteht, und geben Sie an, was die Polarisierbarkeit über Licht aussagt. (3 BE)\n2b) Linear polarisiertes Licht trifft auf den Filter. Berechnen Sie, welcher Anteil der Intensität durchkommt, wenn Schwingungsrichtung und Durchlassrichtung den Winkel $30°$ und wenn sie den Winkel $60°$ bilden. (3 BE)\n2c) Leiten Sie die Beziehung $\\tan\\alpha = n$ für den Brewster-Winkel her und berechnen Sie ihn für Wasser. (4 BE)\n2d) Das Sonnenlicht trifft im Brewster-Winkel auf das Wasser. Begründen Sie, wie die Durchlassrichtung des Filters stehen muss, damit die Spiegelung auf dem Foto verschwindet. (2 BE)\n\n3 Messung der Verschiebung\n3a) Beschreiben Sie den Weg des Laserlichts in M3 bis zum Lichtsensor. (3 BE)\n3b) Beim Scharfstellen geht das Signal des Sensors 50-mal von Maximum zu Maximum. Berechnen Sie die Verschiebung der Linse. [Kontrollwert: $15{,}8\\,\\mu\\text{m}$] (2 BE)\n\n4 Beurteilung\n4a) Eine Fotografin steht genau frontal vor einem Schaufenster ($n = 1{,}5$) und will ihr Spiegelbild mit dem Filter entfernen. Beurteilen Sie, ob das gelingt, und geben Sie eine bessere Aufnahmerichtung an. (4 BE)\n4b) Um Kosten zu sparen, soll der Laser durch eine rote Leuchtdiode mit gleicher Wellenlänge ersetzt werden. Ihre Kohärenzlänge beträgt nur $20\\,\\mu\\text{m}$. Zu Beginn sind beide Arme gleich lang. Beurteilen Sie, ob die Messung aus 3b) damit noch möglich ist. (5 BE)",
+      "gegeben": "Schicht: $n = 1{,}38$; Glas der Linse: $n = 1{,}52$; Wasser: $n = 1{,}33$; grünes Licht: $\\lambda = 550\\,\\text{nm}$; Laser: $\\lambda = 633\\,\\text{nm}$, Kohärenzlänge $0{,}30\\,\\text{m}$",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "1a) Interferierende Wellen (3 BE)",
+          "inhalt": "Es überlagern sich die an der Oberseite der Schicht (Luft/Schicht) und die an ihrer Unterseite (Schicht/Glas) reflektierte Welle. Die zweite legt zusätzlich den Weg durch die Schicht und zurück zurück, und in der Schicht ist die Wellenlänge kleiner. Außerdem können Phasensprünge bei der Reflexion auftreten. Bewertung: 1 BE für die beiden Wellen, 1 BE für den zusätzlichen Weg mit kürzerer Wellenlänge, 1 BE für die Phasensprünge."
+        },
+        {
+          "titel": "1b) Phasensprünge (3 BE)",
+          "inhalt": "An der Oberseite trifft das Licht auf das optisch dichtere Medium ($1{,}38 > 1{,}00$): Phasensprung $\\pi$. An der Unterseite ebenfalls ($1{,}52 > 1{,}38$): Phasensprung $\\pi$. Beide Sprünge heben sich in ihrer Wirkung auf, die Phasendifferenz hängt nur noch vom Weg in der Schicht ab. Bewertung: 1 BE für die Oberseite, 1 BE für die Unterseite, 1 BE für die Folge."
+        },
+        {
+          "titel": "1c) Schichtdicke (5 BE), Teil 1",
+          "inhalt": "Das Licht fällt senkrecht ein, deshalb ist der zusätzliche Weg genau $s = 2d$. Bei schrägem Einfall gilt das nicht. In der Schicht ist die Wellenlänge $\\frac{\\lambda}{n}$. Bewertung: 1 BE für die Begründung von $2d$, 1 BE für die Wellenlänge in der Schicht."
+        },
+        {
+          "titel": "1c) Schichtdicke (5 BE), Teil 2",
+          "inhalt": "Auslöschung verlangt, dass der Weg in der Schicht eine halbe Wellenlänge ausmacht (kleinster Fall). Bewertung: 1 BE für die Bedingung, 1 BE für die Formel, 1 BE für den Wert.",
+          "formel": "2d = \\frac{1}{2} \\cdot \\frac{\\lambda}{n} \\;\\Rightarrow\\; d = \\frac{\\lambda}{4n} = \\frac{550\\,\\text{nm}}{4 \\cdot 1{,}38} \\approx 100\\,\\text{nm}"
+        },
+        {
+          "titel": "1d) Restliche Reflexion (3 BE)",
+          "inhalt": "Die Dicke passt nur zu grünem Licht. Für rotes Licht mit größerer Wellenlänge ist $2d$ weniger als eine halbe Wellenlänge in der Schicht, für blaues mehr. Die reflektierten Wellen sind dann nicht genau gegenphasig und schwächen sich nur teilweise. Bewertung: 1 BE für die feste Dicke, 1 BE für die andere Phasendifferenz, 1 BE für die unvollständige Auslöschung."
+        },
+        {
+          "titel": "2a) Polarisation (3 BE)",
+          "inhalt": "Bei linear polarisiertem Licht schwingt der Vektor $\\vec{E}$ in einer festen Richtung, die senkrecht zur Ausbreitungsrichtung steht. Weil sich Licht polarisieren lässt, muss es eine Querwelle sein. Bewertung: 1 BE für die feste Richtung, 1 BE für senkrecht zur Ausbreitung, 1 BE für die Querwelle."
+        },
+        {
+          "titel": "2b) Durchgelassene Intensität (3 BE)",
+          "inhalt": "Der Filter lässt nur den Anteil $E \\cdot \\cos\\alpha$ durch, und die Intensität ist proportional zu $E^2$. Bewertung: 1 BE für den Ansatz mit $\\cos^2\\alpha$, 1 BE für $30°$, 1 BE für $60°$.",
+          "formel": "\\cos^2 30^\\circ = 0{,}75 = 75\\,\\%, \\quad \\cos^2 60^\\circ = 0{,}25 = 25\\,\\%"
+        },
+        {
+          "titel": "2c) Brewster-Winkel (4 BE), Teil 1",
+          "inhalt": "Im Brewster-Winkel stehen reflektierter und gebrochener Strahl senkrecht aufeinander. Der reflektierte Strahl bildet mit dem Lot den Winkel $\\alpha$, also gilt $\\alpha + 90° + \\beta = 180°$ und damit $\\beta = 90° - \\alpha$. Bewertung: 1 BE für den rechten Winkel, 1 BE für $\\beta$."
+        },
+        {
+          "titel": "2c) Brewster-Winkel (4 BE), Teil 2",
+          "inhalt": "Einsetzen in das Brechungsgesetz für den Übergang von Luft in Wasser. Bewertung: 1 BE für die Herleitung, 1 BE für den Winkel.",
+          "formel": "n = \\frac{\\sin\\alpha}{\\sin(90^\\circ - \\alpha)} = \\frac{\\sin\\alpha}{\\cos\\alpha} = \\tan\\alpha \\;\\Rightarrow\\; \\alpha = \\arctan 1{,}33 \\approx 53{,}1^\\circ"
+        },
+        {
+          "titel": "2d) Stellung des Filters (2 BE)",
+          "inhalt": "Das reflektierte Licht ist linear polarisiert, $\\vec{E}$ steht senkrecht zur Einfallsebene, also waagerecht und parallel zur Wasserfläche. Die Durchlassrichtung muss senkrecht dazu stehen, also in der Einfallsebene liegen. Dann kommt von der Spiegelung nichts durch. Bewertung: 1 BE für die Richtung von $\\vec{E}$, 1 BE für die Stellung des Filters."
+        },
+        {
+          "titel": "3a) Weg des Lichts (3 BE)",
+          "inhalt": "Der Strahlteiler teilt das Laserlicht: Ein Teil geht hindurch zum festen Spiegel $S_2$, der andere wird zum beweglichen Spiegel $S_1$ reflektiert. Beide Spiegel werfen das Licht zurück. Am Strahlteiler werden beide Teilbündel wieder zusammengeführt und überlagern sich am Lichtsensor. Bewertung: 1 BE für das Aufteilen, 1 BE für die Reflexion an den Spiegeln, 1 BE für die Überlagerung."
+        },
+        {
+          "titel": "3b) Verschiebung (2 BE)",
+          "inhalt": "Der Weg ändert sich um das Doppelte der Verschiebung, ein Wechsel entspricht also $\\frac{\\lambda}{2}$. Bewertung: 1 BE für den Ansatz, 1 BE für das Ergebnis.",
+          "formel": "s = k \\cdot \\frac{\\lambda}{2} = 50 \\cdot \\frac{633\\,\\text{nm}}{2} \\approx 15{,}8\\,\\mu\\text{m}"
+        },
+        {
+          "titel": "4a) Schaufenster (4 BE), Teil 1",
+          "inhalt": "Bei frontaler Aufnahme trifft das Licht senkrecht auf die Scheibe. Dann gibt es keine Einfallsebene, die eine Schwingungsrichtung auszeichnet, und das reflektierte Licht wird nicht polarisiert. Der Filter schwächt das Spiegelbild in jeder Stellung gleich und kann es nicht gezielt entfernen. Bewertung: 1 BE für den Einfallswinkel null, 1 BE für die fehlende Polarisation."
+        },
+        {
+          "titel": "4a) Schaufenster (4 BE), Teil 2",
+          "inhalt": "Besser ist eine Aufnahme schräg zur Scheibe, ungefähr im Brewster-Winkel zum Lot. Dort ist das reflektierte Licht polarisiert und der passend gedrehte Filter löscht es aus. Urteil: Frontal gelingt es nicht. Bewertung: 1 BE für den Winkel, 1 BE für das Urteil.",
+          "formel": "\\alpha = \\arctan 1{,}5 \\approx 56^\\circ"
+        },
+        {
+          "titel": "4b) Leuchtdiode statt Laser (5 BE), Teil 1",
+          "inhalt": "Interferenz ist nur zu sehen, solange der Gangunterschied kleiner ist als die Kohärenzlänge. Bei der Verschiebung aus 3b) beträgt der Gangunterschied $2 \\cdot 15{,}8\\,\\mu\\text{m} \\approx 31{,}7\\,\\mu\\text{m}$. Beim Laser ist das weit unter $0{,}30\\,\\text{m}$, bei der Leuchtdiode mehr als $20\\,\\mu\\text{m}$. Bewertung: 1 BE für die Bedingung, 1 BE für den doppelten Weg, 1 BE für den Vergleich."
+        },
+        {
+          "titel": "4b) Leuchtdiode statt Laser (5 BE), Teil 2",
+          "inhalt": "Mit der Leuchtdiode sieht man anfangs Maxima und Minima, sie werden aber immer schwächer und verschwinden ab etwa $10\\,\\mu\\text{m}$ Verschiebung, also nach rund 31 Wechseln. Danach lässt sich nicht weiterzählen. Urteil: Die Messung aus 3b) ist mit der Leuchtdiode nicht möglich, der Laser ist nötig. Bewertung: 1 BE für die mögliche Verschiebung, 1 BE für das Urteil.",
+          "formel": "s_{max} = \\frac{20\\,\\mu\\text{m}}{2} = 10\\,\\mu\\text{m}, \\quad k = \\frac{10\\,\\mu\\text{m}}{0{,}3165\\,\\mu\\text{m}} \\approx 31"
+        }
+      ],
+      "ergebnis": "1b) an beiden Flächen ein Sprung; 1c) $d = \\frac{\\lambda}{4n} \\approx 100\\,\\text{nm}$; 2b) $75\\,\\%$ und $25\\,\\%$; 2c) $53{,}1°$; 2d) Durchlassrichtung in der Einfallsebene; 3b) $15{,}8\\,\\mu\\text{m}$; 4a) frontal nicht, besser unter etwa $56°$; 4b) nicht möglich, nur bis etwa $10\\,\\mu\\text{m}$.",
+      "bild": "physik/sw-a04-kamera.svg",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 12–13"
     }
   ]
 }
