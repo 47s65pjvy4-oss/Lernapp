@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" font-family="Arial, Helvetica, sans-serif" font-size="17">
+<rect width="480" height="300" fill="#fff"/>
+<path d="M178 25 A125 125 0 0 0 178 275 Z" fill="#f6f6f6" stroke="#777" stroke-width="2.5"/>
+<path d="M202 25 A125 125 0 0 1 202 275 Z" fill="#f6f6f6" stroke="#777" stroke-width="2.5"/>
+<line x1="91.0" y1="71.0" x2="99.0" y2="79.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="91.0" y1="79.0" x2="99.0" y2="71.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="91.0" y1="116.0" x2="99.0" y2="124.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="91.0" y1="124.0" x2="99.0" y2="116.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="91.0" y1="161.0" x2="99.0" y2="169.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="91.0" y1="169.0" x2="99.0" y2="161.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="91.0" y1="206.0" x2="99.0" y2="214.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="91.0" y1="214.0" x2="99.0" y2="206.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="136.0" y1="71.0" x2="144.0" y2="79.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="136.0" y1="79.0" x2="144.0" y2="71.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="136.0" y1="116.0" x2="144.0" y2="124.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="136.0" y1="124.0" x2="144.0" y2="116.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="136.0" y1="161.0" x2="144.0" y2="169.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="136.0" y1="169.0" x2="144.0" y2="161.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="136.0" y1="206.0" x2="144.0" y2="214.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="136.0" y1="214.0" x2="144.0" y2="206.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="236.0" y1="71.0" x2="244.0" y2="79.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="236.0" y1="79.0" x2="244.0" y2="71.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="236.0" y1="116.0" x2="244.0" y2="124.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="236.0" y1="124.0" x2="244.0" y2="116.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="236.0" y1="161.0" x2="244.0" y2="169.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="236.0" y1="169.0" x2="244.0" y2="161.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="236.0" y1="206.0" x2="244.0" y2="214.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="236.0" y1="214.0" x2="244.0" y2="206.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="281.0" y1="71.0" x2="289.0" y2="79.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="281.0" y1="79.0" x2="289.0" y2="71.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="281.0" y1="116.0" x2="289.0" y2="124.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="281.0" y1="124.0" x2="289.0" y2="116.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="281.0" y1="161.0" x2="289.0" y2="169.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="281.0" y1="169.0" x2="289.0" y2="161.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="281.0" y1="206.0" x2="289.0" y2="214.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<line x1="281.0" y1="214.0" x2="289.0" y2="206.0" stroke="#1b7f3b" stroke-width="1.8"/>
+<path d="M190 154 H202 A20 20 0 0 0 202 114 H178 A34 34 0 0 0 178 182 H202 A46 46 0 0 0 202 90 H178 A57 57 0 0 0 178 204 H202 A67 67 0 0 0 202 70 H178 A76 76 0 0 0 178 222 H202 A84 84 0 0 0 202 54 H178 " fill="none" stroke="#c62828" stroke-width="2.3"/>
+<circle cx="190" cy="154" r="7" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<line x1="186.5" y1="154.0" x2="193.5" y2="154.0" stroke="#c62828" stroke-width="2.5"/>
+<line x1="190.0" y1="150.5" x2="190.0" y2="157.5" stroke="#c62828" stroke-width="2.5"/>
+<text x="115.0" y="22.0" fill="#222" text-anchor="middle" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Dose 1</text>
+<text x="270.0" y="22.0" fill="#222" text-anchor="middle" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Dose 2</text>
+<text x="335.0" y="70.0" fill="#222" text-anchor="start" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">im Spalt: E-Feld</text>
+<text x="335.0" y="90.0" fill="#222" text-anchor="start" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">macht schneller</text>
+<text x="335.0" y="130.0" fill="#222" text-anchor="start" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">in der Dose:</text>
+<text x="335.0" y="150.0" fill="#222" text-anchor="start" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">F<tspan dy="0.28em" font-size="72%">L</tspan><tspan dy="-0.2em">​</tspan> lenkt nur ab</text>
+<text x="335.0" y="190.0" fill="#222" text-anchor="start" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">umgepolt wird</text>
+<text x="335.0" y="210.0" fill="#222" text-anchor="start" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">jede halbe Runde</text>
+<text x="335.0" y="250.0" fill="#1b7f3b" text-anchor="start" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">B zeigt hinein</text>
+<text x="335.0" y="270.0" fill="#c62828" text-anchor="start" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Ion positiv</text>
+</svg>
