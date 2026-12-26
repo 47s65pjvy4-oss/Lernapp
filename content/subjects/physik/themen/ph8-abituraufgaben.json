@@ -85,6 +85,92 @@
       "ergebnis": "1b) $v \\approx 2{,}65 \\cdot 10^{7}\\,\\frac{\\text{m}}{\\text{s}}$; 2a) Feld nach unten, Kraft nach oben; 2c) $y = 2{,}0\\,\\text{mm}$; 3a) $Y \\sim U_y$, $1{,}1\\,\\text{cm}$; 4a) nach oben; 5a) Ausschlag auf ein Zehntel, $v \\approx 0{,}28\\,c$; 5b) $B \\approx 0{,}38\\,\\text{mT}$, in die Zeichenebene hinein.",
       "bild": "physik/ph8-a01-elektronenstrahl.svg",
       "quelle": "Eigene Aufgabe zu Physik_Abitur_Zusammenfassung.pdf, S. 4–5, 11, 13 und 16"
+    },
+    {
+      "id": "ph8-abituraufgaben-a02",
+      "titel": "Ionen im Isotopenlabor",
+      "aufgabe": "Ein Labor bestimmt, welche Kohlenstoff-Isotope in einer Holzprobe vorkommen. Dazu werden einfach positiv geladene Ionen ($q = +e$) mit verschiedenen Geschwindigkeiten erzeugt, gefiltert und im Magnetfeld getrennt. Besonders seltene Ionen werden zusätzlich in einem Zyklotron beschleunigt. Alle Bereiche sind luftleer.\n\nMaterialien:\nM1: Wien-Filter und Massenspektrometer\nM2: Signal des Detektors, $x$ ist der Abstand vom Spalt S\nM3: Zyklotron, das Magnetfeld zeigt in die Zeichenebene hinein\n\n1 Wien-Filter\n1a) Geben Sie die Richtungen der elektrischen Kraft und der Lorentzkraft auf ein Ion im Wien-Filter an. Begründen Sie beide Richtungen. (4 BE)\n1b) Leiten Sie die Bedingung her, unter der ein Ion geradeaus fliegt, und berechnen Sie die zugehörige Geschwindigkeit. [Kontrollwert: $2{,}0 \\cdot 10^{5}\\,\\frac{\\text{m}}{\\text{s}}$] (4 BE)\n1c) Ein Ion tritt mit $1{,}5 \\cdot 10^{5}\\,\\frac{\\text{m}}{\\text{s}}$ in den Filter ein. Erklären Sie, was mit ihm geschieht. (3 BE)\n\n2 Massenspektrometer\n2a) Erklären Sie die Bahn der Ionen hinter dem Spalt S und geben Sie an, in welchem Drehsinn sie durchlaufen wird. (3 BE)\n2b) Leiten Sie die Formel für den Bahnradius her und berechnen Sie ihn für $^{12}\\text{C}^+$ mit $m = 1{,}99 \\cdot 10^{-26}\\,\\text{kg}$. (4 BE)\n2c) Analysieren Sie M2: Ordnen Sie den linken Ausschlag zu und bestimmen Sie aus dem rechten Ausschlag die Masse der zweiten Ionensorte in der Einheit $u$. (4 BE)\n2d) Begründen Sie, warum man ohne den Wien-Filter aus $x$ nicht eindeutig auf die Masse schließen könnte. (3 BE)\n\n3 Zyklotron\n3a) Beschreiben Sie, welche Aufgabe das elektrische Feld und welche das Magnetfeld im Zyklotron (M3) hat und warum die Spannung umgepolt wird. (4 BE)\n3b) Berechnen Sie die nötige Frequenz der Wechselspannung für $^{14}\\text{C}^+$ mit $m = 2{,}33 \\cdot 10^{-26}\\,\\text{kg}$ bei $B = 1{,}0\\,\\text{T}$. (2 BE)\n\n4 Beurteilung\n4a) In der Probe können auch Stickstoff-Ionen $^{14}\\text{N}^+$ vorkommen. Sie haben fast genau dieselbe Masse wie $^{14}\\text{C}^+$. Beurteilen Sie, ob die Anlage aus M1 beide Sorten unterscheiden kann. (4 BE)\n4b) Jemand behauptet: „Mit einer höheren Spannung im Spalt verlassen die Ionen das Zyklotron mit mehr Energie.“ Der größte Bahnradius ist $0{,}40\\,\\text{m}$, sonst gelten die Werte aus 3b). Beurteilen Sie die Behauptung und berechnen Sie die Endenergie. (5 BE)",
+      "gegeben": "$e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, $u = 1{,}66 \\cdot 10^{-27}\\,\\text{kg}$; Wien-Filter: $U = 1000\\,\\text{V}$, $d = 2{,}0\\,\\text{cm}$, $B_1 = 0{,}25\\,\\text{T}$; Massenspektrometer: $B_2 = 0{,}50\\,\\text{T}$",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "1a) Kraftrichtungen (4 BE)",
+          "inhalt": "Das elektrische Feld zeigt von der positiven oberen zur negativen unteren Platte. Auf das positive Ion wirkt die elektrische Kraft in Feldrichtung, also nach unten. Lorentzkraft: rechte Hand, weil das Ion positiv ist. Daumen nach rechts, Zeigefinger in die Zeichenebene hinein, der Mittelfinger zeigt nach oben. BE: 1 BE für $F_{el}$ nach unten, 1 BE für die Begründung, 1 BE für $F_L$ nach oben, 1 BE für die Begründung mit der Regel.",
+          "formel": "\\vec{F}_L = q \\cdot (\\vec{v} \\times \\vec{B}_1)"
+        },
+        {
+          "titel": "1b) Durchlassgeschwindigkeit (4 BE), Teil 1",
+          "inhalt": "Geradeaus fliegt das Ion, wenn beide Kräfte gleich groß sind: $q \\cdot E = q \\cdot v \\cdot B_1$. Die Ladung kürzt sich, es folgt $v = \\frac{E}{B_1}$. BE: 1 BE für das Kräftegleichgewicht, 1 BE für die Umformung.",
+          "formel": "E = \\frac{U}{d} = \\frac{1000\\,\\text{V}}{0{,}020\\,\\text{m}} = 5{,}0 \\cdot 10^{4}\\,\\frac{\\text{V}}{\\text{m}}"
+        },
+        {
+          "titel": "1b) Durchlassgeschwindigkeit (4 BE), Teil 2",
+          "inhalt": "Feldstärke und Flussdichte einsetzen. BE: 1 BE für die Feldstärke, 1 BE für die Geschwindigkeit.",
+          "formel": "v = \\frac{E}{B_1} = \\frac{5{,}0 \\cdot 10^{4}\\,\\frac{\\text{V}}{\\text{m}}}{0{,}25\\,\\text{T}} = 2{,}0 \\cdot 10^{5}\\,\\frac{\\text{m}}{\\text{s}}"
+        },
+        {
+          "titel": "1c) Zu langsames Ion (3 BE)",
+          "inhalt": "Die elektrische Kraft hängt nicht von der Geschwindigkeit ab, die Lorentzkraft ist proportional zu ihr. Bei drei Vierteln der Durchlassgeschwindigkeit beträgt $F_L$ nur drei Viertel von $F_{el}$. Die resultierende Kraft zeigt nach unten, das Ion wird zur negativen Platte abgelenkt und trifft auf die Wand neben dem Spalt oder auf die Platte. BE: 1 BE für die Abhängigkeit von $v$, 1 BE für den Kräftevergleich, 1 BE für die Folge.",
+          "formel": "\\frac{F_L}{F_{el}} = \\frac{v \\cdot B_1}{E} = \\frac{1{,}5 \\cdot 10^{5} \\cdot 0{,}25}{5{,}0 \\cdot 10^{4}} = 0{,}75"
+        },
+        {
+          "titel": "2a) Halbkreis im Magnetfeld (3 BE)",
+          "inhalt": "Hinter dem Spalt wirkt nur noch die Lorentzkraft. Sie steht immer senkrecht zur Geschwindigkeit und hat konstanten Betrag, wirkt also als Zentripetalkraft. Am Spalt zeigt sie nach oben, der Mittelpunkt liegt über dem Spalt. Die Ionen durchlaufen einen Halbkreis gegen den Uhrzeigersinn und treffen oberhalb von S auf den Detektor. BE: 1 BE für die Lorentzkraft als Zentripetalkraft, 1 BE für den konstanten Betrag, 1 BE für den Drehsinn."
+        },
+        {
+          "titel": "2b) Bahnradius (4 BE), Teil 1",
+          "inhalt": "Ansatz: Lorentzkraft gleich Zentripetalkraft, $q \\cdot v \\cdot B_2 = \\frac{m v^2}{r}$, dann nach $r$ umstellen. BE: 1 BE für den Ansatz, 1 BE für das Umstellen.",
+          "formel": "r = \\frac{m \\cdot v}{q \\cdot B_2}"
+        },
+        {
+          "titel": "2b) Bahnradius (4 BE), Teil 2",
+          "inhalt": "Werte einsetzen. BE: 1 BE für das Einsetzen, 1 BE für das Ergebnis.",
+          "formel": "r = \\frac{1{,}99 \\cdot 10^{-26}\\,\\text{kg} \\cdot 2{,}0 \\cdot 10^{5}\\,\\frac{\\text{m}}{\\text{s}}}{1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 0{,}50\\,\\text{T}} \\approx 0{,}0497\\,\\text{m} \\approx 5{,}0\\,\\text{cm}"
+        },
+        {
+          "titel": "2c) Auswertung des Signals (4 BE), Teil 1",
+          "inhalt": "$x$ ist der Durchmesser der Bahn, also $x = 2r$. Der linke Ausschlag bei 9,95 cm gehört zu $r \\approx 4{,}98\\,\\text{cm}$, das passt zu $^{12}\\text{C}^+$. BE: 1 BE für $x = 2r$, 1 BE für die Zuordnung."
+        },
+        {
+          "titel": "2c) Auswertung des Signals (4 BE), Teil 2",
+          "inhalt": "Für den rechten Ausschlag ist $r = 5{,}39\\,\\text{cm}$. Umstellen nach der Masse liefert rund 13 u, also $^{13}\\text{C}^+$. Der kleinere Ausschlag zeigt, dass dieses Isotop seltener ist. BE: 1 BE für die Masse, 1 BE für die Deutung.",
+          "formel": "m = \\frac{q \\cdot B_2 \\cdot r}{v} = \\frac{1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 0{,}50\\,\\text{T} \\cdot 0{,}0539\\,\\text{m}}{2{,}0 \\cdot 10^{5}\\,\\frac{\\text{m}}{\\text{s}}} \\approx 2{,}16 \\cdot 10^{-26}\\,\\text{kg} \\approx 13\\,u"
+        },
+        {
+          "titel": "2d) Notwendigkeit des Filters (3 BE)",
+          "inhalt": "Nach $r = \\frac{m v}{q B_2}$ hängt der Radius von Masse, Geschwindigkeit und Ladung ab. $r \\sim m$ gilt nur, wenn $v$, $q$ und $B_2$ für alle Ionen gleich sind. Ohne Filter könnte ein leichtes, schnelles Ion am selben Ort auftreffen wie ein schweres, langsames. BE: 1 BE für die Abhängigkeit, 1 BE für die Bedingung gleicher Geschwindigkeit, 1 BE für das Gegenbeispiel."
+        },
+        {
+          "titel": "3a) Funktion des Zyklotrons (4 BE)",
+          "inhalt": "Das elektrische Feld im Spalt zwischen den Dosen beschleunigt das Ion bei jedem Durchgang. In den Dosen wirkt nur das Magnetfeld, es führt das Ion auf einen Halbkreis zurück zum Spalt, ohne seine Energie zu ändern. Beim nächsten Durchgang fliegt das Ion in entgegengesetzter Richtung. Damit die Kraft wieder in Flugrichtung zeigt, muss die Spannung inzwischen umgepolt sein. BE: 1 BE für das elektrische Feld, 1 BE für das Magnetfeld, 1 BE für die gleichbleibende Energie in den Dosen, 1 BE für das Umpolen."
+        },
+        {
+          "titel": "3b) Zyklotronfrequenz (2 BE)",
+          "inhalt": "Aus $\\frac{v}{r} = \\frac{q B}{m}$ und $v = \\frac{2\\pi r}{T}$ folgt die Umlauffrequenz. BE: 1 BE für den Ansatz, 1 BE für das Ergebnis.",
+          "formel": "f = \\frac{q \\cdot B}{2\\pi \\cdot m} = \\frac{1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 1{,}0\\,\\text{T}}{2\\pi \\cdot 2{,}33 \\cdot 10^{-26}\\,\\text{kg}} \\approx 1{,}1 \\cdot 10^{6}\\,\\text{Hz} = 1{,}1\\,\\text{MHz}"
+        },
+        {
+          "titel": "4a) Trennung von Kohlenstoff und Stickstoff (4 BE)",
+          "inhalt": "Der Wien-Filter lässt beide durch, denn $v = \\frac{E}{B_1}$ hängt weder von Masse noch Ladung ab. Im Massenspektrometer bestimmt bei gleichem $v$ und $B_2$ nur der Quotient $\\frac{m}{q}$ den Radius. Beide Ionen haben dieselbe Ladung und fast dieselbe Masse, also praktisch denselben Radius. Urteil: Ihre Auftreffpunkte fallen zusammen, ein Ausschlag bei der Masse 14 u lässt sich nicht eindeutig dem Kohlenstoff zuordnen. Man bräuchte ein zusätzliches Verfahren. BE: 1 BE für den Wien-Filter, 1 BE für die Abhängigkeit von $\\frac{m}{q}$, 1 BE für den Vergleich der Radien, 1 BE für das Urteil."
+        },
+        {
+          "titel": "4b) Beurteilung der Endenergie (5 BE), Teil 1",
+          "inhalt": "Das Ion verlässt das Zyklotron, wenn sein Radius den größten möglichen Wert $R$ erreicht. Dann ist seine Geschwindigkeit durch $R$, $B$, $q$ und $m$ festgelegt. Die Spannung kommt darin nicht vor. BE: 1 BE für die Bedingung am Rand, 1 BE für die Geschwindigkeit.",
+          "formel": "v = \\frac{q \\cdot B \\cdot R}{m} = \\frac{1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 1{,}0\\,\\text{T} \\cdot 0{,}40\\,\\text{m}}{2{,}33 \\cdot 10^{-26}\\,\\text{kg}} \\approx 2{,}75 \\cdot 10^{6}\\,\\frac{\\text{m}}{\\text{s}}"
+        },
+        {
+          "titel": "4b) Beurteilung der Endenergie (5 BE), Teil 2",
+          "inhalt": "Die Geschwindigkeit liegt unter 1 % der Lichtgeschwindigkeit, die klassische Formel für die Bewegungsenergie gilt also. BE: 1 BE für die Energie.",
+          "formel": "W_{kin} = \\frac{1}{2} m v^2 \\approx 8{,}8 \\cdot 10^{-14}\\,\\text{J} \\approx 550\\,\\text{keV}"
+        },
+        {
+          "titel": "4b) Beurteilung der Endenergie (5 BE), Teil 3",
+          "inhalt": "Urteil: Die Behauptung ist falsch. Bei höherer Spannung gewinnt das Ion pro Durchgang mehr Energie, der Radius wächst schneller und es braucht weniger Umläufe. Die Endenergie bleibt gleich, erhöhen könnte man sie mit größerem $B$ oder $R$. BE: 1 BE für die geringere Zahl der Umläufe, 1 BE für das Urteil."
+        }
+      ],
+      "ergebnis": "1a) $F_{el}$ nach unten, $F_L$ nach oben; 1b) $v = 2{,}0 \\cdot 10^{5}\\,\\frac{\\text{m}}{\\text{s}}$; 1c) Ablenkung nach unten; 2a) gegen den Uhrzeigersinn; 2b) $r \\approx 5{,}0\\,\\text{cm}$; 2c) $m \\approx 13\\,u$; 3b) $f \\approx 1{,}1\\,\\text{MHz}$; 4a) nicht unterscheidbar; 4b) Behauptung falsch, $W_{kin} \\approx 550\\,\\text{keV}$.",
+      "bild": "physik/ph8-a02-ionen.svg",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Zusammenfassung.pdf, S. 4, 13, 16 und 30"
     }
   ]
 }
