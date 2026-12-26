@@ -8,11 +8,12 @@ siehe `CLAUDE.md`):
 | Felder, Induktion und Wechselspannung | `ph…` | `Physik_Abitur_Zusammenfassung.pdf` |
 | Schwingungen und Wellen | `sw…` | `Physik_Abitur_Schwingungen_und_Wellen.pdf` |
 | Quantenphysik | `qk…` | `Physik_Abitur_Quantenphysik.pdf` |
+| Kernphysik | `kp…` | `Physik_Abitur_Kernphysik.pdf` |
 
 Die Abschnitte „Themen“, „Pflicht und Wahlpflicht“ und „Korrekturen und Lesehilfen“ gelten für
 `Physik_Abitur_Zusammenfassung.pdf`, alle Seiten- und Kapitelangaben dort meinen diese PDF. Die
-Angaben zu den anderen PDFs stehen am Ende unter „Baustein Schwingungen und Wellen“ und „Baustein
-Quantenphysik“. Die Regeln zu
+Angaben zu den anderen PDFs stehen am Ende unter „Baustein Schwingungen und Wellen“, „Baustein
+Quantenphysik“ und „Baustein Kernphysik“. Die Regeln zu
 Karten, Skizzen, Versuchen und Aufgaben gelten für alle Bausteine. Steht dort `ph8-abituraufgaben`
 oder der Name der ersten PDF, gilt in einem anderen Baustein dessen Aufgabenthema und dessen PDF.
 
@@ -279,3 +280,85 @@ Diese Pflichtinhalte des Lehrplans stehen nicht in der PDF. Sie sind nicht aus e
   mit Z², Grenzen des Topfmodells.
 - Außerdem ohne Erklärung in der PDF: warum in der Formel auf S. 9 (Z − 1) steht (Abschirmung, nur in der
   Lösung von `qk-abituraufgaben-a04` erwähnt), Aufbau von Knallertest und Elektronenbeugung (S. 3).
+
+## Baustein Kernphysik
+
+Grundlage ist `Physik_Abitur_Kernphysik.pdf`. Alle Seitenangaben in diesem Abschnitt meinen diese PDF,
+außer in der Spalte „Lehrplan“ (`Physik_SekII.pdf`, Leistungsfach). Im Feld `bereich` steht genau
+„Kernphysik“.
+
+### Themen und Höchstzahlen
+
+| ID | Titel | PDF | LF | Lehrplan | Karten höchstens |
+|---|---|---|---|---|---|
+| `kp1-atomkern` | Atomkern und Kernreaktionen | S. 2 | Pflicht | S. 64 | 8 |
+| `kp2-strahlung` | Radioaktive Strahlung | S. 3–5 | Pflicht | S. 64 | 18 |
+| `kp3-zerfallsgesetz` | Zerfallsgesetz | S. 6 | Pflicht | S. 64 | 7 |
+| `kp4-kernenergie` | Kernenergie | S. 7 | Pflicht | S. 64 | 8 |
+| `kp5-biologische-wirkung` | Biologische Wirkung | S. 8 | Wahlpflicht | S. 71 | 8 |
+| `kp-abituraufgaben` | Aufgaben im Abiturstil: Kernphysik | – | Pflicht | – | 0 |
+
+- Nicht wiederholen: `qk1-quantenobjekte-k15` (keine Elektronen im Kern), `qk2-atomvorstellung-k04` bis
+  `k07` (Potenzialtopf), `qk3-wechselwirkungen-k06` (Fotoeffekt und Compton-Effekt), `sw4-licht-k07`
+  (Durchdringung), `ph2-energie-e-feld-k24` (nach zwei Halbwertszeiten ist nicht alles weg),
+  `ph1-feldkonzept-k31`, `ph3-wechselwirkungen-k20` bis `k23` und `ph7-anwendungen-k01` bis `k04`
+  (Ablenkung, Bahnradius, Wien-Filter).
+- Der Lehrplan hält den Begriff „Bindungsenergie“ für problematisch: Die Energie steckt nicht in der
+  Bindung, sie ist zum Zerlegen nötig. Beim ersten Auftreten „Bindungsenergie (Trennenergie)“ schreiben.
+- Zeichen: Massenzahl A, Kernladungszahl Z, Neutronenzahl N; Aktivität immer A(t) oder „Aktivität“,
+  damit sie nicht mit der Massenzahl verwechselt wird; Energie W.
+
+### Ergänzungen aus Fachwissen
+
+Für diesen Baustein ausdrücklich erlaubt, weil die PDF sehr knapp ist. `quelle` ist dann
+`"Physik_Abitur_Kernphysik.pdf, S. x (Fachwissen ergänzt)"` mit der Seite, zu der es passt.
+Bei reinen Voraussetzungen bleibt es bei „(Bedingung ergänzt)“, bei direkten Folgerungen bei
+„(Folgerung ergänzt)“.
+
+- `kp1`: Tröpfchenmodell und Potenzialtopf als Kernmodelle, Stabilität und Neutronenüberschuss, Kernmasse
+  statt Atommasse.
+- `kp2`: Reaktionsgleichungen, Ionisation und Abschirmung im Vergleich, Ablenkung in Feldern,
+  Geiger-Müller-Zählrohr.
+- `kp3`: mittlere Lebensdauer, Nulleffekt, Unterschied zwischen Zählrate und Aktivität.
+- `kp4`: Bindungsenergie pro Nukleon mit Kurve, Moderator und Steuerstäbe, Bedingungen der Fusion.
+- `kp5`: Wichtungsfaktor für Alphastrahlung, Abstandsgesetz, Strahlenschutz, Bestrahlung und Kontamination.
+
+### Korrekturen und Lesehilfen zu `Physik_Abitur_Kernphysik.pdf`
+
+- S. 2: Im Kern sitzt die positive Ladung, das Atom ist neutral. Kerndurchmesser wohl „1/100.000“ des
+  Atomdurchmessers, mit der Formel der PDF eher 1/20.000 bis 1/40.000: „einige Zehntausend Mal kleiner“.
+- S. 2: Die Reichweite der Kernkraft „definiert“ den Radius nicht. Weil sie nur auf Nachbarn wirkt, ist die
+  Dichte aller Kerne etwa gleich, daraus folgt R = r₀ · A^(1/3).
+- S. 2: Der Massendefekt „steckt“ nicht im Kern. Die Energie |Δm| · c² wurde beim Zusammenbau frei. Ein
+  einzelnes Proton hat keinen Massendefekt.
+- S. 2: Auch die Nukleonenzahl bleibt erhalten. Auch langsame Neutronen lösen Kernreaktionen aus.
+  Nachgewiesen werden Neutronen über die geladenen Teilchen, die bei der Reaktion entstehen.
+- S. 3: Der Kern verliert zwei Protonen und zwei Neutronen. Mit 24 MeV käme das Alphateilchen über den Wall,
+  es hat aber nur 5,4 MeV. Der Wall liegt für diese Energie zwischen B und A. Außerhalb ist |ψ|² sehr klein,
+  aber nicht null.
+- S. 4: Das Positron hat dieselbe Masse und denselben Betrag der Ladung wie das Elektron, aber das
+  andere Vorzeichen. Im Gewebe reicht übliche Betastrahlung einige Millimeter bis etwa 1 cm weit.
+- S. 4: Relativistisch rechnen muss man ab etwa 0,1 c, beim Elektron ab rund 3 keV. Ein freies Proton
+  zerfällt nicht, Beta-plus-Zerfall gibt es nur im Kern und bei genug Energie. Die Schritte „links, hoch“ und
+  „rechts, runter“ gelten für die Nuklidkarte mit N nach rechts und Z nach oben.
+- S. 5: k(d) = k₀ · e^(−μ · d), nicht −μ · d₁/₂. Es gilt μ · d₁/₂ = ln 2, nicht μ · d = d₁/₂.
+- S. 5: Das Absorptionsgesetz gilt für ein schmales Bündel mit einheitlicher Energie. Paarbildung braucht
+  mindestens 1,02 MeV und einen Kern in der Nähe.
+- S. 6: Aktivität = Zahl der Zerfälle durch Zeitspanne, A = −ΔN/Δt. Einheit getrennt angeben: [A] = 1 Bq.
+  N(t) und T₁/₂ gelten im Mittel für viele Kerne.
+- S. 7: Die Bruchstücke sind meist verschieden schwer (etwa 2 : 3). Fusion setzt nur bis etwa Eisen/Nickel
+  Energie frei.
+- S. 8: Indizes: H_T = w_R · D_T und E = Σ w_T · H_T. Gray und Sievert sind beide J/kg, messen aber
+  Verschiedenes. Bei stochastischen Schäden hängt die Wahrscheinlichkeit von der Dosis ab, nicht die Schwere,
+  und man nimmt keine Schwelle an.
+- S. 8: „5 % und 1 % je Sievert“ sind ältere Werte (neuer etwa 5,5 % und 0,2 %). Nicht in Karten abfragen.
+
+### Lücken
+
+Diese Inhalte stehen nicht in der PDF und sind auch nicht ergänzt:
+
+- Lehrplan S. 64: Bethe-Weizsäcker-Formel, Aufbau von Kraftwerken und Fusionsanlagen, Fusionsreaktionen der
+  Sonne im Einzelnen.
+- Lehrplan S. 71: gesetzliche Grenzwerte, Transferfaktoren, Dosis-Effekt-Kurven und linearquadratisches
+  Modell, Energieabgabe von Protonen und Ionen im Gewebe.
+- Altersbestimmung mit Radionukliden, Zerfallsreihen, weitere Nachweisgeräte (Nebelkammer, Szintillator).
