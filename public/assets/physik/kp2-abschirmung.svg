@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 270" width="440" height="270" font-family="Arial, Helvetica, sans-serif" font-size="16">
+<rect width="440" height="270" fill="#fff"/>
+<rect x="160" y="50" width="5" height="150" fill="#f5ecd2" stroke="#222" stroke-width="2"/>
+<text x="162.5" y="220.0" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Papier</text>
+<text x="162.5" y="238.0" fill="#222" text-anchor="middle" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"></text>
+<rect x="245" y="50" width="16" height="150" fill="#cfd4da" stroke="#222" stroke-width="2"/>
+<text x="253.0" y="220.0" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Aluminium</text>
+<text x="253.0" y="238.0" fill="#222" text-anchor="middle" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">einige mm</text>
+<rect x="345" y="50" width="34" height="150" fill="#8d99a6" stroke="#222" stroke-width="2"/>
+<text x="362.0" y="220.0" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Blei</text>
+<text x="362.0" y="238.0" fill="#222" text-anchor="middle" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">einige cm</text>
+<text x="20.0" y="86.0" fill="#c62828" text-anchor="start" font-size="20" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">α</text>
+<text x="20.0" y="131.0" fill="#1565c0" text-anchor="start" font-size="20" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">β</text>
+<text x="20.0" y="176.0" fill="#7b1fa2" text-anchor="start" font-size="20" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">γ</text>
+<line x1="45.0" y1="80.0" x2="149.0" y2="80.0" stroke="#c62828" stroke-width="4"/>
+<polygon points="160.0,80.0 149.0,85.5 149.0,74.5" fill="#c62828"/>
+<line x1="45.0" y1="125.0" x2="239.0" y2="125.0" stroke="#1565c0" stroke-width="3"/>
+<polygon points="250.0,125.0 239.0,130.5 239.0,119.5" fill="#1565c0"/>
+<line x1="45.0" y1="170.0" x2="339.0" y2="170.0" stroke="#7b1fa2" stroke-width="3"/>
+<polygon points="350.0,170.0 339.0,175.5 339.0,164.5" fill="#7b1fa2"/>
+<line x1="379.0" y1="170.0" x2="421.0" y2="170.0" stroke="#7b1fa2" stroke-width="1.6"/>
+<polygon points="432.0,170.0 421.0,175.5 421.0,164.5" fill="#7b1fa2"/>
+<text x="220.0" y="28.0" fill="#222" text-anchor="middle" font-size="16" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Alpha und Beta: gestoppt, Gamma: nur geschwächt</text>
+<text x="220.0" y="262.0" fill="#888" text-anchor="middle" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Dicken nicht maßstäblich</text>
+</svg>
