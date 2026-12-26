@@ -1,0 +1,268 @@
+{
+  "id": "qk2-atomvorstellung",
+  "titel": "Quantenmechanische Atomvorstellung",
+  "bereich": "Quantenphysik",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "qk2-atomvorstellung-k01",
+      "frage": "Weißes Licht fällt auf ein Gas. Warum absorbieren die Atome nur ganz bestimmte Wellenlängen?",
+      "antwort": "Ein Elektron im Atom kann nur bestimmte Energien haben. Ein Photon wird nur absorbiert, wenn seine Energie genau zum Abstand $\\Delta W$ zweier Niveaus passt, dann macht das Elektron einen Quantensprung nach oben. Alle anderen Photonen dieses Lichts gehen durch das Gas hindurch.",
+      "formel": "\\lambda = \\frac{h \\cdot c}{\\Delta W}",
+      "tags": [
+        "Absorption",
+        "Quantensprung"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 6 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk2-atomvorstellung-k02",
+      "frage": "Ein Gas strahlt das absorbierte Licht gleich wieder ab. Warum sieht man im durchgehenden Licht trotzdem dunkle Linien?",
+      "antwort": "Die Atome strahlen die Photonen in alle Richtungen ab. Nur ein kleiner Teil davon läuft in der ursprünglichen Richtung weiter. An diesen Stellen ist das Spektrum deshalb dunkler als die Umgebung, aber nicht völlig schwarz.",
+      "bild": "physik/qk2-absorption.svg",
+      "tags": [
+        "Absorption",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 6 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk2-atomvorstellung-k03",
+      "frage": "Typischer Fehler: „Nach dem Pauli-Prinzip passen in jede Schale höchstens zwei Elektronen.“ Was ist richtig?",
+      "antwort": "Zwei ist die Höchstzahl für ein Orbital und für ein Niveau im linearen Potenzialtopf. Eine Schale besteht meist aus mehreren Orbitalen und fasst $2n^2$ Elektronen, die L-Schale mit $n = 2$ also 8. Nur in der K-Schale sind es wirklich zwei, denn sie hat nur ein Orbital.",
+      "tags": [
+        "Pauli-Prinzip",
+        "Schalenmodell",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 6 und S. 8 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk2-atomvorstellung-k04",
+      "frage": "Ein Elektron ist zwischen zwei sehr hohen Wänden eingesperrt. Warum kann es nur bestimmte Energien haben?",
+      "antwort": "Außerhalb ist es nie anzutreffen, deshalb muss die stehende $\\psi$-Welle an beiden Wänden Knoten haben. Es passen also nur Wellen in den Topf, bei denen $L$ ein ganzzahliges Vielfaches von $\\frac{\\lambda}{2}$ ist. Zu jeder dieser Wellenlängen gehört über $p = \\frac{h}{\\lambda}$ genau ein Impulsbetrag und damit genau eine Energie.",
+      "formel": "\\lambda_n = \\frac{2L}{n} \\;\\Rightarrow\\; W_n = \\frac{p^2}{2m_e} = \\frac{n^2 \\cdot h^2}{8 \\cdot m_e \\cdot L^2}",
+      "bild": "physik/qk2-potenzialtopf.svg",
+      "tags": [
+        "Potenzialtopf",
+        "Quantisierung"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 7"
+    },
+    {
+      "id": "qk2-atomvorstellung-k05",
+      "frage": "Warum gibt es im Potenzialtopf keinen Zustand mit $n = 0$?",
+      "antwort": "Bei $n = 0$ wäre $\\psi$ überall null, das Elektron wäre also nirgends im Topf anzutreffen. Es ist aber dort eingesperrt. Die kleinste Energie gehört deshalb zu $n = 1$ und ist größer als null, das Elektron kommt nie zur Ruhe.",
+      "bild": "physik/qk2-potenzialtopf.svg",
+      "tags": [
+        "Potenzialtopf",
+        "Grundzustand"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 7 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk2-atomvorstellung-k06",
+      "frage": "Du machst einen Potenzialtopf halb so breit. Was passiert mit den Energieniveaus des Elektrons?",
+      "antwort": "Alle Energien werden viermal so groß. In den halb so breiten Topf passt nur noch die halbe Wellenlänge, der Impuls $p = \\frac{h}{\\lambda}$ verdoppelt sich also. Die Energie wächst mit dem Quadrat des Impulses, auch die Abstände der Niveaus vervierfachen sich.",
+      "formel": "W_n \\sim \\frac{1}{L^2}",
+      "tags": [
+        "Potenzialtopf",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 7"
+    },
+    {
+      "id": "qk2-atomvorstellung-k07",
+      "frage": "Unter welchen Bedingungen gilt $W_n = \\frac{n^2 \\cdot h^2}{8 \\cdot m_e \\cdot L^2}$?",
+      "antwort": "Die Wände müssen unendlich hoch sein, denn nur dann liegen die Knoten von $\\psi$ genau an den Wänden. Innen muss die potenzielle Energie null sein, damit die ganze Energie kinetisch ist. Außerdem muss das Elektron so langsam sein, dass $W = \\frac{p^2}{2m_e}$ gilt (nichtrelativistisch).",
+      "tags": [
+        "Potenzialtopf",
+        "Formelwahl",
+        "Voraussetzung"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 7 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk2-atomvorstellung-k08",
+      "frage": "Im Potenzialtopf springt ein Elektron von $n = 3$ auf $n = 2$ und dann von $n = 2$ auf $n = 1$. Bei welchem Sprung hat das Photon die kürzere Wellenlänge?",
+      "antwort": "Beim Sprung von 3 auf 2. Die Energien wachsen mit $n^2$, also $W_1$, $4W_1$, $9W_1$, und die Abstände sind $5W_1$ und $3W_1$. Mehr Energie bedeutet höhere Frequenz und damit kürzere Wellenlänge.",
+      "formel": "\\lambda = \\frac{h \\cdot c}{\\Delta W}",
+      "bild": "physik/qk2-potenzialtopf.svg",
+      "tags": [
+        "Potenzialtopf",
+        "Quantensprung",
+        "Energiebilanz"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 7"
+    },
+    {
+      "id": "qk2-atomvorstellung-k09",
+      "frage": "Vergleiche die Abstände benachbarter Energieniveaus im Potenzialtopf und im Wasserstoffatom, wenn $n$ größer wird.",
+      "antwort": "Im Topf werden die Abstände größer, denn $W_n$ wächst mit $n^2$ ohne obere Grenze. Beim Wasserstoff rücken die Niveaus zusammen, weil $W_n$ proportional zu $-\\frac{1}{n^2}$ ist und sich null nähert. Der Grund ist die andere Form: feste Wände beim Topf, ein nach oben immer weiterer Trichter beim Coulomb-Potenzial.",
+      "formel": "W_n = n^2 \\cdot W_1 \\quad \\text{(Topf)} \\qquad W_n = -\\frac{13{,}6\\,\\text{eV}}{n^2} \\quad \\text{(Wasserstoff)}",
+      "tags": [
+        "Wasserstoff",
+        "Potenzialtopf",
+        "Vergleich"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 7 und S. 8"
+    },
+    {
+      "id": "qk2-atomvorstellung-k10",
+      "frage": "Typischer Fehler: „Die Ionisierungsenergie von Wasserstoff ist $-13{,}6\\,\\text{eV}$.“ Was ist richtig?",
+      "antwort": "$-13{,}6\\,\\text{eV}$ ist die Energie des Elektrons im Grundzustand. Sie ist negativ, weil der Nullpunkt beim gerade noch freien Elektron weit weg vom Kern liegt und das gebundene Elektron weniger Energie hat. Zum Ionisieren muss man es auf null anheben, also $+13{,}6\\,\\text{eV}$ zuführen.",
+      "formel": "W_{Ion} = 0 - W_1 = +13{,}6\\,\\text{eV}",
+      "bild": "physik/qk2-wasserstoff.svg",
+      "tags": [
+        "Wasserstoff",
+        "Ionisierung",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 8 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk2-atomvorstellung-k11",
+      "frage": "Beim Wasserstoff liegt die Lyman-Serie im UV, die Paschen-Serie aber im Infraroten. Woran liegt das?",
+      "antwort": "Jede Serie gehört zu einem Zielniveau: Lyman zu $n = 1$, Balmer zu $n = 2$, Paschen zu $n = 3$. Der Grundzustand liegt weit unter allen anderen Niveaus, die Photonen haben dort mindestens $10{,}2\\,\\text{eV}$. Bei Sprüngen auf $n = 3$ sind es höchstens $1{,}5\\,\\text{eV}$, also große Wellenlängen.",
+      "formel": "\\Delta W = 13{,}6\\,\\text{eV} \\cdot \\left(\\frac{1}{m^2} - \\frac{1}{n^2}\\right) \\quad (m < n)",
+      "bild": "physik/qk2-wasserstoff.svg",
+      "tags": [
+        "Wasserstoff",
+        "Spektralserien"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 8"
+    },
+    {
+      "id": "qk2-atomvorstellung-k12",
+      "frage": "Warum liegen die Linien der Balmer-Serie zu kurzen Wellenlängen hin immer dichter und enden an einer Grenze?",
+      "antwort": "Die Startniveaus rücken mit wachsendem $n$ zusammen, deshalb unterscheiden sich die Photonenenergien immer weniger. Höchstens wird der ganze Abstand von null bis zum Zielniveau $n = 2$ frei, das sind $3{,}4\\,\\text{eV}$. Dazu gehört die Seriengrenze bei etwa $365\\,\\text{nm}$, sie liegt schon im UV.",
+      "formel": "\\lambda_{Grenze} = \\frac{h \\cdot c}{3{,}4\\,\\text{eV}}",
+      "bild": "physik/qk2-wasserstoff.svg",
+      "tags": [
+        "Wasserstoff",
+        "Spektralserien",
+        "Seriengrenze"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 8 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk2-atomvorstellung-k13",
+      "frage": "Jenseits der Seriengrenze ist das Wasserstoffspektrum kontinuierlich. Warum gibt es dort keine einzelnen Linien mehr?",
+      "antwort": "Dieses Licht entsteht, wenn ein freies Elektron mit $W > 0$ vom Atom eingefangen wird. Ein freies Elektron ist nicht eingesperrt, es gibt keine Randbedingung und damit keine Quantisierung. Es kann jede Energie über null haben, also sind auch alle Photonenenergien oberhalb der Grenze möglich (Grenzkontinuum).",
+      "tags": [
+        "Wasserstoff",
+        "Grenzkontinuum",
+        "Quantisierung"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 8"
+    },
+    {
+      "id": "qk2-atomvorstellung-k14",
+      "frage": "Das 2s-Orbital hat eine Knotenkugel, auf der man das Elektron nie antrifft. Warum ist die Frage falsch gestellt, wie es von innen nach außen kommt?",
+      "antwort": "Die Frage setzt eine Bahn voraus, und die hat das Elektron im Atom nicht. Ein Orbital beschreibt nur, wie wahrscheinlich man es bei einer Messung an einem Ort nachweist. Die Knotenkugel ist wie der Knoten einer stehenden Welle: Dort ist $\\psi = 0$, innen und außen gehören zum selben Zustand.",
+      "formel": "\\text{s-Orbital: } n - 1 \\text{ Knotenkugeln}",
+      "tags": [
+        "Orbital",
+        "Nachweiswahrscheinlichkeit",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 8 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk2-atomvorstellung-k15",
+      "frage": "Beim 1s-Orbital ist $|\\psi|^2$ am Kern am größten. Warum ist der wahrscheinlichste Abstand vom Kern trotzdem nicht null?",
+      "antwort": "$|\\psi|^2$ gilt pro Volumen an einem Ort. Zum Abstand $r$ gehört aber eine ganze Kugelschale mit der Fläche $4\\pi r^2$, und die ist am Kern fast null. Das Produkt $4\\pi r^2 \\cdot |\\psi|^2$ ist erst bei etwa $0{,}053\\,\\text{nm}$ am größten, weiter außen überwiegt das Abfallen von $|\\psi|^2$.",
+      "bild": "physik/qk2-orbital.svg",
+      "tags": [
+        "Orbital",
+        "Nachweiswahrscheinlichkeit",
+        "Formelwahl"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 8 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk2-atomvorstellung-k16",
+      "frage": "Du verdoppelst an einer Röntgenröhre die Spannung und nimmst danach ein anderes Anodenmaterial. Wie ändert sich jeweils die Grenzwellenlänge $\\lambda_{min}$?",
+      "antwort": "Die doppelte Spannung halbiert $\\lambda_{min}$, das andere Material ändert sie nicht. An der Grenze gibt ein Elektron seine ganze Energie $e \\cdot U$ an ein einziges Photon ab, und diese Energie hängt nur von $U$ ab. Die Austrittsenergie (Ablöseenergie) des Metalls ist dagegen so klein, dass man sie vernachlässigt.",
+      "formel": "e \\cdot U = h \\cdot f_{max} = \\frac{h \\cdot c}{\\lambda_{min}}",
+      "bild": "physik/qk2-roentgenspektrum.svg",
+      "tags": [
+        "Röntgenstrahlung",
+        "Grenzwellenlänge",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 2 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk2-atomvorstellung-k17",
+      "frage": "Du erhöhst die Spannung einer Röntgenröhre. Warum bleiben die charakteristischen Linien an derselben Stelle?",
+      "antwort": "Eine Linie entsteht, wenn ein schnelles Elektron ein anderes aus der K-Schale eines Anodenatoms stößt und eines aus einer höheren Schale die Lücke füllt. Die Photonenenergie ist der Abstand dieser beiden Niveaus, und der hängt nur vom Atom ab. Die Spannung muss nur groß genug sein, um das Elektron aus der K-Schale zu entfernen.",
+      "bild": "physik/qk2-roentgenspektrum.svg",
+      "tags": [
+        "Röntgenstrahlung",
+        "Charakteristisches Spektrum",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 9 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk2-atomvorstellung-k18",
+      "frage": "Eine Röntgenröhre bekommt eine Anode mit größerer Kernladungszahl $Z$. Wohin rückt die K-alpha-Linie, und wie genau ist die Rechnung?",
+      "antwort": "Sie rückt zu kürzeren Wellenlängen: Mehr Protonen binden die inneren Elektronen stärker, der Niveauabstand wächst etwa mit $(Z-1)^2$. Die Formel ist nur eine Näherung für $Z \\gg 1$ und passt am besten für K-alpha, also $n = 2$. Für Wasserstoff ($Z = 1$) ergäbe sie null und ist dort unbrauchbar.",
+      "formel": "f_{1,n} \\approx (Z-1)^2 \\cdot \\frac{13{,}6\\,\\text{eV}}{h} \\cdot \\left(\\frac{1}{1^2} - \\frac{1}{n^2}\\right)",
+      "tags": [
+        "Röntgenstrahlung",
+        "Charakteristisches Spektrum",
+        "Formelwahl"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 9 (Bedingung ergänzt)"
+    }
+  ],
+  "aufgaben": [],
+  "versuche": [
+    {
+      "id": "qk2-atomvorstellung-v01",
+      "titel": "Absorptionslinien im Gas",
+      "ziel": "Zeigen, dass Atome nur Photonen mit bestimmten Energien aufnehmen.",
+      "aufbau": [
+        "Lampe mit weißem Licht (alle sichtbaren Wellenlängen)",
+        "kaltes Gas in einem durchsichtigen Gefäß",
+        "Gerät zum Zerlegen des Lichts in sein Spektrum"
+      ],
+      "ablauf": [
+        "Das weiße Licht läuft durch das Gas.",
+        "Photonen, deren Energie genau zu einem Quantensprung passt, werden absorbiert. Im kalten Gas starten die Sprünge aus dem Grundzustand.",
+        "Die angeregten Atome springen zurück und strahlen Photonen in alle Richtungen ab.",
+        "Man zerlegt das durchgehende Licht und vergleicht es mit dem Licht, das das Gas selbst aussendet."
+      ],
+      "beobachtung": "Im farbigen Spektrum liegen dunkle Linien. Sie sitzen an Stellen, an denen das Gas selbst helle Linien zeigt.",
+      "ergebnis": "Die Energie der Elektronen im Atom ist quantisiert. In der Durchgangsrichtung fehlt Licht, weil es in alle Richtungen verteilt wird.",
+      "formel": "\\Delta W = h \\cdot f = \\frac{h \\cdot c}{\\lambda}",
+      "bild": "physik/qk2-absorption.svg",
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 6 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk2-atomvorstellung-v02",
+      "titel": "Röntgenröhre und Röntgenspektrum",
+      "ziel": "Verstehen, wie das kontinuierliche und das charakteristische Röntgenspektrum entstehen.",
+      "aufbau": [
+        "Röntgenröhre mit einer Quelle für Elektronen",
+        "Beschleunigungsspannung $U$",
+        "Anode aus Metall",
+        "Messgerät für die Intensität bei jeder Wellenlänge"
+      ],
+      "ablauf": [
+        "Die Elektronen werden beschleunigt und erhalten die Energie $e \\cdot U$.",
+        "Sie treffen auf die Anode und werden dort abgebremst. Der größte Teil der Energie wird zu Wärme, ein kleiner Teil zu Photonen mit verschiedenen Energien.",
+        "Selten geht die ganze Energie eines Elektrons in ein einziges Photon über. Dieses Photon hat die Grenzwellenlänge $\\lambda_{min}$.",
+        "Manche Elektronen stoßen ein Elektron aus der K-Schale eines Anodenatoms. Ein Elektron aus einer höheren Schale füllt die Lücke, und es entsteht ein Photon mit fester Energie.",
+        "Man nimmt das Spektrum bei zwei verschiedenen Spannungen auf und vergleicht."
+      ],
+      "beobachtung": "Das kontinuierliche Spektrum beginnt scharf bei $\\lambda_{min}$, darüber liegen einzelne Linien. Bei größerer Spannung wird $\\lambda_{min}$ kleiner, die Linien bleiben an ihrer Stelle.",
+      "ergebnis": "$\\lambda_{min}$ hängt nur von der Spannung ab, bei $U = 35\\,\\text{kV}$ sind es etwa $35\\,\\text{pm}$. Die Linien hängen vom Anodenmaterial ab. Beim kontinuierlichen Teil ist der Vorgang eine Umkehrung des Fotoeffekts: Elektronenenergie wird zu Photonenenergie.",
+      "formel": "\\lambda_{min} = \\frac{h \\cdot c}{e \\cdot U}",
+      "bild": "physik/qk2-roentgenspektrum.svg",
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 2 und S. 9 (Bedingung ergänzt)"
+    }
+  ]
+}
