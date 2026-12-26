@@ -1,0 +1,378 @@
+{
+  "id": "qk-abituraufgaben",
+  "titel": "Aufgaben im Abiturstil: Quantenphysik",
+  "bereich": "Quantenphysik",
+  "baustein": "pflicht",
+  "karten": [],
+  "aufgaben": [
+    {
+      "id": "qk-abituraufgaben-a01",
+      "titel": "UV-Flammenwächter",
+      "aufgabe": "In einer Heizungsanlage überwacht ein Sensor, ob die Gasflamme brennt. Er enthält eine UV-Röhre, in der UV-Licht der Flamme einen Fotostrom auslöst (M1). Auf Tageslicht und auf das Glühen der heißen Wände soll der Sensor nicht ansprechen.\n\nMaterialien:\nM1: Aufbau der UV-Röhre, das UV-Licht fällt durch ein UV-durchlässiges Fenster auf die Kathode\nM2: Maximale Energie $W_{max}$ der Fotoelektronen bei verschiedenen Frequenzen des Lichts\nM3: Austrittsenergien (Ablöseenergien) $W_A$ einiger Metalle\n\nMessverfahren zu M2: Für diese Messung wird eine regelbare Spannung umgekehrt gepolt (Kathode am Pluspol, Anode am Minuspol). Man erhöht diese Gegenspannung, bis gerade kein Elektron mehr die Anode erreicht. Ihr Wert ist dann $U_G$. Der Einfluss der verschiedenen Metalle von Kathode und Anode (Kontaktspannung) ist in den Werten schon herausgerechnet.\n\n1 Vorgänge in der Röhre\n1a) Beschreiben Sie die Vorgänge in der Röhre, vom Auftreffen des UV-Lichts auf die Kathode bis zum Strom im Messgerät. (4 BE)\n1b) Geben Sie die Richtung des elektrischen Feldes zwischen Kathode und Anode in M1 an. Begründen Sie damit die Richtung der Kraft auf ein Elektron und erklären Sie, warum bei umgekehrt angeschlossener $50\\,\\text{V}$-Quelle trotz UV-Licht kein Fotostrom fließt. (3 BE)\n1c) Geben Sie die Energiebilanz für ein Photon und das von ihm ausgelöste Elektron an und erläutern Sie die drei Größen. (3 BE)\n\n2 Auswertung der Messwerte\n2a) Bei $f = 1{,}30 \\cdot 10^{15}\\,\\text{Hz}$ wurde $U_G = 0{,}84\\,\\text{V}$ gemessen. Begründen Sie, warum daraus $W_{max} = 0{,}84\\,\\text{eV}$ folgt. (2 BE)\n2b) Bestimmen Sie mit einer Ausgleichsgeraden zu M2 die Planck-Konstante $h$ in $\\text{J}\\,\\text{s}$. (3 BE)\n2c) Bestimmen Sie aus M2 die Austrittsenergie $W_A$ des Kathodenmaterials und die größte Wellenlänge, die noch Elektronen auslöst. [Kontrollwerte: $4{,}5\\,\\text{eV}$, $273\\,\\text{nm}$] (3 BE)\n\n3 Licht und Fotostrom\nIm Labor wird die Röhre aus M1 geprüft. Sehr helles sichtbares Licht löst auch nach Stunden keinen Fotostrom aus. Schwaches UV-Licht mit $250\\,\\text{nm}$ löst sofort einen Fotostrom aus.\n3a) Nennen Sie zwei Erwartungen der klassischen Wellenvorstellung für diese Prüfung. Vergleichen Sie sie mit den Beobachtungen und erklären Sie die Beobachtungen mit Photonen. (4 BE)\n3b) UV-Licht mit $250\\,\\text{nm}$ und der Leistung $5{,}0\\,\\mu\\text{W}$ trifft auf die Kathode. Der Fotostrom beträgt $0{,}10\\,\\text{nA}$, alle ausgelösten Elektronen erreichen die Anode. Berechnen Sie, wie viele Photonen pro Sekunde auftreffen und welcher Anteil davon ein Elektron auslöst. (4 BE)\n3c) Erklären Sie, wie sich der Fotostrom und $W_{max}$ ändern, wenn man bei $250\\,\\text{nm}$ die Lichtleistung verdoppelt. Erklären Sie auch, wie sich $W_{max}$ ändert, wenn man stattdessen die Wellenlänge auf $200\\,\\text{nm}$ verkleinert. (3 BE)\n\n4 Beurteilung des Sensors\n4a) Jemand setzt für violettes Licht mit $400\\,\\text{nm}$ in $W_{max} = h \\cdot f - W_A$ ein. Berechnen Sie den Wert für die Kathode aus Teil 2 und begründen Sie, warum die Formel hier nicht gilt. (2 BE)\n4b) Beurteilen Sie mit M3, welche der fünf Metalle sich als Kathode für den Flammenwächter eignen. Geben Sie eine begründete Empfehlung. (5 BE)\n4c) Ein Monteur behauptet: „Im Sommer ist das Tageslicht viel heller als im Winter. Dann bekommen die Elektronen mehr Energie, und der Sensor meldet eine Flamme, obwohl keine brennt.“ Beurteilen Sie die Aussage für die Kathode aus Teil 2. (4 BE)",
+      "gegeben": "$h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, $m_e = 9{,}109 \\cdot 10^{-31}\\,\\text{kg}$ (nicht jede Konstante wird gebraucht). Tageslicht am Boden: Wellenlängen ab etwa $300\\,\\text{nm}$. Glühende Wände: nur sichtbares Licht und Infrarot. UV-Licht der Flamme, das der Sensor nutzen soll: $200\\,\\text{nm}$ bis $280\\,\\text{nm}$.",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "1a) Vorgänge in der Röhre (4 BE)",
+          "inhalt": "Das UV-Licht besteht aus Photonen. Ein Photon wird in der Kathode absorbiert und gibt seine ganze Energie an ein einzelnes Elektron ab. Ist diese Energie größer als die Austrittsenergie, kann das Elektron das Metall verlassen (Fotoeffekt). Die Spannung zwischen den Elektroden treibt die freien Elektronen zur Anode. Von dort fließen sie durch Messgerät und Quelle zurück zur Kathode, das Messgerät zeigt den Fotostrom an. Bewertung: 1 BE für die Abgabe der Photonenenergie an ein Elektron, 1 BE für das Auslösen aus dem Metall, 1 BE für die Bewegung zur Anode, 1 BE für den geschlossenen Stromkreis."
+        },
+        {
+          "titel": "1b) Feld und Kraft (3 BE)",
+          "inhalt": "Das Feld zeigt vom Pluspol zum Minuspol, also von der Anode zur Kathode (in M1 nach links). Das Elektron ist negativ geladen, deshalb wirkt die Kraft gegen die Feldrichtung, also zur Anode (nach rechts). Bei umgekehrter Polung zeigt die Kraft zurück zur Kathode und bremst die Elektronen. Bis zur Anode müssten sie $50\\,\\text{eV}$ aufbringen, nach M2 haben sie aber höchstens etwa $2\\,\\text{eV}$. Sie kehren um, es fließt kein Fotostrom. Bewertung: 1 BE für die Feldrichtung, 1 BE für die Kraftrichtung mit Begründung, 1 BE für die Erklärung bei umgekehrter Polung.",
+          "formel": "\\vec{F} = -e \\cdot \\vec{E}"
+        },
+        {
+          "titel": "1c) Energiebilanz (3 BE)",
+          "inhalt": "$h \\cdot f$ ist die Energie des Photons. $W_A$ ist die Energie, die mindestens nötig ist, um ein Elektron aus dem Metall zu lösen. $W_{max}$ ist die größte Bewegungsenergie, die ein ausgelöstes Elektron haben kann. Elektronen, die im Metall noch Energie verlieren, sind langsamer. Bewertung: 1 BE für die Bilanz mit der Photonenenergie, 1 BE für $W_A$, 1 BE für $W_{max}$ als Höchstwert.",
+          "formel": "h \\cdot f = W_A + W_{max}"
+        },
+        {
+          "titel": "2a) Gegenspannung (2 BE)",
+          "inhalt": "Auf dem Weg zur Anode verliert ein Elektron im Gegenfeld die Energie $e \\cdot U_G$. Bei $U_G$ schaffen es auch die schnellsten Elektronen gerade nicht mehr, ihre ganze Bewegungsenergie $W_{max}$ ist also aufgebraucht. Ein Elektron, das $0{,}84\\,\\text{V}$ durchläuft, ändert seine Energie um $0{,}84\\,\\text{eV}$. Bewertung: 1 BE für den Energieverlust im Gegenfeld, 1 BE für die Gleichheit bei den schnellsten Elektronen.",
+          "formel": "W_{max} = e \\cdot U_G = 0{,}84\\,\\text{eV}"
+        },
+        {
+          "titel": "2b) Planck-Konstante (3 BE)",
+          "inhalt": "Nach $W_{max} = h \\cdot f - W_A$ liegen die Messwerte auf einer Geraden mit der Steigung $h$. Die Ausgleichsgerade verläuft etwa durch $(1{,}10 \\cdot 10^{15}\\,\\text{Hz} \\mid 0\\,\\text{eV})$ und $(1{,}50 \\cdot 10^{15}\\,\\text{Hz} \\mid 1{,}65\\,\\text{eV})$. Mit $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$ rechnet man in Joule um. Das Ergebnis liegt nahe am Tabellenwert $6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$. Je nach Geraden sind kleine Abweichungen möglich. Bewertung: 1 BE für die Ausgleichsgerade mit der Deutung der Steigung, 1 BE für die Steigung, 1 BE für die Umrechnung mit Ergebnis.",
+          "formel": "h = \\frac{1{,}65\\,\\text{eV}}{0{,}40 \\cdot 10^{15}\\,\\text{Hz}} \\approx 4{,}13 \\cdot 10^{-15}\\,\\text{eV}\\,\\text{s} \\approx 6{,}6 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}"
+        },
+        {
+          "titel": "2c) Austrittsenergie und größte Wellenlänge (3 BE)",
+          "inhalt": "Die Gerade schneidet die $f$-Achse bei der Grenzfrequenz $f_G \\approx 1{,}10 \\cdot 10^{15}\\,\\text{Hz}$. Dort ist $W_{max} = 0$, die Photonenenergie reicht also gerade für die Austrittsenergie. Zur kleinsten Frequenz gehört die größte Wellenlänge. Bewertung: 1 BE für die Grenzfrequenz, 1 BE für die Austrittsenergie, 1 BE für die Wellenlänge.",
+          "formel": "\\begin{aligned} W_A &= h \\cdot f_G \\approx 4{,}13 \\cdot 10^{-15}\\,\\text{eV}\\,\\text{s} \\cdot 1{,}10 \\cdot 10^{15}\\,\\text{Hz} \\approx 4{,}5\\,\\text{eV} \\\\ \\lambda_G &= \\frac{c}{f_G} = \\frac{2{,}998 \\cdot 10^8\\,\\text{m/s}}{1{,}10 \\cdot 10^{15}\\,\\text{Hz}} \\approx 273\\,\\text{nm} \\end{aligned}"
+        },
+        {
+          "titel": "3a) Klassische Erwartung (4 BE), Teil 1",
+          "inhalt": "Klassisch gibt eine Lichtwelle ihre Energie gleichmäßig und stetig ab. Erwartung 1: Genügend helles Licht löst bei jeder Frequenz Elektronen aus, auch sichtbares Licht. Erwartung 2: Bei schwachem Licht müssen die Elektronen erst Energie sammeln, der Strom setzt verzögert ein. Bewertung: 1 BE für die Erwartung zum hellen sichtbaren Licht, 1 BE für die Erwartung zur Verzögerung."
+        },
+        {
+          "titel": "3a) Klassische Erwartung (4 BE), Teil 2",
+          "inhalt": "Beide Erwartungen widersprechen den Beobachtungen: Helles sichtbares Licht löst nichts aus, schwaches UV-Licht wirkt sofort. Im Photonenmodell gibt ein unteilbares Photon seine Energie auf einmal an ein Elektron ab. Ein UV-Photon hat genug Energie, deshalb gibt es keine Verzögerung. Ein Photon des sichtbaren Lichts hat zu wenig Energie, und mehr Photonen ändern daran nichts. Bewertung: 1 BE für den Vergleich, 1 BE für die Erklärung mit Photonen."
+        },
+        {
+          "titel": "3b) Zahl der Photonen (4 BE), Teil 1",
+          "inhalt": "Die Lichtleistung ist die Energie aller Photonen, die in einer Sekunde auftreffen. Man teilt sie durch die Energie eines Photons. Bewertung: 1 BE für die Photonenenergie, 1 BE für die Zahl der Photonen pro Sekunde.",
+          "formel": "\\begin{aligned} W &= \\frac{h \\cdot c}{\\lambda} = \\frac{6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s} \\cdot 2{,}998 \\cdot 10^8\\,\\text{m/s}}{250 \\cdot 10^{-9}\\,\\text{m}} \\approx 7{,}95 \\cdot 10^{-19}\\,\\text{J} \\\\ \\frac{N_{Ph}}{t} &= \\frac{P}{W} = \\frac{5{,}0 \\cdot 10^{-6}\\,\\text{W}}{7{,}95 \\cdot 10^{-19}\\,\\text{J}} \\approx 6{,}3 \\cdot 10^{12}\\,\\frac{1}{\\text{s}} \\end{aligned}"
+        },
+        {
+          "titel": "3b) Anteil der wirksamen Photonen (4 BE), Teil 2",
+          "inhalt": "Die Zahl der Elektronen pro Sekunde folgt aus der Stromstärke. Nur etwa jedes zehntausendste Photon löst ein Elektron aus. Bewertung: 1 BE für die Zahl der Elektronen pro Sekunde, 1 BE für den Anteil.",
+          "formel": "\\begin{aligned} \\frac{N_e}{t} &= \\frac{I}{e} = \\frac{1{,}0 \\cdot 10^{-10}\\,\\text{A}}{1{,}602 \\cdot 10^{-19}\\,\\text{C}} \\approx 6{,}2 \\cdot 10^{8}\\,\\frac{1}{\\text{s}} \\\\ \\frac{N_e}{N_{Ph}} &\\approx \\frac{6{,}2 \\cdot 10^{8}}{6{,}3 \\cdot 10^{12}} \\approx 1{,}0 \\cdot 10^{-4} = 0{,}01\\,\\% \\end{aligned}"
+        },
+        {
+          "titel": "3c) Intensität und Frequenz (3 BE)",
+          "inhalt": "Doppelte Leistung bei gleicher Wellenlänge bedeutet doppelt so viele Photonen pro Sekunde. Es werden doppelt so viele Elektronen ausgelöst, der Fotostrom steigt auf $0{,}20\\,\\text{nA}$. Jedes Photon hat aber dieselbe Energie wie vorher, deshalb bleibt $W_{max}$ gleich. Bei $200\\,\\text{nm}$ ist die Frequenz größer und jedes Photon hat mehr Energie ($6{,}20\\,\\text{eV}$ statt $4{,}96\\,\\text{eV}$). Weil $W_A$ gleich bleibt, steigt $W_{max}$ um etwa $1{,}24\\,\\text{eV}$. Bewertung: 1 BE für den doppelten Fotostrom mit Begründung, 1 BE für das gleiche $W_{max}$ mit Begründung, 1 BE für das größere $W_{max}$ bei $200\\,\\text{nm}$ mit Begründung."
+        },
+        {
+          "titel": "4a) Grenze der Formel (2 BE)",
+          "inhalt": "Das Ergebnis ist negativ, eine negative Bewegungsenergie gibt es aber nicht. Die Formel gilt nur, wenn $h \\cdot f \\geq W_A$ ist. Hier reicht die Photonenenergie nicht für die Austrittsenergie, es wird gar kein Elektron ausgelöst. Bewertung: 1 BE für den Wert, 1 BE für die Begründung mit der Gültigkeitsbedingung.",
+          "formel": "\\frac{h \\cdot c}{\\lambda} - W_A \\approx 3{,}10\\,\\text{eV} - 4{,}5\\,\\text{eV} = -1{,}4\\,\\text{eV} < 0"
+        },
+        {
+          "titel": "4b) Wahl des Metalls (5 BE), Teil 1",
+          "inhalt": "Tageslicht hat Photonen bis etwa $4{,}13\\,\\text{eV}$ ($300\\,\\text{nm}$). Die Austrittsenergie muss darüber liegen. Das UV-Licht der Flamme hat Photonen von $4{,}43\\,\\text{eV}$ ($280\\,\\text{nm}$) bis $6{,}20\\,\\text{eV}$ ($200\\,\\text{nm}$). Caesium und Magnesium scheiden aus, denn ihre Austrittsenergie liegt unter $4{,}13\\,\\text{eV}$ und Tageslicht würde den Sensor auslösen. Bewertung: 1 BE für die Energiegrenze des Tageslichts, 1 BE für den Energiebereich der Flamme, 1 BE für den Ausschluss von Caesium und Magnesium.",
+          "formel": "\\begin{aligned} W(300\\,\\text{nm}) &= \\frac{h \\cdot c}{300\\,\\text{nm}} \\approx 4{,}13\\,\\text{eV} \\\\ W(280\\,\\text{nm}) &\\approx 4{,}43\\,\\text{eV}, \\quad W(200\\,\\text{nm}) \\approx 6{,}20\\,\\text{eV} \\end{aligned}"
+        },
+        {
+          "titel": "4b) Wahl des Metalls (5 BE), Teil 2",
+          "inhalt": "Zink, Wolfram und Platin sprechen auf Tageslicht nicht an. Platin nutzt nur Flammenlicht unter etwa $219\\,\\text{nm}$, der größte Teil des UV-Bereichs geht verloren. Zink nutzt den ganzen Bereich, liegt aber nur $0{,}20\\,\\text{eV}$ über der Grenze des Tageslichts. Wolfram hat mit $0{,}42\\,\\text{eV}$ mehr Abstand und nutzt das Flammenlicht bis etwa $273\\,\\text{nm}$. Empfehlung: Wolfram, weil es sicher zwischen Tageslicht und Flamme trennt und fast den ganzen UV-Bereich nutzt. Auch Zink ist mit passender Begründung vertretbar. Bewertung: 1 BE für den Vergleich von Zink, Wolfram und Platin, 1 BE für die begründete Empfehlung.",
+          "formel": "\\lambda_G = \\frac{h \\cdot c}{W_A}: \\quad \\text{Zink } 286\\,\\text{nm}, \\quad \\text{Wolfram } 273\\,\\text{nm}, \\quad \\text{Platin } 219\\,\\text{nm}"
+        },
+        {
+          "titel": "4c) Behauptung des Monteurs (4 BE)",
+          "inhalt": "Richtig ist: Helleres Tageslicht bringt mehr Photonen pro Sekunde auf die Kathode. Falsch ist: Das einzelne Elektron bekommt dadurch nicht mehr Energie, denn die Energie eines Photons hängt nur von der Frequenz ab und ein Elektron nimmt nur ein Photon auf. Auch im Sommer haben die Photonen am Boden höchstens etwa $4{,}13\\,\\text{eV}$. Das ist weniger als die Austrittsenergie von $4{,}5\\,\\text{eV}$, also wird kein Elektron ausgelöst. Urteil: Die Aussage ist falsch, der Sensor meldet auch bei hellem Tageslicht keine Flamme. Bewertung: 1 BE für die größere Photonenzahl, 1 BE für die unveränderte Energie des einzelnen Photons, 1 BE für den Vergleich mit der Austrittsenergie, 1 BE für das Urteil."
+        }
+      ],
+      "ergebnis": "1b) Feld zur Kathode, Kraft zur Anode; 1c) $h \\cdot f = W_A + W_{max}$; 2a) $W_{max} = e \\cdot U_G$; 2b) $h \\approx 6{,}6 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$; 2c) $W_A \\approx 4{,}5\\,\\text{eV}$, $\\lambda_G \\approx 273\\,\\text{nm}$; 3a) kein Strom bei sichtbarem Licht und sofortiger Strom bei UV-Licht widersprechen der klassischen Erwartung; 3b) $6{,}3 \\cdot 10^{12}$ Photonen pro Sekunde, Anteil $0{,}01\\,\\%$; 3c) doppelter Fotostrom bei gleichem $W_{max}$, bei $200\\,\\text{nm}$ steigt $W_{max}$ um $1{,}24\\,\\text{eV}$; 4a) $-1{,}4\\,\\text{eV}$, Formel gilt nicht; 4b) Wolfram empfohlen, Caesium und Magnesium ungeeignet; 4c) Aussage falsch.",
+      "bild": "physik/qk-a01-flammenwaechter.svg",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Quantenphysik.pdf, S. 2–3 (Folgerung ergänzt)"
+    },
+    {
+      "id": "qk-abituraufgaben-a02",
+      "titel": "Elektronen am Doppelspalt (mit Feldern und Wellen)",
+      "aufgabe": "Ein Forschungslabor bereitet eine Ausstellung über ein Doppelspaltexperiment mit Elektronen vor. Die Elektronen starten nahezu in Ruhe an der Kathode K, werden zur Anode A beschleunigt und treffen danach senkrecht auf den Doppelspalt. Im Mittel wird nur ein Elektron pro Sekunde auf dem Schirm nachgewiesen.\n\nMaterialien:\nM1: Aufbau\nM2: Trefferbilder nach 25 und nach 2400 Elektronen\nM3: Entwurf für die Ausstellungstafel: „Jedes Elektron fliegt auf einer festen Bahn durch einen der beiden Spalte, wir wissen nur nicht, durch welchen. Das Streifenmuster entsteht, weil sich die vielen Elektronen unterwegs gegenseitig abstoßen.“\n\n1 Beschleunigung der Elektronen\n1a) Geben Sie die Polung von K und A und die Richtung des elektrischen Feldes an. Beschreiben Sie die Kraft auf ein Elektron und seine Bewegung zwischen K und A. Das Feld ist dort homogen. (4 BE)\n1b) Berechnen Sie die Geschwindigkeit der Elektronen hinter der Anode. [Kontrollwert: $1{,}45 \\cdot 10^7\\,\\text{m/s}$] (3 BE)\n1c) Relativistisch ist der Impuls bei gleicher Geschwindigkeit um den Faktor $\\frac{1}{\\sqrt{1 - v^2/c^2}}$ größer als $m_e \\cdot v$. Begründen Sie mit einer Abschätzung, dass hier nichtrelativistisch gerechnet werden darf. (2 BE)\n\n2 Elektronen am Doppelspalt\n2a) Berechnen Sie die De-Broglie-Wellenlänge der Elektronen. [Kontrollwert: $50\\,\\text{pm}$] (2 BE)\n2b) Leiten Sie die Formel $d = \\frac{\\lambda \\cdot a}{g}$ für den Abstand benachbarter Maxima her und berechnen Sie $d$. Begründen Sie, warum die nötigen Näherungen hier erlaubt sind. [Kontrollwert: $60\\,\\mu\\text{m}$] (4 BE)\n2c) Bestimmen Sie den Streifenabstand möglichst genau aus Bild B in M2 und vergleichen Sie ihn mit dem berechneten Wert. (2 BE)\n\n3 Störendes Magnetfeld\nZwischen Doppelspalt und Schirm bleibt trotz Abschirmung ein homogenes Magnetfeld mit $B = 0{,}10\\,\\mu\\text{T}$ übrig (Richtung siehe M1).\n3a) Geben Sie an, in welche Richtung die Elektronen abgelenkt werden, und beschreiben Sie, wie Sie die Richtung bestimmen. Geben Sie auch an, wie sich der Betrag der Geschwindigkeit im Magnetfeld verhält. (3 BE)\n3b) Berechnen Sie den Bahnradius, der sich klassisch ergibt. Begründen Sie damit, dass die Lorentzkraft auf dem Weg zum Schirm als konstant gelten darf, und berechnen Sie die Verschiebung der Treffer auf dem Schirm. [Kontrollwert: $54{,}5\\,\\mu\\text{m}$] (3 BE)\n3c) Beurteilen Sie, ob das Streifenmuster nach vielen Elektronen noch zu erkennen ist, wenn das Störfeld zeitlich konstant ist und wenn es als Wechselfeld mit $50\\,\\text{Hz}$ zwischen $+0{,}10\\,\\mu\\text{T}$ und $-0{,}10\\,\\mu\\text{T}$ schwankt. (3 BE)\n\n4 Deutung der Trefferbilder\n4a) Erklären Sie mit $|\\psi|^2$ den Unterschied zwischen Bild A und Bild B in M2. Gehen Sie darauf ein, was zufällig und was festgelegt ist. (3 BE)\n4b) Eine Messeinrichtung an den Spalten stellt nun bei jedem Elektron fest, an welchem Spalt es ist. Erklären Sie, wie sich das Trefferbild nach vielen Elektronen dadurch ändert. (2 BE)\n4c) Ein Spalt wird geschlossen, der andere ist $60\\,\\text{nm}$ breit. Schätzen Sie mit der Unbestimmtheitsrelation die Streuung $\\Delta p_x$ des Querimpulses und die zugehörige Auslenkung auf dem Schirm ab. Begründen Sie, wie sich die Verteilung der Treffer bei einem nur $20\\,\\text{nm}$ breiten Spalt ändert. [Kontrollwert: $0{,}25\\,\\text{mm}$ bei $60\\,\\text{nm}$] (3 BE)\n\n5 Beurteilung\n5a) Beurteilen Sie die beiden Aussagen in M3 mithilfe der Versuchsdaten und formulieren Sie einen fachlich richtigen Text für die Tafel. (6 BE)",
+      "gegeben": "$U = 600\\,\\text{V}$, Abstand der Spaltmitten $g = 250\\,\\text{nm}$, Spaltbreite $60\\,\\text{nm}$, Abstand zum Schirm $a = 0{,}30\\,\\text{m}$, $h = 6{,}626 \\cdot 10^{-34}\\,\\text{Js}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$, $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, $m_e = 9{,}109 \\cdot 10^{-31}\\,\\text{kg}$",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "1a) Feld, Kraft und Bewegung (4 BE)",
+          "inhalt": "K ist negativ, A ist positiv geladen. Das elektrische Feld zeigt vom Pluspol zum Minuspol, also von A nach K (nach links). Das Elektron ist negativ, die Kraft wirkt deshalb gegen die Feldrichtung, also nach rechts zur Anode. Im homogenen Feld ist die Kraft überall gleich groß, das Elektron wird gleichmäßig beschleunigt. Bewertung: 1 BE für die Polung, 1 BE für die Feldrichtung, 1 BE für die Kraftrichtung mit Begründung, 1 BE für die gleichmäßige Beschleunigung."
+        },
+        {
+          "titel": "1b) Geschwindigkeit (3 BE)",
+          "inhalt": "Das Elektron startet in Ruhe und stößt im Vakuum mit nichts zusammen. Die elektrische Energie wird deshalb vollständig zu Bewegungsenergie. Bewertung: 1 BE für den Energieansatz, 1 BE für das Umstellen, 1 BE für das Ergebnis.",
+          "formel": "e \\cdot U = \\frac{1}{2} m_e v^2 \\;\\Rightarrow\\; v = \\sqrt{\\frac{2 \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 600\\,\\text{V}}{9{,}109 \\cdot 10^{-31}\\,\\text{kg}}} \\approx 1{,}45 \\cdot 10^7\\,\\text{m/s}"
+        },
+        {
+          "titel": "1c) Nichtrelativistische Rechnung (2 BE)",
+          "inhalt": "Die Geschwindigkeit beträgt nur etwa $4{,}8\\,\\%$ der Lichtgeschwindigkeit und liegt damit unter der üblichen Grenze von $10\\,\\%$. Der Faktor ist rund $1{,}001$, der Impuls weicht also nur um etwa $0{,}1\\,\\%$ ab. Das ist weniger als die Rundung der Ergebnisse, $p = m_e \\cdot v$ darf man hier verwenden. Bewertung: 1 BE für den Vergleich mit $c$, 1 BE für den Faktor mit Folgerung.",
+          "formel": "\\frac{v}{c} \\approx 0{,}048, \\quad \\frac{1}{\\sqrt{1 - 0{,}048^2}} \\approx 1{,}001"
+        },
+        {
+          "titel": "2a) De-Broglie-Wellenlänge (2 BE)",
+          "inhalt": "Der Impuls bestimmt die Wellenlänge. Bewertung: 1 BE für den Ansatz mit dem Impuls, 1 BE für das Ergebnis.",
+          "formel": "\\lambda = \\frac{h}{m_e \\cdot v} = \\frac{6{,}626 \\cdot 10^{-34}\\,\\text{Js}}{9{,}109 \\cdot 10^{-31}\\,\\text{kg} \\cdot 1{,}45 \\cdot 10^7\\,\\text{m/s}} \\approx 5{,}0 \\cdot 10^{-11}\\,\\text{m}"
+        },
+        {
+          "titel": "2b) Streifenabstand (4 BE), Teil 1",
+          "inhalt": "Ein Maximum entsteht, wenn der Gangunterschied ein Vielfaches der Wellenlänge ist. Für den Ort $x_k$ auf dem Schirm gilt $\\tan\\alpha_k = \\frac{x_k}{a}$. Bei kleinen Winkeln ist $\\sin\\alpha_k \\approx \\tan\\alpha_k$, der Abstand benachbarter Maxima ist dann überall gleich. Bewertung: 1 BE für die Bedingung des Maximums, 1 BE für die Herleitung mit der Näherung.",
+          "formel": "g \\cdot \\sin\\alpha_k = k \\cdot \\lambda, \\quad \\frac{x_k}{a} \\approx \\frac{k \\cdot \\lambda}{g} \\;\\Rightarrow\\; d = x_{k+1} - x_k = \\frac{\\lambda \\cdot a}{g}"
+        },
+        {
+          "titel": "2b) Streifenabstand (4 BE), Teil 2",
+          "inhalt": "Der Schirmabstand ist mehr als eine Million Mal so groß wie der Spaltabstand. Wegen $a \\gg g$ sind die Richtungen von beiden Spalten zum selben Schirmpunkt fast parallel. Außerdem ist $\\sin\\alpha_1 = \\frac{\\lambda}{g} \\approx 2{,}0 \\cdot 10^{-4}$, der Winkel ist also winzig und die Kleinwinkelnäherung gilt sehr gut. Bewertung: 1 BE für die Begründung beider Näherungen, 1 BE für das Ergebnis.",
+          "formel": "d = \\frac{5{,}0 \\cdot 10^{-11}\\,\\text{m} \\cdot 0{,}30\\,\\text{m}}{250 \\cdot 10^{-9}\\,\\text{m}} \\approx 6{,}0 \\cdot 10^{-5}\\,\\text{m} = 60\\,\\mu\\text{m}"
+        },
+        {
+          "titel": "2c) Auswertung von Bild B (2 BE)",
+          "inhalt": "Man misst über mehrere Streifen, damit der Ablesefehler klein bleibt. Die Maxima zweiter Ordnung liegen bei etwa $-120\\,\\mu\\text{m}$ und $+120\\,\\mu\\text{m}$, dazwischen liegen vier Streifenabstände. Der Messwert stimmt im Rahmen der Ablesegenauigkeit mit der Rechnung überein. Bewertung: 1 BE für die Auswertung über mehrere Streifen, 1 BE für Ergebnis und Vergleich.",
+          "formel": "d \\approx \\frac{240\\,\\mu\\text{m}}{4} = 60\\,\\mu\\text{m}"
+        },
+        {
+          "titel": "3a) Richtung der Ablenkung (3 BE)",
+          "inhalt": "Für das negative Elektron nimmt man die linke Hand: Der Daumen zeigt nach rechts (Bewegung), der Zeigefinger in die Zeichenebene hinein (Magnetfeld). Der Mittelfinger zeigt dann nach unten, die Elektronen werden also nach unten abgelenkt, zu negativen $x$. Die Lorentzkraft steht immer senkrecht zur Bewegung und verrichtet keine Arbeit, der Betrag der Geschwindigkeit bleibt gleich. Bewertung: 1 BE für die Regel mit richtiger Zuordnung, 1 BE für die Richtung nach unten, 1 BE für den gleichen Betrag der Geschwindigkeit."
+        },
+        {
+          "titel": "3b) Radius und Verschiebung (3 BE), Teil 1",
+          "inhalt": "Die Lorentzkraft wirkt als Zentripetalkraft. Der Radius von über $800\\,\\text{m}$ ist riesig gegen den Weg von $0{,}30\\,\\text{m}$. Die Richtung der Bewegung und damit auch die der Kraft ändert sich deshalb kaum, man darf wie beim waagerechten Wurf mit konstanter Kraft rechnen. Bewertung: 1 BE für den Radius mit Begründung.",
+          "formel": "e v B = \\frac{m_e v^2}{r} \\;\\Rightarrow\\; r = \\frac{m_e \\cdot v}{e \\cdot B} \\approx 8{,}3 \\cdot 10^2\\,\\text{m}"
+        },
+        {
+          "titel": "3b) Radius und Verschiebung (3 BE), Teil 2",
+          "inhalt": "Die Flugzeit bis zum Schirm ist $t = \\frac{a}{v} \\approx 2{,}1 \\cdot 10^{-8}\\,\\text{s}$. In dieser Zeit wird das Elektron quer zur Strahlrichtung mit $\\frac{F_L}{m_e}$ beschleunigt. Bewertung: 1 BE für den Ansatz mit konstanter Kraft, 1 BE für das Ergebnis.",
+          "formel": "s = \\frac{1}{2} \\cdot \\frac{e v B}{m_e} \\cdot \\left(\\frac{a}{v}\\right)^2 = \\frac{e \\cdot B \\cdot a^2}{2\\,m_e \\cdot v} \\approx 5{,}45 \\cdot 10^{-5}\\,\\text{m}"
+        },
+        {
+          "titel": "3c) Konstantes Feld und Wechselfeld (3 BE)",
+          "inhalt": "Konstantes Feld: Die Verteilung wird für alle Elektronen um dieselbe Strecke nach unten verschoben. Das Muster bleibt erkennbar, es liegt nur um $54{,}5\\,\\mu\\text{m}$ tiefer. Wechselfeld: Die Flugzeit von etwa $20\\,\\text{ns}$ ist viel kleiner als die Periode von $20\\,\\text{ms}$. Jedes Elektron erfährt also ein fast konstantes Feld, aber jedes ein anderes. Die Verschiebungen liegen zwischen $-54{,}5\\,\\mu\\text{m}$ und $+54{,}5\\,\\mu\\text{m}$, das ist jeweils fast ein ganzer Streifenabstand. Helle und dunkle Stellen überlagern sich, das Muster verwischt weitgehend. Urteil: Kritisch ist vor allem das Wechselfeld. Bewertung: 1 BE für die gemeinsame Verschiebung im konstanten Feld, 1 BE für die verschiedenen Verschiebungen im Wechselfeld, 1 BE für den Vergleich mit dem Streifenabstand und das Urteil."
+        },
+        {
+          "titel": "4a) Zufall und feste Verteilung (3 BE)",
+          "inhalt": "Jedes Elektron wird als Ganzes an einer Stelle nachgewiesen. Wo der einzelne Treffer liegt, ist zufällig, deshalb kann man aus Bild A noch kein sicheres Muster ablesen. Festgelegt (determiniert) ist nur $|\\psi|^2$, also die Nachweiswahrscheinlichkeit an jeder Stelle (genauer eine Wahrscheinlichkeitsdichte): Sie folgt aus der Superposition der Zeiger zu beiden Spalten. Bei vielen Elektronen nähert sich die Häufigkeit der Treffer dieser Verteilung an. In Bild B sind deshalb Streifen zu sehen: viele Treffer, wo $|\\psi|^2$ groß ist, fast keine, wo $|\\psi|^2$ nahezu null ist. Bewertung: 1 BE für den zufälligen einzelnen Treffer, 1 BE für die festgelegte Verteilung $|\\psi|^2$, 1 BE für die Deutung von Bild B durch die große Zahl."
+        },
+        {
+          "titel": "4b) Weginformation (2 BE)",
+          "inhalt": "Die Streifen verschwinden. Es bleibt eine breite Verteilung ohne regelmäßige dunkle Stellen, die Summe der Verteilungen beider Einzelspalte. Interferenz gibt es nur, wenn die beiden Möglichkeiten nicht unterscheidbar sind. Mit der Messeinrichtung sind sie unterscheidbar, die Zeiger zu den beiden Spalten werden nicht mehr addiert. Entscheidend ist die gesamte Versuchsanordnung. Bewertung: 1 BE für das Verschwinden der Streifen, 1 BE für die Begründung mit der Unterscheidbarkeit."
+        },
+        {
+          "titel": "4c) Einzelspalt und Unbestimmtheit (3 BE), Teil 1",
+          "inhalt": "Der Ort ist beim Durchgang auf $\\Delta x \\approx 60\\,\\text{nm}$ eingeschränkt. Die Beziehung $\\Delta x \\cdot \\Delta p_x \\approx h$ gibt die Größenordnung der kleinsten möglichen Streuung an. Das Verhältnis von Querimpuls zu Impuls ist gleich dem Verhältnis von Auslenkung zu Schirmabstand. Mit $p = m_e \\cdot v \\approx 1{,}32 \\cdot 10^{-23}\\,\\text{kg}\\cdot\\text{m/s}$ folgt die Auslenkung. Bewertung: 1 BE für $\\Delta p_x$, 1 BE für die Auslenkung.",
+          "formel": "\\Delta p_x \\approx \\frac{h}{\\Delta x} \\approx 1{,}1 \\cdot 10^{-26}\\,\\text{kg}\\cdot\\text{m/s}, \\quad x \\approx a \\cdot \\frac{\\Delta p_x}{p} \\approx 2{,}5 \\cdot 10^{-4}\\,\\text{m}"
+        },
+        {
+          "titel": "4c) Einzelspalt und Unbestimmtheit (3 BE), Teil 2",
+          "inhalt": "Bei $20\\,\\text{nm}$ ist der Ort dreimal so genau festgelegt. Die Streuung des Querimpulses wird dann etwa dreimal so groß, die Treffer verteilen sich auf einen etwa dreimal so breiten Bereich (Auslenkung rund $0{,}75\\,\\text{mm}$). Das ist kein Messfehler, sondern eine Eigenschaft der Elektronen. Bewertung: 1 BE für die breitere Verteilung mit Begründung."
+        },
+        {
+          "titel": "5a) Beurteilung der Tafel (6 BE), Teil 1",
+          "inhalt": "Erste Aussage (feste Bahn): Sie ist falsch. Gäbe es für jedes Elektron eine feste Bahn durch einen Spalt, wäre die Verteilung die Summe zweier Einzelspaltverteilungen. Bild B zeigt aber regelmäßige Stellen, an denen fast nie ein Elektron ankommt. Der Weg ist also nicht bloß unbekannt, er ist nicht festgelegt. Bewertung: 1 BE für die Folge der Annahme, 1 BE für den Widerspruch zu Bild B, 1 BE für „nicht festgelegt“ statt „unbekannt“."
+        },
+        {
+          "titel": "5a) Beurteilung der Tafel (6 BE), Teil 2",
+          "inhalt": "Zweite Aussage (gegenseitige Abstoßung): Auch sie ist falsch. Ein Elektron braucht vom Doppelspalt zum Schirm etwa $2 \\cdot 10^{-8}\\,\\text{s}$, im Mittel kommt aber nur eines pro Sekunde an. Es ist also fast immer höchstens ein Elektron unterwegs, trotzdem entsteht das Muster. Die Abstoßung kann nicht die Ursache sein. Bewertung: 1 BE für den Vergleich der Zeiten, 1 BE für die Folgerung.",
+          "formel": "t = \\frac{a}{v} = \\frac{0{,}30\\,\\text{m}}{1{,}45 \\cdot 10^7\\,\\text{m/s}} \\approx 2{,}1 \\cdot 10^{-8}\\,\\text{s} \\ll 1\\,\\text{s}"
+        },
+        {
+          "titel": "5a) Beurteilung der Tafel (6 BE), Teil 3",
+          "inhalt": "Möglicher Text: „Jedes Elektron wird an einer einzigen, zufälligen Stelle nachgewiesen. Solange nicht feststellbar ist, an welchem Spalt es war, hat es keinen bestimmten Weg. Beide Möglichkeiten zusammen legen fest, wie wahrscheinlich ein Treffer an jeder Stelle ist. Erst viele einzelne Treffer machen diese Verteilung als Streifen sichtbar.“ Bewertung: 1 BE für einen richtigen Text ohne Bahn und mit Wahrscheinlichkeit."
+        }
+      ],
+      "ergebnis": "1a) K negativ, A positiv, Feld nach links, Kraft nach rechts; 1b) $v \\approx 1{,}45 \\cdot 10^7\\,\\text{m/s}$; 1c) $v \\approx 0{,}048\\,c$, Abweichung etwa $0{,}1\\,\\%$; 2a) $\\lambda \\approx 50\\,\\text{pm}$; 2b) $d \\approx 60\\,\\mu\\text{m}$; 2c) Messung passt zur Rechnung; 3a) Ablenkung nach unten, Betrag von $v$ bleibt gleich; 3b) $r \\approx 830\\,\\text{m}$, $s \\approx 54{,}5\\,\\mu\\text{m}$; 3c) konstantes Feld verschiebt das Muster, Wechselfeld verwischt es; 4a) einzelner Treffer zufällig, Verteilung $|\\psi|^2$ festgelegt; 4b) keine Streifen mehr; 4c) $\\Delta p_x \\approx 1{,}1 \\cdot 10^{-26}\\,\\text{kg}\\cdot\\text{m/s}$, etwa $0{,}25\\,\\text{mm}$, bei $20\\,\\text{nm}$ dreimal so breit; 5a) beide Aussagen falsch.",
+      "bild": "physik/qk-a02-doppelspalt.svg",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Quantenphysik.pdf, S. 3–5; Physik_Abitur_Zusammenfassung.pdf, S. 5, S. 11, S. 13 und S. 16; Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 9–11 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk-abituraufgaben-a03",
+      "titel": "Licht aus einem Gasnebel",
+      "aufgabe": "Ein Forschungsteam untersucht einen Nebel aus Wasserstoffgas. Ein heißer Stern beleuchtet ihn mit sichtbarem Licht und viel UV-Strahlung. Teleskop 1 nimmt das Licht auf, das der Nebel zur Seite aussendet. Teleskop 2 beobachtet den Stern durch eine zweite, kalte Wolke aus atomarem Wasserstoff.\n\nMaterialien:\nM1: Anordnung der Beobachtung\nM2: Spektrum des Nebels im sichtbaren Bereich\nM3: $|\\psi(r)|^2$ und $4\\pi r^2 \\cdot |\\psi(r)|^2$ für das Wasserstoffatom im Grundzustand\n\n1 Das Licht des Nebels\n1a) Beschreiben Sie, wie eine helle Linie im Spektrum des Nebels entsteht, und erklären Sie, warum man einzelne Linien und kein durchgehendes Farbband sieht. (3 BE)\n1b) Berechnen Sie die Energien $W_1$ bis $W_4$ des Wasserstoffatoms und skizzieren Sie das Niveauschema mit der Linie $W = 0$. (4 BE)\n1c) Ordnen Sie den Linien A und B aus M2 rechnerisch je einen Quantensprung zu. Alle vier Linien gehören zur selben Serie. Erklären Sie, was das für die Quantensprünge bedeutet. (4 BE)\n\n2 Licht des Sterns trifft auf Wasserstoff\n2a) Der Stern sendet auch UV-Strahlung mit $\\lambda = 70\\,\\text{nm}$ aus. Zeigen Sie, dass ein solches Photon ein Wasserstoffatom im Grundzustand ionisieren kann, und bestimmen Sie die kinetische Energie des frei gewordenen Elektrons. (3 BE)\n2b) Erklären Sie, warum Wasserstoff im Grundzustand unterhalb von etwa $91\\,\\text{nm}$ nicht nur einzelne Wellenlängen, sondern alle Wellenlängen absorbieren kann. (2 BE)\n2c) In der kalten Wolke sind alle Atome im Grundzustand. Begründen Sie, warum diese Atome weder blaues Licht mit $460\\,\\text{nm}$ noch Licht der Linie A absorbieren. Untersuchen Sie, was sich ändert, wenn viele Atome im Niveau $n = 2$ sind. (4 BE)\n\n3 Das Elektron im Grundzustand\n3a) Beschreiben Sie die beiden Kurven in M3. Geben Sie jeweils an, wo das Maximum liegt. (3 BE)\n3b) Erklären Sie, warum die beiden Maxima an verschiedenen Stellen liegen. (2 BE)\n3c) In einem alten Buch steht: „Das Elektron kreist im Abstand $0{,}053\\,\\text{nm}$ um den Kern.“ Beurteilen Sie die Aussage mit M3 und der Unbestimmtheitsrelation. (4 BE)\n\n4 Ein einfaches Modell: der Potenzialtopf\n4a) Leiten Sie die Energien $W_n = \\frac{n^2 \\cdot h^2}{8 \\cdot m_e \\cdot L^2}$ für ein Elektron im linearen Potenzialtopf der Breite $L$ her. Nennen Sie die Voraussetzungen. (4 BE)\n4b) Der Sprung von $n = 2$ nach $n = 1$ soll im Topf dieselbe Energie haben wie im Wasserstoffatom, also $10{,}2\\,\\text{eV}$. Berechnen Sie die nötige Breite $L$. [Kontrollwert: $0{,}33\\,\\text{nm}$] (2 BE)\n4c) Vergleichen Sie für diesen Topf und das Wasserstoffatom die Abstände benachbarter Niveaus bis $n = 4$. Beurteilen Sie, ob das Topfmodell das Spektrum des Nebels beschreibt, und begründen Sie, warum die Formel aus 4a für das Wasserstoffatom nicht gilt. (5 BE)",
+      "gegeben": "$h = 6{,}626 \\cdot 10^{-34}\\,\\text{Js}$, $c = 2{,}998 \\cdot 10^8\\,\\frac{\\text{m}}{\\text{s}}$, $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, $m_e = 9{,}109 \\cdot 10^{-31}\\,\\text{kg}$, Ionisierungsenergie von Wasserstoff im Grundzustand $13{,}6\\,\\text{eV}$",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "1a) Entstehung der Linien (3 BE)",
+          "inhalt": "Die Strahlung des Sterns regt Atome im Nebel an oder ionisiert sie. Bei einem Quantensprung auf ein tieferes Niveau gibt das Atom die Energiedifferenz als ein Photon ab. Gebundene Elektronen haben nur bestimmte Energien, also gibt es nur bestimmte Differenzen $\\Delta W$. Zu jeder Differenz gehört genau eine Wellenlänge, deshalb sieht man einzelne Linien. Bewertung: 1 BE für die Anregung und den Sprung nach unten, 1 BE für das Photon mit der Energiedifferenz, 1 BE für die Folgerung aus den festen Niveaus.",
+          "formel": "\\lambda = \\frac{h \\cdot c}{\\Delta W}"
+        },
+        {
+          "titel": "1b) Energien und Niveauschema (4 BE), Teil 1",
+          "inhalt": "Die Energien sind negativ, weil das Elektron gebunden ist. Bewertung: 1 BE für den Ansatz, 1 BE für die vier Werte.",
+          "formel": "W_n = -\\frac{13{,}6\\,\\text{eV}}{n^2}: \\quad W_1 = -13{,}6\\,\\text{eV}, \\; W_2 = -3{,}40\\,\\text{eV}, \\; W_3 \\approx -1{,}51\\,\\text{eV}, \\; W_4 = -0{,}85\\,\\text{eV}"
+        },
+        {
+          "titel": "1b) Energien und Niveauschema (4 BE), Teil 2",
+          "inhalt": "Die Energieachse zeigt nach oben, ganz oben liegt gestrichelt $W = 0$ (Elektron frei). Mit $1\\,\\text{cm}$ für $2\\,\\text{eV}$ liegen die waagerechten Linien $6{,}8\\,\\text{cm}$ ($n = 1$), $1{,}7\\,\\text{cm}$ ($n = 2$), $0{,}8\\,\\text{cm}$ ($n = 3$) und $0{,}4\\,\\text{cm}$ ($n = 4$) unter der Nulllinie. Bewertung: 1 BE für Achse, Nulllinie und beschriftete Niveaus, 1 BE für die nach oben kleiner werdenden Abstände."
+        },
+        {
+          "titel": "1c) Zuordnung der Linien (4 BE), Teil 1",
+          "inhalt": "Aus den Wellenlängen folgen die Photonenenergien. Sie werden mit den Differenzen der Niveaus aus 1b verglichen. Bewertung: 1 BE für beide Photonenenergien.",
+          "formel": "W_A = \\frac{h \\cdot c}{656\\,\\text{nm}} \\approx 1{,}89\\,\\text{eV}, \\quad W_B = \\frac{h \\cdot c}{486\\,\\text{nm}} \\approx 2{,}55\\,\\text{eV}"
+        },
+        {
+          "titel": "1c) Zuordnung der Linien (4 BE), Teil 2",
+          "inhalt": "Linie A gehört zum Sprung von $n = 3$ nach $n = 2$, Linie B zum Sprung von $n = 4$ nach $n = 2$. Eine Serie ist durch ihr Zielniveau festgelegt. Alle vier Linien enden also auf $n = 2$ und gehören zur Balmer-Serie, nur das Startniveau ist verschieden. Bewertung: 1 BE für Linie A, 1 BE für Linie B, 1 BE für das gemeinsame Zielniveau.",
+          "formel": "W_3 - W_2 \\approx 1{,}89\\,\\text{eV}, \\quad W_4 - W_2 = 2{,}55\\,\\text{eV}"
+        },
+        {
+          "titel": "2a) Ionisierung (3 BE)",
+          "inhalt": "Zum Ionisieren aus dem Grundzustand sind $13{,}6\\,\\text{eV}$ nötig. Das Photon hat mehr Energie, also kann es das Atom ionisieren. Den Rest erhält das Elektron als kinetische Energie, der winzige Anteil des Kerns ist vernachlässigt. Bewertung: 1 BE für die Photonenenergie, 1 BE für den Vergleich mit der Ionisierungsenergie, 1 BE für die kinetische Energie.",
+          "formel": "W_{Ph} = \\frac{h \\cdot c}{70\\,\\text{nm}} \\approx 17{,}7\\,\\text{eV}, \\quad W_{kin} = 17{,}7\\,\\text{eV} - 13{,}6\\,\\text{eV} = 4{,}1\\,\\text{eV}"
+        },
+        {
+          "titel": "2b) Grenzkontinuum (2 BE)",
+          "inhalt": "Bei etwa $91\\,\\text{nm}$ hat das Photon genau $13{,}6\\,\\text{eV}$, bei kleinerer Wellenlänge mehr. Das Elektron ist nach der Absorption frei ($W > 0$). Für ein freies Elektron gibt es keine Randbedingungen und damit keine festen Niveaus, jede Energie ist möglich. Bewertung: 1 BE für das freie Elektron ab $13{,}6\\,\\text{eV}$, 1 BE für die fehlende Quantisierung.",
+          "formel": "\\lambda = \\frac{h \\cdot c}{13{,}6\\,\\text{eV}} \\approx 91{,}2\\,\\text{nm}"
+        },
+        {
+          "titel": "2c) Absorption in der kalten Wolke (4 BE), Teil 1",
+          "inhalt": "Aus dem Grundzustand braucht schon der kleinste Sprung (nach $n = 2$) $10{,}2\\,\\text{eV}$. Die Photonen haben nur $2{,}70\\,\\text{eV}$ ($460\\,\\text{nm}$) und $1{,}89\\,\\text{eV}$ (Linie A). Ein Atom absorbiert ein Photon nur ganz, und nur, wenn die Energie zu einem Sprung passt. Mehrere kleine Photonen kann es hier nicht ansammeln. Bewertung: 1 BE für den Vergleich mit $10{,}2\\,\\text{eV}$, 1 BE für die Absorption ganz oder gar nicht.",
+          "formel": "W_2 - W_1 = -3{,}4\\,\\text{eV} - (-13{,}6\\,\\text{eV}) = 10{,}2\\,\\text{eV}"
+        },
+        {
+          "titel": "2c) Absorption in der kalten Wolke (4 BE), Teil 2",
+          "inhalt": "Aus $n = 2$ passt Linie A genau zum Sprung nach $n = 3$. Dieses Licht wird jetzt absorbiert, bei $656\\,\\text{nm}$ erscheint eine dunkle Linie. Das blaue Licht mit $2{,}70\\,\\text{eV}$ wird weiter nicht absorbiert, denn es liegt zwischen den Sprüngen nach $n = 4$ und $n = 5$. Zum Ionisieren aus $n = 2$ reicht es auch nicht, dafür sind $3{,}4\\,\\text{eV}$ nötig. Bewertung: 1 BE für Linie A, 1 BE für das blaue Licht mit Begründung.",
+          "formel": "W_4 - W_2 = 2{,}55\\,\\text{eV} \\;<\\; 2{,}70\\,\\text{eV} \\;<\\; W_5 - W_2 \\approx 2{,}86\\,\\text{eV}"
+        },
+        {
+          "titel": "3a) Kurven in M3 (3 BE)",
+          "inhalt": "$|\\psi|^2$ hat sein Maximum direkt am Kern bei $r = 0$ und fällt nach außen immer weiter ab. $4\\pi r^2 \\cdot |\\psi|^2$ beginnt bei $r = 0$ mit null, steigt bis zum Maximum bei etwa $0{,}05\\,\\text{nm}$ und fällt danach langsam ab. Bei $0{,}20\\,\\text{nm}$ hat sie nur noch etwa $5\\,\\%$ ihres Maximums. Bewertung: 1 BE für $|\\psi|^2$ mit Maximum, 1 BE für den Verlauf der zweiten Kurve, 1 BE für ihr Maximum."
+        },
+        {
+          "titel": "3b) Verschiedene Maxima (2 BE)",
+          "inhalt": "$|\\psi|^2$ ist die Nachweiswahrscheinlichkeit pro Volumen an einem Ort. Für den Abstand $r$ zählt die ganze dünne Kugelschale mit der Fläche $4\\pi r^2$. Nahe am Kern ist diese Schale winzig, weiter außen wird sie größer, aber $|\\psi|^2$ kleiner. Das Produkt ist deshalb erst in einem gewissen Abstand am größten. Bewertung: 1 BE für die Bedeutung der beiden Größen, 1 BE für das Zusammenspiel von wachsender Fläche und fallendem $|\\psi|^2$."
+        },
+        {
+          "titel": "3c) Aussage zur Kreisbahn (4 BE), Teil 1",
+          "inhalt": "Richtig ist nur die Zahl: $0{,}053\\,\\text{nm}$ ist der wahrscheinlichste Abstand. Das Elektron kann aber auch in anderen Abständen nachgewiesen werden. Bei $0{,}02\\,\\text{nm}$ hat die Kurve noch etwa $50\\,\\%$ und bei $0{,}10\\,\\text{nm}$ etwa $60\\,\\%$ ihres Maximums. Bewertung: 1 BE für den wahrscheinlichsten Abstand, 1 BE für die breite Verteilung mit abgelesenen Werten."
+        },
+        {
+          "titel": "3c) Aussage zur Kreisbahn (4 BE), Teil 2",
+          "inhalt": "Auf einer Bahn hätte das Elektron zu jeder Zeit einen genauen Ort und einen genauen Impuls. Nach der Unbestimmtheitsrelation sind beide nicht gleichzeitig beliebig genau festgelegt. Urteil: Die Aussage ist falsch. Das Elektron hat keine Bahn, man kann nur die Nachweiswahrscheinlichkeit angeben, und diese Verteilung ist kugelförmig. Bewertung: 1 BE für die Unbestimmtheitsrelation, 1 BE für das begründete Urteil.",
+          "formel": "\\Delta x \\cdot \\Delta p \\approx h \\quad \\text{(Größenordnung der Untergrenze)}"
+        },
+        {
+          "titel": "4a) Energien im Topf (4 BE), Teil 1",
+          "inhalt": "Voraussetzungen: Die Wände sind unendlich hoch, im Topf ist $W_{pot} = 0$ und das Elektron ist nichtrelativistisch. Außerhalb ist das Elektron nie nachweisbar, also hat die stehende $\\psi$-Welle an beiden Wänden Knoten. In den Topf passen deshalb nur ganze Vielfache der halben Wellenlänge. Bewertung: 1 BE für die Voraussetzungen, 1 BE für die Knoten und die Wellenlängen.",
+          "formel": "L = n \\cdot \\frac{\\lambda_n}{2} \\;\\Rightarrow\\; \\lambda_n = \\frac{2L}{n}, \\quad n = 1, 2, 3, \\dots"
+        },
+        {
+          "titel": "4a) Energien im Topf (4 BE), Teil 2",
+          "inhalt": "Mit der De-Broglie-Beziehung folgt der Impuls und daraus die Energie, die hier nur kinetische Energie ist. Bewertung: 1 BE für den Impuls, 1 BE für die Energie.",
+          "formel": "p_n = \\frac{h}{\\lambda_n} = \\frac{n \\cdot h}{2L} \\;\\Rightarrow\\; W_n = \\frac{p_n^2}{2 m_e} = \\frac{n^2 \\cdot h^2}{8 \\cdot m_e \\cdot L^2}"
+        },
+        {
+          "titel": "4b) Breite des Topfs (2 BE)",
+          "inhalt": "Die Energie des Sprungs ist $W_2 - W_1 = 4 W_1 - W_1 = 3 W_1$. Die Breite passt zur Größe eines Atoms. Bewertung: 1 BE für den Ansatz und das Umstellen, 1 BE für das Ergebnis.",
+          "formel": "L = \\sqrt{\\frac{3 h^2}{8 m_e \\cdot \\Delta W}} = \\sqrt{\\frac{3 \\cdot (6{,}626 \\cdot 10^{-34}\\,\\text{Js})^2}{8 \\cdot 9{,}109 \\cdot 10^{-31}\\,\\text{kg} \\cdot 10{,}2 \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{J}}} \\approx 3{,}3 \\cdot 10^{-10}\\,\\text{m}"
+        },
+        {
+          "titel": "4c) Topf und Wasserstoffatom (5 BE), Teil 1",
+          "inhalt": "Im Topf ist $W_1 = \\frac{10{,}2\\,\\text{eV}}{3} = 3{,}4\\,\\text{eV}$. Die Abstände sind $3 W_1$, $5 W_1$ und $7 W_1$, sie wachsen nach oben. Beim Wasserstoffatom werden sie nach oben immer kleiner. Bewertung: 1 BE für die Abstände im Topf, 1 BE für die Abstände im Wasserstoffatom mit Vergleich.",
+          "formel": "\\begin{array}{l|ccc} & 1 \\leftrightarrow 2 & 2 \\leftrightarrow 3 & 3 \\leftrightarrow 4 \\\\ \\hline \\text{Topf} & 10{,}2\\,\\text{eV} & 17{,}0\\,\\text{eV} & 23{,}8\\,\\text{eV} \\\\ \\text{Wasserstoff} & 10{,}2\\,\\text{eV} & 1{,}89\\,\\text{eV} & 0{,}66\\,\\text{eV} \\end{array}"
+        },
+        {
+          "titel": "4c) Topf und Wasserstoffatom (5 BE), Teil 2",
+          "inhalt": "Der Sprung von $n = 3$ nach $n = 2$ hätte im Topf $17{,}0\\,\\text{eV}$, also etwa $73\\,\\text{nm}$. Das ist UV-Strahlung und nicht die rote Linie A. Die Formel aus 4a gilt nicht, weil ihre Voraussetzungen fehlen: Im Atom gibt es keine hohen Wände und $W_{pot}$ ist nicht überall null, sondern hat durch die Anziehung des Kerns die Form eines Trichters. Urteil: Das Topfmodell erklärt, warum es überhaupt feste Niveaus und Linien gibt. Die Lage der Linien und eine Seriengrenze mit Ionisierung beschreibt es nicht. Bewertung: 1 BE für den Widerspruch zum gemessenen Spektrum, 1 BE für die fehlenden Voraussetzungen, 1 BE für das Urteil mit Leistung und Grenze des Modells.",
+          "formel": "\\lambda = \\frac{h \\cdot c}{17{,}0\\,\\text{eV}} \\approx 73\\,\\text{nm}"
+        }
+      ],
+      "ergebnis": "1a) Quantensprünge zwischen festen Niveaus; 1b) $-13{,}6\\,\\text{eV}$, $-3{,}40\\,\\text{eV}$, $-1{,}51\\,\\text{eV}$, $-0{,}85\\,\\text{eV}$; 1c) A: $3 \\to 2$, B: $4 \\to 2$, alle Linien enden auf $n = 2$; 2a) $17{,}7\\,\\text{eV} > 13{,}6\\,\\text{eV}$, $W_{kin} \\approx 4{,}1\\,\\text{eV}$; 2b) freies Elektron, jede Energie möglich; 2c) kleinster Sprung $10{,}2\\,\\text{eV}$, aus $n = 2$ wird nur Linie A absorbiert; 3a) Maxima bei $r = 0$ und etwa $0{,}05\\,\\text{nm}$; 3b) Fläche $4\\pi r^2$ wächst, $|\\psi|^2$ fällt; 3c) Aussage falsch, keine Bahn; 4a) Knoten an den Wänden, $\\lambda_n = \\frac{2L}{n}$; 4b) $L \\approx 0{,}33\\,\\text{nm}$; 4c) Abstände wachsen im Topf und schrumpfen im Atom, das Topfmodell erklärt nur die Quantisierung.",
+      "bild": "physik/qk-a03-gasnebel.svg",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Quantenphysik.pdf, S. 4 und S. 6–8 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk-abituraufgaben-a04",
+      "titel": "Wahlpflicht: Röntgenprüfung eines Werkstücks",
+      "aufgabe": "Eine Werkstatt prüft ein Bauteil aus Graphit mit Röntgenstrahlung auf Risse. Hinter einem Riss kommt mehr Strahlung an, weil dort weniger Material im Weg ist. Das Typenschild der Röntgenröhre ist unleserlich. Deshalb wird der Werkstoff der Anode aus dem Spektrum der Röhre bestimmt. Außerdem wird untersucht, wie der Graphit die Strahlung streut.\n\nMaterialien:\nM1: Aufbau der Röntgenröhre\nM2: Spektrum der Röhre bei der angezeigten Spannung $35\\,\\text{kV}$\nM3: Ordnungszahlen einiger Metalle\nM4: Streuversuch mit der ausgefilterten K-alpha-Strahlung\n\n1 Vorgänge in der Röntgenröhre\n1a) Beschreiben Sie die Vorgänge in der Röhre von der geheizten Kathode bis zur Entstehung des kontinuierlichen Spektrums. (4 BE)\n1b) Geben Sie für M1 die Richtung des elektrischen Feldes zwischen Kathode und Anode und die Richtung der Kraft auf ein Elektron an. Begründen Sie Ihre Angaben und nennen Sie die Folge für die Bewegung. (3 BE)\n1c) Berechnen Sie die Energie eines Elektrons beim Auftreffen auf die Anode in Joule. Erklären Sie mit der Energiebilanz, warum die Anode gekühlt werden muss. (2 BE)\n\n2 Kontinuierliches Spektrum\n2a) Bestimmen Sie aus M2 die Grenzwellenlänge $\\lambda_{min}$. Prüfen Sie damit die Anzeige der Spannung. (3 BE)\n2b) Beim Fotoeffekt steht in der Energiebilanz die Austrittsenergie (Ablöseenergie) $W_A$. Begründen Sie, warum man sie hier weglassen darf, beim Fotoeffekt mit UV-Licht aber nicht. (2 BE)\n2c) Die Spannung wird auf $50\\,\\text{kV}$ erhöht. Analysieren Sie, was sich im Spektrum verschiebt und was an seiner Stelle bleibt. (3 BE)\n\n3 Werkstoff der Anode\n3a) Beschreiben Sie, wie die K-alpha-Strahlung in der Anode entsteht. Berechnen Sie mit M2 die Energie eines K-alpha-Photons. [Kontrollwert: $17{,}5\\,\\text{keV}$] (3 BE)\n3b) Bestimmen Sie mit der Näherung $h \\cdot f \\approx (Z-1)^2 \\cdot 13{,}6\\,\\text{eV} \\cdot \\left(\\frac{1}{1^2} - \\frac{1}{2^2}\\right)$ und M3 den Werkstoff der Anode. (3 BE)\n3c) Beurteilen Sie, ob die Näherung für diese Zuordnung genau genug ist. Vergleichen Sie dazu die berechneten Energien für Molybdän und Niob mit dem Messwert. (2 BE)\n\n4 Streuung am Graphit\n4a) Klassisch ist Röntgenstrahlung eine Welle, die Elektronen zum Mitschwingen anregt. Geben Sie an, welche Wellenlänge man danach am Detektor erwartet. Erklären Sie, warum im Photonenmodell auch eine größere Wellenlänge auftritt. (2 BE)\n4b) Berechnen Sie die Wellenlänge $\\lambda'$ der Photonen, die um $\\beta = 90^\\circ$ gestreut werden, und die Energie, die das Elektron erhält. [Kontrollwerte: $73{,}4\\,\\text{pm}$; $0{,}58\\,\\text{keV}$] (3 BE)\n4c) Zeichnen Sie die Impulse des Photons vor und nach dem Stoß und den Impuls des Elektrons als Vektoren (Blick wie in M4). Bestimmen Sie den Winkel zwischen der Einfallsrichtung und der Richtung des Elektrons. (3 BE)\n4d) Begründen Sie mit Zahlenwerten, dass die Compton-Formel hier gilt und dass man das Elektron nach dem Stoß nichtrelativistisch beschreiben darf. (2 BE)\n\n5 Beurteilung\n5a) Für ein dickeres Bauteil wird härtere Strahlung gebraucht, also Photonen mit größerer Energie. Jemand schlägt vor: „Wir verdoppeln bei gleicher Spannung die Stromstärke der Elektronen in der Röhre, dann wird die Strahlung härter.“ Beurteilen Sie den Vorschlag. (3 BE)\n5b) Jemand behauptet: „Die Streustrahlung muss man nicht abschirmen, denn die Photonen verlieren beim Streuen fast ihre ganze Energie.“ Beurteilen Sie die Begründung für beliebige Streuwinkel. (2 BE)",
+      "gegeben": "$h = 6{,}626 \\cdot 10^{-34}\\,\\text{J\\,s}$, $c = 2{,}998 \\cdot 10^8\\,\\frac{\\text{m}}{\\text{s}}$, $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, $m_e = 9{,}109 \\cdot 10^{-31}\\,\\text{kg}$, Austrittsenergien der Metalle in M3 etwa $4$ bis $5\\,\\text{eV}$, Bindungsenergie der äußeren Elektronen im Graphit etwa $10\\,\\text{eV}$",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "1a) Vorgänge in der Röhre (4 BE)",
+          "inhalt": "Aus der geheizten Kathode treten Elektronen aus. Die Spannung zwischen Kathode und Anode beschleunigt sie, elektrische Energie wird zu kinetischer Energie. Im Vakuum stoßen sie unterwegs kaum mit Gasteilchen zusammen. In der Anode werden sie abgebremst. Dabei kann ein Teil der Energie oder im Grenzfall die ganze Energie eines Elektrons in ein Photon übergehen. Weil dieser Teil von Elektron zu Elektron verschieden ist, entstehen Photonen mit vielen verschiedenen Energien, also ein kontinuierliches Spektrum. Bewertung: 1 BE für den Austritt der Elektronen, 1 BE für die Beschleunigung, 1 BE für das Abbremsen mit Photon, 1 BE für die verschiedenen Energien."
+        },
+        {
+          "titel": "1b) Feld und Kraft (3 BE)",
+          "inhalt": "Das elektrische Feld zeigt von der positiven Anode zur negativen Kathode, in M1 also nach links. Das Elektron ist negativ geladen, deshalb wirkt die Kraft gegen die Feldrichtung, also nach rechts zur Anode. Kraft und Bewegung haben dieselbe Richtung, das Elektron wird bis zur Anode immer schneller. Bewertung: 1 BE für die Feldrichtung mit Begründung, 1 BE für die Kraftrichtung mit Begründung, 1 BE für die Bewegung.",
+          "formel": "\\vec F = -e \\cdot \\vec E"
+        },
+        {
+          "titel": "1c) Energie und Kühlung (2 BE)",
+          "inhalt": "Jedes Elektron bringt $35\\,\\text{keV}$ mit. Diese Energie muss an der Anode vollständig abgegeben werden. Nur ein kleiner Teil geht in Röntgenphotonen über, der größte Teil wird zu Wärme. Ohne Kühlung würde die Anode zu heiß. Bewertung: 1 BE für die Energie, 1 BE für die Energiebilanz mit Wärme.",
+          "formel": "W = e \\cdot U = 1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 35 \\cdot 10^3\\,\\text{V} \\approx 5{,}6 \\cdot 10^{-15}\\,\\text{J}"
+        },
+        {
+          "titel": "2a) Grenzwellenlänge und Spannung (3 BE)",
+          "inhalt": "Das Spektrum beginnt bei etwa $35\\,\\text{pm}$. Zu $\\lambda_{min}$ gehören Photonen, die die ganze Energie eines Elektrons erhalten haben. Die berechnete Spannung passt im Rahmen der Ablesegenauigkeit (etwa $1\\,\\text{pm}$, also rund $1\\,\\text{kV}$) zur Anzeige $35\\,\\text{kV}$. Bewertung: 1 BE für das Ablesen, 1 BE für die Rechnung, 1 BE für den Vergleich.",
+          "formel": "e \\cdot U = \\frac{h \\cdot c}{\\lambda_{min}} \\;\\Rightarrow\\; U = \\frac{6{,}626 \\cdot 10^{-34}\\,\\text{J\\,s} \\cdot 2{,}998 \\cdot 10^8\\,\\frac{\\text{m}}{\\text{s}}}{1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 35 \\cdot 10^{-12}\\,\\text{m}} \\approx 35{,}4\\,\\text{kV}"
+        },
+        {
+          "titel": "2b) Austrittsenergie (2 BE)",
+          "inhalt": "Die Austrittsenergie beträgt höchstens $5\\,\\text{eV}$, das Elektron hat aber $35\\,000\\,\\text{eV}$. Das ist nur etwa $0{,}01\\,\\%$ und in M2 nicht ablesbar. Beim Fotoeffekt mit UV-Licht haben die Photonen selbst nur einige Elektronenvolt. Dort ist $W_A$ ein großer Teil der Energie und entscheidet sogar, ob überhaupt Elektronen austreten. Bewertung: 1 BE für den Größenvergleich, 1 BE für den Unterschied zum Fotoeffekt.",
+          "formel": "\\frac{W_A}{e \\cdot U} \\leq \\frac{5\\,\\text{eV}}{35\\,000\\,\\text{eV}} \\approx 0{,}00014"
+        },
+        {
+          "titel": "2c) Höhere Spannung (3 BE)",
+          "inhalt": "Die Elektronen haben jetzt $50\\,\\text{keV}$. Die größte Photonenenergie steigt, die Grenzwellenlänge verschiebt sich zu kleineren Werten, auf etwa $24{,}8\\,\\text{pm}$. Die Linien bleiben bei $63{,}2\\,\\text{pm}$ und $71{,}0\\,\\text{pm}$. Ihre Energie ist der Abstand zweier Energieniveaus in den Atomen der Anode, und dieser hängt nicht von der Spannung ab. Bewertung: 1 BE für die Richtung der Verschiebung mit Begründung, 1 BE für den neuen Wert, 1 BE für die festen Linien mit Begründung.",
+          "formel": "\\lambda_{min} = \\frac{h \\cdot c}{e \\cdot U} = \\frac{h \\cdot c}{e \\cdot 50\\,\\text{kV}} \\approx 2{,}48 \\cdot 10^{-11}\\,\\text{m}"
+        },
+        {
+          "titel": "3a) K-alpha-Strahlung (3 BE)",
+          "inhalt": "Ein schnelles Elektron stößt ein Elektron aus der K-Schale ($n = 1$) eines Atoms der Anode heraus. Die Lücke wird durch ein Elektron aus der L-Schale ($n = 2$) gefüllt. Die Energiedifferenz wird als ein Photon abgegeben. Bewertung: 1 BE für die Lücke in der K-Schale, 1 BE für den Übergang von $n = 2$ nach $n = 1$ mit Photon, 1 BE für die Energie.",
+          "formel": "W = \\frac{h \\cdot c}{\\lambda} = \\frac{6{,}626 \\cdot 10^{-34}\\,\\text{J\\,s} \\cdot 2{,}998 \\cdot 10^8\\,\\frac{\\text{m}}{\\text{s}}}{71{,}0 \\cdot 10^{-12}\\,\\text{m}} \\approx 2{,}80 \\cdot 10^{-15}\\,\\text{J} \\approx 17{,}5\\,\\text{keV}"
+        },
+        {
+          "titel": "3b) Werkstoff (3 BE)",
+          "inhalt": "Die Klammer ergibt $\\frac{3}{4}$, also $13{,}6\\,\\text{eV} \\cdot \\frac{3}{4} = 10{,}2\\,\\text{eV}$. Es folgt $Z \\approx 42{,}4$. Die Ordnungszahl ist ganzzahlig, am nächsten liegt $Z = 42$. Die Anode besteht aus Molybdän. Bewertung: 1 BE für das Umstellen, 1 BE für $Z$, 1 BE für die Zuordnung.",
+          "formel": "(Z-1)^2 \\approx \\frac{17\\,465\\,\\text{eV}}{10{,}2\\,\\text{eV}} \\approx 1712 \\;\\Rightarrow\\; Z \\approx 1 + 41{,}4 = 42{,}4"
+        },
+        {
+          "titel": "3c) Güte der Näherung (2 BE)",
+          "inhalt": "Für Molybdän liegt der berechnete Wert nur etwa $1{,}8\\,\\%$ unter dem Messwert, für Niob dagegen etwa $6{,}6\\,\\%$. Rhodium ist mit $Z = 45$ noch weiter entfernt als Niob. Urteil: Die Näherung ist nicht exakt, für die Zuordnung reicht sie aber. Ein Grund für die gute Übereinstimmung ist, dass das zweite Elektron der K-Schale die Kernladung ungefähr um eins abschirmt, deshalb steht $Z - 1$ in der Formel. Die übrigen Elektronen sind nur grob berücksichtigt. Bewertung: 1 BE für den Vergleich beider Abweichungen, 1 BE für das begründete Urteil.",
+          "formel": "W_{Mo} \\approx 41^2 \\cdot 10{,}2\\,\\text{eV} \\approx 17{,}1\\,\\text{keV}, \\quad W_{Nb} \\approx 40^2 \\cdot 10{,}2\\,\\text{eV} \\approx 16{,}3\\,\\text{keV}"
+        },
+        {
+          "titel": "4a) Klassische Erwartung und Photonenmodell (2 BE)",
+          "inhalt": "Klassisch schwingt das Elektron mit der Frequenz der Welle und sendet Strahlung derselben Frequenz aus. Man erwartet also nur $71{,}0\\,\\text{pm}$. Im Photonenmodell stößt ein Photon mit einem Elektron und gibt dabei Energie und Impuls ab. Das gestreute Photon hat weniger Energie, nach $W = h \\cdot f$ eine kleinere Frequenz und deshalb eine größere Wellenlänge. Bewertung: 1 BE für die klassische Erwartung, 1 BE für die Erklärung mit dem Stoß."
+        },
+        {
+          "titel": "4b) Wellenlänge und Energie (3 BE), Teil 1",
+          "inhalt": "Bei $\\beta = 90^\\circ$ ist $\\cos\\beta = 0$. Die Wellenlänge wächst um die Compton-Wellenlänge $2{,}43\\,\\text{pm}$. Bewertung: 1 BE für die Änderung der Wellenlänge, 1 BE für $\\lambda'$.",
+          "formel": "\\lambda' = \\lambda + \\frac{h}{m_e \\cdot c} \\cdot (1 - \\cos 90^\\circ) = 71{,}0\\,\\text{pm} + 2{,}43\\,\\text{pm} \\approx 73{,}4\\,\\text{pm}"
+        },
+        {
+          "titel": "4b) Wellenlänge und Energie (3 BE), Teil 2",
+          "inhalt": "Das Elektron erhält die Energie, die dem Photon nach dem Stoß fehlt. Mit den ungerundeten Werten sind das etwa $3{,}3\\,\\%$ der Photonenenergie. Bewertung: 1 BE für die Energie des Elektrons.",
+          "formel": "W_e = \\frac{h \\cdot c}{\\lambda} - \\frac{h \\cdot c}{\\lambda'} \\approx 17{,}46\\,\\text{keV} - 16{,}89\\,\\text{keV} \\approx 0{,}58\\,\\text{keV}"
+        },
+        {
+          "titel": "4c) Impulse (3 BE), Teil 1",
+          "inhalt": "Vor dem Stoß zeigt $\\vec p$ in Einfallsrichtung nach rechts, das Elektron ruht. Nach dem Stoß zeigt $\\vec p\\,'$ zum Detektor, in M4 nach oben, und ist etwas kürzer als $\\vec p$. Damit die Summe wieder $\\vec p$ ergibt, muss $\\vec p_e$ nach rechts unten zeigen. In der Zeichnung beginnt $\\vec p_e$ an der Spitze von $\\vec p\\,'$ und endet an der Spitze von $\\vec p$. Bewertung: 1 BE für die richtige Vektorzeichnung.",
+          "formel": "\\vec p = \\vec p\\,' + \\vec p_e"
+        },
+        {
+          "titel": "4c) Impulse (3 BE), Teil 2",
+          "inhalt": "Das Dreieck ist rechtwinklig. $\\vec p_e$ hat nach rechts den Betrag $p$ und nach unten den Betrag $p'$. Das Elektron bewegt sich etwa $44^\\circ$ zur Einfallsrichtung, auf der Seite gegenüber dem Detektor. Bewertung: 1 BE für die Komponenten oder beide Photonenimpulse, 1 BE für den Winkel mit Richtung.",
+          "formel": "\\tan\\alpha = \\frac{p'}{p} = \\frac{h/\\lambda'}{h/\\lambda} = \\frac{\\lambda}{\\lambda'} = \\frac{71{,}0\\,\\text{pm}}{73{,}4\\,\\text{pm}} \\;\\Rightarrow\\; \\alpha \\approx 44^\\circ"
+        },
+        {
+          "titel": "4d) Voraussetzungen (2 BE)",
+          "inhalt": "Die Compton-Formel gilt für quasifreie, anfangs ruhende Elektronen. Die äußeren Elektronen im Graphit sind nur mit etwa $10\\,\\text{eV}$ gebunden. Das ist wenig gegen die übertragenen $580\\,\\text{eV}$, sie sind also fast frei. Die kinetische Energie des Elektrons beträgt nur etwa $0{,}1\\,\\%$ seiner Ruheenergie von $511\\,\\text{keV}$. Es bewegt sich mit rund $5\\,\\%$ der Lichtgeschwindigkeit, deshalb gelten $p = m \\cdot v$ und $W = \\frac{1}{2} m v^2$ sehr gut. Bewertung: 1 BE für den Vergleich mit der Bindungsenergie, 1 BE für den Vergleich mit der Ruheenergie oder der Lichtgeschwindigkeit.",
+          "formel": "\\frac{W_e}{m_e \\cdot c^2} \\approx \\frac{0{,}58\\,\\text{keV}}{511\\,\\text{keV}} \\approx 0{,}0011, \\quad v = \\sqrt{\\frac{2 W_e}{m_e}} \\approx 1{,}4 \\cdot 10^7\\,\\frac{\\text{m}}{\\text{s}}"
+        },
+        {
+          "titel": "5a) Doppelte Stromstärke (3 BE)",
+          "inhalt": "Bei doppelter Stromstärke treffen in jeder Sekunde doppelt so viele Elektronen auf die Anode. Es entstehen etwa doppelt so viele Photonen, die Intensität steigt. Jedes einzelne Elektron hat aber weiterhin die Energie $e \\cdot U$, deshalb bleiben $\\lambda_{min}$, die Linien und die Verteilung der Photonenenergien gleich. Urteil: Der Vorschlag ist falsch, die Strahlung wird intensiver, aber nicht härter. Für größere Photonenenergien muss man die Spannung erhöhen. Bewertung: 1 BE für die Zahl der Elektronen und Photonen, 1 BE für die gleiche Energie pro Elektron, 1 BE für das Urteil mit besserem Vorschlag.",
+          "formel": "\\frac{N}{t} = \\frac{I}{e}, \\quad h \\cdot f_{max} = e \\cdot U"
+        },
+        {
+          "titel": "5b) Streustrahlung (2 BE)",
+          "inhalt": "Am meisten Energie verliert das Photon bei $\\beta = 180^\\circ$, weil dann $1 - \\cos\\beta = 2$ am größten ist. Auch dann behält es etwa $16{,}3\\,\\text{keV}$ und verliert nur rund $6\\,\\%$. Urteil: Die Begründung ist falsch, denn die gestreuten Photonen sind bei jedem Winkel fast so energiereich wie die einfallenden. Mit dieser Begründung darf man nicht auf eine Abschirmung verzichten. Wie viele Photonen gestreut werden, sagt die Rechnung nicht. Bewertung: 1 BE für die Abschätzung des größten Verlusts, 1 BE für das Urteil.",
+          "formel": "\\lambda'_{max} = 71{,}0\\,\\text{pm} + 2 \\cdot 2{,}43\\,\\text{pm} \\approx 75{,}9\\,\\text{pm} \\;\\Rightarrow\\; \\frac{W'}{W} = \\frac{71{,}0}{75{,}9} \\approx 0{,}94"
+        }
+      ],
+      "ergebnis": "1b) Feld nach links, Kraft nach rechts; 1c) $W \\approx 5{,}6 \\cdot 10^{-15}\\,\\text{J}$, der größte Teil wird Wärme; 2a) $\\lambda_{min} \\approx 35\\,\\text{pm}$, $U \\approx 35{,}4\\,\\text{kV}$, Anzeige passt; 2b) $W_A$ nur etwa $0{,}01\\,\\%$; 2c) $\\lambda_{min} \\approx 24{,}8\\,\\text{pm}$, Linien bleiben; 3a) $W \\approx 17{,}5\\,\\text{keV}$; 3b) $Z \\approx 42{,}4$, also Molybdän; 3c) Abweichung $1{,}8\\,\\%$ (Niob $6{,}6\\,\\%$), Näherung reicht; 4a) klassisch gleiche Wellenlänge; 4b) $\\lambda' \\approx 73{,}4\\,\\text{pm}$, $W_e \\approx 0{,}58\\,\\text{keV}$; 4c) $\\alpha \\approx 44^\\circ$, vom Detektor weg; 4d) $W_e$ viel größer als die Bindungsenergie und viel kleiner als $511\\,\\text{keV}$; 5a) Vorschlag falsch, Spannung erhöhen; 5b) Begründung falsch, höchstens etwa $6\\,\\%$ Energieverlust.",
+      "bild": "physik/qk-a04-roentgenpruefung.svg",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Quantenphysik.pdf, S. 2, S. 9 und S. 10 (Bedingung ergänzt)"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 500" width="460" height="500" font-family="Arial, Helvetica, sans-serif" font-size="16">
+<rect width="460" height="500" fill="#fff"/>
+<text x="10.0" y="24.0" fill="#222" text-anchor="start" font-size="16" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Ohne ST2</text>
+<text x="10.0" y="45.0" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">je Detektor ein Weg</text>
+<circle cx="30" cy="205" r="9" fill="#ffe08a" stroke="#c25e00" stroke-width="2"/>
+<text x="10.0" y="235.0" fill="#222" text-anchor="start" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Quelle</text>
+<line x1="40.0" y1="205.0" x2="95.0" y2="205.0" stroke="#7b1fa2" stroke-width="2.6"/>
+<polygon points="106.0,205.0 95.0,210.5 95.0,199.5" fill="#7b1fa2"/>
+<line x1="110.0" y1="205.0" x2="110.0" y2="122.0" stroke="#c62828" stroke-width="2.6"/>
+<polygon points="110.0,111.0 115.5,122.0 104.5,122.0" fill="#c62828"/>
+<line x1="110.0" y1="105.0" x2="379.0" y2="105.0" stroke="#c62828" stroke-width="2.6"/>
+<polygon points="390.0,105.0 379.0,110.5 379.0,99.5" fill="#c62828"/>
+<line x1="110.0" y1="205.0" x2="293.0" y2="205.0" stroke="#1b7f3b" stroke-width="2.6"/>
+<polygon points="304.0,205.0 293.0,210.5 293.0,199.5" fill="#1b7f3b"/>
+<line x1="310.0" y1="205.0" x2="310.0" y2="51.0" stroke="#1b7f3b" stroke-width="2.6"/>
+<polygon points="310.0,40.0 315.5,51.0 304.5,51.0" fill="#1b7f3b"/>
+<line x1="90.0" y1="225.0" x2="130.0" y2="185.0" stroke="#c25e00" stroke-width="5"/>
+<text x="140.0" y="237.0" fill="#c25e00" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">ST1</text>
+<line x1="90.0" y1="125.0" x2="130.0" y2="85.0" stroke="#222" stroke-width="5"/>
+<text x="76.0" y="101.0" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">S₁</text>
+<line x1="290.0" y1="225.0" x2="330.0" y2="185.0" stroke="#222" stroke-width="5"/>
+<text x="344.0" y="229.0" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">S₂</text>
+<line x1="290.0" y1="125.0" x2="305.0" y2="110.0" stroke="#c25e00" stroke-width="2" stroke-dasharray="4 3"/>
+<line x1="315.0" y1="100.0" x2="330.0" y2="85.0" stroke="#c25e00" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="256.0" y="137.0" fill="#c25e00" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">ST2 fehlt</text>
+<rect x="392" y="90" width="20" height="30" fill="#fff3b0" stroke="#222" stroke-width="2"/>
+<text x="402.0" y="143.0" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">D1: 50 %</text>
+<rect x="295" y="18" width="30" height="20" fill="#fff3b0" stroke="#222" stroke-width="2"/>
+<text x="334.0" y="34.0" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">D2: 50 %</text>
+<text x="10.0" y="274.0" fill="#222" text-anchor="start" font-size="16" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Mit ST2</text>
+<text x="10.0" y="295.0" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Interferenz</text>
+<circle cx="30" cy="455" r="9" fill="#ffe08a" stroke="#c25e00" stroke-width="2"/>
+<text x="10.0" y="485.0" fill="#222" text-anchor="start" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Quelle</text>
+<line x1="40.0" y1="455.0" x2="95.0" y2="455.0" stroke="#7b1fa2" stroke-width="2.6"/>
+<polygon points="106.0,455.0 95.0,460.5 95.0,449.5" fill="#7b1fa2"/>
+<line x1="110.0" y1="455.0" x2="110.0" y2="372.0" stroke="#c62828" stroke-width="2.6"/>
+<polygon points="110.0,361.0 115.5,372.0 104.5,372.0" fill="#c62828"/>
+<line x1="110.0" y1="355.0" x2="293.0" y2="355.0" stroke="#c62828" stroke-width="2.6"/>
+<polygon points="304.0,355.0 293.0,360.5 293.0,349.5" fill="#c62828"/>
+<line x1="110.0" y1="455.0" x2="293.0" y2="455.0" stroke="#1b7f3b" stroke-width="2.6"/>
+<polygon points="304.0,455.0 293.0,460.5 293.0,449.5" fill="#1b7f3b"/>
+<line x1="310.0" y1="455.0" x2="310.0" y2="374.0" stroke="#1b7f3b" stroke-width="2.6"/>
+<polygon points="310.0,363.0 315.5,374.0 304.5,374.0" fill="#1b7f3b"/>
+<line x1="310.0" y1="355.0" x2="379.0" y2="355.0" stroke="#7b1fa2" stroke-width="4"/>
+<polygon points="390.0,355.0 379.0,360.5 379.0,349.5" fill="#7b1fa2"/>
+<line x1="310.0" y1="355.0" x2="310.0" y2="301.0" stroke="#888" stroke-width="2.2" stroke-dasharray="5 4"/>
+<polygon points="310.0,290.0 315.5,301.0 304.5,301.0" fill="#888"/>
+<line x1="90.0" y1="475.0" x2="130.0" y2="435.0" stroke="#c25e00" stroke-width="5"/>
+<text x="140.0" y="487.0" fill="#c25e00" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">ST1</text>
+<line x1="90.0" y1="375.0" x2="130.0" y2="335.0" stroke="#222" stroke-width="5"/>
+<text x="76.0" y="351.0" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">S₁</text>
+<line x1="290.0" y1="475.0" x2="330.0" y2="435.0" stroke="#222" stroke-width="5"/>
+<text x="344.0" y="479.0" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">S₂</text>
+<line x1="290.0" y1="375.0" x2="330.0" y2="335.0" stroke="#c25e00" stroke-width="5"/>
+<text x="270.0" y="387.0" fill="#c25e00" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">ST2</text>
+<rect x="392" y="340" width="20" height="30" fill="#fff3b0" stroke="#222" stroke-width="2"/>
+<text x="402.0" y="393.0" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">D1: 100 %</text>
+<rect x="295" y="268" width="30" height="20" fill="#444" stroke="#222" stroke-width="2"/>
+<text x="334.0" y="284.0" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">D2: 0 %</text>
+<line x1="10.0" y1="246.0" x2="450.0" y2="246.0" stroke="#bbb" stroke-width="1.5"/>
+</svg>

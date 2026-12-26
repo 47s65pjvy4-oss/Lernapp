@@ -1,0 +1,128 @@
+{
+  "id": "qk4-atomvorstellung-2",
+  "titel": "Quantenmechanische Atomvorstellung 2",
+  "bereich": "Quantenphysik",
+  "baustein": "wahlpflicht",
+  "karten": [
+    {
+      "id": "qk4-atomvorstellung-2-k01",
+      "frage": "Ein Elektron mit $3{,}0\\,\\text{eV}$ und eines mit $6{,}0\\,\\text{eV}$ stoßen je mit einem Quecksilberatom. Warum verliert nur das zweite viel Energie?",
+      "antwort": "Die Anregung kostet $4{,}9\\,\\text{eV}$. Beim ersten Elektron reicht die Energie nicht, der Stoß ist elastisch: Es ändert seine Richtung, behält aber fast seine ganze Energie. Das zweite stößt unelastisch, gibt $4{,}9\\,\\text{eV}$ ab und behält den Rest von $1{,}1\\,\\text{eV}$.",
+      "formel": "W_{Rest} = W - 4{,}9\\,\\text{eV}",
+      "tags": [
+        "Franck-Hertz-Versuch",
+        "Energiebilanz"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 11 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk4-atomvorstellung-2-k02",
+      "frage": "Was würde beim Franck-Hertz-Versuch fehlen, wenn es zwischen Gitter und Anode keine Gegenspannung gäbe?",
+      "antwort": "Auch Elektronen, die nach einem unelastischen Stoß fast keine Energie mehr haben, kämen zur Anode. Der Energieverlust wäre am Strom kaum zu erkennen. Die Gegenspannung bremst die Elektronen und lässt nur die mit genug Restenergie durch.",
+      "bild": "physik/qk4-franck-hertz-aufbau.svg",
+      "tags": [
+        "Franck-Hertz-Versuch",
+        "Gegenspannung",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 11 (Folgerung ergänzt)"
+    },
+    {
+      "id": "qk4-atomvorstellung-2-k03",
+      "frage": "Könnte ein Atom beliebige Energiemengen aufnehmen, welchen Verlauf des Stroms würde man beim Franck-Hertz-Versuch erwarten? Was folgt aus der Messung?",
+      "antwort": "Man würde keine regelmäßigen Einbrüche erwarten, denn die Elektronen könnten bei jeder Spannung beliebig viel Energie abgeben. Gemessen wird ein Strom, der in gleichen Abständen einbricht. Die Atome nehmen also nur bestimmte Energiebeträge auf, ihre Energie ist quantisiert.",
+      "bild": "physik/qk4-franck-hertz-kurve.svg",
+      "tags": [
+        "Franck-Hertz-Versuch",
+        "Quantisierung",
+        "klassische Erwartung"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 11 (Folgerung ergänzt)"
+    },
+    {
+      "id": "qk4-atomvorstellung-2-k04",
+      "frage": "Der Strom ist beim Franck-Hertz-Versuch eingebrochen. Warum steigt er danach wieder und bricht nach weiteren $4{,}9\\,\\text{V}$ erneut ein?",
+      "antwort": "Bei höherer Spannung werden die Elektronen nach dem ersten unelastischen Stoß noch einmal beschleunigt und überwinden die Gegenspannung wieder. Nach weiteren $4{,}9\\,\\text{V}$ reicht ihre Energie kurz vor dem Gitter für einen zweiten unelastischen Stoß. Dann fehlt sie ihnen erneut gegen die Gegenspannung.",
+      "formel": "\\Delta U_b = \\frac{\\Delta W}{e} = 4{,}9\\,\\text{V}",
+      "bild": "physik/qk4-franck-hertz-kurve.svg",
+      "tags": [
+        "Franck-Hertz-Versuch",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 11 (Folgerung ergänzt)"
+    },
+    {
+      "id": "qk4-atomvorstellung-2-k05",
+      "frage": "Ein Atom braucht zur Anregung $\\Delta W = 4{,}9\\,\\text{eV}$, das nächste Niveau liegt viel höher. Warum gelingt das einem Elektron mit $5{,}2\\,\\text{eV}$, einem Photon mit $5{,}2\\,\\text{eV}$ aber nicht?",
+      "antwort": "Das Elektron kann einen Teil seiner Energie abgeben und den Rest behalten, es braucht also mindestens $\\Delta W$. Ein Photon wird bei der Absorption nur als Ganzes aufgenommen. Seine Energie muss deshalb genau zu $\\Delta W$ passen.",
+      "formel": "h \\cdot f = W_2 - W_1 = \\Delta W",
+      "tags": [
+        "Anregung",
+        "Photon",
+        "Vergleich"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 11 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk4-atomvorstellung-2-k06",
+      "frage": "Bei der Resonanzfluoreszenz sendet ein Atom ein Photon mit derselben Energie aus, die es aufgenommen hat. Warum wird der durchgehende Lichtstrahl bei dieser Wellenlänge trotzdem schwächer?",
+      "antwort": "Das Atom springt nach etwa $10^{-8}\\,\\text{s}$ direkt in den Ausgangszustand zurück, deshalb ist die Energie gleich. Das neue Photon geht aber in eine beliebige Richtung. Nur wenige gelangen wieder in den Strahl, dafür leuchtet das Gas zur Seite.",
+      "bild": "physik/qk4-leuchten.svg",
+      "tags": [
+        "Resonanzfluoreszenz",
+        "Leuchterscheinung"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 6 und S. 11"
+    },
+    {
+      "id": "qk4-atomvorstellung-2-k07",
+      "frage": "Ein Stoff wird mit unsichtbarem UV-Licht bestrahlt und leuchtet sichtbar. Wie macht Fluoreszenz das möglich?",
+      "antwort": "Ein UV-Photon hebt ein Elektron auf ein hohes Niveau. Es kehrt über Zwischenstufen zurück, die Energie verteilt sich also auf mehrere Quantensprünge. Jedes ausgesandte Photon hat weniger Energie als das UV-Photon, seine Wellenlänge ist größer und kann im Sichtbaren liegen.",
+      "formel": "\\lambda = \\frac{h \\cdot c}{\\Delta W}",
+      "bild": "physik/qk4-leuchten.svg",
+      "tags": [
+        "Fluoreszenz",
+        "Leuchterscheinung"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 6"
+    },
+    {
+      "id": "qk4-atomvorstellung-2-k08",
+      "frage": "Warum leuchtet ein phosphoreszierender Stoff noch lange nach, wenn die Lampe schon aus ist?",
+      "antwort": "Die Elektronen fallen vom angeregten Zustand in ein metastabiles Niveau etwas darunter und bleiben dort gefangen. Erst Wärmeenergie hebt sie zufällig wieder heraus, dann folgt der Rücksprung mit Licht. Weil das jedem Elektron zu einem anderen Zeitpunkt passiert, dauert das Leuchten Sekunden bis Stunden.",
+      "bild": "physik/qk4-leuchten.svg",
+      "tags": [
+        "Phosphoreszenz",
+        "Leuchterscheinung"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 6"
+    }
+  ],
+  "aufgaben": [],
+  "versuche": [
+    {
+      "id": "qk4-atomvorstellung-2-v01",
+      "titel": "Franck-Hertz-Versuch mit Quecksilberdampf",
+      "ziel": "Zeigen, dass Atome Energie nur in bestimmten Beträgen aufnehmen.",
+      "aufbau": [
+        "Röhre mit Quecksilberdampf",
+        "geheizte Kathode K, aus der Elektronen austreten",
+        "Gitter N, positiv gegenüber K (Beschleunigungsspannung $U_b$)",
+        "Anode A, negativ gegenüber N (kleine Gegenspannung $U_g$)",
+        "Strommesser in der Leitung zur Anode"
+      ],
+      "ablauf": [
+        "Man erhöht $U_b$ langsam von null an und misst den Strom $I$ zur Anode. $U_g$ bleibt gleich.",
+        "Die Elektronen werden von K nach N beschleunigt und stoßen unterwegs mit Quecksilberatomen.",
+        "Unter $4{,}9\\,\\text{eV}$ sind die Stöße elastisch. Die Elektronen behalten fast ihre ganze Energie, und viele erreichen gegen $U_g$ die Anode.",
+        "Reicht die Energie aus, stoßen sie unelastisch und geben $4{,}9\\,\\text{eV}$ an ein Atom ab. Mit dem kleinen Rest kommen sie nicht mehr gegen $U_g$ an.",
+        "Man erhöht $U_b$ weiter. Die Elektronen gewinnen nach dem Stoß wieder Energie und können später noch einmal unelastisch stoßen."
+      ],
+      "beobachtung": "Der Strom steigt, bricht ein und steigt wieder. Das wiederholt sich in Abständen von etwa $4{,}9\\,\\text{V}$.",
+      "ergebnis": "Quecksilberatome nehmen von den Elektronen Energie in Beträgen von $4{,}9\\,\\text{eV}$ auf. Ihre Energie ist also quantisiert. Den Wert liest man am Abstand zweier Maxima ab, nicht an der Lage des ersten, denn die Kontaktspannung zwischen den Elektroden verschiebt die ganze Kurve.",
+      "formel": "\\Delta W = e \\cdot \\Delta U_b = 4{,}9\\,\\text{eV}",
+      "bild": "physik/qk4-franck-hertz-aufbau.svg",
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 11 (Folgerung ergänzt)"
+    }
+  ]
+}

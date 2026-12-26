@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" width="460" height="300" font-family="Arial, Helvetica, sans-serif" font-size="16">
+<rect width="460" height="300" fill="#fff"/>
+<text x="115.0" y="24.0" fill="#222" text-anchor="middle" font-size="16" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Wegunterschied λ</text>
+<text x="115.0" y="46.0" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">gleichphasig</text>
+<circle cx="65" cy="110" r="38" fill="none" stroke="#bbb" stroke-width="1.5"/>
+<line x1="65.0" y1="110.0" x2="65.0" y2="83.0" stroke="#c62828" stroke-width="3"/>
+<polygon points="65.0,72.0 70.5,83.0 59.5,83.0" fill="#c62828"/>
+<text x="65.0" y="170.0" fill="#c62828" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">ψ<tspan dy="4" font-size="12">1</tspan></text>
+<circle cx="165" cy="110" r="38" fill="none" stroke="#bbb" stroke-width="1.5"/>
+<line x1="165.0" y1="110.0" x2="165.0" y2="83.0" stroke="#1b7f3b" stroke-width="3"/>
+<polygon points="165.0,72.0 170.5,83.0 159.5,83.0" fill="#1b7f3b"/>
+<text x="165.0" y="170.0" fill="#1b7f3b" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">ψ<tspan dy="4" font-size="12">2</tspan></text>
+<text x="16.0" y="215.0" fill="#222" text-anchor="start" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Summe:</text>
+<line x1="85.0" y1="262.0" x2="85.0" y2="235.0" stroke="#c62828" stroke-width="3"/>
+<polygon points="85.0,224.0 90.5,235.0 79.5,235.0" fill="#c62828"/>
+<line x1="85.0" y1="224.0" x2="85.0" y2="197.0" stroke="#1b7f3b" stroke-width="3"/>
+<polygon points="85.0,186.0 90.5,197.0 79.5,197.0" fill="#1b7f3b"/>
+<line x1="112.0" y1="262.0" x2="112.0" y2="197.0" stroke="#7b1fa2" stroke-width="4"/>
+<polygon points="112.0,186.0 117.5,197.0 106.5,197.0" fill="#7b1fa2"/>
+<text x="124.0" y="230.0" fill="#7b1fa2" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">ψ<tspan dy="4" font-size="12">res</tspan></text>
+<text x="115.0" y="288.0" fill="#7b1fa2" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">|ψ|² groß</text>
+<text x="345.0" y="24.0" fill="#222" text-anchor="middle" font-size="16" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Wegunterschied λ/2</text>
+<text x="345.0" y="46.0" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">gegenphasig</text>
+<circle cx="295" cy="110" r="38" fill="none" stroke="#bbb" stroke-width="1.5"/>
+<line x1="295.0" y1="110.0" x2="295.0" y2="83.0" stroke="#c62828" stroke-width="3"/>
+<polygon points="295.0,72.0 300.5,83.0 289.5,83.0" fill="#c62828"/>
+<text x="295.0" y="170.0" fill="#c62828" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">ψ<tspan dy="4" font-size="12">1</tspan></text>
+<circle cx="395" cy="110" r="38" fill="none" stroke="#bbb" stroke-width="1.5"/>
+<line x1="395.0" y1="110.0" x2="395.0" y2="137.0" stroke="#1b7f3b" stroke-width="3"/>
+<polygon points="395.0,148.0 389.5,137.0 400.5,137.0" fill="#1b7f3b"/>
+<text x="395.0" y="170.0" fill="#1b7f3b" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">ψ<tspan dy="4" font-size="12">2</tspan></text>
+<text x="246.0" y="215.0" fill="#222" text-anchor="start" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Summe:</text>
+<line x1="315.0" y1="248.0" x2="315.0" y2="221.0" stroke="#c62828" stroke-width="3"/>
+<polygon points="315.0,210.0 320.5,221.0 309.5,221.0" fill="#c62828"/>
+<line x1="329.0" y1="210.0" x2="329.0" y2="237.0" stroke="#1b7f3b" stroke-width="3"/>
+<polygon points="329.0,248.0 323.5,237.0 334.5,237.0" fill="#1b7f3b"/>
+<text x="348.0" y="235.0" fill="#7b1fa2" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">ψ<tspan dy="4" font-size="12">res</tspan><tspan dy="-4"> = 0</tspan></text>
+<text x="345.0" y="288.0" fill="#7b1fa2" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">|ψ|² = 0</text>
+<line x1="230.0" y1="10.0" x2="230.0" y2="292.0" stroke="#bbb" stroke-width="1.5"/>
+</svg>

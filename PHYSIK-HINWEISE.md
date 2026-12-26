@@ -225,6 +225,8 @@ als eigener Baustein mit eigenem `bereich` und eigenem Kürzel, sie gehört nich
 - Zwei Inhalte fehlen in der PDF, folgen aber direkt aus ihr: die Franck-Hertz-Kurve (S. 11) und die
   Bestimmung von h aus Messwerten zu W_max = h · f − W_A (S. 2). `quelle` endet dort mit
   „(Folgerung ergänzt)“.
+- Weitere Zusätze in `quelle`: „(klassische Erwartung ergänzt)“ bei `qk1-…-k02` und `qk3-…-k02`,
+  „(Deutung ergänzt)“ beim Knallertest, weil die PDF dort nur einen Satz ohne Aufbau hat.
 
 ### Korrekturen und Lesehilfen zu `Physik_Abitur_Quantenphysik.pdf`
 
@@ -275,3 +277,5 @@ Diese Pflichtinhalte des Lehrplans stehen nicht in der PDF. Sie sind nicht aus e
   Stichwort).
 - Lehrplan S. 63: Beispiele Fraunhofer-Linien und Natrium, Energieformel für wasserstoffähnliche Atome
   mit Z², Grenzen des Topfmodells.
+- Außerdem ohne Erklärung in der PDF: warum in der Formel auf S. 9 (Z − 1) steht (Abschirmung, nur in der
+  Lösung von `qk-abituraufgaben-a04` erwähnt), Aufbau von Knallertest und Elektronenbeugung (S. 3).
