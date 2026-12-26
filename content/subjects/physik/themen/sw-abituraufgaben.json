@@ -91,6 +91,87 @@
       "ergebnis": "1b) $\\hat s = 0{,}20\\,\\text{m}$, $T = 2{,}5\\,\\text{s}$, $f = 0{,}40\\,\\text{Hz}$; 2b) $73\\,\\text{kg}$; 2c) $v_{max} \\approx 0{,}50\\,\\frac{\\text{m}}{\\text{s}}$, $F_{max} = 124\\,\\text{N}$; 2d) $12{,}4\\,\\text{J}$; 2e) $T^2 \\sim m$; 3a) an beiden Orten ungeeignet; 3b) abzulehnen.",
       "bild": "physik/sw-a01-raumstation.svg",
       "quelle": "Eigene Aufgabe zu Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 2–3"
+    },
+    {
+      "id": "sw-abituraufgaben-a02",
+      "titel": "Metalldetektor (mit Kondensator, Spule und Induktion)",
+      "aufgabe": "Eine Archäologin sucht mit einem einfachen Metalldetektor nach Münzen und Nägeln. Der Suchkopf ist eine flache Spule, die mit einem Kondensator einen Schwingkreis bildet. Liegt Metall unter der Spule, ändert sich die Frequenz. Der Schalter S steht zuerst in Stellung 1, bei $t = 0$ wird er auf 2 umgelegt.\n\nMaterialien:\nM1: Schaltung des Detektors\nM2: Spannung am Kondensator nach dem Umschalten, ohne Metall\nM3: Frequenz mit verschiedenen Funden\n\n1 Elektrische Schwingung\n1a) Beschreiben Sie, was nach dem Umlegen des Schalters geschieht, bis der Kondensator zum ersten Mal mit umgekehrter Polung voll geladen ist. (5 BE)\n1b) Geben Sie für $t = 0$, $t = \\frac{T}{4}$ und $t = \\frac{T}{2}$ an, in welchem Bauteil und in welchem Feld die Energie steckt. (3 BE)\n1c) Berechnen Sie die Frequenz der Schwingung. Geben Sie an, unter welcher Voraussetzung die verwendete Formel gilt. [Kontrollwert: $10{,}1\\,\\text{kHz}$] (4 BE)\n\n2 Energie, Strom und Dämpfung\n2a) Berechnen Sie die Ladung und die Energie des Kondensators bei $t = 0$ und daraus die maximale Stromstärke in der Spule. (5 BE)\n2b) Erklären Sie, warum der Strom weiterfließt, obwohl der Kondensator bei $t = \\frac{T}{4}$ leer ist. (3 BE)\n2c) Leiten Sie aus $U_{ind} = U_C$ die Differentialgleichung für die Ladung $Q(t)$ und daraus die Kreisfrequenz her. (5 BE)\n2d) Analysieren Sie M2: Bestimmen Sie, welcher Anteil der Energie nach drei Perioden noch vorhanden ist, und erklären Sie den Verlust. (3 BE)\n\n3 Metall unter der Spule\n3a) Unter der Spule liegt eine Kupferplatte. Erklären Sie mit der lenzschen Regel, warum die Induktivität der Spule dadurch kleiner wird. (3 BE)\n\n4 Beurteilung\n4a) Bestimmen Sie mit M3, um wie viel Prozent sich die Induktivität bei Fund A und bei Fund B ändert. Beurteilen Sie, welcher Fund ein Eisennagel und welcher eine Kupfermünze sein könnte. (5 BE)\n4b) Jemand schlägt vor, die Kapazität zu vervierfachen, „dann ändert sich die Frequenz bei einem Fund viel stärker“. Beurteilen Sie den Vorschlag. (4 BE)",
+      "gegeben": "$C = 0{,}10\\,\\mu\\text{F}$, $L = 2{,}5\\,\\text{mH}$ (ohne Metall), Spannung der Quelle $12\\,\\text{V}$",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "1a) Vorgänge im Schwingkreis (5 BE), Teil 1",
+          "inhalt": "Der geladene Kondensator entlädt sich über die Spule. Sein elektrisches Feld wird schwächer. Wegen der Selbstinduktion steigt die Stromstärke nicht sprunghaft, sondern allmählich, und in der Spule baut sich ein Magnetfeld auf. Bewertung: 1 BE für die Entladung, 1 BE für den verzögerten Stromanstieg, 1 BE für das Magnetfeld."
+        },
+        {
+          "titel": "1a) Vorgänge im Schwingkreis (5 BE), Teil 2",
+          "inhalt": "Ist der Kondensator leer, ist die Stromstärke maximal. Danach nimmt sie ab, die Induktionsspannung hält den Strom in derselben Richtung aufrecht. Er lädt den Kondensator mit umgekehrter Polung auf, bis die Stromstärke null ist. Bewertung: 1 BE für den maximalen Strom bei leerem Kondensator, 1 BE für das Aufladen mit umgekehrter Polung."
+        },
+        {
+          "titel": "1b) Ort der Energie (3 BE)",
+          "inhalt": "$t = 0$: im elektrischen Feld des Kondensators. $t = \\frac{T}{4}$: im Magnetfeld der Spule. $t = \\frac{T}{2}$: wieder im elektrischen Feld des Kondensators, der jetzt umgekehrt gepolt ist. Bewertung: 1 BE für $t = 0$, 1 BE für $t = \\frac{T}{4}$, 1 BE für $t = \\frac{T}{2}$."
+        },
+        {
+          "titel": "1c) Frequenz (4 BE)",
+          "inhalt": "Die Formel gilt für eine ungedämpfte Schwingung, der ohmsche Widerstand muss also vernachlässigbar klein sein. Bewertung: 1 BE für den Ansatz, 1 BE für das Einsetzen in Grundeinheiten, 1 BE für das Ergebnis, 1 BE für die Voraussetzung.",
+          "formel": "f = \\frac{1}{2\\pi\\sqrt{LC}} = \\frac{1}{2\\pi\\sqrt{2{,}5 \\cdot 10^{-3}\\,\\text{H} \\cdot 1{,}0 \\cdot 10^{-7}\\,\\text{F}}} \\approx 1{,}01 \\cdot 10^4\\,\\text{Hz}"
+        },
+        {
+          "titel": "2a) Ladung, Energie und Stromstärke (5 BE), Teil 1",
+          "inhalt": "Ladung und Energie des Kondensators an $12\\,\\text{V}$. Bewertung: 1 BE für die Ladung, 1 BE für die Energie.",
+          "formel": "Q = C \\cdot U = 1{,}2 \\cdot 10^{-6}\\,\\text{C}, \\quad W_{el} = \\frac{1}{2} C U^2 = 7{,}2 \\cdot 10^{-6}\\,\\text{J}"
+        },
+        {
+          "titel": "2a) Ladung, Energie und Stromstärke (5 BE), Teil 2",
+          "inhalt": "Ohne Verluste steckt bei maximalem Strom die ganze Energie im Magnetfeld. Bewertung: 1 BE für den Energieansatz, 1 BE für das Umstellen, 1 BE für das Ergebnis.",
+          "formel": "\\frac{1}{2} L I_{max}^2 = W_{el} \\;\\Rightarrow\\; I_{max} = \\sqrt{\\frac{2 \\cdot 7{,}2 \\cdot 10^{-6}\\,\\text{J}}{2{,}5 \\cdot 10^{-3}\\,\\text{H}}} \\approx 0{,}076\\,\\text{A}"
+        },
+        {
+          "titel": "2b) Strom bei leerem Kondensator (3 BE)",
+          "inhalt": "Würde der Strom kleiner, würde auch das Magnetfeld der Spule schwächer. Diese Flussänderung induziert eine Spannung in der Spule. Nach der lenzschen Regel wirkt sie der Ursache entgegen, sie treibt den Strom also in der bisherigen Richtung weiter. Die Energie dafür kommt aus dem Magnetfeld. Bewertung: 1 BE für die Flussänderung, 1 BE für die lenzsche Regel, 1 BE für die Stromrichtung."
+        },
+        {
+          "titel": "2c) Differentialgleichung (5 BE), Teil 1",
+          "inhalt": "Spule und Kondensator liegen aneinander, ihre Spannungen sind gleich. Mit $U_{ind} = -L \\cdot \\dot I$, $U_C = \\frac{Q}{C}$ und $I = \\dot Q$ folgt die Differentialgleichung. Bewertung: 1 BE für die beiden Spannungen, 1 BE für $I = \\dot Q$, 1 BE für die Differentialgleichung.",
+          "formel": "-L \\cdot \\dot I = \\frac{Q}{C} \\;\\Rightarrow\\; L \\cdot \\ddot Q(t) = -\\frac{1}{C} \\cdot Q(t)"
+        },
+        {
+          "titel": "2c) Differentialgleichung (5 BE), Teil 2",
+          "inhalt": "Bei $t = 0$ ist der Kondensator voll geladen, deshalb passt der Ansatz $Q(t) = \\hat Q \\cdot \\cos(\\omega t)$. Zweimal ableiten und einsetzen. Bewertung: 1 BE für Ansatz und zweite Ableitung, 1 BE für die Kreisfrequenz.",
+          "formel": "-L\\,\\omega^2\\,\\hat Q \\cos(\\omega t) = -\\frac{1}{C}\\,\\hat Q \\cos(\\omega t) \\;\\Rightarrow\\; \\omega = \\frac{1}{\\sqrt{LC}}"
+        },
+        {
+          "titel": "2d) Dämpfung (3 BE)",
+          "inhalt": "Nach drei Perioden ($0{,}3\\,\\text{ms}$) beträgt die Amplitude nur noch $6\\,\\text{V}$ statt $12\\,\\text{V}$. Die Energie ist proportional zu $U^2$, es ist also noch ein Viertel vorhanden. Der ohmsche Widerstand der Spule hat den Rest in Wärme umgewandelt. Bewertung: 1 BE für das Ablesen, 1 BE für den Anteil, 1 BE für die Ursache.",
+          "formel": "\\frac{W(3T)}{W(0)} = \\left(\\frac{6\\,\\text{V}}{12\\,\\text{V}}\\right)^2 = \\frac{1}{4}"
+        },
+        {
+          "titel": "3a) Kupferplatte (3 BE)",
+          "inhalt": "Das Magnetfeld der Spule ändert sich ständig und induziert im Kupfer kreisförmige Ströme. Nach der lenzschen Regel wirkt deren Magnetfeld der Flussänderung entgegen und schwächt die Änderung in der Spule. Bei gleicher Stromänderung ist die Selbstinduktionsspannung kleiner, das bedeutet eine kleinere Induktivität. Bewertung: 1 BE für die Induktionsströme, 1 BE für das entgegengerichtete Feld, 1 BE für die Folge.",
+          "formel": "|U_{ind}| = L \\cdot |\\dot I|"
+        },
+        {
+          "titel": "4a) Funde A und B (5 BE), Teil 1",
+          "inhalt": "Weil $C$ gleich bleibt, ist $L$ proportional zu $\\frac{1}{f^2}$. Die Induktivität sinkt bei Fund A um etwa $3{,}5\\,\\%$ und steigt bei Fund B um etwa $3{,}5\\,\\%$. Bewertung: 1 BE für den Zusammenhang, 1 BE für Fund A, 1 BE für Fund B.",
+          "formel": "\\frac{L_A}{L} = \\left(\\frac{10{,}07}{10{,}25}\\right)^2 \\approx 0{,}965, \\quad \\frac{L_B}{L} = \\left(\\frac{10{,}07}{9{,}90}\\right)^2 \\approx 1{,}035"
+        },
+        {
+          "titel": "4a) Funde A und B (5 BE), Teil 2",
+          "inhalt": "Fund B könnte der Eisennagel sein: Eisen wird magnetisiert und verstärkt den Fluss durch die Spule wie ein Eisenkern, $L$ steigt. Fund A könnte die Kupfermünze sein: Kupfer lässt sich kaum magnetisieren, es wirken nur die Induktionsströme und $L$ sinkt. Sicher ist das nicht, denn auch andere nicht magnetisierbare Metalle senken $L$. Bewertung: 1 BE für Fund B mit Begründung, 1 BE für Fund A mit Begründung."
+        },
+        {
+          "titel": "4b) Größere Kapazität (4 BE), Teil 1",
+          "inhalt": "Bei vierfacher Kapazität halbiert sich die Frequenz, ohne Metall auf etwa $5{,}03\\,\\text{kHz}$. Das Verhältnis der Frequenzen mit und ohne Metall hängt nur von der Induktivität ab, die relative Änderung bleibt also gleich. Bewertung: 1 BE für die halbe Frequenz, 1 BE für das gleiche Verhältnis.",
+          "formel": "\\frac{f_A}{f} = \\sqrt{\\frac{L}{L_A}}"
+        },
+        {
+          "titel": "4b) Größere Kapazität (4 BE), Teil 2",
+          "inhalt": "Bei Fund A wären es $5{,}13\\,\\text{kHz}$ statt $5{,}03\\,\\text{kHz}$, also nur noch $0{,}09\\,\\text{kHz}$ Unterschied statt $0{,}18\\,\\text{kHz}$ (mit ungerundeten Werten). Urteil: Der Vorschlag ist falsch, die Änderung in Hertz halbiert sich sogar. Eine kleinere Kapazität würde sie vergrößern. Bewertung: 1 BE für den Vergleich der Änderungen, 1 BE für das Urteil."
+        }
+      ],
+      "ergebnis": "1c) $f \\approx 10{,}1\\,\\text{kHz}$; 2a) $Q = 1{,}2\\,\\mu\\text{C}$, $W = 7{,}2\\,\\mu\\text{J}$, $I_{max} \\approx 76\\,\\text{mA}$; 2d) ein Viertel; 4a) A: $-3{,}5\\,\\%$ (Kupfer möglich), B: $+3{,}5\\,\\%$ (Eisen möglich); 4b) Vorschlag falsch, die Änderung halbiert sich.",
+      "bild": "physik/sw-a02-metalldetektor.svg",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 4; Physik_Abitur_Zusammenfassung.pdf, S. 8–10 und S. 17–23"
     }
   ]
 }
