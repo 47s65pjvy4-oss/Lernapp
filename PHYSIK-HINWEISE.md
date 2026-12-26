@@ -39,9 +39,11 @@ Nach dem Lehrplan Physik für Grund- und Leistungsfach in Rheinland-Pfalz
 - S. 3: Die Kugel behält ihre Ladung. Die Schalen werden nur durch Influenz getrennt geladen
   (innen −Q, außen +Q), die Ladung „verschiebt“ sich nicht von der Kugel auf die Schalen.
 - S. 4: B = F/(I·s) gilt nur für die Beträge. B steht senkrecht auf F.
+- S. 5: Die Spannung ist die Energie pro Ladung, nicht pro Ladungsträger.
 - S. 8: Parallelschaltung C = C1 + C2 + C3 (Pluszeichen schlecht lesbar).
 - S. 11: Uy gehört zur Vertikalablenkung.
-- S. 14: E = U_H/h, nicht U_H/d.
+- S. 12: Die Ladung des Elektrons ist −1,602·10⁻¹⁹ C, das Minuszeichen fehlt beim Zahlenwert.
+- S. 14: E = U_H/h, nicht U_H/d. Der untere Rand des Plättchens ist positiv.
 - S. 18 und 21: Induktionsgesetz mit Minuszeichen, ohne Minus nur als Betrag.
 - S. 19: Elektronenüberschuss bei D, Mangel bei C.
 - S. 20: Fall b ist der offene Schalter.
