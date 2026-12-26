@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
+import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { Formel, Text } from '../components/Mathe'
 import { MarkeKnopf, NotizFeld, NotizHinweis } from '../components/Notiz'
 import { VersuchListe, WebLinks } from '../components/Versuch'
@@ -17,9 +17,11 @@ import {
   SchwierigkeitsPunkte,
   Seite,
 } from '../components/ui'
+import { bausteinUrl } from '../lib/bausteine'
 import { findeFach, findeThema } from '../lib/content'
 import { legeKarteAn, loescheKarte, loescheThema } from '../lib/eigene'
 import { stufeVon, useProgress, verteilung } from '../lib/progress'
+import { useZurueck } from '../lib/verlauf'
 import { istFaellig } from '../lib/wiederholung'
 import type { Lehrplan } from '../types'
 
@@ -76,8 +78,9 @@ export default function ThemaSeite() {
   const thema = findeThema(fach, params.thema)
   const [sp, setSp] = useSearchParams()
   const progress = useProgress()
-  const navigate = useNavigate()
+  const geheZurueck = useZurueck()
   if (!fach || !thema) return <NichtGefunden />
+  const baustein = bausteinUrl(fach.id, thema.bereich)
   const eigenesThema = thema.id.startsWith('eigenes-thema-')
 
   // Ohne Karten öffnen sich direkt die Aufgaben. Ohne beides ist der Lehrplan das Einzige, was es zu sehen gibt.
@@ -105,8 +108,8 @@ export default function ThemaSeite() {
   return (
     <Seite>
       <Kopf
-        zurueck={`/${fach.id}`}
-        zurueckText={fach.titel}
+        zurueck={baustein}
+        zurueckText={thema.bereich}
         titel={thema.titel}
         unter={
           <>
@@ -173,7 +176,7 @@ export default function ThemaSeite() {
               onClick={() => {
                 if (confirm(`Das Thema „${thema.titel}“ mit allen Karten löschen?`)) {
                   loescheThema(thema.id)
-                  navigate(`/${fach.id}`)
+                  geheZurueck(baustein)
                 }
               }}
             >

@@ -1,8 +1,8 @@
 import type { ReactNode } from 'react'
-import { Link } from 'react-router-dom'
 import type { Verteilung } from '../lib/progress'
 import { BALKEN_REIHENFOLGE, STUFEN } from '../lib/stufen'
 import type { Schwierigkeit, Stufe } from '../types'
+import { ZurueckLink } from './ZurueckLink'
 
 // ---- Knöpfe --------------------------------------------------------------
 //
@@ -41,7 +41,7 @@ export function Kopf({
 }) {
   return (
     <header className="pt-6 pb-7">
-      <Link
+      <ZurueckLink
         to={zurueck}
         className="-ml-1 inline-flex items-center gap-1 py-2 pr-3 text-[0.8rem] text-muted hover:text-ink"
       >
@@ -49,7 +49,7 @@ export function Kopf({
           <path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
         {zurueckText}
-      </Link>
+      </ZurueckLink>
       <h1 className={`mt-2 ${titelKlasse}`}>{titel}</h1>
       {unter && <div className="mt-2 text-[0.9rem] text-muted">{unter}</div>}
     </header>
