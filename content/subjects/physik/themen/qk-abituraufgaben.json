@@ -278,6 +278,101 @@
       "ergebnis": "1a) Quantensprünge zwischen festen Niveaus; 1b) $-13{,}6\\,\\text{eV}$, $-3{,}40\\,\\text{eV}$, $-1{,}51\\,\\text{eV}$, $-0{,}85\\,\\text{eV}$; 1c) A: $3 \\to 2$, B: $4 \\to 2$, alle Linien enden auf $n = 2$; 2a) $17{,}7\\,\\text{eV} > 13{,}6\\,\\text{eV}$, $W_{kin} \\approx 4{,}1\\,\\text{eV}$; 2b) freies Elektron, jede Energie möglich; 2c) kleinster Sprung $10{,}2\\,\\text{eV}$, aus $n = 2$ wird nur Linie A absorbiert; 3a) Maxima bei $r = 0$ und etwa $0{,}05\\,\\text{nm}$; 3b) Fläche $4\\pi r^2$ wächst, $|\\psi|^2$ fällt; 3c) Aussage falsch, keine Bahn; 4a) Knoten an den Wänden, $\\lambda_n = \\frac{2L}{n}$; 4b) $L \\approx 0{,}33\\,\\text{nm}$; 4c) Abstände wachsen im Topf und schrumpfen im Atom, das Topfmodell erklärt nur die Quantisierung.",
       "bild": "physik/qk-a03-gasnebel.svg",
       "quelle": "Eigene Aufgabe zu Physik_Abitur_Quantenphysik.pdf, S. 4 und S. 6–8 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk-abituraufgaben-a04",
+      "titel": "Wahlpflicht: Röntgenprüfung eines Werkstücks",
+      "aufgabe": "Eine Werkstatt prüft ein Bauteil aus Graphit mit Röntgenstrahlung auf Risse. Hinter einem Riss kommt mehr Strahlung an, weil dort weniger Material im Weg ist. Das Typenschild der Röntgenröhre ist unleserlich. Deshalb wird der Werkstoff der Anode aus dem Spektrum der Röhre bestimmt. Außerdem wird untersucht, wie der Graphit die Strahlung streut.\n\nMaterialien:\nM1: Aufbau der Röntgenröhre\nM2: Spektrum der Röhre bei der angezeigten Spannung $35\\,\\text{kV}$\nM3: Ordnungszahlen einiger Metalle\nM4: Streuversuch mit der ausgefilterten K-alpha-Strahlung\n\n1 Vorgänge in der Röntgenröhre\n1a) Beschreiben Sie die Vorgänge in der Röhre von der geheizten Kathode bis zur Entstehung des kontinuierlichen Spektrums. (4 BE)\n1b) Geben Sie für M1 die Richtung des elektrischen Feldes zwischen Kathode und Anode und die Richtung der Kraft auf ein Elektron an. Begründen Sie Ihre Angaben und nennen Sie die Folge für die Bewegung. (3 BE)\n1c) Berechnen Sie die Energie eines Elektrons beim Auftreffen auf die Anode in Joule. Erklären Sie mit der Energiebilanz, warum die Anode gekühlt werden muss. (2 BE)\n\n2 Kontinuierliches Spektrum\n2a) Bestimmen Sie aus M2 die Grenzwellenlänge $\\lambda_{min}$. Prüfen Sie damit die Anzeige der Spannung. (3 BE)\n2b) Beim Fotoeffekt steht in der Energiebilanz die Austrittsenergie (Ablöseenergie) $W_A$. Begründen Sie, warum man sie hier weglassen darf, beim Fotoeffekt mit UV-Licht aber nicht. (2 BE)\n2c) Die Spannung wird auf $50\\,\\text{kV}$ erhöht. Analysieren Sie, was sich im Spektrum verschiebt und was an seiner Stelle bleibt. (3 BE)\n\n3 Werkstoff der Anode\n3a) Beschreiben Sie, wie die K-alpha-Strahlung in der Anode entsteht. Berechnen Sie mit M2 die Energie eines K-alpha-Photons. [Kontrollwert: $17{,}5\\,\\text{keV}$] (3 BE)\n3b) Bestimmen Sie mit der Näherung $h \\cdot f \\approx (Z-1)^2 \\cdot 13{,}6\\,\\text{eV} \\cdot \\left(\\frac{1}{1^2} - \\frac{1}{2^2}\\right)$ und M3 den Werkstoff der Anode. (3 BE)\n3c) Beurteilen Sie, ob die Näherung für diese Zuordnung genau genug ist. Vergleichen Sie dazu die berechneten Energien für Molybdän und Niob mit dem Messwert. (2 BE)\n\n4 Streuung am Graphit\n4a) Klassisch ist Röntgenstrahlung eine Welle, die Elektronen zum Mitschwingen anregt. Geben Sie an, welche Wellenlänge man danach am Detektor erwartet. Erklären Sie, warum im Photonenmodell auch eine größere Wellenlänge auftritt. (2 BE)\n4b) Berechnen Sie die Wellenlänge $\\lambda'$ der Photonen, die um $\\beta = 90^\\circ$ gestreut werden, und die Energie, die das Elektron erhält. [Kontrollwerte: $73{,}4\\,\\text{pm}$; $0{,}58\\,\\text{keV}$] (3 BE)\n4c) Zeichnen Sie die Impulse des Photons vor und nach dem Stoß und den Impuls des Elektrons als Vektoren (Blick wie in M4). Bestimmen Sie den Winkel zwischen der Einfallsrichtung und der Richtung des Elektrons. (3 BE)\n4d) Begründen Sie mit Zahlenwerten, dass die Compton-Formel hier gilt und dass man das Elektron nach dem Stoß nichtrelativistisch beschreiben darf. (2 BE)\n\n5 Beurteilung\n5a) Für ein dickeres Bauteil wird härtere Strahlung gebraucht, also Photonen mit größerer Energie. Jemand schlägt vor: „Wir verdoppeln bei gleicher Spannung die Stromstärke der Elektronen in der Röhre, dann wird die Strahlung härter.“ Beurteilen Sie den Vorschlag. (3 BE)\n5b) Jemand behauptet: „Die Streustrahlung muss man nicht abschirmen, denn die Photonen verlieren beim Streuen fast ihre ganze Energie.“ Beurteilen Sie die Begründung für beliebige Streuwinkel. (2 BE)",
+      "gegeben": "$h = 6{,}626 \\cdot 10^{-34}\\,\\text{J\\,s}$, $c = 2{,}998 \\cdot 10^8\\,\\frac{\\text{m}}{\\text{s}}$, $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, $m_e = 9{,}109 \\cdot 10^{-31}\\,\\text{kg}$, Austrittsenergien der Metalle in M3 etwa $4$ bis $5\\,\\text{eV}$, Bindungsenergie der äußeren Elektronen im Graphit etwa $10\\,\\text{eV}$",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "1a) Vorgänge in der Röhre (4 BE)",
+          "inhalt": "Aus der geheizten Kathode treten Elektronen aus. Die Spannung zwischen Kathode und Anode beschleunigt sie, elektrische Energie wird zu kinetischer Energie. Im Vakuum stoßen sie unterwegs kaum mit Gasteilchen zusammen. In der Anode werden sie abgebremst. Dabei kann ein Teil der Energie oder im Grenzfall die ganze Energie eines Elektrons in ein Photon übergehen. Weil dieser Teil von Elektron zu Elektron verschieden ist, entstehen Photonen mit vielen verschiedenen Energien, also ein kontinuierliches Spektrum. Bewertung: 1 BE für den Austritt der Elektronen, 1 BE für die Beschleunigung, 1 BE für das Abbremsen mit Photon, 1 BE für die verschiedenen Energien."
+        },
+        {
+          "titel": "1b) Feld und Kraft (3 BE)",
+          "inhalt": "Das elektrische Feld zeigt von der positiven Anode zur negativen Kathode, in M1 also nach links. Das Elektron ist negativ geladen, deshalb wirkt die Kraft gegen die Feldrichtung, also nach rechts zur Anode. Kraft und Bewegung haben dieselbe Richtung, das Elektron wird bis zur Anode immer schneller. Bewertung: 1 BE für die Feldrichtung mit Begründung, 1 BE für die Kraftrichtung mit Begründung, 1 BE für die Bewegung.",
+          "formel": "\\vec F = -e \\cdot \\vec E"
+        },
+        {
+          "titel": "1c) Energie und Kühlung (2 BE)",
+          "inhalt": "Jedes Elektron bringt $35\\,\\text{keV}$ mit. Diese Energie muss an der Anode vollständig abgegeben werden. Nur ein kleiner Teil geht in Röntgenphotonen über, der größte Teil wird zu Wärme. Ohne Kühlung würde die Anode zu heiß. Bewertung: 1 BE für die Energie, 1 BE für die Energiebilanz mit Wärme.",
+          "formel": "W = e \\cdot U = 1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 35 \\cdot 10^3\\,\\text{V} \\approx 5{,}6 \\cdot 10^{-15}\\,\\text{J}"
+        },
+        {
+          "titel": "2a) Grenzwellenlänge und Spannung (3 BE)",
+          "inhalt": "Das Spektrum beginnt bei etwa $35\\,\\text{pm}$. Zu $\\lambda_{min}$ gehören Photonen, die die ganze Energie eines Elektrons erhalten haben. Die berechnete Spannung passt im Rahmen der Ablesegenauigkeit (etwa $1\\,\\text{pm}$, also rund $1\\,\\text{kV}$) zur Anzeige $35\\,\\text{kV}$. Bewertung: 1 BE für das Ablesen, 1 BE für die Rechnung, 1 BE für den Vergleich.",
+          "formel": "e \\cdot U = \\frac{h \\cdot c}{\\lambda_{min}} \\;\\Rightarrow\\; U = \\frac{6{,}626 \\cdot 10^{-34}\\,\\text{J\\,s} \\cdot 2{,}998 \\cdot 10^8\\,\\frac{\\text{m}}{\\text{s}}}{1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 35 \\cdot 10^{-12}\\,\\text{m}} \\approx 35{,}4\\,\\text{kV}"
+        },
+        {
+          "titel": "2b) Austrittsenergie (2 BE)",
+          "inhalt": "Die Austrittsenergie beträgt höchstens $5\\,\\text{eV}$, das Elektron hat aber $35\\,000\\,\\text{eV}$. Das ist nur etwa $0{,}01\\,\\%$ und in M2 nicht ablesbar. Beim Fotoeffekt mit UV-Licht haben die Photonen selbst nur einige Elektronenvolt. Dort ist $W_A$ ein großer Teil der Energie und entscheidet sogar, ob überhaupt Elektronen austreten. Bewertung: 1 BE für den Größenvergleich, 1 BE für den Unterschied zum Fotoeffekt.",
+          "formel": "\\frac{W_A}{e \\cdot U} \\leq \\frac{5\\,\\text{eV}}{35\\,000\\,\\text{eV}} \\approx 0{,}00014"
+        },
+        {
+          "titel": "2c) Höhere Spannung (3 BE)",
+          "inhalt": "Die Elektronen haben jetzt $50\\,\\text{keV}$. Die größte Photonenenergie steigt, die Grenzwellenlänge verschiebt sich zu kleineren Werten, auf etwa $24{,}8\\,\\text{pm}$. Die Linien bleiben bei $63{,}2\\,\\text{pm}$ und $71{,}0\\,\\text{pm}$. Ihre Energie ist der Abstand zweier Energieniveaus in den Atomen der Anode, und dieser hängt nicht von der Spannung ab. Bewertung: 1 BE für die Richtung der Verschiebung mit Begründung, 1 BE für den neuen Wert, 1 BE für die festen Linien mit Begründung.",
+          "formel": "\\lambda_{min} = \\frac{h \\cdot c}{e \\cdot U} = \\frac{h \\cdot c}{e \\cdot 50\\,\\text{kV}} \\approx 2{,}48 \\cdot 10^{-11}\\,\\text{m}"
+        },
+        {
+          "titel": "3a) K-alpha-Strahlung (3 BE)",
+          "inhalt": "Ein schnelles Elektron stößt ein Elektron aus der K-Schale ($n = 1$) eines Atoms der Anode heraus. Die Lücke wird durch ein Elektron aus der L-Schale ($n = 2$) gefüllt. Die Energiedifferenz wird als ein Photon abgegeben. Bewertung: 1 BE für die Lücke in der K-Schale, 1 BE für den Übergang von $n = 2$ nach $n = 1$ mit Photon, 1 BE für die Energie.",
+          "formel": "W = \\frac{h \\cdot c}{\\lambda} = \\frac{6{,}626 \\cdot 10^{-34}\\,\\text{J\\,s} \\cdot 2{,}998 \\cdot 10^8\\,\\frac{\\text{m}}{\\text{s}}}{71{,}0 \\cdot 10^{-12}\\,\\text{m}} \\approx 2{,}80 \\cdot 10^{-15}\\,\\text{J} \\approx 17{,}5\\,\\text{keV}"
+        },
+        {
+          "titel": "3b) Werkstoff (3 BE)",
+          "inhalt": "Die Klammer ergibt $\\frac{3}{4}$, also $13{,}6\\,\\text{eV} \\cdot \\frac{3}{4} = 10{,}2\\,\\text{eV}$. Es folgt $Z \\approx 42{,}4$. Die Ordnungszahl ist ganzzahlig, am nächsten liegt $Z = 42$. Die Anode besteht aus Molybdän. Bewertung: 1 BE für das Umstellen, 1 BE für $Z$, 1 BE für die Zuordnung.",
+          "formel": "(Z-1)^2 \\approx \\frac{17\\,465\\,\\text{eV}}{10{,}2\\,\\text{eV}} \\approx 1712 \\;\\Rightarrow\\; Z \\approx 1 + 41{,}4 = 42{,}4"
+        },
+        {
+          "titel": "3c) Güte der Näherung (2 BE)",
+          "inhalt": "Für Molybdän liegt der berechnete Wert nur etwa $1{,}8\\,\\%$ unter dem Messwert, für Niob dagegen etwa $6{,}6\\,\\%$. Rhodium ist mit $Z = 45$ noch weiter entfernt als Niob. Urteil: Die Näherung ist nicht exakt, für die Zuordnung reicht sie aber. Ein Grund für die gute Übereinstimmung ist, dass das zweite Elektron der K-Schale die Kernladung ungefähr um eins abschirmt, deshalb steht $Z - 1$ in der Formel. Die übrigen Elektronen sind nur grob berücksichtigt. Bewertung: 1 BE für den Vergleich beider Abweichungen, 1 BE für das begründete Urteil.",
+          "formel": "W_{Mo} \\approx 41^2 \\cdot 10{,}2\\,\\text{eV} \\approx 17{,}1\\,\\text{keV}, \\quad W_{Nb} \\approx 40^2 \\cdot 10{,}2\\,\\text{eV} \\approx 16{,}3\\,\\text{keV}"
+        },
+        {
+          "titel": "4a) Klassische Erwartung und Photonenmodell (2 BE)",
+          "inhalt": "Klassisch schwingt das Elektron mit der Frequenz der Welle und sendet Strahlung derselben Frequenz aus. Man erwartet also nur $71{,}0\\,\\text{pm}$. Im Photonenmodell stößt ein Photon mit einem Elektron und gibt dabei Energie und Impuls ab. Das gestreute Photon hat weniger Energie, nach $W = h \\cdot f$ eine kleinere Frequenz und deshalb eine größere Wellenlänge. Bewertung: 1 BE für die klassische Erwartung, 1 BE für die Erklärung mit dem Stoß."
+        },
+        {
+          "titel": "4b) Wellenlänge und Energie (3 BE), Teil 1",
+          "inhalt": "Bei $\\beta = 90^\\circ$ ist $\\cos\\beta = 0$. Die Wellenlänge wächst um die Compton-Wellenlänge $2{,}43\\,\\text{pm}$. Bewertung: 1 BE für die Änderung der Wellenlänge, 1 BE für $\\lambda'$.",
+          "formel": "\\lambda' = \\lambda + \\frac{h}{m_e \\cdot c} \\cdot (1 - \\cos 90^\\circ) = 71{,}0\\,\\text{pm} + 2{,}43\\,\\text{pm} \\approx 73{,}4\\,\\text{pm}"
+        },
+        {
+          "titel": "4b) Wellenlänge und Energie (3 BE), Teil 2",
+          "inhalt": "Das Elektron erhält die Energie, die dem Photon nach dem Stoß fehlt. Mit den ungerundeten Werten sind das etwa $3{,}3\\,\\%$ der Photonenenergie. Bewertung: 1 BE für die Energie des Elektrons.",
+          "formel": "W_e = \\frac{h \\cdot c}{\\lambda} - \\frac{h \\cdot c}{\\lambda'} \\approx 17{,}46\\,\\text{keV} - 16{,}89\\,\\text{keV} \\approx 0{,}58\\,\\text{keV}"
+        },
+        {
+          "titel": "4c) Impulse (3 BE), Teil 1",
+          "inhalt": "Vor dem Stoß zeigt $\\vec p$ in Einfallsrichtung nach rechts, das Elektron ruht. Nach dem Stoß zeigt $\\vec p\\,'$ zum Detektor, in M4 nach oben, und ist etwas kürzer als $\\vec p$. Damit die Summe wieder $\\vec p$ ergibt, muss $\\vec p_e$ nach rechts unten zeigen. In der Zeichnung beginnt $\\vec p_e$ an der Spitze von $\\vec p\\,'$ und endet an der Spitze von $\\vec p$. Bewertung: 1 BE für die richtige Vektorzeichnung.",
+          "formel": "\\vec p = \\vec p\\,' + \\vec p_e"
+        },
+        {
+          "titel": "4c) Impulse (3 BE), Teil 2",
+          "inhalt": "Das Dreieck ist rechtwinklig. $\\vec p_e$ hat nach rechts den Betrag $p$ und nach unten den Betrag $p'$. Das Elektron bewegt sich etwa $44^\\circ$ zur Einfallsrichtung, auf der Seite gegenüber dem Detektor. Bewertung: 1 BE für die Komponenten oder beide Photonenimpulse, 1 BE für den Winkel mit Richtung.",
+          "formel": "\\tan\\alpha = \\frac{p'}{p} = \\frac{h/\\lambda'}{h/\\lambda} = \\frac{\\lambda}{\\lambda'} = \\frac{71{,}0\\,\\text{pm}}{73{,}4\\,\\text{pm}} \\;\\Rightarrow\\; \\alpha \\approx 44^\\circ"
+        },
+        {
+          "titel": "4d) Voraussetzungen (2 BE)",
+          "inhalt": "Die Compton-Formel gilt für quasifreie, anfangs ruhende Elektronen. Die äußeren Elektronen im Graphit sind nur mit etwa $10\\,\\text{eV}$ gebunden. Das ist wenig gegen die übertragenen $580\\,\\text{eV}$, sie sind also fast frei. Die kinetische Energie des Elektrons beträgt nur etwa $0{,}1\\,\\%$ seiner Ruheenergie von $511\\,\\text{keV}$. Es bewegt sich mit rund $5\\,\\%$ der Lichtgeschwindigkeit, deshalb gelten $p = m \\cdot v$ und $W = \\frac{1}{2} m v^2$ sehr gut. Bewertung: 1 BE für den Vergleich mit der Bindungsenergie, 1 BE für den Vergleich mit der Ruheenergie oder der Lichtgeschwindigkeit.",
+          "formel": "\\frac{W_e}{m_e \\cdot c^2} \\approx \\frac{0{,}58\\,\\text{keV}}{511\\,\\text{keV}} \\approx 0{,}0011, \\quad v = \\sqrt{\\frac{2 W_e}{m_e}} \\approx 1{,}4 \\cdot 10^7\\,\\frac{\\text{m}}{\\text{s}}"
+        },
+        {
+          "titel": "5a) Doppelte Stromstärke (3 BE)",
+          "inhalt": "Bei doppelter Stromstärke treffen in jeder Sekunde doppelt so viele Elektronen auf die Anode. Es entstehen etwa doppelt so viele Photonen, die Intensität steigt. Jedes einzelne Elektron hat aber weiterhin die Energie $e \\cdot U$, deshalb bleiben $\\lambda_{min}$, die Linien und die Verteilung der Photonenenergien gleich. Urteil: Der Vorschlag ist falsch, die Strahlung wird intensiver, aber nicht härter. Für größere Photonenenergien muss man die Spannung erhöhen. Bewertung: 1 BE für die Zahl der Elektronen und Photonen, 1 BE für die gleiche Energie pro Elektron, 1 BE für das Urteil mit besserem Vorschlag.",
+          "formel": "\\frac{N}{t} = \\frac{I}{e}, \\quad h \\cdot f_{max} = e \\cdot U"
+        },
+        {
+          "titel": "5b) Streustrahlung (2 BE)",
+          "inhalt": "Am meisten Energie verliert das Photon bei $\\beta = 180^\\circ$, weil dann $1 - \\cos\\beta = 2$ am größten ist. Auch dann behält es etwa $16{,}3\\,\\text{keV}$ und verliert nur rund $6\\,\\%$. Urteil: Die Begründung ist falsch, denn die gestreuten Photonen sind bei jedem Winkel fast so energiereich wie die einfallenden. Mit dieser Begründung darf man nicht auf eine Abschirmung verzichten. Wie viele Photonen gestreut werden, sagt die Rechnung nicht. Bewertung: 1 BE für die Abschätzung des größten Verlusts, 1 BE für das Urteil.",
+          "formel": "\\lambda'_{max} = 71{,}0\\,\\text{pm} + 2 \\cdot 2{,}43\\,\\text{pm} \\approx 75{,}9\\,\\text{pm} \\;\\Rightarrow\\; \\frac{W'}{W} = \\frac{71{,}0}{75{,}9} \\approx 0{,}94"
+        }
+      ],
+      "ergebnis": "1b) Feld nach links, Kraft nach rechts; 1c) $W \\approx 5{,}6 \\cdot 10^{-15}\\,\\text{J}$, der größte Teil wird Wärme; 2a) $\\lambda_{min} \\approx 35\\,\\text{pm}$, $U \\approx 35{,}4\\,\\text{kV}$, Anzeige passt; 2b) $W_A$ nur etwa $0{,}01\\,\\%$; 2c) $\\lambda_{min} \\approx 24{,}8\\,\\text{pm}$, Linien bleiben; 3a) $W \\approx 17{,}5\\,\\text{keV}$; 3b) $Z \\approx 42{,}4$, also Molybdän; 3c) Abweichung $1{,}8\\,\\%$ (Niob $6{,}6\\,\\%$), Näherung reicht; 4a) klassisch gleiche Wellenlänge; 4b) $\\lambda' \\approx 73{,}4\\,\\text{pm}$, $W_e \\approx 0{,}58\\,\\text{keV}$; 4c) $\\alpha \\approx 44^\\circ$, vom Detektor weg; 4d) $W_e$ viel größer als die Bindungsenergie und viel kleiner als $511\\,\\text{keV}$; 5a) Vorschlag falsch, Spannung erhöhen; 5b) Begründung falsch, höchstens etwa $6\\,\\%$ Energieverlust.",
+      "bild": "physik/qk-a04-roentgenpruefung.svg",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Quantenphysik.pdf, S. 2, S. 9 und S. 10 (Bedingung ergänzt)"
     }
   ]
 }
