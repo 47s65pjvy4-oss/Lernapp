@@ -360,6 +360,101 @@
       "ergebnis": "1b) $B \\approx 6{,}7\\,\\text{mT}$; 2a) nach unten; 2c) $B \\approx 6{,}7\\,\\text{mT}$; 3a) unterer Rand negativ; 3b) $U_H \\approx 1{,}4\\,\\text{mV}$, $v \\approx 52\\,\\frac{\\text{m}}{\\text{s}}$; 4a) voreilig, auch Drehung oder Sondenstrom möglich; 4b) Hall-Sonde.",
       "bild": "physik/ph8-a04-magnetfeld.svg",
       "quelle": "Eigene Aufgabe zu Physik_Abitur_Zusammenfassung.pdf, S. 4 und 13–15"
+    },
+    {
+      "id": "ph8-abituraufgaben-a05",
+      "titel": "Magnetische Bremse eines Freifallturms",
+      "aufgabe": "Die Gondel eines Freifallturms wird ohne Berührung durch Magnetfelder gebremst. In der Schule wird das Prinzip mit einem Modell untersucht: Ein Metallstab CD gleitet reibungsfrei auf zwei Schienen durch ein homogenes Magnetfeld. Die Schienen sind links über einen Widerstand $R$ verbunden, Stab und Schienen haben keinen nennenswerten Widerstand. Beim Eintritt hat der Stab die Geschwindigkeit $3{,}0\\,\\frac{\\text{m}}{\\text{s}}$, danach wird er nicht mehr angetrieben.\n\nMaterialien:\nM1: Modell der Bremse\nM2: Geschwindigkeit des Stabs, einmal bei geschlossenem und einmal bei unterbrochenem Stromkreis\nM3: Stromstärke beim Einschalten des Elektromagneten, der das Magnetfeld erzeugt\n\n1 Induzierte Spannung\n1a) Geben Sie an, auf welche zwei Arten man den magnetischen Fluss durch eine Leiterschleife ändern kann, und welche hier vorliegt. (3 BE)\n1b) Geben Sie an, welches Ende des Stabs negativ wird. Begründen Sie mit der Kraft auf die Elektronen im Stab. (3 BE)\n1c) Leiten Sie aus dem Induktionsgesetz den Betrag der Spannung $U_{ind} = B \\cdot d \\cdot v$ her und berechnen Sie ihn für den Moment des Eintritts. [Kontrollwert: $0{,}30\\,\\text{V}$] (4 BE)\n1d) Begründen Sie, warum diese Formel nicht mehr gilt, wenn die Feldlinien schräg zur Schienenebene verlaufen. (2 BE)\n\n2 Kraft und Energie\n2a) Berechnen Sie für den Moment des Eintritts die Stromstärke und die magnetische Kraft auf den Stab. (3 BE)\n2b) Erklären Sie, in welche Richtung diese Kraft wirkt. Zeigen Sie, dass das Ergebnis zur lenzschen Regel und zur Energieerhaltung passt. (5 BE)\n2c) Zeigen Sie durch eine Rechnung, dass die mechanische Leistung der Bremskraft beim Eintritt so groß ist wie die elektrische Leistung im Widerstand, und geben Sie die Energieumwandlung an. (3 BE)\n\n3 Bewegung des Stabs\n3a) Analysieren Sie M2: Ordnen Sie beide Kurven begründet zu und erklären Sie den Verlauf von Kurve B. (5 BE)\n\n4 Elektromagnet\n4a) Beschreiben Sie den Verlauf in M3 und geben Sie die Ursache dafür an. (3 BE)\n4b) Der Elektromagnet liegt an $12\\,\\text{V}$. Bestimmen Sie mithilfe der Tangente in M3 seine Induktivität und die Energie, die am Ende im Magnetfeld steckt. Begründen Sie Ihren Ansatz. (4 BE)\n\n5 Beurteilung der Bremse\n5a) Beurteilen Sie, ob eine solche Bremse allein genügt, um die Gondel sicher zum Stillstand zu bringen und dort festzuhalten. Beurteilen Sie auch, ob dafür Elektromagnete oder Dauermagnete besser geeignet sind. (5 BE)",
+      "gegeben": "$B = 0{,}50\\,\\text{T}$, $d = 0{,}20\\,\\text{m}$, $R = 0{,}10\\,\\Omega$, $v = 3{,}0\\,\\frac{\\text{m}}{\\text{s}}$",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "1a) Änderung des Flusses (3 BE)",
+          "inhalt": "Man kann die Flussdichte $B$ ändern oder die Fläche $A_s$, die senkrecht vom Feld durchsetzt wird (auch durch Drehen). Hier ist $B$ konstant. Der Stab bewegt sich nach rechts, die Fläche zwischen Stab und Widerstand wird größer, also ändert sich $A_s$. BE: 1 BE für die Flussdichte, 1 BE für die Fläche, 1 BE für die Zuordnung.",
+          "formel": "\\Phi = B \\cdot A_s"
+        },
+        {
+          "titel": "1b) Polung des Stabs (3 BE)",
+          "inhalt": "Die Elektronen bewegen sich mit dem Stab nach rechts, $\\vec{B}$ zeigt aus der Zeichenebene heraus. Linke Hand: Daumen nach rechts, Zeigefinger zum Betrachter, der Mittelfinger zeigt nach oben. Die Lorentzkraft treibt die Elektronen nach oben, das Ende C wird negativ. BE: 1 BE für die Bewegung der Elektronen mit dem Stab, 1 BE für die Kraftrichtung, 1 BE für das Ende C.",
+          "formel": "\\vec{F}_L = -e \\cdot (\\vec{v} \\times \\vec{B})"
+        },
+        {
+          "titel": "1c) Induktionsspannung (4 BE), Teil 1",
+          "inhalt": "In der Zeit $\\Delta t$ rückt der Stab um $\\Delta s = v \\cdot \\Delta t$ vor, die Fläche wächst um $\\Delta A = d \\cdot v \\cdot \\Delta t$. BE: 1 BE für die Flächenänderung, 1 BE für das Einsetzen in das Induktionsgesetz.",
+          "formel": "|U_{ind}| = \\frac{\\Delta\\Phi}{\\Delta t} = \\frac{B \\cdot d \\cdot v \\cdot \\Delta t}{\\Delta t} = B \\cdot d \\cdot v"
+        },
+        {
+          "titel": "1c) Induktionsspannung (4 BE), Teil 2",
+          "inhalt": "Werte einsetzen. BE: 1 BE für das Einsetzen, 1 BE für das Ergebnis.",
+          "formel": "|U_{ind}| = 0{,}50\\,\\text{T} \\cdot 0{,}20\\,\\text{m} \\cdot 3{,}0\\,\\frac{\\text{m}}{\\text{s}} = 0{,}30\\,\\text{V}"
+        },
+        {
+          "titel": "1d) Voraussetzung der Formel (2 BE)",
+          "inhalt": "Die Formel setzt voraus, dass Stab, Geschwindigkeit und Feldlinien paarweise senkrecht aufeinander stehen. Bei schrägen Feldlinien trägt nur der Anteil von $\\vec{B}$ senkrecht zur Schienenebene zum Fluss bei, die Spannung ist kleiner. BE: 1 BE für die Voraussetzung, 1 BE für die Folge."
+        },
+        {
+          "titel": "2a) Stromstärke und Kraft (3 BE), Teil 1",
+          "inhalt": "Ohmsches Gesetz für den geschlossenen Kreis. BE: 1 BE für die Stromstärke.",
+          "formel": "I = \\frac{U_{ind}}{R} = \\frac{0{,}30\\,\\text{V}}{0{,}10\\,\\Omega} = 3{,}0\\,\\text{A}"
+        },
+        {
+          "titel": "2a) Stromstärke und Kraft (3 BE), Teil 2",
+          "inhalt": "Kraft auf den stromdurchflossenen Stab. BE: 1 BE für den Ansatz, 1 BE für das Ergebnis.",
+          "formel": "F = B \\cdot I \\cdot d = 0{,}50\\,\\text{T} \\cdot 3{,}0\\,\\text{A} \\cdot 0{,}20\\,\\text{m} = 0{,}30\\,\\text{N}"
+        },
+        {
+          "titel": "2b) Richtung der Bremskraft (5 BE), Teil 1",
+          "inhalt": "Im geschlossenen Kreis fließen die Elektronen im Stab nach oben. Linke Hand: Daumen nach oben, Zeigefinger zum Betrachter, der Mittelfinger zeigt nach links. Die Kraft wirkt entgegen der Bewegung und bremst den Stab. BE: 1 BE für die Stromrichtung, 1 BE für die Kraft nach links.",
+          "formel": "\\vec{F} = -N e \\cdot (\\vec{v}_{Drift} \\times \\vec{B})"
+        },
+        {
+          "titel": "2b) Richtung der Bremskraft (5 BE), Teil 2",
+          "inhalt": "Lenzsche Regel: Der Induktionsstrom wirkt seiner Ursache entgegen, hier der Bewegung, die den Fluss vergrößert. Energie: Würde die Kraft nach rechts zeigen, würde der Stab schneller, Spannung und Strom stiegen weiter und man erhielte Energie aus dem Nichts. BE: 1 BE für die lenzsche Regel, 1 BE für die Annahme der umgekehrten Richtung, 1 BE für den Widerspruch zur Energieerhaltung."
+        },
+        {
+          "titel": "2c) Leistungsbilanz (3 BE)",
+          "inhalt": "Beide Leistungen sind gleich groß. Die Bewegungsenergie des Stabs wird vollständig in elektrische Energie und im Widerstand in Wärme umgewandelt. BE: 1 BE für die mechanische Leistung, 1 BE für die elektrische Leistung, 1 BE für die Energieumwandlung.",
+          "formel": "P_{mech} = F \\cdot v = 0{,}30\\,\\text{N} \\cdot 3{,}0\\,\\frac{\\text{m}}{\\text{s}} = 0{,}90\\,\\text{W}, \\quad P_{el} = U_{ind} \\cdot I = 0{,}30\\,\\text{V} \\cdot 3{,}0\\,\\text{A} = 0{,}90\\,\\text{W}"
+        },
+        {
+          "titel": "3a) Auswertung des Diagramms (5 BE), Teil 1",
+          "inhalt": "Kurve A gehört zum unterbrochenen Kreis. Es wird zwar eine Spannung induziert, aber es fließt kein dauernder Strom, also wirkt keine Bremskraft und die Geschwindigkeit bleibt konstant. Kurve B gehört zum geschlossenen Kreis. BE: 1 BE für die Zuordnung, 1 BE für die Begründung bei A."
+        },
+        {
+          "titel": "3a) Auswertung des Diagramms (5 BE), Teil 2",
+          "inhalt": "Verlauf von B: Am Anfang ist die Geschwindigkeit groß, damit sind auch Spannung, Strom und Bremskraft groß und $v$ fällt schnell. Mit der Geschwindigkeit nimmt die Bremskraft ab, der Stab wird immer schwächer gebremst und die Kurve flacher. Etwa alle 0,35 s halbiert sich die Geschwindigkeit. BE: 1 BE für die große Kraft am Anfang, 1 BE für die Kette $v$, $U$, $I$, $F$, 1 BE für das Abflachen.",
+          "formel": "F = \\frac{B^2 \\cdot d^2 \\cdot v}{R} \\sim v"
+        },
+        {
+          "titel": "4a) Einschaltstrom (3 BE)",
+          "inhalt": "Die Stromstärke springt nicht sofort auf ihren Endwert, sondern steigt erst schnell und dann immer langsamer auf 2,0 A. Ursache ist die Selbstinduktion: Der wachsende Strom erhöht den Fluss in der Spule, das induziert eine Spannung, die dem Anstieg entgegenwirkt. BE: 1 BE für den Verlauf, 1 BE für die Selbstinduktion, 1 BE für die Gegenwirkung."
+        },
+        {
+          "titel": "4b) Induktivität und Energie (4 BE), Teil 1",
+          "inhalt": "Bei $t = 0$ ist noch $I = 0$, am ohmschen Widerstand der Spule liegt also keine Spannung. Die Selbstinduktionsspannung ist dann genauso groß wie die angelegte Spannung: $12\\,\\text{V} = L \\cdot \\dot I(0)$. BE: 1 BE für die Begründung des Ansatzes."
+        },
+        {
+          "titel": "4b) Induktivität und Energie (4 BE), Teil 2",
+          "inhalt": "Die Tangente steigt in 0,5 s um 2,0 A. BE: 1 BE für die Steigung, 1 BE für die Induktivität.",
+          "formel": "\\dot I(0) = \\frac{2{,}0\\,\\text{A}}{0{,}5\\,\\text{s}} = 4{,}0\\,\\frac{\\text{A}}{\\text{s}} \\;\\Rightarrow\\; L = \\frac{12\\,\\text{V}}{4{,}0\\,\\frac{\\text{A}}{\\text{s}}} = 3{,}0\\,\\text{H}"
+        },
+        {
+          "titel": "4b) Induktivität und Energie (4 BE), Teil 3",
+          "inhalt": "Energie bei $I = 2{,}0\\,\\text{A}$. BE: 1 BE für die Energie.",
+          "formel": "W_{mag} = \\frac{1}{2} L I^2 = \\frac{1}{2} \\cdot 3{,}0\\,\\text{H} \\cdot (2{,}0\\,\\text{A})^2 = 6{,}0\\,\\text{J}"
+        },
+        {
+          "titel": "5a) Beurteilung der Sicherheit (5 BE), Teil 1",
+          "inhalt": "Die Bremskraft ist proportional zur Geschwindigkeit. Bei hoher Geschwindigkeit bremst sie stark und ohne Abrieb. Wird die Gondel langsam, geht die Kraft gegen null, bei $v = 0$ wirkt keine. Gegen die ständige Gewichtskraft kann die Bremse die Gondel also nur auf eine kleine Sinkgeschwindigkeit bringen, nicht festhalten. Man braucht zusätzlich eine mechanische Bremse. BE: 1 BE für $F \\sim v$, 1 BE für den Fall kleiner Geschwindigkeit, 1 BE für die zusätzliche Bremse."
+        },
+        {
+          "titel": "5a) Beurteilung der Sicherheit (5 BE), Teil 2",
+          "inhalt": "Elektromagnete fallen bei Stromausfall aus, und ihr Feld baut sich wegen der Selbstinduktion erst verzögert auf. Dauermagnete wirken ohne Strom und sofort. Urteil: Aus Sicherheitsgründen sind Dauermagnete vorzuziehen, ergänzt um eine mechanische Haltebremse. BE: 1 BE für den Vergleich, 1 BE für das Urteil."
+        }
+      ],
+      "ergebnis": "1b) C wird negativ; 1c) $|U_{ind}| = 0{,}30\\,\\text{V}$; 2a) $I = 3{,}0\\,\\text{A}$, $F = 0{,}30\\,\\text{N}$; 2b) nach links; 2c) beide $0{,}90\\,\\text{W}$; 3a) A offen, B geschlossen; 4b) $L = 3{,}0\\,\\text{H}$, $W_{mag} = 6{,}0\\,\\text{J}$; 5a) nur mit mechanischer Haltebremse, besser Dauermagnete.",
+      "bild": "physik/ph8-a05-induktion.svg",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Zusammenfassung.pdf, S. 17–23"
     }
   ]
 }
