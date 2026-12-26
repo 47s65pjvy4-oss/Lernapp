@@ -1,0 +1,99 @@
+{
+  "id": "kp5-biologische-wirkung",
+  "titel": "Biologische Wirkung",
+  "bereich": "Kernphysik",
+  "baustein": "wahlpflicht",
+  "karten": [
+    {
+      "id": "kp5-biologische-wirkung-k01",
+      "frage": "Ionisierende Strahlung gibt im Gewebe Energie ab. Auf welchen zwei Wegen entsteht daraus ein Schaden in der Zelle?",
+      "antwort": "Direkt: Die Strahlung ionisiert ein wichtiges Molekül wie die DNA oder regt es an, dadurch können Bindungen aufbrechen. Indirekt: Sie trifft ein anderes Molekül, meist Wasser, und es entstehen Radikale. Diese sind sehr reaktionsfreudig und greifen dann die wichtigen Moleküle an.",
+      "tags": [
+        "Strahlenschäden",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 8 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "kp5-biologische-wirkung-k02",
+      "frage": "Ein Organ erhält einmal durch Alphastrahlung und einmal durch Gammastrahlung dieselbe Energiedosis. Warum ist die Organdosis bei Alphastrahlung 20-mal so groß?",
+      "antwort": "Alphateilchen geben ihre Energie auf einer sehr kurzen Strecke ab und ionisieren dort sehr dicht. Solche gehäuften Schäden kann die Zelle schlechter reparieren als die weit verteilten bei Gammastrahlung. Deshalb gewichtet man die Energiedosis bei Alphastrahlung mit $w_R = 20$, bei Gammastrahlung mit $w_R = 1$.",
+      "formel": "H_T = w_R \\cdot D_T",
+      "tags": [
+        "Dosis",
+        "Vergleich"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 8 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "kp5-biologische-wirkung-k03",
+      "frage": "Zwei Personen erhalten dieselbe Organdosis, die eine nur an der Haut, die andere nur an der Lunge. Warum ist ihre effektive Dosis verschieden?",
+      "antwort": "Organe sind verschieden empfindlich für Spätschäden wie Krebs, die Lunge deutlich stärker als die Haut. Die effektive Dosis gewichtet deshalb jede Organdosis mit einem Faktor $w_T$ für das Organ und addiert alle Beiträge. So ist sie bei der Lunge größer, obwohl die Organdosis gleich ist.",
+      "formel": "E = \\sum_T w_T \\cdot H_T",
+      "tags": [
+        "Dosis",
+        "Vergleich"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 8 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "kp5-biologische-wirkung-k04",
+      "frage": "Was bewirkt eine größere Dosis bei deterministischen Strahlenschäden, was bei stochastischen?",
+      "antwort": "Deterministische Schäden treten erst oberhalb einer Schwelle auf und werden mit der Dosis schwerer, weil immer mehr Zellen ausfallen. Bei stochastischen Schäden wie Krebs wächst nur die Wahrscheinlichkeit, nicht die Schwere, denn schon eine einzelne veränderte Zelle kann der Auslöser sein. Deshalb nimmt man dort keine Schwelle an.",
+      "bild": "physik/kp5-dosis-wirkung.svg",
+      "tags": [
+        "Strahlenschäden",
+        "Vergleich"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 8 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "kp5-biologische-wirkung-k05",
+      "frage": "Typischer Fehler: „Je größer die Aktivität einer Quelle ist, desto größer ist immer auch meine Dosis.“ Was ist richtig?",
+      "antwort": "Die Aktivität beschreibt nur die Quelle: Sie gibt an, wie viele Kerne pro Sekunde zerfallen. Die Dosis hängt davon ab, wie viel Energie dein Körper pro Kilogramm aufnimmt. Darum zählen auch Strahlungsart, Energie, Abstand, Abschirmung und Dauer, und eine starke Quelle hinter Blei kann weniger schaden als eine schwache direkt am Körper.",
+      "formel": "D = \\frac{\\Delta W}{\\Delta m}",
+      "tags": [
+        "Dosis",
+        "Aktivität",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 8 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "kp5-biologische-wirkung-k06",
+      "frage": "Jemand steht kurz neben einer geschlossenen Gammaquelle, ein anderer bekommt radioaktiven Staub auf die Haut. Wer strahlt danach selbst weiter, und warum?",
+      "antwort": "Nur die Person mit dem Staub, denn sie ist kontaminiert: Der radioaktive Stoff haftet an ihr und zerfällt dort weiter. Die andere wurde nur bestrahlt, und das endet, sobald sie sich entfernt. Gammastrahlung dieser Quelle macht den Körper nicht radioaktiv.",
+      "bild": "physik/kp5-kontamination.svg",
+      "tags": [
+        "Strahlenschutz",
+        "Kontamination",
+        "Vergleich"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 8 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "kp5-biologische-wirkung-k07",
+      "frage": "Ein Alphastrahler ist außerhalb des Körpers fast ungefährlich, eingeatmet aber sehr gefährlich. Woran liegt das?",
+      "antwort": "Alphateilchen haben in Gewebe eine Reichweite von weniger als $0{,}1\\,\\text{mm}$. Von außen bleiben sie schon in der Luft oder in der toten Hornschicht der Haut stecken. Im Körper gibt es diesen Schutz nicht, sie geben ihre ganze Energie auf kürzester Strecke an lebende Zellen ab.",
+      "tags": [
+        "Alphastrahlung",
+        "Strahlenschutz"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 3 und S. 8 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "kp5-biologische-wirkung-k08",
+      "frage": "Du gehst von einer Gammaquelle doppelt so weit weg, und die Zählrate sinkt auf ein Viertel. Unter welchen Voraussetzungen gilt das, und warum?",
+      "antwort": "Die Quelle muss fast punktförmig sein, gleichmäßig in alle Richtungen strahlen, und die Luft darf kaum etwas absorbieren. Dann verteilt sich dieselbe Strahlung im doppelten Abstand auf die vierfache Fläche. Den Nulleffekt musst du vorher von der Zählrate abziehen.",
+      "formel": "k \\sim \\frac{1}{r^2}",
+      "bild": "physik/kp5-abstandsgesetz.svg",
+      "tags": [
+        "Abstandsgesetz",
+        "Voraussetzung",
+        "Strahlenschutz"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 8 (Fachwissen ergänzt)"
+    }
+  ],
+  "aufgaben": []
+}
