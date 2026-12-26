@@ -1,0 +1,391 @@
+{
+  "id": "sw3-superposition",
+  "titel": "Harmonische Wellen und ihre Superposition",
+  "bereich": "Schwingungen und Wellen",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "sw3-superposition-k01",
+      "frage": "Unter welchen Bedingungen bilden zwei Wellen auf demselben Träger eine stehende Welle?",
+      "antwort": "Sie müssen gegeneinander laufen und die gleiche Wellenlänge und die gleiche Amplitude haben. Dann treffen sie an den Knoten immer gegenphasig und an den Bäuchen immer gleichphasig aufeinander. Diese Stellen bleiben deshalb am selben Ort.",
+      "bild": "physik/sw3-stehende-welle.svg",
+      "tags": [
+        "Stehende Welle",
+        "Superposition"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 7"
+    },
+    {
+      "id": "sw3-superposition-k02",
+      "frage": "Du siehst eine schwingende Schnur. Woran erkennst du, ob die Welle auf ihr steht oder fortschreitet?",
+      "antwort": "Bei der stehenden Welle gibt es Stellen, die immer ruhen (Knoten), und jeder Ort hat seine eigene feste Amplitude. Bei der fortschreitenden Welle erreicht jedes Teilchen nacheinander dieselbe Amplitude, und die Berge wandern.",
+      "tags": [
+        "Stehende Welle",
+        "Vergleich"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 5 und S. 7"
+    },
+    {
+      "id": "sw3-superposition-k03",
+      "frage": "Typischer Fehler: „Bei einer stehenden Welle schwingen alle Teilchen gleichphasig.“ Was ist richtig?",
+      "antwort": "Gleichphasig schwingen nur die Teilchen zwischen zwei benachbarten Knoten, sie haben aber verschiedene Amplituden. Teilchen in zwei Nachbarabschnitten schwingen gegenphasig: Geht es links vom Knoten nach oben, geht es rechts davon nach unten.",
+      "bild": "physik/sw3-stehende-welle.svg",
+      "tags": [
+        "Stehende Welle",
+        "Phase",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 7"
+    },
+    {
+      "id": "sw3-superposition-k04",
+      "frage": "Ein Wellenberg läuft auf einem Seil gegen ein festes Ende. Warum kommt er als Tal zurück?",
+      "antwort": "Der ankommende Berg zieht die Befestigung nach oben, sie bleibt aber in Ruhe und zieht das Seil mit gleicher Kraft nach unten. Dadurch entsteht ein Tal, das zurückläuft. Das ist der Phasensprung von $\\pi$.",
+      "bild": "physik/sw3-reflexion.svg",
+      "tags": [
+        "Reflexion",
+        "Phase",
+        "Kräfte"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 7"
+    },
+    {
+      "id": "sw3-superposition-k05",
+      "frage": "Eine Welle wird am losen Ende reflektiert. Liegt dort bei der stehenden Welle ein Knoten oder ein Bauch?",
+      "antwort": "Ein Bauch. Am losen Ende gibt es keinen Phasensprung, einlaufende und reflektierte Welle sind dort also immer gleichphasig und verstärken sich. Am festen Ende sind sie gegenphasig, deshalb liegt dort ein Knoten.",
+      "bild": "physik/sw3-reflexion.svg",
+      "tags": [
+        "Reflexion",
+        "Stehende Welle"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 7"
+    },
+    {
+      "id": "sw3-superposition-k06",
+      "frage": "Zwei Sender haben die gleiche Frequenz. Warum müssen sie für ein ruhendes Interferenzmuster auch eine feste Phasendifferenz haben?",
+      "antwort": "Ob sich die Wellen an einem Ort verstärken oder schwächen, hängt von ihrer Phasendifferenz dort ab. Springt die Phase eines Senders ständig, wandern die Maxima und das Muster verschwimmt. Sender mit fester Phasendifferenz heißen kohärent.",
+      "tags": [
+        "Interferenz",
+        "Kohärenz"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 8"
+    },
+    {
+      "id": "sw3-superposition-k07",
+      "frage": "Zwei Lautsprecher senden gleichphasig denselben Ton. Du gehst von der Mittellinie parallel zu ihnen zur Seite. Warum wird es erst leiser und dann wieder lauter?",
+      "antwort": "Auf der Mittellinie sind beide Wege gleich lang, die Wellen kommen gleichphasig an. Zur Seite wächst der Wegunterschied, bei $\\frac{\\lambda}{2}$ treffen sie gegenphasig ein und es ist am leisesten. Danach nähert er sich $\\lambda$ und sie verstärken sich wieder.",
+      "bild": "physik/sw3-zwei-sender.svg",
+      "tags": [
+        "Interferenz",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 8"
+    },
+    {
+      "id": "sw3-superposition-k08",
+      "frage": "Bei zwei Sendern misst du den Wegunterschied $\\Delta s$ an einem Minimum. Wann darfst du $\\lambda = 2 \\cdot \\Delta s$ verwenden?",
+      "antwort": "Nur am ersten Minimum neben der Mitte und nur, wenn die Sender gleichphasig schwingen. Am zweiten Minimum ist der Wegunterschied schon $\\frac{3}{2}\\lambda$. Schwingen die Sender gegenphasig, liegt das Minimum in der Mitte.",
+      "formel": "\\Delta s = \\sqrt{a^2 + (d+l)^2} - \\sqrt{a^2 + (d-l)^2}",
+      "bild": "physik/sw3-zwei-sender.svg",
+      "tags": [
+        "Interferenz",
+        "Formelwahl"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 8 (Bedingung ergänzt)"
+    },
+    {
+      "id": "sw3-superposition-k09",
+      "frage": "Licht fällt durch einen sehr schmalen Spalt. Warum gelangt es auch in den Bereich, der eigentlich im Schatten liegt?",
+      "antwort": "Nach Huygens ist jede Stelle der Wellenfront im Spalt Ausgangspunkt einer Elementarwelle, die sich kreisförmig ausbreitet. Am schmalen Spalt fehlen die Nachbarwellen, mit denen sie sich zu einer geraden Front überlagern würde. Das Licht wird gebeugt.",
+      "tags": [
+        "Beugung",
+        "Huygens"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 8–9"
+    },
+    {
+      "id": "sw3-superposition-k10",
+      "frage": "Warum sind am Doppelspalt manche Stellen dunkel, obwohl aus beiden Spalten Licht dorthin gelangt?",
+      "antwort": "Die beiden Spalte senden gleichphasige Elementarwellen aus, ihre Wege zum Schirm sind aber verschieden lang. Ist der Gangunterschied $\\frac{\\lambda}{2}$, $\\frac{3}{2}\\lambda$ und so weiter, trifft Berg auf Tal. Die Wellen löschen sich dann aus.",
+      "bild": "physik/sw3-doppelspalt.svg",
+      "tags": [
+        "Doppelspalt",
+        "Interferenz"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 9"
+    },
+    {
+      "id": "sw3-superposition-k11",
+      "frage": "Unter welcher Voraussetzung gilt am Doppelspalt $\\delta = g \\cdot \\sin\\alpha$ für den Gangunterschied?",
+      "antwort": "Der Schirm muss viel weiter entfernt sein als die Spalte voneinander ($a \\gg g$). Nur dann verlaufen die beiden Strahlen zum selben Schirmpunkt fast parallel und bilden mit der Mittelachse denselben Winkel. Das Dreieck an den Spalten ist dann rechtwinklig.",
+      "formel": "\\sin\\alpha_k = \\frac{k \\cdot \\lambda}{g}",
+      "bild": "physik/sw3-doppelspalt.svg",
+      "tags": [
+        "Doppelspalt",
+        "Formelwahl"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 9 (Bedingung ergänzt)"
+    },
+    {
+      "id": "sw3-superposition-k12",
+      "frage": "Wann darfst du die Wellenlänge mit $\\lambda = \\frac{d \\cdot g}{a}$ berechnen, und warum oft nicht beim Gitter?",
+      "antwort": "Nur bei kleinen Winkeln, denn die Formel setzt $\\sin\\alpha \\approx \\tan\\alpha$ voraus. $d$ ist dabei der Abstand zweier benachbarter Maxima. Beim Gitter ist $g$ sehr klein und der Winkel groß, dann bestimmt man erst $\\alpha$ aus $\\tan\\alpha = \\frac{d_k}{a}$ und rechnet mit $\\sin\\alpha$ weiter.",
+      "formel": "\\frac{d_k}{a} = \\tan\\alpha_k \\approx \\sin\\alpha_k = \\frac{k \\cdot \\lambda}{g}",
+      "tags": [
+        "Doppelspalt",
+        "Gitter",
+        "Formelwahl"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 10 (Bedingung ergänzt)"
+    },
+    {
+      "id": "sw3-superposition-k13",
+      "frage": "Du halbierst am Doppelspalt den Abstand der beiden Spalte. Was passiert mit dem Streifenmuster?",
+      "antwort": "Die Streifen liegen doppelt so weit auseinander. Bei kleinerem Spaltabstand braucht man einen größeren Winkel, bis der Gangunterschied $\\lambda$ erreicht ist. Das gilt für kleine Winkel.",
+      "formel": "d = \\frac{\\lambda \\cdot a}{g}",
+      "tags": [
+        "Doppelspalt",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 10"
+    },
+    {
+      "id": "sw3-superposition-k14",
+      "frage": "Am Doppelspalt wird ein blauer Laser durch einen roten ersetzt. Was ändert sich am Muster?",
+      "antwort": "Die Streifen rücken weiter auseinander. Rotes Licht hat die größere Wellenlänge, deshalb erreicht der Gangunterschied erst bei größerem Winkel den Wert $\\lambda$. Das Maximum in der Mitte bleibt, denn dort ist der Gangunterschied für jede Wellenlänge null.",
+      "tags": [
+        "Doppelspalt",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 10"
+    },
+    {
+      "id": "sw3-superposition-k15",
+      "frage": "Warum sind die Maxima eines Gitters viel schärfer als die eines Doppelspalts?",
+      "antwort": "Knapp neben einem Maximum haben Nachbarspalte nur eine kleine Phasendifferenz, beim Doppelspalt bleibt es dort noch hell. Beim Gitter summiert sie sich über viele Spalte, sodass es zu fast jedem Spalt einen gegenphasigen gibt. Nur genau im Maximum sind alle gleichphasig.",
+      "tags": [
+        "Gitter",
+        "Interferenz"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 10"
+    },
+    {
+      "id": "sw3-superposition-k16",
+      "frage": "Warum sieht man hinter einem Gitter nur eine begrenzte Zahl von Maxima?",
+      "antwort": "Der Sinus kann höchstens 1 werden, der Gangunterschied benachbarter Spalte also höchstens $g$. Es gibt nur Ordnungen, für die $k \\cdot \\lambda$ nicht größer als $g$ ist. Je enger das Gitter, desto weniger Ordnungen.",
+      "formel": "\\sin\\alpha_k = \\frac{k \\cdot \\lambda}{g} \\le 1",
+      "tags": [
+        "Gitter",
+        "Formelwahl"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 10"
+    },
+    {
+      "id": "sw3-superposition-k17",
+      "frage": "Zwei gleich starke Lichtwellen treffen gleichphasig aufeinander. Warum ist es dort viermal so hell wie mit einer Welle allein?",
+      "antwort": "Die Amplituden addieren sich, die Gesamtamplitude ist doppelt so groß. Die Intensität ist proportional zum Quadrat der Amplitude, also viermal so groß. Dafür ist es an anderen Stellen dunkel, die Energie wird nur anders verteilt.",
+      "formel": "I \\sim A^2",
+      "tags": [
+        "Intensität",
+        "Energie"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 10"
+    },
+    {
+      "id": "sw3-superposition-k18",
+      "frage": "Am Einzelspalt ist es dunkel, wenn der Gangunterschied der beiden Randstrahlen genau $\\lambda$ beträgt. Warum nicht hell?",
+      "antwort": "Im Spalt liegen viele Elementarwellen, nicht nur die beiden am Rand. Teilt man das Bündel in zwei Hälften, hat jede Welle der oberen Hälfte eine Partnerin in der unteren mit dem Gangunterschied $\\frac{\\lambda}{2}$. Alle löschen sich paarweise aus.",
+      "formel": "\\sin\\alpha_k = \\frac{k \\cdot \\lambda}{l} \\quad (k \\ge 1)",
+      "bild": "physik/sw3-einzelspalt.svg",
+      "tags": [
+        "Einzelspalt",
+        "Beugung"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 11"
+    },
+    {
+      "id": "sw3-superposition-k19",
+      "frage": "Du machst einen Einzelspalt immer schmaler. Was passiert mit dem hellen Streifen in der Mitte?",
+      "antwort": "Er wird breiter, weil das erste Minimum zu einem größeren Winkel rückt. Ist der Spalt nicht breiter als die Wellenlänge, gibt es auf dem Schirm gar kein Minimum mehr. Das Licht füllt dann den ganzen Bereich hinter dem Spalt.",
+      "formel": "\\sin\\alpha_1 = \\frac{\\lambda}{l}",
+      "tags": [
+        "Einzelspalt",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 11"
+    },
+    {
+      "id": "sw3-superposition-k20",
+      "frage": "Typischer Fehler: $\\sin\\alpha = \\frac{k \\cdot \\lambda}{g}$ und $\\sin\\alpha = \\frac{k \\cdot \\lambda}{l}$ sehen gleich aus. Was beschreiben sie?",
+      "antwort": "Die erste gibt am Doppelspalt und Gitter die Maxima an, $g$ ist der Abstand der Spaltmitten. Die zweite gibt am Einzelspalt die Minima an, $l$ ist die Breite des Spalts. Am Einzelspalt ist $k = 0$ ausgeschlossen, denn in der Mitte ist es hell.",
+      "tags": [
+        "Einzelspalt",
+        "Doppelspalt",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 9–11"
+    },
+    {
+      "id": "sw3-superposition-k21",
+      "frage": "Eine Wellenfront trifft schräg auf ein Medium, in dem sie langsamer ist. Warum ändert sie ihre Richtung?",
+      "antwort": "Ein Ende der Front erreicht das langsame Medium zuerst und kommt dort weniger weit als das andere Ende im schnellen Medium. Die Front schwenkt dadurch ein. Die Welle läuft steiler weiter, also zum Lot hin.",
+      "formel": "\\frac{\\sin\\alpha}{\\sin\\beta} = \\frac{c_1}{c_2} = n",
+      "bild": "physik/sw3-brechung.svg",
+      "tags": [
+        "Brechung",
+        "Vorgang",
+        "Huygens"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 11"
+    },
+    {
+      "id": "sw3-superposition-k22",
+      "frage": "Licht geht von Luft in Glas über. Was passiert mit Geschwindigkeit, Frequenz und Wellenlänge?",
+      "antwort": "Die Geschwindigkeit wird kleiner, denn Glas ist optisch dichter. Die Frequenz bleibt gleich, weil an der Grenzfläche gleich viele Schwingungen pro Sekunde ankommen und weiterlaufen. Wegen $c = \\lambda \\cdot f$ wird die Wellenlänge kleiner.",
+      "formel": "\\lambda_2 = \\frac{\\lambda_1}{n}",
+      "tags": [
+        "Brechung"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 5, S. 11 und S. 13"
+    },
+    {
+      "id": "sw3-superposition-k23",
+      "frage": "Im Michelson-Interferometer verschiebst du einen Spiegel um $\\frac{\\lambda}{2}$. Warum ist die Mitte danach wieder genauso hell wie vorher?",
+      "antwort": "Das Licht läuft zum Spiegel hin und zurück, der Weg ändert sich also um das Doppelte, um $\\lambda$. Damit sind beide Teilbündel wieder gleich zueinander verschoben. Dazwischen, bei $\\frac{\\lambda}{4}$, hat hell zu dunkel gewechselt oder umgekehrt.",
+      "formel": "s = k \\cdot \\frac{\\lambda}{2}",
+      "bild": "physik/sw3-michelson.svg",
+      "tags": [
+        "Interferometer",
+        "Phase"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 12"
+    },
+    {
+      "id": "sw3-superposition-k24",
+      "frage": "Im Mach-Zehnder-Interferometer sind beide Wege gleich lang. Warum ist D1 trotzdem hell und D2 dunkel?",
+      "antwort": "Entscheidend sind die Phasensprünge von $\\pi$ bei Reflexion am optisch dichteren Medium. Bei D1 haben beide Teilwellen zwei Sprünge, sie sind gleichphasig. Bei D2 hat eine zwei Sprünge und die andere einen, denn am zweiten Strahlteiler wird die eine im Glas ohne Sprung reflektiert und die andere geht hindurch.",
+      "bild": "physik/sw3-mach-zehnder.svg",
+      "tags": [
+        "Interferometer",
+        "Phase"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 12 (Bedingung ergänzt)"
+    },
+    {
+      "id": "sw3-superposition-k25",
+      "frage": "In einem Interferometer machst du einen Arm immer länger. Warum verschwindet das Interferenzmuster irgendwann?",
+      "antwort": "Eine Lichtquelle sendet Wellenzüge endlicher Länge aus. Ist der Gangunterschied größer als diese Kohärenzlänge, treffen die beiden Teile desselben Wellenzugs nicht mehr gleichzeitig ein. Ohne feste Phasendifferenz bleibt kein Muster.",
+      "tags": [
+        "Interferometer",
+        "Kohärenz"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 12"
+    }
+  ],
+  "aufgaben": [],
+  "versuche": [
+    {
+      "id": "sw3-superposition-v01",
+      "titel": "Wellenlänge mit zwei Sendern messen",
+      "ziel": "Die Wellenlänge aus der Lage des ersten Minimums bestimmen.",
+      "aufbau": [
+        "zwei gleichphasige Sender gleicher Frequenz im Abstand $2l$",
+        "Empfänger auf einer Geraden $r$ parallel zu den Sendern im Abstand $a$",
+        "Oszilloskop am Empfänger"
+      ],
+      "ablauf": [
+        "Der Empfänger steht auf der Mitte M. Beide Wege sind gleich lang, die angezeigte Amplitude ist maximal.",
+        "Man verschiebt ihn auf der Geraden $r$ nach außen. Die Amplitude wird kleiner.",
+        "Am ersten Minimum $Z_1$ misst man den Abstand $d$ von M.",
+        "Man berechnet die beiden Wege $s_1$ und $s_2$ mit dem Satz des Pythagoras."
+      ],
+      "beobachtung": "Von M aus nimmt die Amplitude bis $Z_1$ ab und danach wieder zu.",
+      "ergebnis": "Am ersten Minimum ist der Wegunterschied $\\frac{\\lambda}{2}$, die Wellenlänge ist also doppelt so groß wie dieser Unterschied.",
+      "formel": "\\lambda = 2 \\cdot \\left(\\sqrt{a^2 + (d+l)^2} - \\sqrt{a^2 + (d-l)^2}\\right)",
+      "bild": "physik/sw3-zwei-sender.svg",
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 8"
+    },
+    {
+      "id": "sw3-superposition-v02",
+      "titel": "Doppelspalt mit Licht",
+      "ziel": "Die Welleneigenschaft von Licht zeigen und seine Wellenlänge bestimmen.",
+      "aufbau": [
+        "einfarbige Lichtquelle, z. B. ein Laser",
+        "Doppelspalt mit kleinem Spaltabstand $g$",
+        "Schirm in großem Abstand $a$"
+      ],
+      "ablauf": [
+        "Das Licht trifft auf den Doppelspalt und wird an beiden Spalten gebeugt.",
+        "Von den Spalten gehen gleichphasige Elementarwellen aus, die sich hinter dem Doppelspalt überlagern.",
+        "Auf dem Schirm misst man den Abstand $d$ benachbarter heller Streifen. Genauer wird es, wenn man über mehrere Streifen misst und teilt."
+      ],
+      "beobachtung": "Auf dem Schirm wechseln sich helle und dunkle Streifen in gleichen Abständen ab.",
+      "ergebnis": "Licht verhält sich hier wie eine Welle. Für kleine Winkel und $a \\gg g$ folgt die Wellenlänge aus dem Streifenabstand.",
+      "formel": "\\lambda = \\frac{d \\cdot g}{a}",
+      "bild": "physik/sw3-doppelspalt.svg",
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 9–10"
+    },
+    {
+      "id": "sw3-superposition-v03",
+      "titel": "Wellenlänge mit dem Gitter messen",
+      "ziel": "Die Wellenlänge von Licht genauer bestimmen als mit dem Doppelspalt.",
+      "aufbau": [
+        "paralleles, einfarbiges Licht",
+        "Gitter mit bekannter Gitterkonstante $g$, senkrecht zum Licht",
+        "Schirm im Abstand $a$"
+      ],
+      "ablauf": [
+        "Das Licht fällt senkrecht auf das Gitter.",
+        "Man misst den Abstand $d_k$ des Maximums $k$-ter Ordnung vom mittleren Maximum.",
+        "Man bestimmt den Winkel aus $\\tan\\alpha_k = \\frac{d_k}{a}$.",
+        "Man setzt den Winkel in die Bedingung für Maxima ein, ohne Kleinwinkelnäherung."
+      ],
+      "beobachtung": "Die Maxima sind schmal und hell, dazwischen ist es fast dunkel.",
+      "ergebnis": "Weil die Maxima scharf sind und weit auseinander liegen, lässt sich ihre Lage genau messen.",
+      "formel": "\\lambda = \\frac{g \\cdot \\sin\\alpha_k}{k}",
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 10"
+    },
+    {
+      "id": "sw3-superposition-v04",
+      "titel": "Michelson-Interferometer",
+      "ziel": "Kleine Längenänderungen mit der Wellenlänge als Maßstab messen.",
+      "aufbau": [
+        "Laser",
+        "Strahlteiler",
+        "fester Spiegel $S_2$ und verschiebbarer Spiegel $S_1$",
+        "Schirm"
+      ],
+      "ablauf": [
+        "Der Strahlteiler teilt das Laserlicht in zwei Bündel.",
+        "Beide werden an ihren Spiegeln reflektiert und treffen am Strahlteiler wieder zusammen. Auf dem Schirm überlagern sie sich.",
+        "Man verschiebt $S_1$ langsam und zählt, wie oft das Muster von einem Maximum über ein Minimum zum nächsten Maximum wechselt."
+      ],
+      "beobachtung": "Bei jeder Verschiebung um $\\frac{\\lambda}{2}$ geht das Muster einmal von Maximum zu Maximum.",
+      "ergebnis": "Aus der Zahl $k$ der Wechsel folgt die Verschiebung $s$. Der Gangunterschied muss kleiner bleiben als die Kohärenzlänge.",
+      "formel": "s = k \\cdot \\frac{\\lambda}{2}",
+      "bild": "physik/sw3-michelson.svg",
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 12"
+    },
+    {
+      "id": "sw3-superposition-v05",
+      "titel": "Mach-Zehnder-Interferometer",
+      "ziel": "Zeigen, dass Phasensprünge bei der Reflexion über hell und dunkel entscheiden.",
+      "aufbau": [
+        "Lichtquelle",
+        "zwei Strahlteiler ST1 und ST2",
+        "zwei Spiegel $S_1$ und $S_2$",
+        "zwei Detektoren D1 und D2"
+      ],
+      "ablauf": [
+        "ST1 teilt das Licht in zwei Teilwellen. Eine wird reflektiert (Phasensprung), eine geht hindurch.",
+        "Beide werden an je einem Spiegel reflektiert, jede erhält einen Phasensprung.",
+        "ST2 schickt von beiden je einen Teil zu D1 und einen zu D2.",
+        "Man vergleicht die Zahl der Phasensprünge: zu D1 bei beiden zwei, zu D2 bei einer zwei und bei der anderen einer."
+      ],
+      "beobachtung": "D1 ist hell, D2 bleibt dunkel.",
+      "ergebnis": "Bei gleich langen Wegen sind die Teilwellen in D1 gleichphasig und in D2 gegenphasig.",
+      "bild": "physik/sw3-mach-zehnder.svg",
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 12 (Bedingung ergänzt)"
+    }
+  ]
+}

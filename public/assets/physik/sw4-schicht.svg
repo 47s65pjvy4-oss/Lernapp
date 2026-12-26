@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 330" width="460" height="330" font-family="Arial, Helvetica, sans-serif" font-size="17">
+<rect width="460" height="330" fill="#fff"/>
+<rect x="0" y="130" width="460" height="80" fill="#dcebfa"/>
+<line x1="0.0" y1="130.0" x2="460.0" y2="130.0" stroke="#222" stroke-width="2"/>
+<line x1="0.0" y1="210.0" x2="460.0" y2="210.0" stroke="#222" stroke-width="2"/>
+<line x1="96.5" y1="25.0" x2="161.7" y2="118.0" stroke="#7b1fa2" stroke-width="2.6"/>
+<polygon points="168.0,127.0 157.2,121.1 166.2,114.8" fill="#7b1fa2"/>
+<line x1="170.0" y1="130.0" x2="237.2" y2="34.0" stroke="#c62828" stroke-width="2.6"/>
+<polygon points="243.5,25.0 241.7,37.2 232.7,30.9" fill="#c62828"/>
+<line x1="170.0" y1="130.0" x2="205.0" y2="210.0" stroke="#1557b0" stroke-width="2.6"/>
+<line x1="205.0" y1="210.0" x2="240.0" y2="130.0" stroke="#1557b0" stroke-width="2.6"/>
+<line x1="240.0" y1="130.0" x2="307.2" y2="34.0" stroke="#1557b0" stroke-width="2.6"/>
+<polygon points="313.5,25.0 311.7,37.2 302.7,30.9" fill="#1557b0"/>
+<circle cx="170.0" cy="130.0" r="5" fill="#c62828" stroke="#c62828" stroke-width="2"/>
+<circle cx="205.0" cy="210.0" r="5" fill="#1557b0" stroke="#1557b0" stroke-width="2"/>
+<text x="236.0" y="20.0" fill="#c62828" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="330.0" y="20.0" fill="#1557b0" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">2</text>
+<text x="12.0" y="40.0" fill="#7b1fa2" text-anchor="start" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Licht</text>
+<text x="150.0" y="118.0" fill="#c62828" text-anchor="end" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Sprung π</text>
+<text x="205.0" y="234.0" fill="#1557b0" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">kein Sprung</text>
+<line x1="400.0" y1="170.0" x2="400.0" y2="138.0" stroke="#777" stroke-width="1.6"/>
+<polygon points="400.0,130.0 404.0,138.0 396.0,138.0" fill="#777"/>
+<line x1="400.0" y1="170.0" x2="400.0" y2="202.0" stroke="#777" stroke-width="1.6"/>
+<polygon points="400.0,210.0 396.0,202.0 404.0,202.0" fill="#777"/>
+<text x="416.0" y="176.0" fill="#777" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">d</text>
+<text x="12.0" y="176.0" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Schicht (dichter)</text>
+<text x="12.0" y="234.0" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Luft</text>
+<text x="12.0" y="72.0" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Luft</text>
+<text x="230.0" y="275.0" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Strahl 2: zusätzlicher Weg 2 · d,</text>
+<text x="230.0" y="297.0" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">in der Schicht mit kürzerer Wellenlänge</text>
+<text x="230.0" y="320.0" fill="#777" text-anchor="middle" font-size="14" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">(gezeichnet schräg, 2 · d gilt bei senkrechtem Einfall)</text>
+</svg>

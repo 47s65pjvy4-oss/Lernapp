@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 330" width="460" height="330" font-family="Arial, Helvetica, sans-serif" font-size="17">
+<rect width="460" height="330" fill="#fff"/>
+<circle cx="30.0" cy="235.0" r="9" fill="#ffe08a" stroke="#c25e00" stroke-width="2"/>
+<text x="30.0" y="267.0" fill="#222" text-anchor="middle" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Quelle</text>
+<line x1="40.0" y1="235.0" x2="95.0" y2="235.0" stroke="#7b1fa2" stroke-width="2.6"/>
+<polygon points="106.0,235.0 95.0,240.5 95.0,229.5" fill="#7b1fa2"/>
+<line x1="110.0" y1="235.0" x2="110.0" y2="112.0" stroke="#c62828" stroke-width="2.6"/>
+<polygon points="110.0,101.0 115.5,112.0 104.5,112.0" fill="#c62828"/>
+<line x1="110.0" y1="95.0" x2="293.0" y2="95.0" stroke="#c62828" stroke-width="2.6"/>
+<polygon points="304.0,95.0 293.0,100.5 293.0,89.5" fill="#c62828"/>
+<line x1="110.0" y1="235.0" x2="293.0" y2="235.0" stroke="#1b7f3b" stroke-width="2.6"/>
+<polygon points="304.0,235.0 293.0,240.5 293.0,229.5" fill="#1b7f3b"/>
+<line x1="310.0" y1="235.0" x2="310.0" y2="114.0" stroke="#1b7f3b" stroke-width="2.6"/>
+<polygon points="310.0,103.0 315.5,114.0 304.5,114.0" fill="#1b7f3b"/>
+<line x1="310.0" y1="91.0" x2="379.0" y2="91.0" stroke="#c62828" stroke-width="2.6"/>
+<polygon points="390.0,91.0 379.0,96.5 379.0,85.5" fill="#c62828"/>
+<line x1="310.0" y1="100.0" x2="379.0" y2="100.0" stroke="#1b7f3b" stroke-width="2.6"/>
+<polygon points="390.0,100.0 379.0,105.5 379.0,94.5" fill="#1b7f3b"/>
+<line x1="306.0" y1="95.0" x2="306.0" y2="49.0" stroke="#c62828" stroke-width="2.6"/>
+<polygon points="306.0,38.0 311.5,49.0 300.5,49.0" fill="#c62828"/>
+<line x1="315.0" y1="95.0" x2="315.0" y2="49.0" stroke="#1b7f3b" stroke-width="2.6"/>
+<polygon points="315.0,38.0 320.5,49.0 309.5,49.0" fill="#1b7f3b"/>
+<line x1="90.0" y1="255.0" x2="130.0" y2="215.0" stroke="#c25e00" stroke-width="5"/>
+<text x="140.0" y="269.0" fill="#c25e00" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">ST1</text>
+<line x1="290.0" y1="115.0" x2="330.0" y2="75.0" stroke="#c25e00" stroke-width="5"/>
+<text x="270.0" y="129.0" fill="#c25e00" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">ST2</text>
+<line x1="90.0" y1="115.0" x2="130.0" y2="75.0" stroke="#222" stroke-width="5"/>
+<text x="76.0" y="89.0" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">S₁</text>
+<line x1="290.0" y1="255.0" x2="330.0" y2="215.0" stroke="#222" stroke-width="5"/>
+<text x="344.0" y="259.0" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">S₂</text>
+<rect x="392.0" y="80.0" width="20.0" height="30.0" fill="#fff3b0" stroke="#222" stroke-width="2"/>
+<text x="402.0" y="133.0" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">D1 hell</text>
+<rect x="295.0" y="16.0" width="30.0" height="20.0" fill="#444" stroke="#222" stroke-width="2"/>
+<text x="334.0" y="30.0" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">D2 dunkel</text>
+<text x="10.0" y="290.0" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Phasensprünge zu D1: rot 2, grün 2: gleichphasig</text>
+<text x="10.0" y="315.0" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Phasensprünge zu D2: rot 2, grün 1: gegenphasig</text>
+</svg>

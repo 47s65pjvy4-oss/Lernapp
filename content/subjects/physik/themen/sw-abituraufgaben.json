@@ -1,0 +1,343 @@
+{
+  "id": "sw-abituraufgaben",
+  "titel": "Aufgaben im Abiturstil: Schwingungen und Wellen",
+  "bereich": "Schwingungen und Wellen",
+  "baustein": "pflicht",
+  "karten": [],
+  "aufgaben": [
+    {
+      "id": "sw-abituraufgaben-a01",
+      "titel": "Massenbestimmung in der Raumstation",
+      "aufgabe": "In einer Raumstation kann man sich nicht auf eine Waage stellen, denn dort herrscht Schwerelosigkeit. Die Besatzung setzt sich deshalb in einen Messsitz, der zwischen zwei gespannten Federn reibungsfrei hin und her schwingt. Aus der Periodendauer wird die Masse bestimmt. Der leere Sitz hat die Masse $25\\,\\text{kg}$.\n\nMaterialien:\nM1: Messsitz in der Ruhelage\nM2: Elongation des Sitzes mit einem Besatzungsmitglied\nM3: Messreihe mit bekannten Massen\n\n1 Kräfte und Bewegung\n1a) Geben Sie die Bedingung für eine harmonische Schwingung an. Begründen Sie mit den Kräften beider Federn, dass sie hier erfüllt ist, solange beide Federn gespannt bleiben. (4 BE)\n1b) Geben Sie Amplitude, Periodendauer und Frequenz aus M2 an. (3 BE)\n1c) Beschreiben Sie für die Zeitpunkte $t = \\frac{T}{4}$ und $t = \\frac{T}{2}$, wo sich der Sitz befindet und in welche Richtung Geschwindigkeit und Gesamtkraft zeigen. (5 BE)\n\n2 Auswertung der Schwingung\n2a) Leiten Sie aus dem linearen Kraftgesetz mithilfe einer Differentialgleichung die Formel $T = 2\\pi\\sqrt{\\frac{m}{D}}$ her. (5 BE)\n2b) Berechnen Sie die Masse des Besatzungsmitglieds. [Kontrollwert: gesamte schwingende Masse $98\\,\\text{kg}$] (4 BE)\n2c) Berechnen Sie die maximale Geschwindigkeit und die maximale Gesamtkraft auf den Sitz. (4 BE)\n2d) Berechnen Sie die Energie der Schwingung und beschreiben Sie, wie sie sich zwischen Umkehrpunkt und Ruhelage umwandelt. (3 BE)\n2e) Analysieren Sie M3: Prüfen Sie rechnerisch, ob $T^2$ proportional zu $m$ ist. (3 BE)\n\n3 Beurteilung von Vorschlägen\n3a) Beurteilen Sie, ob man die Masse statt mit dem Messsitz auch mit einem Fadenpendel bestimmen könnte, erst in der Raumstation und dann auf der Erde. (5 BE)\n3b) Jemand schlägt vor, den Sitz $0{,}40\\,\\text{m}$ statt $0{,}20\\,\\text{m}$ auszulenken, „damit die Periodendauer größer und die Messung genauer wird“. Beurteilen Sie den Vorschlag. (4 BE)",
+      "gegeben": "$D_1 = D_2 = 310\\,\\frac{\\text{N}}{\\text{m}}$, Dehnung jeder Feder in der Ruhelage $0{,}30\\,\\text{m}$, Masse des leeren Sitzes $25\\,\\text{kg}$",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "1a) Harmonische Schwingung (4 BE)",
+          "inhalt": "Bedingung: Die Rückstellkraft ist proportional zur Elongation und ihr entgegengerichtet. In der Ruhelage ziehen beide Federn gleich stark. Wird der Sitz um $s$ nach rechts bewegt, zieht die linke Feder um $D_1 \\cdot s$ stärker nach links und die rechte um $D_2 \\cdot s$ schwächer nach rechts. Beide Änderungen wirken nach links, die Gesamtkraft ist proportional zu $s$. Bewertung: 1 BE für die Proportionalität, 1 BE für die Richtung, 1 BE für die Kraftänderung beider Federn, 1 BE für die Summe.",
+          "formel": "F = -(D_1 + D_2) \\cdot s = -D \\cdot s"
+        },
+        {
+          "titel": "1b) Werte aus dem Diagramm (3 BE)",
+          "inhalt": "Amplitude $\\hat s = 0{,}20\\,\\text{m}$, Periodendauer $T = 2{,}5\\,\\text{s}$ (eine volle Schwingung). Bewertung: 1 BE für die Amplitude, 1 BE für die Periodendauer, 1 BE für die Frequenz.",
+          "formel": "f = \\frac{1}{T} = \\frac{1}{2{,}5\\,\\text{s}} = 0{,}40\\,\\text{Hz}"
+        },
+        {
+          "titel": "1c) Ort, Geschwindigkeit und Kraft (5 BE), Teil 1",
+          "inhalt": "$t = \\frac{T}{4}$: Der Sitz ist am rechten Umkehrpunkt ($s = +0{,}20\\,\\text{m}$). Die Geschwindigkeit ist null, die Gesamtkraft ist maximal und zeigt nach links zur Ruhelage. Bewertung: 1 BE für den Ort, 1 BE für die Geschwindigkeit null, 1 BE für die Kraft nach links."
+        },
+        {
+          "titel": "1c) Ort, Geschwindigkeit und Kraft (5 BE), Teil 2",
+          "inhalt": "$t = \\frac{T}{2}$: Der Sitz geht durch die Ruhelage ($s = 0$). Er bewegt sich nach links, dort ist er am schnellsten. Die Gesamtkraft ist null, weil beide Federn gleich stark ziehen. Bewertung: 1 BE für Ort und Geschwindigkeit nach links, 1 BE für die Kraft null."
+        },
+        {
+          "titel": "2a) Herleitung der Periodendauer (5 BE), Teil 1",
+          "inhalt": "Nach Newton ist $F = m \\cdot a = m \\cdot \\ddot s$. Mit dem linearen Kraftgesetz entsteht eine Differentialgleichung. Bewertung: 1 BE für die Grundgleichung, 1 BE für die Differentialgleichung.",
+          "formel": "m \\cdot \\ddot s(t) = -D \\cdot s(t)"
+        },
+        {
+          "titel": "2a) Herleitung der Periodendauer (5 BE), Teil 2",
+          "inhalt": "Ansatz $s(t) = \\hat s \\cdot \\sin(\\omega t)$, zweimal abgeleitet und eingesetzt. Die Gleichung ist zu jeder Zeit erfüllt, wenn $m\\omega^2 = D$ ist. Bewertung: 1 BE für Ansatz und Ableitung, 1 BE für die Bedingung für $\\omega$, 1 BE für die Periodendauer.",
+          "formel": "-m\\,\\omega^2\\,\\hat s \\sin(\\omega t) = -D\\,\\hat s \\sin(\\omega t) \\;\\Rightarrow\\; \\omega = \\sqrt{\\frac{D}{m}} \\;\\Rightarrow\\; T = \\frac{2\\pi}{\\omega} = 2\\pi\\sqrt{\\frac{m}{D}}"
+        },
+        {
+          "titel": "2b) Masse (4 BE), Teil 1",
+          "inhalt": "Beide Federn wirken zusammen, also $D = 310\\,\\frac{\\text{N}}{\\text{m}} + 310\\,\\frac{\\text{N}}{\\text{m}} = 620\\,\\frac{\\text{N}}{\\text{m}}$. Bewertung: 1 BE für die gesamte Federkonstante, 1 BE für das Umstellen, 1 BE für die gesamte Masse.",
+          "formel": "m = \\frac{D \\cdot T^2}{4\\pi^2} = \\frac{620\\,\\frac{\\text{N}}{\\text{m}} \\cdot (2{,}5\\,\\text{s})^2}{4\\pi^2} \\approx 98\\,\\text{kg}"
+        },
+        {
+          "titel": "2b) Masse (4 BE), Teil 2",
+          "inhalt": "Der Sitz schwingt mit, seine Masse wird abgezogen. Bewertung: 1 BE für die Masse des Besatzungsmitglieds.",
+          "formel": "98\\,\\text{kg} - 25\\,\\text{kg} = 73\\,\\text{kg}"
+        },
+        {
+          "titel": "2c) Maximale Geschwindigkeit und Kraft (4 BE), Teil 1",
+          "inhalt": "Die Geschwindigkeit ist in der Ruhelage maximal. Bewertung: 1 BE für die Kreisfrequenz, 1 BE für die Geschwindigkeit.",
+          "formel": "\\omega = \\frac{2\\pi}{2{,}5\\,\\text{s}} \\approx 2{,}51\\,\\text{s}^{-1}, \\quad v_{max} = \\hat s \\cdot \\omega \\approx 0{,}50\\,\\frac{\\text{m}}{\\text{s}}"
+        },
+        {
+          "titel": "2c) Maximale Geschwindigkeit und Kraft (4 BE), Teil 2",
+          "inhalt": "Die Kraft ist an den Umkehrpunkten maximal. Bewertung: 1 BE für den Ansatz am Umkehrpunkt, 1 BE für den Betrag.",
+          "formel": "F_{max} = D \\cdot \\hat s = 620\\,\\frac{\\text{N}}{\\text{m}} \\cdot 0{,}20\\,\\text{m} = 124\\,\\text{N}"
+        },
+        {
+          "titel": "2d) Energie (3 BE)",
+          "inhalt": "Berechnet ist die Energie der Schwingung, also ohne die Spannenergie, die schon in der Ruhelage in den Federn steckt. Am Umkehrpunkt ist sie vollständig Spannenergie. Auf dem Weg zur Ruhelage wird sie in Bewegungsenergie umgewandelt, die Summe bleibt ohne Reibung konstant. Bewertung: 1 BE für den Wert, 1 BE für die Umwandlung, 1 BE für die konstante Summe.",
+          "formel": "W = \\frac{1}{2} D \\hat s^2 = \\frac{1}{2} \\cdot 620\\,\\frac{\\text{N}}{\\text{m}} \\cdot (0{,}20\\,\\text{m})^2 = 12{,}4\\,\\text{J}"
+        },
+        {
+          "titel": "2e) Auswertung der Messreihe (3 BE)",
+          "inhalt": "Der Quotient $\\frac{T^2}{m}$ ist für alle Messwerte fast gleich: $0{,}0635$, $0{,}0635$, $0{,}0634$ und $0{,}0639\\,\\frac{\\text{s}^2}{\\text{kg}}$. Also ist $T^2$ im Rahmen der Messgenauigkeit proportional zu $m$. Der Wert passt zur Theorie. Bewertung: 1 BE für die Quotienten, 1 BE für die Folgerung, 1 BE für den Vergleich mit der Theorie.",
+          "formel": "\\frac{T^2}{m} = \\frac{4\\pi^2}{D} = \\frac{4\\pi^2}{620\\,\\frac{\\text{N}}{\\text{m}}} \\approx 0{,}0637\\,\\frac{\\text{s}^2}{\\text{kg}}"
+        },
+        {
+          "titel": "3a) Fadenpendel statt Messsitz (5 BE), Teil 1",
+          "inhalt": "Raumstation: Beim Fadenpendel ist die Rückstellkraft ein Teil der Gewichtskraft. In der Schwerelosigkeit fehlt sie im Bezugssystem der Station, das Pendel kehrt nicht zur Ruhelage zurück und schwingt nicht. Die Federkraft hängt dagegen nicht von der Schwerkraft ab. Bewertung: 1 BE für die Ursache der Rückstellkraft, 1 BE für das Ausbleiben der Schwingung."
+        },
+        {
+          "titel": "3a) Fadenpendel statt Messsitz (5 BE), Teil 2",
+          "inhalt": "Erde: Das Pendel schwingt dort bei kleiner Auslenkung harmonisch. Rückstellkraft und Trägheit sind aber beide proportional zur Masse, sie kürzt sich heraus. Die Periodendauer verrät nichts über die Masse. Urteil: Das Fadenpendel ist an beiden Orten ungeeignet. Bewertung: 1 BE für das Kürzen der Masse, 1 BE für die Folge, 1 BE für das Urteil.",
+          "formel": "T = 2\\pi\\sqrt{\\frac{m \\cdot l}{m \\cdot g}} = 2\\pi\\sqrt{\\frac{l}{g}}"
+        },
+        {
+          "titel": "3b) Größere Auslenkung (4 BE), Teil 1",
+          "inhalt": "Solange das lineare Kraftgesetz gilt, hängt $T$ nicht von der Amplitude ab. Der Weg ist länger, aber die Kraft ist im gleichen Maß größer. Die Begründung des Vorschlags ist also falsch. Bewertung: 1 BE für die Unabhängigkeit von der Amplitude, 1 BE für die Begründung."
+        },
+        {
+          "titel": "3b) Größere Auslenkung (4 BE), Teil 2",
+          "inhalt": "Bei mehr als $0{,}30\\,\\text{m}$ Auslenkung ist eine Feder nicht mehr gespannt. Dann gilt $F = -(D_1 + D_2) \\cdot s$ nicht mehr, die Schwingung ist nicht harmonisch und die Formel für $T$ liefert eine falsche Masse. Urteil: Der Vorschlag ist abzulehnen. Genauer wird es, wenn man bei kleiner Auslenkung die Zeit für viele Perioden misst und teilt. Bewertung: 1 BE für die verletzte Voraussetzung, 1 BE für das Urteil mit besserem Vorschlag."
+        }
+      ],
+      "ergebnis": "1b) $\\hat s = 0{,}20\\,\\text{m}$, $T = 2{,}5\\,\\text{s}$, $f = 0{,}40\\,\\text{Hz}$; 2b) $73\\,\\text{kg}$; 2c) $v_{max} \\approx 0{,}50\\,\\frac{\\text{m}}{\\text{s}}$, $F_{max} = 124\\,\\text{N}$; 2d) $12{,}4\\,\\text{J}$; 2e) $T^2 \\sim m$; 3a) an beiden Orten ungeeignet; 3b) abzulehnen.",
+      "bild": "physik/sw-a01-raumstation.svg",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 2–3"
+    },
+    {
+      "id": "sw-abituraufgaben-a02",
+      "titel": "Metalldetektor (mit Kondensator, Spule und Induktion)",
+      "aufgabe": "Eine Archäologin sucht mit einem einfachen Metalldetektor nach Münzen und Nägeln. Der Suchkopf ist eine flache Spule, die mit einem Kondensator einen Schwingkreis bildet. Liegt Metall unter der Spule, ändert sich die Frequenz. Der Schalter S steht zuerst in Stellung 1, bei $t = 0$ wird er auf 2 umgelegt.\n\nMaterialien:\nM1: Schaltung des Detektors\nM2: Spannung am Kondensator nach dem Umschalten, ohne Metall\nM3: Frequenz mit verschiedenen Funden\n\n1 Elektrische Schwingung\n1a) Beschreiben Sie, was nach dem Umlegen des Schalters geschieht, bis der Kondensator zum ersten Mal mit umgekehrter Polung voll geladen ist. (5 BE)\n1b) Geben Sie für $t = 0$, $t = \\frac{T}{4}$ und $t = \\frac{T}{2}$ an, in welchem Bauteil und in welchem Feld die Energie steckt. (3 BE)\n1c) Berechnen Sie die Frequenz der Schwingung. Geben Sie an, unter welcher Voraussetzung die verwendete Formel gilt. [Kontrollwert: $10{,}1\\,\\text{kHz}$] (4 BE)\n\n2 Energie, Strom und Dämpfung\n2a) Berechnen Sie die Ladung und die Energie des Kondensators bei $t = 0$ und daraus die maximale Stromstärke in der Spule. (5 BE)\n2b) Erklären Sie, warum der Strom weiterfließt, obwohl der Kondensator bei $t = \\frac{T}{4}$ leer ist. (3 BE)\n2c) Leiten Sie aus $U_{ind} = U_C$ die Differentialgleichung für die Ladung $Q(t)$ und daraus die Kreisfrequenz her. (5 BE)\n2d) Analysieren Sie M2: Bestimmen Sie, welcher Anteil der Energie nach drei Perioden noch vorhanden ist, und erklären Sie den Verlust. (3 BE)\n\n3 Metall unter der Spule\n3a) Unter der Spule liegt eine Kupferplatte. Erklären Sie mit der lenzschen Regel, warum die Induktivität der Spule dadurch kleiner wird. (3 BE)\n\n4 Beurteilung\n4a) Bestimmen Sie mit M3, um wie viel Prozent sich die Induktivität bei Fund A und bei Fund B ändert. Beurteilen Sie, welcher Fund ein Eisennagel und welcher eine Kupfermünze sein könnte. (5 BE)\n4b) Jemand schlägt vor, die Kapazität zu vervierfachen, „dann ändert sich die Frequenz bei einem Fund viel stärker“. Beurteilen Sie den Vorschlag. (4 BE)",
+      "gegeben": "$C = 0{,}10\\,\\mu\\text{F}$, $L = 2{,}5\\,\\text{mH}$ (ohne Metall), Spannung der Quelle $12\\,\\text{V}$",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "1a) Vorgänge im Schwingkreis (5 BE), Teil 1",
+          "inhalt": "Der geladene Kondensator entlädt sich über die Spule. Sein elektrisches Feld wird schwächer. Wegen der Selbstinduktion steigt die Stromstärke nicht sprunghaft, sondern allmählich, und in der Spule baut sich ein Magnetfeld auf. Bewertung: 1 BE für die Entladung, 1 BE für den verzögerten Stromanstieg, 1 BE für das Magnetfeld."
+        },
+        {
+          "titel": "1a) Vorgänge im Schwingkreis (5 BE), Teil 2",
+          "inhalt": "Ist der Kondensator leer, ist die Stromstärke maximal. Danach nimmt sie ab, die Induktionsspannung hält den Strom in derselben Richtung aufrecht. Er lädt den Kondensator mit umgekehrter Polung auf, bis die Stromstärke null ist. Bewertung: 1 BE für den maximalen Strom bei leerem Kondensator, 1 BE für das Aufladen mit umgekehrter Polung."
+        },
+        {
+          "titel": "1b) Ort der Energie (3 BE)",
+          "inhalt": "$t = 0$: im elektrischen Feld des Kondensators. $t = \\frac{T}{4}$: im Magnetfeld der Spule. $t = \\frac{T}{2}$: wieder im elektrischen Feld des Kondensators, der jetzt umgekehrt gepolt ist. Bewertung: 1 BE für $t = 0$, 1 BE für $t = \\frac{T}{4}$, 1 BE für $t = \\frac{T}{2}$."
+        },
+        {
+          "titel": "1c) Frequenz (4 BE)",
+          "inhalt": "Die Formel gilt für eine ungedämpfte Schwingung, der ohmsche Widerstand muss also vernachlässigbar klein sein. Bewertung: 1 BE für den Ansatz, 1 BE für das Einsetzen in Grundeinheiten, 1 BE für das Ergebnis, 1 BE für die Voraussetzung.",
+          "formel": "f = \\frac{1}{2\\pi\\sqrt{LC}} = \\frac{1}{2\\pi\\sqrt{2{,}5 \\cdot 10^{-3}\\,\\text{H} \\cdot 1{,}0 \\cdot 10^{-7}\\,\\text{F}}} \\approx 1{,}01 \\cdot 10^4\\,\\text{Hz}"
+        },
+        {
+          "titel": "2a) Ladung, Energie und Stromstärke (5 BE), Teil 1",
+          "inhalt": "Ladung und Energie des Kondensators an $12\\,\\text{V}$. Bewertung: 1 BE für die Ladung, 1 BE für die Energie.",
+          "formel": "Q = C \\cdot U = 1{,}2 \\cdot 10^{-6}\\,\\text{C}, \\quad W_{el} = \\frac{1}{2} C U^2 = 7{,}2 \\cdot 10^{-6}\\,\\text{J}"
+        },
+        {
+          "titel": "2a) Ladung, Energie und Stromstärke (5 BE), Teil 2",
+          "inhalt": "Ohne Verluste steckt bei maximalem Strom die ganze Energie im Magnetfeld. Bewertung: 1 BE für den Energieansatz, 1 BE für das Umstellen, 1 BE für das Ergebnis.",
+          "formel": "\\frac{1}{2} L I_{max}^2 = W_{el} \\;\\Rightarrow\\; I_{max} = \\sqrt{\\frac{2 \\cdot 7{,}2 \\cdot 10^{-6}\\,\\text{J}}{2{,}5 \\cdot 10^{-3}\\,\\text{H}}} \\approx 0{,}076\\,\\text{A}"
+        },
+        {
+          "titel": "2b) Strom bei leerem Kondensator (3 BE)",
+          "inhalt": "Würde der Strom kleiner, würde auch das Magnetfeld der Spule schwächer. Diese Flussänderung induziert eine Spannung in der Spule. Nach der lenzschen Regel wirkt sie der Ursache entgegen, sie treibt den Strom also in der bisherigen Richtung weiter. Die Energie dafür kommt aus dem Magnetfeld. Bewertung: 1 BE für die Flussänderung, 1 BE für die lenzsche Regel, 1 BE für die Stromrichtung."
+        },
+        {
+          "titel": "2c) Differentialgleichung (5 BE), Teil 1",
+          "inhalt": "Spule und Kondensator liegen aneinander, ihre Spannungen sind gleich. Mit $U_{ind} = -L \\cdot \\dot I$, $U_C = \\frac{Q}{C}$ und $I = \\dot Q$ folgt die Differentialgleichung. Bewertung: 1 BE für die beiden Spannungen, 1 BE für $I = \\dot Q$, 1 BE für die Differentialgleichung.",
+          "formel": "-L \\cdot \\dot I = \\frac{Q}{C} \\;\\Rightarrow\\; L \\cdot \\ddot Q(t) = -\\frac{1}{C} \\cdot Q(t)"
+        },
+        {
+          "titel": "2c) Differentialgleichung (5 BE), Teil 2",
+          "inhalt": "Bei $t = 0$ ist der Kondensator voll geladen, deshalb passt der Ansatz $Q(t) = \\hat Q \\cdot \\cos(\\omega t)$. Zweimal ableiten und einsetzen. Bewertung: 1 BE für Ansatz und zweite Ableitung, 1 BE für die Kreisfrequenz.",
+          "formel": "-L\\,\\omega^2\\,\\hat Q \\cos(\\omega t) = -\\frac{1}{C}\\,\\hat Q \\cos(\\omega t) \\;\\Rightarrow\\; \\omega = \\frac{1}{\\sqrt{LC}}"
+        },
+        {
+          "titel": "2d) Dämpfung (3 BE)",
+          "inhalt": "Nach drei Perioden ($0{,}3\\,\\text{ms}$) beträgt die Amplitude nur noch $6\\,\\text{V}$ statt $12\\,\\text{V}$. Die Energie ist proportional zu $U^2$, es ist also noch ein Viertel vorhanden. Der ohmsche Widerstand der Spule hat den Rest in Wärme umgewandelt. Bewertung: 1 BE für das Ablesen, 1 BE für den Anteil, 1 BE für die Ursache.",
+          "formel": "\\frac{W(3T)}{W(0)} = \\left(\\frac{6\\,\\text{V}}{12\\,\\text{V}}\\right)^2 = \\frac{1}{4}"
+        },
+        {
+          "titel": "3a) Kupferplatte (3 BE)",
+          "inhalt": "Das Magnetfeld der Spule ändert sich ständig und induziert im Kupfer kreisförmige Ströme. Nach der lenzschen Regel wirkt deren Magnetfeld der Flussänderung entgegen und schwächt die Änderung in der Spule. Bei gleicher Stromänderung ist die Selbstinduktionsspannung kleiner, das bedeutet eine kleinere Induktivität. Bewertung: 1 BE für die Induktionsströme, 1 BE für das entgegengerichtete Feld, 1 BE für die Folge.",
+          "formel": "|U_{ind}| = L \\cdot |\\dot I|"
+        },
+        {
+          "titel": "4a) Funde A und B (5 BE), Teil 1",
+          "inhalt": "Weil $C$ gleich bleibt, ist $L$ proportional zu $\\frac{1}{f^2}$. Die Induktivität sinkt bei Fund A um etwa $3{,}5\\,\\%$ und steigt bei Fund B um etwa $3{,}5\\,\\%$. Bewertung: 1 BE für den Zusammenhang, 1 BE für Fund A, 1 BE für Fund B.",
+          "formel": "\\frac{L_A}{L} = \\left(\\frac{10{,}07}{10{,}25}\\right)^2 \\approx 0{,}965, \\quad \\frac{L_B}{L} = \\left(\\frac{10{,}07}{9{,}90}\\right)^2 \\approx 1{,}035"
+        },
+        {
+          "titel": "4a) Funde A und B (5 BE), Teil 2",
+          "inhalt": "Fund B könnte der Eisennagel sein: Eisen wird magnetisiert und verstärkt den Fluss durch die Spule wie ein Eisenkern, $L$ steigt. Fund A könnte die Kupfermünze sein: Kupfer lässt sich kaum magnetisieren, es wirken nur die Induktionsströme und $L$ sinkt. Sicher ist das nicht, denn auch andere nicht magnetisierbare Metalle senken $L$. Bewertung: 1 BE für Fund B mit Begründung, 1 BE für Fund A mit Begründung."
+        },
+        {
+          "titel": "4b) Größere Kapazität (4 BE), Teil 1",
+          "inhalt": "Bei vierfacher Kapazität halbiert sich die Frequenz, ohne Metall auf etwa $5{,}03\\,\\text{kHz}$. Das Verhältnis der Frequenzen mit und ohne Metall hängt nur von der Induktivität ab, die relative Änderung bleibt also gleich. Bewertung: 1 BE für die halbe Frequenz, 1 BE für das gleiche Verhältnis.",
+          "formel": "\\frac{f_A}{f} = \\sqrt{\\frac{L}{L_A}}"
+        },
+        {
+          "titel": "4b) Größere Kapazität (4 BE), Teil 2",
+          "inhalt": "Bei Fund A wären es $5{,}13\\,\\text{kHz}$ statt $5{,}03\\,\\text{kHz}$, also nur noch $0{,}09\\,\\text{kHz}$ Unterschied statt $0{,}18\\,\\text{kHz}$ (mit ungerundeten Werten). Urteil: Der Vorschlag ist falsch, die Änderung in Hertz halbiert sich sogar. Eine kleinere Kapazität würde sie vergrößern. Bewertung: 1 BE für den Vergleich der Änderungen, 1 BE für das Urteil."
+        }
+      ],
+      "ergebnis": "1c) $f \\approx 10{,}1\\,\\text{kHz}$; 2a) $Q = 1{,}2\\,\\mu\\text{C}$, $W = 7{,}2\\,\\mu\\text{J}$, $I_{max} \\approx 76\\,\\text{mA}$; 2d) ein Viertel; 4a) A: $-3{,}5\\,\\%$ (Kupfer möglich), B: $+3{,}5\\,\\%$ (Eisen möglich); 4b) Vorschlag falsch, die Änderung halbiert sich.",
+      "bild": "physik/sw-a02-metalldetektor.svg",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 4; Physik_Abitur_Zusammenfassung.pdf, S. 8–10 und S. 17–23"
+    },
+    {
+      "id": "sw-abituraufgaben-a03",
+      "titel": "Wellenlängen messen mit Ultraschall und Laser",
+      "aufgabe": "Ein Schülerlabor bietet eine Station an, an der man Wellenlängen auf mehrere Arten misst: mit Ultraschall der Frequenz $40\\,\\text{kHz}$ und mit einem roten Laser. Vor der Eröffnung werden die Versuche getestet und die Auswertungen geprüft.\n\nMaterialien:\nM1: Sender und Reflektor stehen sich gegenüber, ein Mikrofon misst dazwischen den Schalldruck\nM2: Zwei gleichphasige Ultraschallsender und die Lage des ersten Minimums\nM3: Laserlicht fällt senkrecht auf ein Gitter mit 300 Linien pro Millimeter\n\n1 Ultraschall vor dem Reflektor\n1a) Beschreiben Sie, wie zwischen Sender und Reflektor eine stehende Welle entsteht, und geben Sie zwei ihrer Eigenschaften an. (4 BE)\n1b) Geben Sie an, zu welcher Wellenart Schall in Luft gehört, wie sich die Luftteilchen bewegen und was die fortschreitende Welle transportiert. (3 BE)\n1c) Bestimmen Sie aus M1 die Wellenlänge und die Schallgeschwindigkeit. (3 BE)\n1d) Begründen Sie, ob direkt am Reflektor ein Knoten oder ein Bauch des Drucks und der Schnelle liegt. (3 BE)\n\n2 Zwei Sender\n2a) Geben Sie an, was man unter kohärenten Sendern versteht. (2 BE)\n2b) Berechnen Sie mit M2 die Wellenlänge. [Kontrollwert: $8{,}6\\,\\text{mm}$] (4 BE)\n2c) Erklären Sie mit Gangunterschied und Phase, wie sich die Lautstärke ändert, wenn man das Mikrofon von M über $Z_1$ hinaus verschiebt. (3 BE)\n2d) Ein Sender wird umgepolt und schwingt nun gegenphasig. Begründen Sie, was man in M misst. (2 BE)\n\n3 Laser und Gitter\n3a) Skizzieren Sie zwei benachbarte Gitterspalte mit ihren Strahlen und leiten Sie die Bedingung für die Maxima her. (4 BE)\n3b) Berechnen Sie die Wellenlänge des Lasers aus der Lage des Maximums 1. Ordnung, ohne Kleinwinkelnäherung. [Kontrollwert: $650\\,\\text{nm}$] (3 BE)\n\n4 Beurteilung\n4a) Eine Gruppe rechnet beim Gitter mit $\\lambda = \\frac{d_k \\cdot g}{k \\cdot a}$. Beurteilen Sie diese Auswertung für die 1. und die 2. Ordnung. Beurteilen Sie auch, ob sie bei einem Doppelspalt mit $g = 0{,}25\\,\\text{mm}$ zulässig wäre. (5 BE)\n4b) Um genauer zu messen, soll ein Gitter mit 1200 Linien pro Millimeter eingesetzt werden. Der Schirm reicht von der Mitte aus $1{,}00\\,\\text{m}$ nach jeder Seite. Beurteilen Sie den Vorschlag. (4 BE)",
+      "gegeben": "Ultraschall: $f = 40\\,\\text{kHz}$; M2: Senderabstand $2l = 40\\,\\text{mm}$, $a = 1{,}00\\,\\text{m}$, $d = 108\\,\\text{mm}$; M3: 300 Linien pro Millimeter, $a = 1{,}50\\,\\text{m}$, $d_1 = 0{,}298\\,\\text{m}$, $d_2 = 0{,}635\\,\\text{m}$",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "1a) Stehende Welle (4 BE)",
+          "inhalt": "Die Welle des Senders wird am Reflektor zurückgeworfen. Hinlaufende und reflektierte Welle haben gleiche Frequenz und Wellenlänge und fast gleiche Amplitude, laufen aber gegeneinander und überlagern sich. Es entstehen ortsfeste Knoten und Bäuche. Benachbarte Knoten haben den Abstand $\\frac{\\lambda}{2}$. Bewertung: 1 BE für die Reflexion, 1 BE für die Überlagerung gegenläufiger gleicher Wellen, 1 BE für die erste Eigenschaft, 1 BE für die zweite."
+        },
+        {
+          "titel": "1b) Schallwelle (3 BE)",
+          "inhalt": "Schall in Luft ist eine Längswelle. Die Luftteilchen schwingen in Ausbreitungsrichtung hin und her um ihre Ruhelage. Transportiert wird Energie, keine Luft. Bewertung: 1 BE für die Wellenart, 1 BE für die Teilchenbewegung, 1 BE für den Energietransport."
+        },
+        {
+          "titel": "1c) Wellenlänge und Schallgeschwindigkeit (3 BE)",
+          "inhalt": "Über vier Abstände gemittelt liegen benachbarte Minima $\\frac{17{,}1\\,\\text{mm}}{4} \\approx 4{,}28\\,\\text{mm}$ auseinander. Das ist $\\frac{\\lambda}{2}$. Bewertung: 1 BE für den mittleren Abstand, 1 BE für die Wellenlänge, 1 BE für die Geschwindigkeit.",
+          "formel": "\\lambda \\approx 8{,}55\\,\\text{mm}, \\quad c = \\lambda \\cdot f = 8{,}55 \\cdot 10^{-3}\\,\\text{m} \\cdot 4{,}0 \\cdot 10^4\\,\\text{Hz} \\approx 342\\,\\frac{\\text{m}}{\\text{s}}"
+        },
+        {
+          "titel": "1d) Verhältnisse am Reflektor (3 BE)",
+          "inhalt": "Direkt am Reflektor können sich die Luftteilchen nicht hin und her bewegen, dort liegt ein Schnelleknoten. Die Luft wird abwechselnd gestaut und verdünnt, die Druckschwankung ist also maximal: Druckbauch. Der Reflektor wirkt wie ein geschlossenes Rohrende. Bewertung: 1 BE für die ruhenden Teilchen, 1 BE für den Schnelleknoten, 1 BE für den Druckbauch."
+        },
+        {
+          "titel": "2a) Kohärenz (2 BE)",
+          "inhalt": "Die Sender haben die gleiche Frequenz und eine Phasendifferenz, die sich zeitlich nicht ändert. Bewertung: 1 BE für die Frequenz, 1 BE für die feste Phasendifferenz."
+        },
+        {
+          "titel": "2b) Wellenlänge aus dem ersten Minimum (4 BE), Teil 1",
+          "inhalt": "Mit $l = 0{,}020\\,\\text{m}$ ist $Z_1$ quer zur Mittelachse $d + l = 0{,}128\\,\\text{m}$ vom entfernteren und $d - l = 0{,}088\\,\\text{m}$ vom näheren Sender entfernt. Bewertung: 1 BE für den Ansatz mit Pythagoras, 1 BE für die beiden Wege.",
+          "formel": "s_1 = \\sqrt{(1{,}00\\,\\text{m})^2 + (0{,}128\\,\\text{m})^2} \\approx 1{,}00816\\,\\text{m}, \\quad s_2 = \\sqrt{(1{,}00\\,\\text{m})^2 + (0{,}088\\,\\text{m})^2} \\approx 1{,}00386\\,\\text{m}"
+        },
+        {
+          "titel": "2b) Wellenlänge aus dem ersten Minimum (4 BE), Teil 2",
+          "inhalt": "Am ersten Minimum gleichphasiger Sender ist der Gangunterschied $\\frac{\\lambda}{2}$. Die Wege müssen genau genug berechnet werden, weil ihre Differenz klein ist. Bewertung: 1 BE für die Bedingung, 1 BE für das Ergebnis.",
+          "formel": "\\Delta s = s_1 - s_2 \\approx 4{,}29\\,\\text{mm} \\;\\Rightarrow\\; \\lambda = 2 \\cdot \\Delta s \\approx 8{,}6\\,\\text{mm}"
+        },
+        {
+          "titel": "2c) Lautstärke auf dem Weg nach außen (3 BE)",
+          "inhalt": "In M ist der Gangunterschied null, die Wellen treffen gleichphasig ein und es ist am lautesten. Nach außen wächst der Gangunterschied, bis er in $Z_1$ $\\frac{\\lambda}{2}$ beträgt: Die Wellen sind gegenphasig, der Ton ist fast ausgelöscht. Danach geht der Gangunterschied auf $\\lambda$ zu und es wird wieder lauter bis zum nächsten Maximum. Bewertung: 1 BE für M, 1 BE für $Z_1$, 1 BE für das nächste Maximum."
+        },
+        {
+          "titel": "2d) Umgepolter Sender (2 BE)",
+          "inhalt": "Die Wege nach M sind gleich lang, die Phasendifferenz $\\pi$ der Sender bleibt also erhalten. Die Wellen treffen gegenphasig ein, in M liegt jetzt ein Minimum. Bewertung: 1 BE für die gleichen Wege, 1 BE für das Minimum."
+        },
+        {
+          "titel": "3a) Maxima am Gitter (4 BE), Teil 1",
+          "inhalt": "Skizze: zwei Spalte im Abstand $g$, von beiden geht ein Strahl unter demselben Winkel $\\alpha$ zur Mittelachse aus. Weil der Schirm weit entfernt ist ($a \\gg g$), sind die Strahlen fast parallel. Das Lot vom ersten Spalt auf den Strahl des zweiten schneidet dort den Gangunterschied $\\delta$ ab. Bewertung: 1 BE für die Skizze mit parallelen Strahlen, 1 BE für den eingezeichneten Gangunterschied."
+        },
+        {
+          "titel": "3a) Maxima am Gitter (4 BE), Teil 2",
+          "inhalt": "Im rechtwinkligen Dreieck ist $g$ die Hypotenuse und $\\delta$ die Gegenkathete von $\\alpha$. Verstärkung tritt ein, wenn $\\delta$ ein ganzzahliges Vielfaches der Wellenlänge ist. Bewertung: 1 BE für den Gangunterschied, 1 BE für die Bedingung.",
+          "formel": "\\delta = g \\cdot \\sin\\alpha, \\quad \\delta = k \\cdot \\lambda \\;\\Rightarrow\\; \\sin\\alpha_k = \\frac{k \\cdot \\lambda}{g}"
+        },
+        {
+          "titel": "3b) Wellenlänge des Lasers (3 BE)",
+          "inhalt": "Gitterkonstante $g = \\frac{1\\,\\text{mm}}{300} \\approx 3{,}33 \\cdot 10^{-6}\\,\\text{m}$. Bewertung: 1 BE für die Gitterkonstante, 1 BE für den Winkel, 1 BE für die Wellenlänge.",
+          "formel": "\\tan\\alpha_1 = \\frac{0{,}298}{1{,}50} \\;\\Rightarrow\\; \\alpha_1 \\approx 11{,}2^\\circ, \\quad \\lambda = g \\cdot \\sin\\alpha_1 \\approx 6{,}50 \\cdot 10^{-7}\\,\\text{m}"
+        },
+        {
+          "titel": "4a) Kleinwinkelnäherung (5 BE), Teil 1",
+          "inhalt": "Die Formel ersetzt $\\sin\\alpha$ durch $\\tan\\alpha$. Sie liefert in 1. Ordnung etwa $662\\,\\text{nm}$ ($2\\,\\%$ zu viel) und in 2. Ordnung etwa $706\\,\\text{nm}$ ($9\\,\\%$ zu viel). Der Tangens ist immer größer als der Sinus, und der Unterschied wächst mit dem Winkel. Bewertung: 1 BE für die Näherung, 1 BE für die 1. Ordnung, 1 BE für die 2. Ordnung.",
+          "formel": "\\frac{0{,}298 \\cdot 3{,}33 \\cdot 10^{-6}}{1{,}50}\\,\\text{m} \\approx 662\\,\\text{nm}, \\quad \\frac{0{,}635 \\cdot 3{,}33 \\cdot 10^{-6}}{2 \\cdot 1{,}50}\\,\\text{m} \\approx 706\\,\\text{nm}"
+        },
+        {
+          "titel": "4a) Kleinwinkelnäherung (5 BE), Teil 2",
+          "inhalt": "Beim Doppelspalt ist $\\sin\\alpha_1 = \\frac{650 \\cdot 10^{-9}}{0{,}25 \\cdot 10^{-3}} = 0{,}0026$, also $\\alpha_1 \\approx 0{,}15^\\circ$. Sinus und Tangens sind praktisch gleich, die Formel ist zulässig. Urteil: Beim Gitter ist sie höchstens in 1. Ordnung als grobe Schätzung brauchbar, in 2. Ordnung ist sie unzulässig. Bewertung: 1 BE für den Winkel am Doppelspalt, 1 BE für das Urteil."
+        },
+        {
+          "titel": "4b) Feineres Gitter (4 BE), Teil 1",
+          "inhalt": "Vorteil: Das Maximum liegt weiter außen, ein Ablesefehler fällt dann weniger ins Gewicht. Für 1200 Linien pro Millimeter ist $g \\approx 8{,}33 \\cdot 10^{-7}\\,\\text{m}$ und der Winkel sehr groß. Eine 2. Ordnung gibt es nicht, denn $\\sin\\alpha_2 = 1{,}56$ ist unmöglich. Bewertung: 1 BE für den Vorteil, 1 BE für den Winkel.",
+          "formel": "\\sin\\alpha_1 = \\frac{6{,}50 \\cdot 10^{-7}}{8{,}33 \\cdot 10^{-7}} = 0{,}78 \\;\\Rightarrow\\; \\alpha_1 \\approx 51{,}3^\\circ"
+        },
+        {
+          "titel": "4b) Feineres Gitter (4 BE), Teil 2",
+          "inhalt": "Auf dem Schirm läge das Maximum $1{,}87\\,\\text{m}$ von der Mitte entfernt, also neben dem Schirm. Urteil: Beim jetzigen Aufbau ist der Vorschlag nicht brauchbar. Er wird sinnvoll, wenn man den Schirm auf höchstens $0{,}80\\,\\text{m}$ heranrückt und ohne Kleinwinkelnäherung rechnet. Bewertung: 1 BE für die Lage auf dem Schirm, 1 BE für das Urteil mit Bedingung.",
+          "formel": "d_1 = 1{,}50\\,\\text{m} \\cdot \\tan 51{,}3^\\circ \\approx 1{,}87\\,\\text{m}"
+        }
+      ],
+      "ergebnis": "1c) $\\lambda \\approx 8{,}55\\,\\text{mm}$, $c \\approx 342\\,\\frac{\\text{m}}{\\text{s}}$; 1d) Schnelleknoten, Druckbauch; 2b) $\\lambda \\approx 8{,}6\\,\\text{mm}$; 2d) Minimum in M; 3b) $\\lambda \\approx 650\\,\\text{nm}$; 4a) $662\\,\\text{nm}$ und $706\\,\\text{nm}$, nur beim Doppelspalt zulässig; 4b) so nicht brauchbar, erst mit $a \\le 0{,}80\\,\\text{m}$.",
+      "bild": "physik/sw-a03-wellenlaengen.svg",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 5–10"
+    },
+    {
+      "id": "sw-abituraufgaben-a04",
+      "titel": "Wahlpflicht: Optik einer Kamera",
+      "aufgabe": "Ein Hersteller stellt eine neue Kamera vor. Ihre Linsen sind entspiegelt, vor der Linse sitzt ein drehbarer Polarisationsfilter, und die Bewegung der Linse beim Scharfstellen wird mit einem Michelson-Interferometer gemessen. Alle drei Techniken nutzen, dass Licht eine Welle ist.\n\nMaterialien:\nM1: Glaslinse mit einer dünnen, durchsichtigen Schicht\nM2: Kamera mit Polarisationsfilter vor einer Wasserfläche\nM3: Interferometer zur Messung der Linsenverschiebung\n\n1 Entspiegelung\n1a) Beschreiben Sie, welche reflektierten Wellen sich in M1 überlagern und wodurch sie sich in ihrer Phase unterscheiden können. (3 BE)\n1b) Geben Sie für beide Grenzflächen an, ob bei der Reflexion ein Phasensprung auftritt, und welche Folge das für die Phasendifferenz hat. (3 BE)\n1c) Leiten Sie die kleinste Schichtdicke her, bei der sich die reflektierten Wellen für die Wellenlänge $\\lambda$ auslöschen, und berechnen Sie sie für grünes Licht. Begründen Sie, warum dabei $s = 2d$ verwendet werden darf. (5 BE)\n1d) Erklären Sie, warum die Linse trotz der Schicht rotes und blaues Licht noch schwach reflektiert. (3 BE)\n\n2 Polarisationsfilter\n2a) Beschreiben Sie, was man unter linear polarisiertem Licht versteht, und geben Sie an, was die Polarisierbarkeit über Licht aussagt. (3 BE)\n2b) Linear polarisiertes Licht trifft auf den Filter. Berechnen Sie, welcher Anteil der Intensität durchkommt, wenn Schwingungsrichtung und Durchlassrichtung den Winkel $30°$ und wenn sie den Winkel $60°$ bilden. (3 BE)\n2c) Leiten Sie die Beziehung $\\tan\\alpha = n$ für den Brewster-Winkel her und berechnen Sie ihn für Wasser. (4 BE)\n2d) Das Sonnenlicht trifft im Brewster-Winkel auf das Wasser. Begründen Sie, wie die Durchlassrichtung des Filters stehen muss, damit die Spiegelung auf dem Foto verschwindet. (2 BE)\n\n3 Messung der Verschiebung\n3a) Beschreiben Sie den Weg des Laserlichts in M3 bis zum Lichtsensor. (3 BE)\n3b) Beim Scharfstellen geht das Signal des Sensors 50-mal von Maximum zu Maximum. Berechnen Sie die Verschiebung der Linse. [Kontrollwert: $15{,}8\\,\\mu\\text{m}$] (2 BE)\n\n4 Beurteilung\n4a) Eine Fotografin steht genau frontal vor einem Schaufenster ($n = 1{,}5$) und will ihr Spiegelbild mit dem Filter entfernen. Beurteilen Sie, ob das gelingt, und geben Sie eine bessere Aufnahmerichtung an. (4 BE)\n4b) Um Kosten zu sparen, soll der Laser durch eine rote Leuchtdiode mit gleicher Wellenlänge ersetzt werden. Ihre Kohärenzlänge beträgt nur $20\\,\\mu\\text{m}$. Zu Beginn sind beide Arme gleich lang. Beurteilen Sie, ob die Messung aus 3b) damit noch möglich ist. (5 BE)",
+      "gegeben": "Schicht: $n = 1{,}38$; Glas der Linse: $n = 1{,}52$; Wasser: $n = 1{,}33$; grünes Licht: $\\lambda = 550\\,\\text{nm}$; Laser: $\\lambda = 633\\,\\text{nm}$, Kohärenzlänge $0{,}30\\,\\text{m}$",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "1a) Interferierende Wellen (3 BE)",
+          "inhalt": "Es überlagern sich die an der Oberseite der Schicht (Luft/Schicht) und die an ihrer Unterseite (Schicht/Glas) reflektierte Welle. Die zweite legt zusätzlich den Weg durch die Schicht und zurück zurück, und in der Schicht ist die Wellenlänge kleiner. Außerdem können Phasensprünge bei der Reflexion auftreten. Bewertung: 1 BE für die beiden Wellen, 1 BE für den zusätzlichen Weg mit kürzerer Wellenlänge, 1 BE für die Phasensprünge."
+        },
+        {
+          "titel": "1b) Phasensprünge (3 BE)",
+          "inhalt": "An der Oberseite trifft das Licht auf das optisch dichtere Medium ($1{,}38 > 1{,}00$): Phasensprung $\\pi$. An der Unterseite ebenfalls ($1{,}52 > 1{,}38$): Phasensprung $\\pi$. Beide Sprünge heben sich in ihrer Wirkung auf, die Phasendifferenz hängt nur noch vom Weg in der Schicht ab. Bewertung: 1 BE für die Oberseite, 1 BE für die Unterseite, 1 BE für die Folge."
+        },
+        {
+          "titel": "1c) Schichtdicke (5 BE), Teil 1",
+          "inhalt": "Das Licht fällt senkrecht ein, deshalb ist der zusätzliche Weg genau $s = 2d$. Bei schrägem Einfall gilt das nicht. In der Schicht ist die Wellenlänge $\\frac{\\lambda}{n}$. Bewertung: 1 BE für die Begründung von $2d$, 1 BE für die Wellenlänge in der Schicht."
+        },
+        {
+          "titel": "1c) Schichtdicke (5 BE), Teil 2",
+          "inhalt": "Auslöschung verlangt, dass der Weg in der Schicht eine halbe Wellenlänge ausmacht (kleinster Fall). Bewertung: 1 BE für die Bedingung, 1 BE für die Formel, 1 BE für den Wert.",
+          "formel": "2d = \\frac{1}{2} \\cdot \\frac{\\lambda}{n} \\;\\Rightarrow\\; d = \\frac{\\lambda}{4n} = \\frac{550\\,\\text{nm}}{4 \\cdot 1{,}38} \\approx 100\\,\\text{nm}"
+        },
+        {
+          "titel": "1d) Restliche Reflexion (3 BE)",
+          "inhalt": "Die Dicke passt nur zu grünem Licht. Für rotes Licht mit größerer Wellenlänge ist $2d$ weniger als eine halbe Wellenlänge in der Schicht, für blaues mehr. Die reflektierten Wellen sind dann nicht genau gegenphasig und schwächen sich nur teilweise. Bewertung: 1 BE für die feste Dicke, 1 BE für die andere Phasendifferenz, 1 BE für die unvollständige Auslöschung."
+        },
+        {
+          "titel": "2a) Polarisation (3 BE)",
+          "inhalt": "Bei linear polarisiertem Licht schwingt der Vektor $\\vec{E}$ in einer festen Richtung, die senkrecht zur Ausbreitungsrichtung steht. Weil sich Licht polarisieren lässt, muss es eine Querwelle sein. Bewertung: 1 BE für die feste Richtung, 1 BE für senkrecht zur Ausbreitung, 1 BE für die Querwelle."
+        },
+        {
+          "titel": "2b) Durchgelassene Intensität (3 BE)",
+          "inhalt": "Der Filter lässt nur den Anteil $E \\cdot \\cos\\alpha$ durch, und die Intensität ist proportional zu $E^2$. Bewertung: 1 BE für den Ansatz mit $\\cos^2\\alpha$, 1 BE für $30°$, 1 BE für $60°$.",
+          "formel": "\\cos^2 30^\\circ = 0{,}75 = 75\\,\\%, \\quad \\cos^2 60^\\circ = 0{,}25 = 25\\,\\%"
+        },
+        {
+          "titel": "2c) Brewster-Winkel (4 BE), Teil 1",
+          "inhalt": "Im Brewster-Winkel stehen reflektierter und gebrochener Strahl senkrecht aufeinander. Der reflektierte Strahl bildet mit dem Lot den Winkel $\\alpha$, also gilt $\\alpha + 90° + \\beta = 180°$ und damit $\\beta = 90° - \\alpha$. Bewertung: 1 BE für den rechten Winkel, 1 BE für $\\beta$."
+        },
+        {
+          "titel": "2c) Brewster-Winkel (4 BE), Teil 2",
+          "inhalt": "Einsetzen in das Brechungsgesetz für den Übergang von Luft in Wasser. Bewertung: 1 BE für die Herleitung, 1 BE für den Winkel.",
+          "formel": "n = \\frac{\\sin\\alpha}{\\sin(90^\\circ - \\alpha)} = \\frac{\\sin\\alpha}{\\cos\\alpha} = \\tan\\alpha \\;\\Rightarrow\\; \\alpha = \\arctan 1{,}33 \\approx 53{,}1^\\circ"
+        },
+        {
+          "titel": "2d) Stellung des Filters (2 BE)",
+          "inhalt": "Das reflektierte Licht ist linear polarisiert, $\\vec{E}$ steht senkrecht zur Einfallsebene, also waagerecht und parallel zur Wasserfläche. Die Durchlassrichtung muss senkrecht dazu stehen, also in der Einfallsebene liegen. Dann kommt von der Spiegelung nichts durch. Bewertung: 1 BE für die Richtung von $\\vec{E}$, 1 BE für die Stellung des Filters."
+        },
+        {
+          "titel": "3a) Weg des Lichts (3 BE)",
+          "inhalt": "Der Strahlteiler teilt das Laserlicht: Ein Teil geht hindurch zum festen Spiegel $S_2$, der andere wird zum beweglichen Spiegel $S_1$ reflektiert. Beide Spiegel werfen das Licht zurück. Am Strahlteiler werden beide Teilbündel wieder zusammengeführt und überlagern sich am Lichtsensor. Bewertung: 1 BE für das Aufteilen, 1 BE für die Reflexion an den Spiegeln, 1 BE für die Überlagerung."
+        },
+        {
+          "titel": "3b) Verschiebung (2 BE)",
+          "inhalt": "Der Weg ändert sich um das Doppelte der Verschiebung, ein Wechsel entspricht also $\\frac{\\lambda}{2}$. Bewertung: 1 BE für den Ansatz, 1 BE für das Ergebnis.",
+          "formel": "s = k \\cdot \\frac{\\lambda}{2} = 50 \\cdot \\frac{633\\,\\text{nm}}{2} \\approx 15{,}8\\,\\mu\\text{m}"
+        },
+        {
+          "titel": "4a) Schaufenster (4 BE), Teil 1",
+          "inhalt": "Bei frontaler Aufnahme trifft das Licht senkrecht auf die Scheibe. Dann gibt es keine Einfallsebene, die eine Schwingungsrichtung auszeichnet, und das reflektierte Licht wird nicht polarisiert. Der Filter schwächt das Spiegelbild in jeder Stellung gleich und kann es nicht gezielt entfernen. Bewertung: 1 BE für den Einfallswinkel null, 1 BE für die fehlende Polarisation."
+        },
+        {
+          "titel": "4a) Schaufenster (4 BE), Teil 2",
+          "inhalt": "Besser ist eine Aufnahme schräg zur Scheibe, ungefähr im Brewster-Winkel zum Lot. Dort ist das reflektierte Licht polarisiert und der passend gedrehte Filter löscht es aus. Urteil: Frontal gelingt es nicht. Bewertung: 1 BE für den Winkel, 1 BE für das Urteil.",
+          "formel": "\\alpha = \\arctan 1{,}5 \\approx 56^\\circ"
+        },
+        {
+          "titel": "4b) Leuchtdiode statt Laser (5 BE), Teil 1",
+          "inhalt": "Interferenz ist nur zu sehen, solange der Gangunterschied kleiner ist als die Kohärenzlänge. Bei der Verschiebung aus 3b) beträgt der Gangunterschied $2 \\cdot 15{,}8\\,\\mu\\text{m} \\approx 31{,}7\\,\\mu\\text{m}$. Beim Laser ist das weit unter $0{,}30\\,\\text{m}$, bei der Leuchtdiode mehr als $20\\,\\mu\\text{m}$. Bewertung: 1 BE für die Bedingung, 1 BE für den doppelten Weg, 1 BE für den Vergleich."
+        },
+        {
+          "titel": "4b) Leuchtdiode statt Laser (5 BE), Teil 2",
+          "inhalt": "Mit der Leuchtdiode sieht man anfangs Maxima und Minima, sie werden aber immer schwächer und verschwinden ab etwa $10\\,\\mu\\text{m}$ Verschiebung, also nach rund 31 Wechseln. Danach lässt sich nicht weiterzählen. Urteil: Die Messung aus 3b) ist mit der Leuchtdiode nicht möglich, der Laser ist nötig. Bewertung: 1 BE für die mögliche Verschiebung, 1 BE für das Urteil.",
+          "formel": "s_{max} = \\frac{20\\,\\mu\\text{m}}{2} = 10\\,\\mu\\text{m}, \\quad k = \\frac{10\\,\\mu\\text{m}}{0{,}3165\\,\\mu\\text{m}} \\approx 31"
+        }
+      ],
+      "ergebnis": "1b) an beiden Flächen ein Sprung; 1c) $d = \\frac{\\lambda}{4n} \\approx 100\\,\\text{nm}$; 2b) $75\\,\\%$ und $25\\,\\%$; 2c) $53{,}1°$; 2d) Durchlassrichtung in der Einfallsebene; 3b) $15{,}8\\,\\mu\\text{m}$; 4a) frontal nicht, besser unter etwa $56°$; 4b) nicht möglich, nur bis etwa $10\\,\\mu\\text{m}$.",
+      "bild": "physik/sw-a04-kamera.svg",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 12–13"
+    }
+  ]
+}
