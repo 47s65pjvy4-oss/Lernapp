@@ -1,0 +1,731 @@
+{
+  "id": "ph1-feldkonzept",
+  "titel": "Feldkonzept für elektrische und magnetische Felder",
+  "bereich": "Felder, Induktion und Wechselspannung",
+  "baustein": "pflicht",
+  "lehrplan": {
+    "quelle": "Physik_SekII.pdf, S. 55",
+    "inhalte": [
+      "Grundeigenschaften statischer elektrischer und magnetischer Felder",
+      "Feldlinienbilder elektrischer und magnetischer Felder, darunter homogenes Feld und Radialfeld",
+      {
+        "text": "Superposition von Feldern, zum Beispiel elektrischer Dipol und zwei Stabmagnete",
+        "unter": [
+          "zwei Feldvektoren zeichnerisch addieren",
+          "zwei Feldvektoren rechnerisch addieren, wenn sie parallel oder senkrecht zueinander stehen"
+        ]
+      },
+      "Influenz und Polarisation (vor allem im Dielektrikum) als Beispiele elektrischer Wechselwirkung",
+      "Magnetisierung",
+      "Coulomb-Gesetz",
+      "Definition der elektrischen Feldstärke $\\vec{E}$",
+      "Definition der magnetischen Flussdichte $\\vec{B}$"
+    ],
+    "hinweise": [
+      "Das Feldkonzept wird als Nahwirkungstheorie einer Wechselwirkung verstanden.",
+      "Ladung (physikalische Größe) und Ladungsträger (Körper) sind begrifflich zu unterscheiden.",
+      "Elektrische und magnetische Felder werden im Vergleich betrachtet.",
+      "Das Coulomb-Gesetz muss nicht experimentell hergeleitet werden. Es reicht auch, die Formel und ihre Abhängigkeiten zu deuten.",
+      "Die Analogie zum Gravitationsfeld ist nur vorgesehen, wenn der Wahlpflichtbaustein „Gravitation“ gewählt wurde."
+    ]
+  },
+  "karten": [
+    {
+      "id": "ph1-feldkonzept-k01",
+      "frage": "Wie erklärt das Feldkonzept, dass eine Ladung auf eine andere Ladung eine Kraft ausübt?",
+      "antwort": "Jede Ladung ist von einem elektrischen Feld umgeben. Befindet sich eine andere Ladung in diesem Feld, wirkt dort eine Kraft auf sie.",
+      "tags": [
+        "E-Feld"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 2"
+    },
+    {
+      "id": "ph1-feldkonzept-k02",
+      "frage": "Vergleiche die Kraftrichtung auf eine positive und eine negative Probeladung im selben elektrischen Feld.",
+      "antwort": "Auf die positive Probeladung wirkt die Kraft in Richtung der Feldlinien, auf die negative entgegen der Feldlinienrichtung.",
+      "tags": [
+        "E-Feld"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 2"
+    },
+    {
+      "id": "ph1-feldkonzept-k03",
+      "frage": "Was versteht man unter Influenz?",
+      "antwort": "Influenz ist die Verschiebung von Ladungen in einem Leiter durch ein äußeres elektrisches Feld.",
+      "tags": [
+        "E-Feld"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 2"
+    },
+    {
+      "id": "ph1-feldkonzept-k04",
+      "frage": "Warum stehen elektrische Feldlinien senkrecht auf einer Leiteroberfläche?",
+      "antwort": "Träfen sie schräg auf, würden die Ladungen im Leiter entlang der Oberfläche verschoben. Das geschieht so lange, bis die Feldlinien senkrecht stehen.",
+      "tags": [
+        "E-Feld"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 2"
+    },
+    {
+      "id": "ph1-feldkonzept-k05",
+      "frage": "Wie ist die elektrische Feldstärke definiert?",
+      "antwort": "Sie ist der Quotient aus der Kraft auf eine Probeladung und dieser Probeladung.",
+      "formel": "\\vec{E} = \\frac{\\vec{F}}{q}",
+      "tags": [
+        "E-Feld"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 2"
+    },
+    {
+      "id": "ph1-feldkonzept-k06",
+      "frage": "Welche Einheit hat die elektrische Feldstärke?",
+      "antwort": "Newton pro Coulomb.",
+      "formel": "[E] = 1\\,\\frac{\\text{N}}{\\text{C}}",
+      "tags": [
+        "E-Feld"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 2"
+    },
+    {
+      "id": "ph1-feldkonzept-k07",
+      "frage": "Typischer Fehler: „Verdoppelt man die Probeladung $q$, halbiert sich wegen $E = \\frac{F}{q}$ die Feldstärke.“ Was ist daran falsch?",
+      "antwort": "Mit $q$ verdoppelt sich auch die Kraft $F$. Der Quotient bleibt gleich, die Feldstärke hängt also nicht von der Probeladung ab.",
+      "tags": [
+        "E-Feld",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 2"
+    },
+    {
+      "id": "ph1-feldkonzept-k08",
+      "frage": "Wie ist die Richtung der elektrischen Feldstärke festgelegt?",
+      "antwort": "Sie stimmt mit der Richtung der Kraft auf eine positive Probeladung überein.",
+      "tags": [
+        "E-Feld"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 2"
+    },
+    {
+      "id": "ph1-feldkonzept-k09",
+      "frage": "Welche Größe des Schwerefelds entspricht der elektrischen Feldstärke?",
+      "antwort": "Der Ortsfaktor $g$. Bei ihm wird die Gewichtskraft $G$ durch die Masse $m$ geteilt, bei der Feldstärke die elektrische Kraft durch die Ladung.",
+      "formel": "g = \\frac{G}{m} \\quad\\leftrightarrow\\quad E = \\frac{F}{q}",
+      "tags": [
+        "E-Feld",
+        "Analogie"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 2"
+    },
+    {
+      "id": "ph1-feldkonzept-k10",
+      "frage": "Was gibt die Flächenladungsdichte $\\sigma$ an?",
+      "antwort": "Sie gibt an, wie viel Ladung $Q$ pro Fläche $A$ sitzt. Ihre Einheit ist Coulomb pro Quadratmeter.",
+      "formel": "\\sigma = \\frac{Q}{A}, \\quad [\\sigma] = 1\\,\\frac{\\text{C}}{\\text{m}^2}",
+      "tags": [
+        "E-Feld"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 2"
+    },
+    {
+      "id": "ph1-feldkonzept-k11",
+      "frage": "Warum ist die Flächenladungsdichte auf den Platten eines geladenen Kondensators konstant?",
+      "antwort": "Die Ladungen $+Q$ und $-Q$ werden auf die Innenseiten der Platten gezogen. Dort verteilen sie sich gleichmäßig.",
+      "tags": [
+        "E-Feld"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 2"
+    },
+    {
+      "id": "ph1-feldkonzept-k12",
+      "frage": "Wie hängen Flächenladungsdichte und elektrische Feldstärke zusammen?",
+      "antwort": "Sie sind proportional zueinander. Der Proportionalitätsfaktor ist die elektrische Feldkonstante $\\varepsilon_0$.",
+      "formel": "\\sigma = \\varepsilon_0 \\cdot E",
+      "tags": [
+        "E-Feld"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 2"
+    },
+    {
+      "id": "ph1-feldkonzept-k13",
+      "frage": "An welchen Orten gilt $\\sigma = \\varepsilon_0 \\cdot E$?",
+      "antwort": "An der Oberfläche eines Leiters und im Kondensator.",
+      "tags": [
+        "E-Feld"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 2"
+    },
+    {
+      "id": "ph1-feldkonzept-k14",
+      "frage": "Welche Folge hat es für die Feldstärke im Kondensator, wenn sich bei gleicher Plattenfläche die Ladung verdoppelt?",
+      "antwort": "Die Flächenladungsdichte verdoppelt sich. Wegen $E \\sim \\sigma$ verdoppelt sich auch die Feldstärke.",
+      "tags": [
+        "E-Feld"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 2"
+    },
+    {
+      "id": "ph1-feldkonzept-k15",
+      "frage": "Wie ändert sich die Kraft zwischen zwei geladenen Kugeln, wenn man den Abstand ihrer Mittelpunkte verdoppelt?",
+      "antwort": "Sie sinkt auf ein Viertel, denn sie ist umgekehrt proportional zum Quadrat des Abstands.",
+      "formel": "F \\sim \\frac{1}{r^2}",
+      "tags": [
+        "Coulomb"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 2"
+    },
+    {
+      "id": "ph1-feldkonzept-k16",
+      "frage": "Typischer Fehler: Von wo aus misst man bei geladenen Kugeln den Abstand $r$?",
+      "antwort": "Von Kugelmittelpunkt zu Kugelmittelpunkt, nicht von Oberfläche zu Oberfläche.",
+      "tags": [
+        "Coulomb",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 2"
+    },
+    {
+      "id": "ph1-feldkonzept-k17",
+      "frage": "Wie hängt die Kraft zwischen zwei Ladungen von der Größe der Ladungen ab?",
+      "antwort": "Sie ist proportional zum Produkt der beiden Ladungen.",
+      "formel": "F \\sim Q \\cdot q",
+      "tags": [
+        "Coulomb"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 2"
+    },
+    {
+      "id": "ph1-feldkonzept-k18",
+      "frage": "Wie lautet das Coulomb-Gesetz?",
+      "antwort": "Die Kraft zwischen zwei Ladungen ist proportional zum Produkt der Ladungen und umgekehrt proportional zum Quadrat ihres Abstands.",
+      "formel": "F = k \\cdot \\frac{Q \\cdot q}{r^2} = \\frac{1}{4\\pi\\varepsilon_0} \\cdot \\frac{Q \\cdot q}{r^2}",
+      "tags": [
+        "Coulomb"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 3"
+    },
+    {
+      "id": "ph1-feldkonzept-k19",
+      "frage": "Welchen Wert hat die Konstante $k$ im Coulomb-Gesetz?",
+      "antwort": "Rund $9 \\cdot 10^9$ in der Einheit Newton mal Quadratmeter pro Quadratcoulomb.",
+      "formel": "k = 9 \\cdot 10^{9}\\,\\frac{\\text{N}\\,\\text{m}^2}{\\text{C}^2}",
+      "tags": [
+        "Coulomb"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 3"
+    },
+    {
+      "id": "ph1-feldkonzept-k20",
+      "frage": "Wie hängt die Konstante $k$ mit der elektrischen Feldkonstante zusammen?",
+      "antwort": "$k$ ist der Kehrwert von $4\\pi\\varepsilon_0$.",
+      "formel": "k = \\frac{1}{4\\pi\\varepsilon_0}",
+      "tags": [
+        "Coulomb"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 3"
+    },
+    {
+      "id": "ph1-feldkonzept-k21",
+      "frage": "Was haben Coulomb-Gesetz und newtonsches Gravitationsgesetz gemeinsam?",
+      "antwort": "Beide Kräfte sind proportional zum Produkt zweier Größen und zu $\\frac{1}{r^2}$. An die Stelle der Ladungen treten bei der Gravitation die Massen.",
+      "formel": "F = k \\cdot \\frac{Q \\cdot q}{r^2} \\quad\\leftrightarrow\\quad G = \\gamma \\cdot \\frac{M \\cdot m}{r^2}",
+      "tags": [
+        "Coulomb",
+        "Analogie"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 3"
+    },
+    {
+      "id": "ph1-feldkonzept-k22",
+      "frage": "Worin unterscheiden sich elektrische Kraft und Gravitationskraft zwischen geladenen Teilchen vor allem?",
+      "antwort": "In der Größenordnung: Die elektrische Kraft ist um sehr viele Zehnerpotenzen größer.",
+      "tags": [
+        "Coulomb",
+        "Analogie"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 3"
+    },
+    {
+      "id": "ph1-feldkonzept-k23",
+      "frage": "Warum steht in der Formel für die Flächenladungsdichte einer geladenen Kugel der Term $4\\pi r^2$?",
+      "antwort": "Die Ladung $Q$ verteilt sich auf die Kugeloberfläche. Deren Flächeninhalt ist $A = 4\\pi r^2$.",
+      "formel": "\\sigma = \\frac{Q}{4\\pi r^2}",
+      "tags": [
+        "Coulomb"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 3"
+    },
+    {
+      "id": "ph1-feldkonzept-k24",
+      "frage": "Wie berechnet man die Feldstärke im Abstand $r$ vom Mittelpunkt einer geladenen Kugel?",
+      "antwort": "Man setzt $\\sigma = \\frac{Q}{4\\pi r^2}$ in $E = \\frac{\\sigma}{\\varepsilon_0}$ ein.",
+      "formel": "E = \\frac{1}{4\\pi\\varepsilon_0} \\cdot \\frac{Q}{r^2}",
+      "tags": [
+        "Coulomb"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 3"
+    },
+    {
+      "id": "ph1-feldkonzept-k25",
+      "frage": "Vergleiche die Feldlinien einer positiv und einer negativ geladenen Kugel.",
+      "antwort": "Beide Felder verlaufen radial. Bei der positiven Kugel zeigen die Feldlinien nach außen, bei der negativen zur Kugel hin.",
+      "tags": [
+        "E-Feld"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 3"
+    },
+    {
+      "id": "ph1-feldkonzept-k26",
+      "frage": "Was besagt das Superpositionsprinzip für elektrische Felder?",
+      "antwort": "Die Feldstärken mehrerer Punktladungen addieren sich vektoriell zur Gesamtfeldstärke. Für die Kräfte auf eine Probeladung gilt dasselbe.",
+      "formel": "\\vec{E} = \\vec{E}_1 + \\vec{E}_2",
+      "tags": [
+        "E-Feld"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 3"
+    },
+    {
+      "id": "ph1-feldkonzept-k27",
+      "frage": "Typischer Fehler: Warum darf man bei zwei Punktladungen nicht einfach die Beträge der Feldstärken addieren?",
+      "antwort": "Feldstärken sind Vektoren, ihre Richtung zählt mit. Bei entgegengesetzter Richtung schwächen sie sich ab und können sich sogar aufheben.",
+      "tags": [
+        "E-Feld",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 3"
+    },
+    {
+      "id": "ph1-feldkonzept-k28",
+      "frage": "Was versteht man unter der Lorentzkraft?",
+      "antwort": "Die Kraft auf geladene Teilchen, die sich im Magnetfeld senkrecht zu den Feldlinien bewegen.",
+      "tags": [
+        "B-Feld"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 4"
+    },
+    {
+      "id": "ph1-feldkonzept-k29",
+      "frage": "Welcher Finger steht bei der Drei-Finger-Regel wofür?",
+      "antwort": "Der Daumen zeigt in Bewegungsrichtung, der Zeigefinger in Richtung des Magnetfelds. Der senkrecht dazu ausgestreckte Mittelfinger zeigt in Richtung der Lorentzkraft.",
+      "tags": [
+        "B-Feld"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 4"
+    },
+    {
+      "id": "ph1-feldkonzept-k30",
+      "frage": "Wann benutzt man bei der Drei-Finger-Regel die linke und wann die rechte Hand, wenn der Daumen in Bewegungsrichtung der Teilchen zeigt?",
+      "antwort": "Die linke Hand gilt für negativ geladene Teilchen, zum Beispiel Elektronen. Die rechte Hand gilt für positiv geladene Teilchen.",
+      "tags": [
+        "B-Feld"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 4"
+    },
+    {
+      "id": "ph1-feldkonzept-k31",
+      "frage": "Typischer Fehler: Ein Proton und ein Elektron fliegen in gleicher Richtung senkrecht zu den Feldlinien. Wirkt die Lorentzkraft auf beide in dieselbe Richtung?",
+      "antwort": "Nein, die Kräfte sind entgegengesetzt gerichtet. Beim positiven Proton gilt die rechte, beim negativen Elektron die linke Hand.",
+      "tags": [
+        "B-Feld",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 4"
+    },
+    {
+      "id": "ph1-feldkonzept-k32",
+      "frage": "Wie hängt die magnetische Kraft auf einen Leiter von Stromstärke $I$ und wirksamer Leiterlänge $s$ ab?",
+      "antwort": "Sie ist zu beiden Größen proportional.",
+      "formel": "F \\sim I, \\quad F \\sim s",
+      "tags": [
+        "B-Feld"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 4"
+    },
+    {
+      "id": "ph1-feldkonzept-k33",
+      "frage": "Wie ist der Betrag der magnetischen Flussdichte definiert?",
+      "antwort": "Er ist die Kraft auf den Leiter, geteilt durch das Produkt aus Stromstärke und wirksamer Leiterlänge.",
+      "formel": "B = \\frac{F}{I \\cdot s}",
+      "tags": [
+        "B-Feld"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 4"
+    },
+    {
+      "id": "ph1-feldkonzept-k34",
+      "frage": "Welche Einheit hat die magnetische Flussdichte?",
+      "antwort": "Tesla. Ein Tesla ist ein Newton pro Ampere und Meter.",
+      "formel": "[B] = 1\\,\\frac{\\text{N}}{\\text{A}\\,\\text{m}} = 1\\,\\text{T}",
+      "tags": [
+        "B-Feld"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 4"
+    },
+    {
+      "id": "ph1-feldkonzept-k35",
+      "frage": "Warum eignet sich der Quotient $\\frac{F}{I \\cdot s}$ als Maß für die Stärke eines Magnetfelds?",
+      "antwort": "Weil $F$ proportional zu $I$ und zu $s$ ist, bleibt er konstant. Er hängt damit nur vom Feld ab, nicht vom verwendeten Leiter.",
+      "tags": [
+        "B-Feld"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 4"
+    },
+    {
+      "id": "ph1-feldkonzept-k36",
+      "frage": "Typischer Fehler: Zeigt die magnetische Flussdichte $\\vec{B}$ in Richtung der Kraft auf den Leiter?",
+      "antwort": "Nein, $\\vec{B}$ zeigt in Richtung der magnetischen Feldlinien. Die Kraft steht senkrecht dazu.",
+      "tags": [
+        "B-Feld",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 4"
+    },
+    {
+      "id": "ph1-feldkonzept-k37",
+      "frage": "Vergleiche die Definitionen von elektrischer Feldstärke und magnetischer Flussdichte.",
+      "antwort": "Beide teilen eine Kraft durch die Größen des Probekörpers, von denen sie abhängt. Beim E-Feld ist das die Ladung $q$, beim B-Feld das Produkt $I \\cdot s$.",
+      "formel": "E = \\frac{F}{q} \\quad\\leftrightarrow\\quad B = \\frac{F}{I \\cdot s}",
+      "tags": [
+        "E-Feld",
+        "B-Feld",
+        "Analogie"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 2 und S. 4"
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "ph1-feldkonzept-a01",
+      "titel": "Feldstärke und Kraft auf eine Probeladung",
+      "aufgabe": "Auf eine Probeladung $q_1$ wirkt an einem Punkt eines elektrischen Feldes die Kraft $F_1$. a) Berechnen Sie die Feldstärke an diesem Punkt. b) Berechnen Sie die Kraft auf eine Ladung $q_2$ am selben Punkt. c) Geben Sie an, wie sich die Kraftrichtung ändert, wenn $q_2$ negativ ist.",
+      "gegeben": "$q_1 = 2{,}0 \\cdot 10^{-6}\\,\\text{C}$, $F_1 = 6{,}0 \\cdot 10^{-3}\\,\\text{N}$, $q_2 = 5{,}0 \\cdot 10^{-6}\\,\\text{C}$",
+      "schwierigkeit": 1,
+      "schritte": [
+        {
+          "titel": "a) Definition anwenden",
+          "inhalt": "Die Feldstärke ist Kraft durch Probeladung.",
+          "formel": "E = \\frac{F_1}{q_1} = \\frac{6{,}0 \\cdot 10^{-3}\\,\\text{N}}{2{,}0 \\cdot 10^{-6}\\,\\text{C}} = 3{,}0 \\cdot 10^{3}\\,\\frac{\\text{N}}{\\text{C}}"
+        },
+        {
+          "titel": "b) Nach der Kraft umstellen",
+          "inhalt": "Die Feldstärke hängt nicht von der Probeladung ab, der Wert aus a) gilt also auch für $q_2$.",
+          "formel": "F_2 = q_2 \\cdot E = 5{,}0 \\cdot 10^{-6}\\,\\text{C} \\cdot 3{,}0 \\cdot 10^{3}\\,\\frac{\\text{N}}{\\text{C}} = 1{,}5 \\cdot 10^{-2}\\,\\text{N}"
+        },
+        {
+          "titel": "c) Richtung angeben",
+          "inhalt": "$\\vec{E}$ zeigt in Richtung der Kraft auf eine positive Probeladung. Bei negativer Ladung kehrt sich die Kraftrichtung um, sie zeigt dann entgegen den Feldlinien."
+        }
+      ],
+      "ergebnis": "a) $E = 3{,}0 \\cdot 10^{3}\\,\\frac{\\text{N}}{\\text{C}}$; b) $F_2 = 1{,}5 \\cdot 10^{-2}\\,\\text{N}$; c) Die Richtung kehrt sich um.",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Zusammenfassung.pdf, S. 2"
+    },
+    {
+      "id": "ph1-feldkonzept-a02",
+      "titel": "Feldstärke im Kondensator",
+      "aufgabe": "Ein Plattenkondensator mit der Plattenfläche $A$ trägt die Ladung $Q$. a) Bestimmen Sie die elektrische Feldkonstante $\\varepsilon_0$ aus der Konstante $k$ des Coulomb-Gesetzes. b) Berechnen Sie die Flächenladungsdichte und die Feldstärke im Kondensator. c) Erläutern Sie, wie sich die Feldstärke ändert, wenn dieselbe Ladung auf Platten mit doppelter Fläche sitzt.",
+      "gegeben": "$A = 0{,}020\\,\\text{m}^2$, $Q = 4{,}0 \\cdot 10^{-8}\\,\\text{C}$, $k = 9 \\cdot 10^{9}\\,\\frac{\\text{N}\\,\\text{m}^2}{\\text{C}^2}$",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "a) Feldkonstante bestimmen",
+          "inhalt": "Aus $k = \\frac{1}{4\\pi\\varepsilon_0}$ folgt:",
+          "formel": "\\varepsilon_0 = \\frac{1}{4\\pi k} = \\frac{1}{4\\pi \\cdot 9 \\cdot 10^{9}}\\,\\frac{\\text{C}^2}{\\text{N}\\,\\text{m}^2} \\approx 8{,}84 \\cdot 10^{-12}\\,\\frac{\\text{C}^2}{\\text{N}\\,\\text{m}^2}"
+        },
+        {
+          "titel": "b) Flächenladungsdichte",
+          "inhalt": "Ladung durch Plattenfläche teilen.",
+          "formel": "\\sigma = \\frac{Q}{A} = \\frac{4{,}0 \\cdot 10^{-8}\\,\\text{C}}{0{,}020\\,\\text{m}^2} = 2{,}0 \\cdot 10^{-6}\\,\\frac{\\text{C}}{\\text{m}^2}"
+        },
+        {
+          "titel": "b) Feldstärke",
+          "inhalt": "$\\sigma = \\varepsilon_0 \\cdot E$ nach $E$ umstellen.",
+          "formel": "E = \\frac{\\sigma}{\\varepsilon_0} = \\frac{2{,}0 \\cdot 10^{-6}}{8{,}84 \\cdot 10^{-12}}\\,\\frac{\\text{N}}{\\text{C}} \\approx 2{,}3 \\cdot 10^{5}\\,\\frac{\\text{N}}{\\text{C}}"
+        },
+        {
+          "titel": "c) Einfluss der Fläche",
+          "inhalt": "Bei doppelter Fläche und gleicher Ladung halbiert sich $\\sigma = \\frac{Q}{A}$. Wegen $E \\sim \\sigma$ halbiert sich auch die Feldstärke."
+        }
+      ],
+      "ergebnis": "a) $\\varepsilon_0 \\approx 8{,}84 \\cdot 10^{-12}\\,\\frac{\\text{C}^2}{\\text{N}\\,\\text{m}^2}$; b) $\\sigma = 2{,}0 \\cdot 10^{-6}\\,\\frac{\\text{C}}{\\text{m}^2}$, $E \\approx 2{,}3 \\cdot 10^{5}\\,\\frac{\\text{N}}{\\text{C}}$; c) $E$ halbiert sich.",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Zusammenfassung.pdf, S. 2–3"
+    },
+    {
+      "id": "ph1-feldkonzept-a03",
+      "titel": "Coulomb-Kraft und Abstand",
+      "aufgabe": "Zwei kleine, positiv geladene Kugeln haben den Mittelpunktsabstand $r_1$. a) Berechnen Sie die Kraft zwischen den Kugeln. b) Der Abstand wird auf $r_2$ vergrößert. Bestimmen Sie die neue Kraft, ohne das Coulomb-Gesetz vollständig neu auszurechnen. c) Erläutern Sie, wie man beide Ladungen ändern könnte, um beim Abstand $r_2$ wieder die ursprüngliche Kraft zu erhalten.",
+      "gegeben": "$Q = 3{,}0 \\cdot 10^{-8}\\,\\text{C}$, $q = 2{,}0 \\cdot 10^{-8}\\,\\text{C}$, $r_1 = 0{,}10\\,\\text{m}$, $r_2 = 0{,}30\\,\\text{m}$, $k = 9 \\cdot 10^{9}\\,\\frac{\\text{N}\\,\\text{m}^2}{\\text{C}^2}$",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "a) Coulomb-Gesetz einsetzen",
+          "inhalt": "",
+          "formel": "F_1 = k \\cdot \\frac{Q \\cdot q}{r_1^2} = 9 \\cdot 10^{9} \\cdot \\frac{3{,}0 \\cdot 10^{-8} \\cdot 2{,}0 \\cdot 10^{-8}}{0{,}10^2}\\,\\text{N} = 5{,}4 \\cdot 10^{-4}\\,\\text{N}"
+        },
+        {
+          "titel": "b) Proportionalität nutzen",
+          "inhalt": "Der Abstand wird verdreifacht. Wegen $F \\sim \\frac{1}{r^2}$ sinkt die Kraft auf ein Neuntel.",
+          "formel": "F_2 = \\frac{F_1}{3^2} = \\frac{5{,}4 \\cdot 10^{-4}\\,\\text{N}}{9} = 6{,}0 \\cdot 10^{-5}\\,\\text{N}"
+        },
+        {
+          "titel": "c) Ladungen anpassen",
+          "inhalt": "Die Kraft muss wieder neunmal so groß werden. Wegen $F \\sim Q \\cdot q$ muss sich das Produkt der Ladungen verneunfachen, zum Beispiel indem man beide Ladungen verdreifacht."
+        }
+      ],
+      "ergebnis": "a) $F_1 = 5{,}4 \\cdot 10^{-4}\\,\\text{N}$; b) $F_2 = 6{,}0 \\cdot 10^{-5}\\,\\text{N}$; c) zum Beispiel beide Ladungen verdreifachen.",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Zusammenfassung.pdf, S. 2–3"
+    },
+    {
+      "id": "ph1-feldkonzept-a04",
+      "titel": "Coulomb-Gesetz und Gravitationsgesetz",
+      "aufgabe": "Vergleichen Sie das Coulomb-Gesetz mit dem newtonschen Gravitationsgesetz. Gehen Sie auf die beteiligten Größen, die Abhängigkeit vom Abstand und die Größenordnung der Kräfte ein.",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "Gesetze gegenüberstellen",
+          "inhalt": "",
+          "formel": "F = k \\cdot \\frac{Q \\cdot q}{r^2} \\quad\\text{und}\\quad G = \\gamma \\cdot \\frac{M \\cdot m}{r^2}"
+        },
+        {
+          "titel": "Beteiligte Größen",
+          "inhalt": "Beide Kräfte sind proportional zu einem Produkt: beim Coulomb-Gesetz aus zwei Ladungen, beim Gravitationsgesetz aus zwei Massen. Dazu kommt jeweils eine Konstante, $k$ oder $\\gamma$."
+        },
+        {
+          "titel": "Abhängigkeit vom Abstand",
+          "inhalt": "Hier stimmen beide überein: Die Kraft ist proportional zu $\\frac{1}{r^2}$. Bei doppeltem Abstand bleibt jeweils ein Viertel der Kraft."
+        },
+        {
+          "titel": "Größenordnung",
+          "inhalt": "Zwischen geladenen Teilchen ist die elektrische Kraft um sehr viele Zehnerpotenzen größer als die Gravitationskraft."
+        },
+        {
+          "titel": "Fazit",
+          "inhalt": "Die mathematische Form ist gleich, daher die Analogie. Ursache und Größenordnung der Kräfte sind verschieden."
+        }
+      ],
+      "ergebnis": "Gleiche Form mit Produkt und $\\frac{1}{r^2}$, aber Ladungen statt Massen und eine sehr viel größere elektrische Kraft.",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Zusammenfassung.pdf, S. 3"
+    },
+    {
+      "id": "ph1-feldkonzept-a05",
+      "titel": "Herleitung des Coulomb-Gesetzes",
+      "aufgabe": "Eine Kugel trägt die Ladung $Q$. Leiten Sie aus $\\sigma = \\varepsilon_0 \\cdot E$ einen Term für die Feldstärke im Abstand $r$ vom Kugelmittelpunkt her. Zeigen Sie damit, dass $k = \\frac{1}{4\\pi\\varepsilon_0}$ gilt.",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "Flächenladungsdichte",
+          "inhalt": "Denkt man sich die Ladung $Q$ gleichmäßig auf einer Kugelfläche mit Radius $r$ verteilt, ist $A = 4\\pi r^2$.",
+          "formel": "\\sigma = \\frac{Q}{A} = \\frac{Q}{4\\pi r^2}"
+        },
+        {
+          "titel": "Feldstärke",
+          "inhalt": "In $E = \\frac{\\sigma}{\\varepsilon_0}$ einsetzen.",
+          "formel": "E = \\frac{\\sigma}{\\varepsilon_0} = \\frac{1}{4\\pi\\varepsilon_0} \\cdot \\frac{Q}{r^2}"
+        },
+        {
+          "titel": "Kraft auf eine Probeladung",
+          "inhalt": "Mit $F = q \\cdot E$ folgt:",
+          "formel": "F = q \\cdot E = \\frac{1}{4\\pi\\varepsilon_0} \\cdot \\frac{q \\cdot Q}{r^2}"
+        },
+        {
+          "titel": "Vergleich",
+          "inhalt": "Der Vergleich mit $F = k \\cdot \\frac{Q \\cdot q}{r^2}$ liefert den Vorfaktor.",
+          "formel": "k = \\frac{1}{4\\pi\\varepsilon_0}"
+        }
+      ],
+      "ergebnis": "$E = \\frac{1}{4\\pi\\varepsilon_0} \\cdot \\frac{Q}{r^2}$ und $k = \\frac{1}{4\\pi\\varepsilon_0}$",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Zusammenfassung.pdf, S. 2–3"
+    },
+    {
+      "id": "ph1-feldkonzept-a06",
+      "titel": "Überlagerung im rechten Winkel",
+      "aufgabe": "Zwei positive Punktladungen $Q_1$ und $Q_2$ haben von einem Punkt P jeweils den Abstand $r$. Die Verbindungslinien von P zu den beiden Ladungen stehen senkrecht aufeinander. a) Berechnen Sie die Beträge der Feldstärken, die jede Ladung allein in P erzeugt. b) Bestimmen Sie Betrag und Richtung der Gesamtfeldstärke in P.",
+      "gegeben": "$Q_1 = 3{,}0 \\cdot 10^{-8}\\,\\text{C}$, $Q_2 = 4{,}0 \\cdot 10^{-8}\\,\\text{C}$, $r = 0{,}10\\,\\text{m}$, $k = 9 \\cdot 10^{9}\\,\\frac{\\text{N}\\,\\text{m}^2}{\\text{C}^2}$",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "a) Feldstärke der ersten Ladung",
+          "inhalt": "",
+          "formel": "E_1 = k \\cdot \\frac{Q_1}{r^2} = 9 \\cdot 10^{9} \\cdot \\frac{3{,}0 \\cdot 10^{-8}}{0{,}10^2}\\,\\frac{\\text{N}}{\\text{C}} = 2{,}7 \\cdot 10^{4}\\,\\frac{\\text{N}}{\\text{C}}"
+        },
+        {
+          "titel": "a) Feldstärke der zweiten Ladung",
+          "inhalt": "",
+          "formel": "E_2 = k \\cdot \\frac{Q_2}{r^2} = 9 \\cdot 10^{9} \\cdot \\frac{4{,}0 \\cdot 10^{-8}}{0{,}10^2}\\,\\frac{\\text{N}}{\\text{C}} = 3{,}6 \\cdot 10^{4}\\,\\frac{\\text{N}}{\\text{C}}"
+        },
+        {
+          "titel": "b) Vektoriell addieren",
+          "inhalt": "Beide Vektoren zeigen von ihrer Ladung weg und stehen senkrecht aufeinander. Der Betrag der Summe folgt daher aus dem Satz des Pythagoras.",
+          "formel": "E = \\sqrt{E_1^2 + E_2^2} = \\sqrt{2{,}7^2 + 3{,}6^2} \\cdot 10^{4}\\,\\frac{\\text{N}}{\\text{C}} = 4{,}5 \\cdot 10^{4}\\,\\frac{\\text{N}}{\\text{C}}"
+        },
+        {
+          "titel": "b) Richtung",
+          "inhalt": "Winkel $\\alpha$ zwischen $\\vec{E}$ und $\\vec{E}_1$:",
+          "formel": "\\tan\\alpha = \\frac{E_2}{E_1} = \\frac{3{,}6}{2{,}7} \\;\\Rightarrow\\; \\alpha \\approx 53^\\circ"
+        }
+      ],
+      "ergebnis": "a) $E_1 = 2{,}7 \\cdot 10^{4}\\,\\frac{\\text{N}}{\\text{C}}$, $E_2 = 3{,}6 \\cdot 10^{4}\\,\\frac{\\text{N}}{\\text{C}}$; b) $E = 4{,}5 \\cdot 10^{4}\\,\\frac{\\text{N}}{\\text{C}}$, um etwa $53^\\circ$ gegen $\\vec{E}_1$ gedreht",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Zusammenfassung.pdf, S. 3"
+    },
+    {
+      "id": "ph1-feldkonzept-a07",
+      "titel": "Feldfreier Punkt zwischen zwei Ladungen",
+      "aufgabe": "Zwei positive Punktladungen $Q_1$ und $Q_2$ haben den Abstand $d$. Jemand behauptet: „Weil beide Ladungen positiv sind, heben sich ihre Felder genau in der Mitte auf.“ a) Beurteilen Sie die Behauptung. b) Bestimmen Sie den feldfreien Punkt auf der Strecke zwischen den Ladungen.",
+      "gegeben": "$Q_1 = 4{,}0 \\cdot 10^{-8}\\,\\text{C}$, $Q_2 = 1{,}0 \\cdot 10^{-8}\\,\\text{C}$, $d = 0{,}30\\,\\text{m}$",
+      "schwierigkeit": 3,
+      "schritte": [
+        {
+          "titel": "a) Richtungen",
+          "inhalt": "Bei positiven Ladungen zeigen die Feldlinien nach außen. Zwischen den Ladungen sind $\\vec{E}_1$ und $\\vec{E}_2$ also entgegengesetzt gerichtet, ein Aufheben ist dort grundsätzlich möglich."
+        },
+        {
+          "titel": "a) Beträge in der Mitte",
+          "inhalt": "In der Mitte sind die Abstände gleich, die Ladungen aber nicht. Wegen $E \\sim \\frac{Q}{r^2}$ ist $E_1$ dort viermal so groß wie $E_2$.",
+          "formel": "\\frac{E_1}{E_2} = \\frac{Q_1}{Q_2} = 4"
+        },
+        {
+          "titel": "a) Urteil",
+          "inhalt": "Die Behauptung ist falsch. Sie würde nur für gleich große Ladungen stimmen."
+        },
+        {
+          "titel": "b) Bedingung aufstellen",
+          "inhalt": "$x$ ist der Abstand des gesuchten Punktes von $Q_1$. Dort müssen die Beträge gleich sein.",
+          "formel": "k \\cdot \\frac{Q_1}{x^2} = k \\cdot \\frac{Q_2}{(d - x)^2}"
+        },
+        {
+          "titel": "b) Umformen",
+          "inhalt": "Im Bereich $0 < x < d$ sind $x$ und $d - x$ positiv, deshalb darf man auf beiden Seiten die Wurzel ziehen.",
+          "formel": "\\frac{x}{d - x} = \\sqrt{\\frac{Q_1}{Q_2}} = 2 \\;\\Rightarrow\\; x = 2(d - x) \\;\\Rightarrow\\; x = \\frac{2}{3}\\,d = 0{,}20\\,\\text{m}"
+        },
+        {
+          "titel": "b) Plausibilität prüfen",
+          "inhalt": "Der Punkt liegt näher an der kleineren Ladung. Das passt, denn ihr schwächeres Feld muss durch den kleineren Abstand ausgeglichen werden."
+        }
+      ],
+      "ergebnis": "a) Die Behauptung ist falsch. b) Der feldfreie Punkt liegt $0{,}20\\,\\text{m}$ von $Q_1$ und $0{,}10\\,\\text{m}$ von $Q_2$ entfernt.",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Zusammenfassung.pdf, S. 3"
+    },
+    {
+      "id": "ph1-feldkonzept-a08",
+      "titel": "Drei-Finger-Regel anwenden",
+      "aufgabe": "Ein homogenes Magnetfeld zeigt senkrecht in die Zeichenebene hinein. Ein Elektron bewegt sich in der Zeichenebene nach rechts. a) Bestimmen Sie die Richtung der Lorentzkraft auf das Elektron. b) Bestimmen Sie die Kraftrichtung für ein Proton mit derselben Bewegungsrichtung. c) Erläutern Sie, wie sich die Kraft auf das Elektron ändert, wenn man sowohl die Bewegungsrichtung als auch die Feldrichtung umkehrt.",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "a) Hand wählen",
+          "inhalt": "Das Elektron ist negativ geladen, also gilt die linke Hand."
+        },
+        {
+          "titel": "a) Finger ausrichten",
+          "inhalt": "Der Daumen zeigt nach rechts, der Zeigefinger in die Zeichenebene hinein. Der Mittelfinger zeigt dann in der Zeichenebene nach unten."
+        },
+        {
+          "titel": "b) Proton",
+          "inhalt": "Das Proton ist positiv geladen, also gilt die rechte Hand. Bei gleicher Stellung von Daumen und Zeigefinger zeigt der Mittelfinger nach oben."
+        },
+        {
+          "titel": "c) Doppelte Umkehr",
+          "inhalt": "Kehrt man nur die Bewegungsrichtung um, dreht sich die Kraft um. Kehrt man zusätzlich das Feld um, dreht sie sich noch einmal um. Die Kraft zeigt also wieder nach unten."
+        }
+      ],
+      "ergebnis": "a) nach unten; b) nach oben; c) Die Richtung bleibt gleich, die Kraft zeigt weiter nach unten.",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Zusammenfassung.pdf, S. 4"
+    },
+    {
+      "id": "ph1-feldkonzept-a09",
+      "titel": "Magnetische Flussdichte aus Messwerten",
+      "aufgabe": "Ein Leiterstück der wirksamen Länge $s$ befindet sich senkrecht zu den Feldlinien in einem Magnetfeld. Gemessen wird die Kraft bei verschiedenen Stromstärken: $I = 2{,}0\\,\\text{A}$: $F = 7{,}5 \\cdot 10^{-3}\\,\\text{N}$; $I = 4{,}0\\,\\text{A}$: $F = 15{,}0 \\cdot 10^{-3}\\,\\text{N}$; $I = 6{,}0\\,\\text{A}$: $F = 22{,}5 \\cdot 10^{-3}\\,\\text{N}$. a) Zeigen Sie, dass die Kraft proportional zur Stromstärke ist. b) Bestimmen Sie die magnetische Flussdichte. c) Berechnen Sie die Kraft auf ein doppelt so langes Leiterstück bei $I = 4{,}0\\,\\text{A}$.",
+      "gegeben": "$s = 0{,}050\\,\\text{m}$",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "a) Quotienten bilden",
+          "inhalt": "Der Quotient $\\frac{F}{I}$ ist für alle Messwerte gleich, also gilt $F \\sim I$.",
+          "formel": "\\frac{7{,}5 \\cdot 10^{-3}}{2{,}0} = \\frac{15{,}0 \\cdot 10^{-3}}{4{,}0} = \\frac{22{,}5 \\cdot 10^{-3}}{6{,}0} = 3{,}75 \\cdot 10^{-3} \\quad\\left(\\text{in } \\frac{\\text{N}}{\\text{A}}\\right)"
+        },
+        {
+          "titel": "b) Flussdichte berechnen",
+          "inhalt": "Den Quotienten durch die wirksame Leiterlänge teilen.",
+          "formel": "B = \\frac{F}{I \\cdot s} = \\frac{3{,}75 \\cdot 10^{-3}\\,\\frac{\\text{N}}{\\text{A}}}{0{,}050\\,\\text{m}} = 0{,}075\\,\\text{T}"
+        },
+        {
+          "titel": "c) Doppelte Länge",
+          "inhalt": "Die Flussdichte bleibt gleich, denn sie kennzeichnet das Feld und nicht den Leiter.",
+          "formel": "F = B \\cdot I \\cdot 2s = 0{,}075\\,\\text{T} \\cdot 4{,}0\\,\\text{A} \\cdot 0{,}10\\,\\text{m} = 3{,}0 \\cdot 10^{-2}\\,\\text{N}"
+        }
+      ],
+      "ergebnis": "a) $\\frac{F}{I}$ ist konstant; b) $B = 0{,}075\\,\\text{T}$; c) $F = 3{,}0 \\cdot 10^{-2}\\,\\text{N}$",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Zusammenfassung.pdf, S. 4"
+    },
+    {
+      "id": "ph1-feldkonzept-a10",
+      "titel": "Feldgrößen und Probekörper",
+      "aufgabe": "In einer Diskussion fällt der Satz: „Aus $E = \\frac{F}{q}$ und $B = \\frac{F}{I \\cdot s}$ folgt, dass ein Feld umso schwächer ist, je größer die Probeladung oder die Stromstärke im Leiter ist.“ Beurteilen Sie diese Aussage und erläutern Sie, warum beide Quotienten zur Beschreibung eines Feldes geeignet sind.",
+      "schwierigkeit": 3,
+      "schritte": [
+        {
+          "titel": "Denkfehler finden",
+          "inhalt": "Die Aussage behandelt $F$ als feste Größe. Tatsächlich hängt die Kraft selbst vom Probekörper ab."
+        },
+        {
+          "titel": "Elektrisches Feld",
+          "inhalt": "Die Feldstärke ist von der Probeladung unabhängig, also gilt $F \\sim q$. Eine größere Probeladung erfährt eine entsprechend größere Kraft, der Quotient bleibt gleich.",
+          "formel": "\\frac{F}{q} = \\text{konstant}"
+        },
+        {
+          "titel": "Magnetisches Feld",
+          "inhalt": "Hier gilt $F \\sim I$ und $F \\sim s$. Auch dieser Quotient ändert sich nicht, wenn man Stromstärke oder Leiterlänge ändert.",
+          "formel": "\\frac{F}{I \\cdot s} = \\text{konstant}"
+        },
+        {
+          "titel": "Eignung begründen",
+          "inhalt": "Beide Quotienten hängen nur vom Feld am betrachteten Ort ab und nicht vom Probekörper. Genau deshalb kennzeichnen sie die Stärke des Feldes."
+        },
+        {
+          "titel": "Urteil",
+          "inhalt": "Die Aussage ist falsch. Aus der Definitionsgleichung allein darf man keine Abhängigkeit ablesen, ohne zu prüfen, wie sich die Kraft mitändert."
+        }
+      ],
+      "ergebnis": "Die Aussage ist falsch: Die Kraft wächst jeweils im gleichen Maß mit, daher hängen $E$ und $B$ nicht vom Probekörper ab.",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Zusammenfassung.pdf, S. 2 und S. 4"
+    }
+  ],
+  "versuche": [
+    {
+      "id": "ph1-feldkonzept-v01",
+      "titel": "Geladene Kugel mit zwei Kugelschalen",
+      "ziel": "Aus der Ladung einer Kugel die Feldstärke an ihrer Oberfläche bestimmen und daraus die Konstante $k$ herleiten.",
+      "aufbau": [
+        "Kugel K mit Radius $r$ auf einem Stiel",
+        "zwei Kugelhalbschalen mit gleichem Radius"
+      ],
+      "ablauf": [
+        "Die Kugel K wird positiv aufgeladen.",
+        "Die beiden Halbschalen werden von zwei Seiten an die Kugel herangeführt.",
+        "Die Ladung auf den Außenseiten der Schalen wird gemessen.",
+        "Die Schalen werden auseinandergezogen, dann wird die Ladung der Kugel gemessen."
+      ],
+      "beobachtung": "Auf den Außenseiten der Schalen misst man denselben Ladungsbetrag $Q$ wie auf der Kugel.",
+      "ergebnis": "Die Ladung $Q$ gehört zur Kugelfläche $4\\pi r^2$. Damit kennt man $\\sigma$ und über $E = \\frac{\\sigma}{\\varepsilon_0}$ auch die Feldstärke. Das Ergebnis gilt auch ohne die Schalen.",
+      "formel": "E = \\frac{\\sigma}{\\varepsilon_0} = \\frac{1}{4\\pi\\varepsilon_0} \\cdot \\frac{Q}{r^2}",
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 3"
+    },
+    {
+      "id": "ph1-feldkonzept-v02",
+      "titel": "Kraft auf eine Leiterschleife im Magnetfeld",
+      "ziel": "Untersuchen, wie die magnetische Kraft von Stromstärke $I$ und wirksamer Leiterlänge $s$ abhängt.",
+      "aufbau": [
+        "U-förmige Leiterschleife an einer Spannungsquelle",
+        "Magnetfeld, das die Schleife durchsetzt",
+        "unteres Leiterstück mit der wirksamen Länge $s$"
+      ],
+      "ablauf": [
+        "Durch die Leiterschleife fließt ein Strom $I$.",
+        "Die Kraft $F$ auf das untere Leiterstück wird bei verschiedenen Stromstärken bestimmt.",
+        "Die Kraft wird bei verschiedenen wirksamen Leiterlängen bestimmt."
+      ],
+      "beobachtung": "Es gilt $F \\sim I$ und $F \\sim s$. Die Kräfte $\\vec{F}_1$ und $\\vec{F}_2$ auf die beiden seitlichen Leiterstücke zeigen in entgegengesetzte Richtungen.",
+      "ergebnis": "Der Quotient aus $F$ und $I \\cdot s$ ist konstant. Er kennzeichnet die Stärke des Magnetfelds und heißt magnetische Flussdichte $B$.",
+      "formel": "B = \\frac{F}{I \\cdot s}",
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 4"
+    }
+  ]
+}
