@@ -172,6 +172,90 @@
       "ergebnis": "1c) $f \\approx 10{,}1\\,\\text{kHz}$; 2a) $Q = 1{,}2\\,\\mu\\text{C}$, $W = 7{,}2\\,\\mu\\text{J}$, $I_{max} \\approx 76\\,\\text{mA}$; 2d) ein Viertel; 4a) A: $-3{,}5\\,\\%$ (Kupfer möglich), B: $+3{,}5\\,\\%$ (Eisen möglich); 4b) Vorschlag falsch, die Änderung halbiert sich.",
       "bild": "physik/sw-a02-metalldetektor.svg",
       "quelle": "Eigene Aufgabe zu Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 4; Physik_Abitur_Zusammenfassung.pdf, S. 8–10 und S. 17–23"
+    },
+    {
+      "id": "sw-abituraufgaben-a03",
+      "titel": "Wellenlängen messen mit Ultraschall und Laser",
+      "aufgabe": "Ein Schülerlabor bietet eine Station an, an der man Wellenlängen auf mehrere Arten misst: mit Ultraschall der Frequenz $40\\,\\text{kHz}$ und mit einem roten Laser. Vor der Eröffnung werden die Versuche getestet und die Auswertungen geprüft.\n\nMaterialien:\nM1: Sender und Reflektor stehen sich gegenüber, ein Mikrofon misst dazwischen den Schalldruck\nM2: Zwei gleichphasige Ultraschallsender und die Lage des ersten Minimums\nM3: Laserlicht fällt senkrecht auf ein Gitter mit 300 Linien pro Millimeter\n\n1 Ultraschall vor dem Reflektor\n1a) Beschreiben Sie, wie zwischen Sender und Reflektor eine stehende Welle entsteht, und geben Sie zwei ihrer Eigenschaften an. (4 BE)\n1b) Geben Sie an, zu welcher Wellenart Schall in Luft gehört, wie sich die Luftteilchen bewegen und was die fortschreitende Welle transportiert. (3 BE)\n1c) Bestimmen Sie aus M1 die Wellenlänge und die Schallgeschwindigkeit. (3 BE)\n1d) Begründen Sie, ob direkt am Reflektor ein Knoten oder ein Bauch des Drucks und der Schnelle liegt. (3 BE)\n\n2 Zwei Sender\n2a) Geben Sie an, was man unter kohärenten Sendern versteht. (2 BE)\n2b) Berechnen Sie mit M2 die Wellenlänge. [Kontrollwert: $8{,}6\\,\\text{mm}$] (4 BE)\n2c) Erklären Sie mit Gangunterschied und Phase, wie sich die Lautstärke ändert, wenn man das Mikrofon von M über $Z_1$ hinaus verschiebt. (3 BE)\n2d) Ein Sender wird umgepolt und schwingt nun gegenphasig. Begründen Sie, was man in M misst. (2 BE)\n\n3 Laser und Gitter\n3a) Skizzieren Sie zwei benachbarte Gitterspalte mit ihren Strahlen und leiten Sie die Bedingung für die Maxima her. (4 BE)\n3b) Berechnen Sie die Wellenlänge des Lasers aus der Lage des Maximums 1. Ordnung, ohne Kleinwinkelnäherung. [Kontrollwert: $650\\,\\text{nm}$] (3 BE)\n\n4 Beurteilung\n4a) Eine Gruppe rechnet beim Gitter mit $\\lambda = \\frac{d_k \\cdot g}{k \\cdot a}$. Beurteilen Sie diese Auswertung für die 1. und die 2. Ordnung. Beurteilen Sie auch, ob sie bei einem Doppelspalt mit $g = 0{,}25\\,\\text{mm}$ zulässig wäre. (5 BE)\n4b) Um genauer zu messen, soll ein Gitter mit 1200 Linien pro Millimeter eingesetzt werden. Der Schirm reicht von der Mitte aus $1{,}00\\,\\text{m}$ nach jeder Seite. Beurteilen Sie den Vorschlag. (4 BE)",
+      "gegeben": "Ultraschall: $f = 40\\,\\text{kHz}$; M2: Senderabstand $2l = 40\\,\\text{mm}$, $a = 1{,}00\\,\\text{m}$, $d = 108\\,\\text{mm}$; M3: 300 Linien pro Millimeter, $a = 1{,}50\\,\\text{m}$, $d_1 = 0{,}298\\,\\text{m}$, $d_2 = 0{,}635\\,\\text{m}$",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "1a) Stehende Welle (4 BE)",
+          "inhalt": "Die Welle des Senders wird am Reflektor zurückgeworfen. Hinlaufende und reflektierte Welle haben gleiche Frequenz und Wellenlänge und fast gleiche Amplitude, laufen aber gegeneinander und überlagern sich. Es entstehen ortsfeste Knoten und Bäuche. Benachbarte Knoten haben den Abstand $\\frac{\\lambda}{2}$. Bewertung: 1 BE für die Reflexion, 1 BE für die Überlagerung gegenläufiger gleicher Wellen, 1 BE für die erste Eigenschaft, 1 BE für die zweite."
+        },
+        {
+          "titel": "1b) Schallwelle (3 BE)",
+          "inhalt": "Schall in Luft ist eine Längswelle. Die Luftteilchen schwingen in Ausbreitungsrichtung hin und her um ihre Ruhelage. Transportiert wird Energie, keine Luft. Bewertung: 1 BE für die Wellenart, 1 BE für die Teilchenbewegung, 1 BE für den Energietransport."
+        },
+        {
+          "titel": "1c) Wellenlänge und Schallgeschwindigkeit (3 BE)",
+          "inhalt": "Über vier Abstände gemittelt liegen benachbarte Minima $\\frac{17{,}1\\,\\text{mm}}{4} \\approx 4{,}28\\,\\text{mm}$ auseinander. Das ist $\\frac{\\lambda}{2}$. Bewertung: 1 BE für den mittleren Abstand, 1 BE für die Wellenlänge, 1 BE für die Geschwindigkeit.",
+          "formel": "\\lambda \\approx 8{,}55\\,\\text{mm}, \\quad c = \\lambda \\cdot f = 8{,}55 \\cdot 10^{-3}\\,\\text{m} \\cdot 4{,}0 \\cdot 10^4\\,\\text{Hz} \\approx 342\\,\\frac{\\text{m}}{\\text{s}}"
+        },
+        {
+          "titel": "1d) Verhältnisse am Reflektor (3 BE)",
+          "inhalt": "Direkt am Reflektor können sich die Luftteilchen nicht hin und her bewegen, dort liegt ein Schnelleknoten. Die Luft wird abwechselnd gestaut und verdünnt, die Druckschwankung ist also maximal: Druckbauch. Der Reflektor wirkt wie ein geschlossenes Rohrende. Bewertung: 1 BE für die ruhenden Teilchen, 1 BE für den Schnelleknoten, 1 BE für den Druckbauch."
+        },
+        {
+          "titel": "2a) Kohärenz (2 BE)",
+          "inhalt": "Die Sender haben die gleiche Frequenz und eine Phasendifferenz, die sich zeitlich nicht ändert. Bewertung: 1 BE für die Frequenz, 1 BE für die feste Phasendifferenz."
+        },
+        {
+          "titel": "2b) Wellenlänge aus dem ersten Minimum (4 BE), Teil 1",
+          "inhalt": "Mit $l = 0{,}020\\,\\text{m}$ ist $Z_1$ quer zur Mittelachse $d + l = 0{,}128\\,\\text{m}$ vom entfernteren und $d - l = 0{,}088\\,\\text{m}$ vom näheren Sender entfernt. Bewertung: 1 BE für den Ansatz mit Pythagoras, 1 BE für die beiden Wege.",
+          "formel": "s_1 = \\sqrt{(1{,}00\\,\\text{m})^2 + (0{,}128\\,\\text{m})^2} \\approx 1{,}00816\\,\\text{m}, \\quad s_2 = \\sqrt{(1{,}00\\,\\text{m})^2 + (0{,}088\\,\\text{m})^2} \\approx 1{,}00386\\,\\text{m}"
+        },
+        {
+          "titel": "2b) Wellenlänge aus dem ersten Minimum (4 BE), Teil 2",
+          "inhalt": "Am ersten Minimum gleichphasiger Sender ist der Gangunterschied $\\frac{\\lambda}{2}$. Die Wege müssen genau genug berechnet werden, weil ihre Differenz klein ist. Bewertung: 1 BE für die Bedingung, 1 BE für das Ergebnis.",
+          "formel": "\\Delta s = s_1 - s_2 \\approx 4{,}29\\,\\text{mm} \\;\\Rightarrow\\; \\lambda = 2 \\cdot \\Delta s \\approx 8{,}6\\,\\text{mm}"
+        },
+        {
+          "titel": "2c) Lautstärke auf dem Weg nach außen (3 BE)",
+          "inhalt": "In M ist der Gangunterschied null, die Wellen treffen gleichphasig ein und es ist am lautesten. Nach außen wächst der Gangunterschied, bis er in $Z_1$ $\\frac{\\lambda}{2}$ beträgt: Die Wellen sind gegenphasig, der Ton ist fast ausgelöscht. Danach geht der Gangunterschied auf $\\lambda$ zu und es wird wieder lauter bis zum nächsten Maximum. Bewertung: 1 BE für M, 1 BE für $Z_1$, 1 BE für das nächste Maximum."
+        },
+        {
+          "titel": "2d) Umgepolter Sender (2 BE)",
+          "inhalt": "Die Wege nach M sind gleich lang, die Phasendifferenz $\\pi$ der Sender bleibt also erhalten. Die Wellen treffen gegenphasig ein, in M liegt jetzt ein Minimum. Bewertung: 1 BE für die gleichen Wege, 1 BE für das Minimum."
+        },
+        {
+          "titel": "3a) Maxima am Gitter (4 BE), Teil 1",
+          "inhalt": "Skizze: zwei Spalte im Abstand $g$, von beiden geht ein Strahl unter demselben Winkel $\\alpha$ zur Mittelachse aus. Weil der Schirm weit entfernt ist ($a \\gg g$), sind die Strahlen fast parallel. Das Lot vom ersten Spalt auf den Strahl des zweiten schneidet dort den Gangunterschied $\\delta$ ab. Bewertung: 1 BE für die Skizze mit parallelen Strahlen, 1 BE für den eingezeichneten Gangunterschied."
+        },
+        {
+          "titel": "3a) Maxima am Gitter (4 BE), Teil 2",
+          "inhalt": "Im rechtwinkligen Dreieck ist $g$ die Hypotenuse und $\\delta$ die Gegenkathete von $\\alpha$. Verstärkung tritt ein, wenn $\\delta$ ein ganzzahliges Vielfaches der Wellenlänge ist. Bewertung: 1 BE für den Gangunterschied, 1 BE für die Bedingung.",
+          "formel": "\\delta = g \\cdot \\sin\\alpha, \\quad \\delta = k \\cdot \\lambda \\;\\Rightarrow\\; \\sin\\alpha_k = \\frac{k \\cdot \\lambda}{g}"
+        },
+        {
+          "titel": "3b) Wellenlänge des Lasers (3 BE)",
+          "inhalt": "Gitterkonstante $g = \\frac{1\\,\\text{mm}}{300} \\approx 3{,}33 \\cdot 10^{-6}\\,\\text{m}$. Bewertung: 1 BE für die Gitterkonstante, 1 BE für den Winkel, 1 BE für die Wellenlänge.",
+          "formel": "\\tan\\alpha_1 = \\frac{0{,}298}{1{,}50} \\;\\Rightarrow\\; \\alpha_1 \\approx 11{,}2^\\circ, \\quad \\lambda = g \\cdot \\sin\\alpha_1 \\approx 6{,}50 \\cdot 10^{-7}\\,\\text{m}"
+        },
+        {
+          "titel": "4a) Kleinwinkelnäherung (5 BE), Teil 1",
+          "inhalt": "Die Formel ersetzt $\\sin\\alpha$ durch $\\tan\\alpha$. Sie liefert in 1. Ordnung etwa $662\\,\\text{nm}$ ($2\\,\\%$ zu viel) und in 2. Ordnung etwa $706\\,\\text{nm}$ ($9\\,\\%$ zu viel). Der Tangens ist immer größer als der Sinus, und der Unterschied wächst mit dem Winkel. Bewertung: 1 BE für die Näherung, 1 BE für die 1. Ordnung, 1 BE für die 2. Ordnung.",
+          "formel": "\\frac{0{,}298 \\cdot 3{,}33 \\cdot 10^{-6}}{1{,}50}\\,\\text{m} \\approx 662\\,\\text{nm}, \\quad \\frac{0{,}635 \\cdot 3{,}33 \\cdot 10^{-6}}{2 \\cdot 1{,}50}\\,\\text{m} \\approx 706\\,\\text{nm}"
+        },
+        {
+          "titel": "4a) Kleinwinkelnäherung (5 BE), Teil 2",
+          "inhalt": "Beim Doppelspalt ist $\\sin\\alpha_1 = \\frac{650 \\cdot 10^{-9}}{0{,}25 \\cdot 10^{-3}} = 0{,}0026$, also $\\alpha_1 \\approx 0{,}15^\\circ$. Sinus und Tangens sind praktisch gleich, die Formel ist zulässig. Urteil: Beim Gitter ist sie höchstens in 1. Ordnung als grobe Schätzung brauchbar, in 2. Ordnung ist sie unzulässig. Bewertung: 1 BE für den Winkel am Doppelspalt, 1 BE für das Urteil."
+        },
+        {
+          "titel": "4b) Feineres Gitter (4 BE), Teil 1",
+          "inhalt": "Vorteil: Das Maximum liegt weiter außen, ein Ablesefehler fällt dann weniger ins Gewicht. Für 1200 Linien pro Millimeter ist $g \\approx 8{,}33 \\cdot 10^{-7}\\,\\text{m}$ und der Winkel sehr groß. Eine 2. Ordnung gibt es nicht, denn $\\sin\\alpha_2 = 1{,}56$ ist unmöglich. Bewertung: 1 BE für den Vorteil, 1 BE für den Winkel.",
+          "formel": "\\sin\\alpha_1 = \\frac{6{,}50 \\cdot 10^{-7}}{8{,}33 \\cdot 10^{-7}} = 0{,}78 \\;\\Rightarrow\\; \\alpha_1 \\approx 51{,}3^\\circ"
+        },
+        {
+          "titel": "4b) Feineres Gitter (4 BE), Teil 2",
+          "inhalt": "Auf dem Schirm läge das Maximum $1{,}87\\,\\text{m}$ von der Mitte entfernt, also neben dem Schirm. Urteil: Beim jetzigen Aufbau ist der Vorschlag nicht brauchbar. Er wird sinnvoll, wenn man den Schirm auf höchstens $0{,}80\\,\\text{m}$ heranrückt und ohne Kleinwinkelnäherung rechnet. Bewertung: 1 BE für die Lage auf dem Schirm, 1 BE für das Urteil mit Bedingung.",
+          "formel": "d_1 = 1{,}50\\,\\text{m} \\cdot \\tan 51{,}3^\\circ \\approx 1{,}87\\,\\text{m}"
+        }
+      ],
+      "ergebnis": "1c) $\\lambda \\approx 8{,}55\\,\\text{mm}$, $c \\approx 342\\,\\frac{\\text{m}}{\\text{s}}$; 1d) Schnelleknoten, Druckbauch; 2b) $\\lambda \\approx 8{,}6\\,\\text{mm}$; 2d) Minimum in M; 3b) $\\lambda \\approx 650\\,\\text{nm}$; 4a) $662\\,\\text{nm}$ und $706\\,\\text{nm}$, nur beim Doppelspalt zulässig; 4b) so nicht brauchbar, erst mit $a \\le 0{,}80\\,\\text{m}$.",
+      "bild": "physik/sw-a03-wellenlaengen.svg",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 5–10"
     }
   ]
 }
