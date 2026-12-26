@@ -15,11 +15,14 @@ import {
 } from '../components/ui'
 import { findeFach, findeThema } from '../lib/content'
 import { MarkeKnopf, NotizFeld } from '../components/Notiz'
+import { ZurueckLink } from '../components/ZurueckLink'
 import { bewerten, stufeVon, useProgress } from '../lib/progress'
+import { useZurueck } from '../lib/verlauf'
 
 export default function AufgabeDetail() {
   const params = useParams()
   const navigate = useNavigate()
+  const geheZurueck = useZurueck()
   const progress = useProgress()
   const fach = findeFach(params.fach)
   const thema = findeThema(fach, params.thema)
@@ -33,7 +36,8 @@ export default function AufgabeDetail() {
   const alleSichtbar = !!aufgabe && sichtbar >= aufgabe.schritte.length
   const naechste = thema?.aufgaben[index + 1]
   const listeUrl = fach && thema ? `/${fach.id}/${thema.id}?tab=aufgaben` : '/'
-  const naechsteUrl = naechste && fach && thema ? `/${fach.id}/${thema.id}/aufgabe/${naechste.id}` : listeUrl
+  const naechsteUrl = naechste && fach && thema ? `/${fach.id}/${thema.id}/aufgabe/${naechste.id}` : null
+  const Weiter = naechsteUrl ? Link : ZurueckLink
 
   useEffect(() => {
     if (!aufgabe) return
@@ -41,7 +45,7 @@ export default function AufgabeDetail() {
       // Bei geöffnetem Vollbild gehören die Tasten dem Bild (Escape schließt es).
       if (document.querySelector('dialog[open]')) return
       if (e.metaKey || e.ctrlKey || e.altKey || !aufgabe) return
-      if (e.key === 'Escape') return navigate(listeUrl)
+      if (e.key === 'Escape') return geheZurueck(listeUrl)
       if ((e.key === ' ' || e.key === 'Enter') && !alleSichtbar) {
         e.preventDefault()
         setSichtbar((n) => n + 1)
@@ -50,12 +54,13 @@ export default function AufgabeDetail() {
         bewerten(aufgabe.id, Number(e.key) as 1 | 2 | 3)
         setBewertet(true)
       } else if (bewertet && e.key === 'ArrowRight') {
-        navigate(naechsteUrl)
+        if (naechsteUrl) navigate(naechsteUrl)
+        else geheZurueck(listeUrl)
       }
     }
     window.addEventListener('keydown', taste)
     return () => window.removeEventListener('keydown', taste)
-  }, [aufgabe, alleSichtbar, bewertet, navigate, listeUrl, naechsteUrl])
+  }, [aufgabe, alleSichtbar, bewertet, navigate, geheZurueck, listeUrl, naechsteUrl])
 
   if (!fach || !thema || !aufgabe) return <NichtGefunden />
 
@@ -138,10 +143,10 @@ export default function AufgabeDetail() {
                 }}
               />
               {bewertet && (
-                <Link to={naechsteUrl} className={`${knopfSekundaer} mt-3 w-full`}>
+                <Weiter to={naechsteUrl ?? listeUrl} className={`${knopfSekundaer} mt-3 w-full`}>
                   {naechste ? 'Nächste Aufgabe' : 'Zurück zur Liste'}
                   <span className="ml-2 hidden font-normal text-muted sm:inline">→</span>
-                </Link>
+                </Weiter>
               )}
             </div>
           </>

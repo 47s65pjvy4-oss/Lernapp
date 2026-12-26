@@ -1,11 +1,13 @@
 import { useCallback, useEffect, useState, type ReactNode } from 'react'
 import { motion, MotionConfig } from 'framer-motion'
-import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
+import { useParams, useSearchParams } from 'react-router-dom'
 import { Formel, Text } from '../components/Mathe'
 import { WebLinks } from '../components/Versuch'
 import { MarkeKnopf, NotizFeld } from '../components/Notiz'
 import { Bild, knopfPrimaer, knopfSekundaer, NichtGefunden, Punkt, Quelle, StufenKnoepfe } from '../components/ui'
+import { ZurueckLink } from '../components/ZurueckLink'
 import { aktuelleAuswahl } from '../lib/auswahl'
+import { bausteinUrl } from '../lib/bausteine'
 import { findeFach, kartenItems } from '../lib/content'
 import { datumVon, proTag, logStore } from '../lib/log'
 import { zieleStore } from '../lib/einstellungen'
@@ -15,6 +17,7 @@ import { istFaellig, jetzt } from '../lib/wiederholung'
 import { aktuellerStand, bewerten, stufeVon } from '../lib/progress'
 import { lernReihenfolge } from '../lib/queue'
 import { STUFEN } from '../lib/stufen'
+import { useZurueck } from '../lib/verlauf'
 import { itemId, type Fach, type LernItem } from '../types'
 
 /** Karten pro Runde. Kurze Runden halten die Konzentration hoch. */
@@ -22,10 +25,12 @@ const RUNDE = 20
 
 type Modus = 'alle' | 'schwach' | 'faellig' | 'marken'
 
-function baueStapel(fach: Fach, themaId: string | null, modus: Modus): LernItem[] {
+function baueStapel(fach: Fach, themaId: string | null, bereich: string | null, modus: Modus): LernItem[] {
   const stand = aktuellerStand()
-  // Ohne bestimmtes Thema: die auf der Übersicht ausgewählten Themen.
-  const themen = themaId ? fach.themen.filter((t) => t.id === themaId) : aktuelleAuswahl(fach)
+  // Ohne bestimmtes Thema: die angehakten Themen, bei "bereich" nur die dieses Bausteins.
+  const themen = themaId
+    ? fach.themen.filter((t) => t.id === themaId)
+    : aktuelleAuswahl(fach).filter((t) => bereich === null || t.bereich === bereich)
   let items = kartenItems(themen)
   if (modus === 'schwach') items = items.filter((i) => [1, 2].includes(stufeVon(stand, itemId(i))))
   if (modus === 'faellig') items = items.filter((i) => istFaellig(stand[itemId(i)]))
@@ -49,14 +54,15 @@ export default function KartenLernen() {
 
 function Lernrunde({ fach }: { fach: Fach }) {
   const [sp] = useSearchParams()
-  const navigate = useNavigate()
+  const geheZurueck = useZurueck()
   const themaId = sp.get('thema')
+  const bereich = sp.get('bereich')
   const nur = sp.get('nur')
   const modus: Modus = nur === 'schwach' || nur === 'faellig' || nur === 'marken' ? nur : 'alle'
-  const zurueck = themaId ? `/${fach.id}/${themaId}` : `/${fach.id}`
+  const zurueck = themaId ? `/${fach.id}/${themaId}` : bereich !== null ? bausteinUrl(fach.id, bereich) : `/${fach.id}`
 
   // Reihenfolge wird nur zu Beginn einer Runde festgelegt, nicht nach jeder Bewertung.
-  const [stapel, setStapel] = useState(() => baueStapel(fach, themaId, modus))
+  const [stapel, setStapel] = useState(() => baueStapel(fach, themaId, bereich, modus))
   const [pos, setPos] = useState(0)
   // Richtung bei Vokabelkarten gilt für die ganze Runde.
   const [richtung] = useState(() => richtungStore.get())
@@ -89,7 +95,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
   }, [])
 
   const neueRunde = () => {
-    setStapel(baueStapel(fach, themaId, modus))
+    setStapel(baueStapel(fach, themaId, bereich, modus))
     setPos(0)
     setOffen(false)
     setGesehen(false)
@@ -101,7 +107,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
       if (e.metaKey || e.ctrlKey || e.altKey) return
       // Beim Tippen einer Notiz sollen Ziffern und Leertaste nichts bewerten.
       if ((e.target as HTMLElement | null)?.closest('textarea, input')) return
-      if (e.key === 'Escape') return navigate(zurueck)
+      if (e.key === 'Escape') return geheZurueck(zurueck)
       if (fertig) return
       if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
         e.preventDefault()
@@ -117,7 +123,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
     }
     window.addEventListener('keydown', taste)
     return () => window.removeEventListener('keydown', taste)
-  }, [gesehen, fertig, waehle, gehe, navigate, zurueck])
+  }, [gesehen, fertig, waehle, gehe, geheZurueck, zurueck])
 
   // ---- Leerer Stapel / Rundenende -----------------------------------------
 
@@ -127,9 +133,9 @@ function Lernrunde({ fach }: { fach: Fach }) {
         <div className="lese my-auto flex flex-col items-center py-10 text-center">
           <p className="text-lg font-medium">{LEER[modus][0]}</p>
           <p className="mt-1 text-muted">{LEER[modus][1]}</p>
-          <Link to={zurueck} className={`${knopfSekundaer} mt-8`}>
+          <ZurueckLink to={zurueck} className={`${knopfSekundaer} mt-8`}>
             Zurück
-          </Link>
+          </ZurueckLink>
         </div>
       </Rahmen>
     )
@@ -154,9 +160,9 @@ function Lernrunde({ fach }: { fach: Fach }) {
             <button type="button" onClick={neueRunde} className={knopfPrimaer}>
               Neue Runde
             </button>
-            <Link to={zurueck} className={knopfSekundaer}>
+            <ZurueckLink to={zurueck} className={knopfSekundaer}>
               Fertig
-            </Link>
+            </ZurueckLink>
           </div>
         </div>
       </Rahmen>
@@ -317,11 +323,11 @@ function Rahmen({
   return (
     <div className="mx-auto flex min-h-dvh w-full max-w-2xl flex-col px-5 pt-[env(safe-area-inset-top)]">
       <div className="flex items-center gap-4 py-4">
-        <Link to={zurueck} aria-label="Lernrunde beenden" className="-ml-2 p-2 text-muted hover:text-ink">
+        <ZurueckLink to={zurueck} aria-label="Lernrunde beenden" className="-ml-2 p-2 text-muted hover:text-ink">
           <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
             <path d="m4 4 10 10M14 4 4 14" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
           </svg>
-        </Link>
+        </ZurueckLink>
         {fortschritt && (
           <>
             <div className="h-1 flex-1 overflow-hidden rounded-full bg-s0">

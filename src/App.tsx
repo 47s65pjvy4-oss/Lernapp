@@ -1,4 +1,4 @@
-import { useEffect, type CSSProperties, type ReactNode } from 'react'
+import { type CSSProperties, type ReactNode } from 'react'
 import { BrowserRouter, Navigate, Route, Routes, useLocation, useParams } from 'react-router-dom'
 import { MotionConfig } from 'framer-motion'
 import { GlassFold } from './components/GlassFold'
@@ -8,6 +8,7 @@ import { KeineFaecher, NichtGefunden } from './components/ui'
 import { aktualisiereInhalt, faecher } from './lib/content'
 import { useEigene } from './lib/eigene'
 import { letztesFach } from './lib/fachwahl'
+import { useSeitenwechsel } from './lib/verlauf'
 import AufgabeDetail from './screens/AufgabeDetail'
 import Einstellungen from './screens/Einstellungen'
 import KartenLernen from './screens/KartenLernen'
@@ -38,11 +39,8 @@ function Inhalt({ children }: { children: ReactNode }) {
   return <main className={`min-w-0 flex-1 min-[1100px]:pb-0 ${inLernrunde ? '' : 'pb-20'}`}>{children}</main>
 }
 
-function NachObenBeiSeitenwechsel() {
-  const { pathname } = useLocation()
-  useEffect(() => {
-    window.scrollTo(0, 0)
-  }, [pathname])
+function Seitenwechsel() {
+  useSeitenwechsel()
   return null
 }
 
@@ -53,7 +51,7 @@ export default function App() {
   const farben = useDunkel() ? FARBEN.dunkel : FARBEN.hell
   return (
     <BrowserRouter basename={import.meta.env.BASE_URL}>
-      <NachObenBeiSeitenwechsel />
+      <Seitenwechsel />
       <MotionConfig reducedMotion="user">
         <div className="app-shell min-h-dvh min-[1100px]:flex">
           {hintergrund.an && (
