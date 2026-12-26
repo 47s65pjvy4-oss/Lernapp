@@ -326,7 +326,7 @@
       "ablauf": [
         "Man bringt geladene Öltröpfchen zwischen die Platten und wählt eines aus.",
         "Die Spannung wird so eingestellt, dass das Tröpfchen schwebt. Dann heben sich elektrische Kraft (nach oben) und Gewichtskraft (nach unten) auf: $q \\cdot \\frac{U}{d} = m \\cdot g$.",
-        "Der Kondensator wird entladen. Das Tröpfchen sinkt, bis die Reibungskraft so groß ist wie die Gewichtskraft, danach ist seine Geschwindigkeit konstant.",
+        "Der Kondensator wird entladen. Das Tröpfchen sinkt, bis die Reibungskraft so groß ist wie die Gewichtskraft, danach ist seine Geschwindigkeit konstant. Die Reibungskraft $6\\pi\\eta r v$ gilt für kleine, langsam sinkende Kugeln.",
         "Man misst diese Sinkgeschwindigkeit $v$ und berechnet daraus die Gewichtskraft.",
         "Aus Gewichtskraft, Plattenabstand und Schwebespannung erhält man die Ladung $q$.",
         "Die Messung wird mit vielen Tröpfchen wiederholt."
@@ -335,7 +335,7 @@
       "ergebnis": "Ladung kommt nur in Portionen vor, $q = n \\cdot e$. Der kleinste Wert ist die Elementarladung $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, das Elektron trägt die Ladung $-e$.",
       "formel": "q = \\frac{m \\cdot g \\cdot d}{U}",
       "bild": "physik/ph3-millikan.svg",
-      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 12"
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 12 (Bedingung ergänzt)"
     },
     {
       "id": "ph3-wechselwirkungen-v03",

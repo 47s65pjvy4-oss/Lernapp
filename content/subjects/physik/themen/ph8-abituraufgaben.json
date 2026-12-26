@@ -8,77 +8,77 @@
     {
       "id": "ph8-abituraufgaben-a01",
       "titel": "Elektronenstrahl im Oszilloskop",
-      "aufgabe": "Ein Technikmuseum setzt ein altes Oszilloskop wieder in Betrieb. In seiner Braunschen Röhre werden Elektronen beschleunigt und auf einen Leuchtschirm gelenkt. Vor der Vorführung sollen die Kräfte auf die Elektronen verstanden und die Einstellungen geprüft werden. Die Elektronen starten an der Kathode aus der Ruhe.\n\nMaterialien:\nM1: Aufbau der Röhre\nM2: Messwerte für den Ausschlag $Y$ auf dem Schirm\nM3: Versuch mit einem Magnetfeld anstelle der Platten\n\n1 Beschleunigung\n1a) Beschreiben Sie anhand von M1, was mit einem Elektron zwischen Kathode und Anode geschieht. Gehen Sie auf die Kraft und die Energieumwandlung ein. (4 BE)\n1b) Berechnen Sie die Geschwindigkeit der Elektronen hinter der Anode für $U_A = 2{,}0\\,\\text{kV}$. [Kontrollwert: $2{,}65 \\cdot 10^{7}\\,\\frac{\\text{m}}{\\text{s}}$] (3 BE)\n1c) Begründen Sie, dass die Formel aus 1b) hier verwendet werden darf. (3 BE)\n\n2 Ablenkung im Kondensator\n2a) Geben Sie die Richtung des elektrischen Felds zwischen den Ablenkplatten und die Richtung der Kraft auf ein Elektron an. Begründen Sie. (3 BE)\n2b) Erklären Sie, welche Form die Bahn zwischen den Platten und welche sie hinter den Platten hat. (4 BE)\n2c) Leiten Sie her, dass am Ende der Platten $y = \\frac{U_y \\cdot l^2}{4 \\cdot d \\cdot U_A}$ gilt, und berechnen Sie $y$ für $U_y = 100\\,\\text{V}$. (4 BE)\n\n3 Messwerte\n3a) Analysieren Sie die Messwerte in M2. Bestimmen Sie, welcher Zusammenhang zwischen $Y$ und $U_y$ besteht und welcher Ausschlag bei $50\\,\\text{V}$ zu erwarten ist. (3 BE)\n3b) Erklären Sie, warum der Ausschlag auf dem Schirm viel größer ist als die in 2c) berechnete Ablenkung $y$. (2 BE)\n\n4 Ablenkung im Magnetfeld\n4a) In M3 treten die Elektronen mit der Geschwindigkeit aus 1b) nach rechts in ein Magnetfeld ein, das aus der Zeichenebene heraus zeigt. Geben Sie die Richtung der Lorentzkraft beim Eintritt an und begründen Sie. (2 BE)\n4b) Erklären Sie, warum die Elektronen im Magnetfeld einen Kreisbogen durchlaufen und dabei nicht schneller werden. (3 BE)\n\n5 Beurteilung von Änderungen\n5a) Ein Techniker will das Bild heller machen und $U_A$ auf $20\\,\\text{kV}$ erhöhen. Beurteilen Sie, wie sich das auf den Ausschlag auswirkt und ob man mit den bisherigen Formeln weiterrechnen darf. (5 BE)\n5b) Bei $U_A = 2{,}0\\,\\text{kV}$ und $U_y = 100\\,\\text{V}$ soll zusätzlich ein Magnetfeld zwischen den Platten dafür sorgen, dass der Strahl unabgelenkt bleibt. Bestimmen Sie Richtung und Betrag der nötigen Flussdichte und begründen Sie Ihre Wahl. (4 BE)",
+      "aufgabe": "Ein Technikmuseum setzt ein altes Oszilloskop wieder in Betrieb. In seiner Braunschen Röhre werden Elektronen beschleunigt und auf einen Leuchtschirm gelenkt. Vor der Vorführung sollen die Kräfte auf die Elektronen verstanden und die Einstellungen geprüft werden. Die Elektronen starten an der Kathode aus der Ruhe.\n\nMaterialien:\nM1: Aufbau der Röhre\nM2: Messwerte für den Ausschlag $Y$ auf dem Schirm\nM3: Versuch mit einem Magnetfeld anstelle der Platten\n\n1 Beschleunigung\n1a) Beschreiben Sie anhand von M1, was mit einem Elektron zwischen Kathode und Anode geschieht. Gehen Sie auf die Kraft und die Energieumwandlung ein. (4 BE)\n1b) Berechnen Sie die Geschwindigkeit der Elektronen hinter der Anode für $U_A = 2{,}0\\,\\text{kV}$. [Kontrollwert: $2{,}65 \\cdot 10^{7}\\,\\frac{\\text{m}}{\\text{s}}$] (3 BE)\n1c) Begründen Sie, dass die Formel aus 1b) hier verwendet werden darf. (3 BE)\n\n2 Ablenkung im Kondensator\n2a) Geben Sie die Richtung des elektrischen Felds zwischen den Ablenkplatten und die Richtung der Kraft auf ein Elektron an. Begründen Sie. (3 BE)\n2b) Erklären Sie, welche Form die Bahn zwischen den Platten und welche sie hinter den Platten hat. (4 BE)\n2c) Leiten Sie her, dass am Ende der Platten $y = \\frac{U_y \\cdot l^2}{4 \\cdot d \\cdot U_A}$ gilt, und berechnen Sie $y$ für $U_y = 100\\,\\text{V}$. (4 BE)\n\n3 Messwerte\n3a) Analysieren Sie die Messwerte in M2. Bestimmen Sie, welcher Zusammenhang zwischen $Y$ und $U_y$ besteht und welcher Ausschlag bei $50\\,\\text{V}$ zu erwarten ist. (3 BE)\n3b) Erklären Sie, warum der Ausschlag auf dem Schirm viel größer ist als die in 2c) berechnete Ablenkung $y$. (2 BE)\n\n4 Ablenkung im Magnetfeld\n4a) In M3 treten die Elektronen mit der Geschwindigkeit aus 1b) nach rechts in ein Magnetfeld ein, das aus der Zeichenebene heraus zeigt. Geben Sie die Richtung der Lorentzkraft beim Eintritt an und begründen Sie. (2 BE)\n4b) Erklären Sie, warum die Elektronen im Magnetfeld einen Kreisbogen durchlaufen und dabei nicht schneller werden. (3 BE)\n\n5 Beurteilung von Änderungen\n5a) Ein Techniker will das Bild heller machen und $U_A$ auf $20\\,\\text{kV}$ erhöhen. Beurteilen Sie, wie sich das auf den Ausschlag auswirkt und ob man mit den bisherigen Formeln weiterrechnen darf. (5 BE)\n5b) Bei $U_A = 2{,}0\\,\\text{kV}$ und $U_y = 100\\,\\text{V}$ soll zusätzlich ein Magnetfeld zwischen den Platten dafür sorgen, dass der Strahl unabgelenkt bleibt. Bestimmen Sie Richtung und Betrag der nötigen Flussdichte und begründen Sie Ihre Wahl. (4 BE)",
       "gegeben": "$e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, $m_e = 9{,}11 \\cdot 10^{-31}\\,\\text{kg}$, $c = 3{,}00 \\cdot 10^{8}\\,\\frac{\\text{m}}{\\text{s}}$, $l = 4{,}0\\,\\text{cm}$, $d = 1{,}0\\,\\text{cm}$",
       "schwierigkeit": 2,
       "schritte": [
         {
-          "titel": "1a) Vorgang in der Elektronenkanone (4 BE)",
-          "inhalt": "Die Anode ist positiv, die Kathode negativ geladen. Das elektrische Feld zeigt von der Anode zur Kathode, die Kraft auf das negative Elektron also entgegengesetzt, zur Anode hin. Das Elektron wird dadurch immer schneller. Dabei wird elektrische Energie $e \\cdot U_A$ in Bewegungsenergie umgewandelt. Durch das Loch der Anode fliegt es weiter. BE: 1 BE für die Polung, 1 BE für die Kraftrichtung mit Begründung, 1 BE für die Beschleunigung, 1 BE für die Energieumwandlung."
+          "titel": "1a) Vorgang in der Elektronenkanone (4 BE)",
+          "inhalt": "Die Anode ist positiv, die Kathode negativ geladen. Das elektrische Feld zeigt von der Anode zur Kathode, die Kraft auf das negative Elektron also entgegengesetzt, zur Anode hin. Das Elektron wird dadurch immer schneller. Dabei wird elektrische Energie $e \\cdot U_A$ in Bewegungsenergie umgewandelt. Durch das Loch der Anode fliegt es weiter. Bewertung: 1 BE für die Polung, 1 BE für die Kraftrichtung mit Begründung, 1 BE für die Beschleunigung, 1 BE für die Energieumwandlung."
         },
         {
-          "titel": "1b) Geschwindigkeit (3 BE)",
-          "inhalt": "Energieerhaltung: $\\frac{1}{2} m v^2 = e \\cdot U_A$, nach $v$ umgestellt und eingesetzt. BE: 1 BE für den Energieansatz, 1 BE für das Umstellen, 1 BE für das Ergebnis mit Einheit.",
+          "titel": "1b) Geschwindigkeit (3 BE)",
+          "inhalt": "Energieerhaltung: $\\frac{1}{2} m v^2 = e \\cdot U_A$, nach $v$ umgestellt und eingesetzt. Bewertung: 1 BE für den Energieansatz, 1 BE für das Umstellen, 1 BE für das Ergebnis mit Einheit.",
           "formel": "v = \\sqrt{\\frac{2 e U_A}{m}} = \\sqrt{\\frac{2 \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 2000\\,\\text{V}}{9{,}11 \\cdot 10^{-31}\\,\\text{kg}}} \\approx 2{,}65 \\cdot 10^{7}\\,\\frac{\\text{m}}{\\text{s}}"
         },
         {
-          "titel": "1c) Gültigkeit der Formel (3 BE)",
-          "inhalt": "Die Elektronen starten aus der Ruhe, ihre Bewegungsenergie stammt also vollständig aus dem Feld. In der Röhre ist Vakuum, es geht keine Energie durch Stöße verloren. Die Geschwindigkeit beträgt nur etwa 9 % der Lichtgeschwindigkeit und liegt damit unter der üblichen Grenze von 10 %, man darf nichtrelativistisch rechnen. BE: 1 BE für den Start aus der Ruhe, 1 BE für das Vakuum, 1 BE für den Vergleich mit der Lichtgeschwindigkeit.",
+          "titel": "1c) Gültigkeit der Formel (3 BE)",
+          "inhalt": "Die Elektronen starten aus der Ruhe, ihre Bewegungsenergie stammt also vollständig aus dem Feld. In der Röhre ist Vakuum, es geht keine Energie durch Stöße verloren. Die Geschwindigkeit beträgt nur etwa 9 % der Lichtgeschwindigkeit und liegt damit unter der üblichen Grenze von 10 %, man darf nichtrelativistisch rechnen. Bewertung: 1 BE für den Start aus der Ruhe, 1 BE für das Vakuum, 1 BE für den Vergleich mit der Lichtgeschwindigkeit.",
           "formel": "\\frac{v}{c} = \\frac{2{,}65 \\cdot 10^{7}}{3{,}00 \\cdot 10^{8}} \\approx 0{,}09"
         },
         {
-          "titel": "2a) Feld- und Kraftrichtung (3 BE)",
-          "inhalt": "Das Feld zeigt von der positiven oberen zur negativen unteren Platte, also nach unten. Die Feldrichtung gibt die Kraft auf positive Ladungen an. Das Elektron ist negativ, die Kraft auf es zeigt deshalb nach oben. BE: 1 BE für die Feldrichtung, 1 BE für die Kraftrichtung, 1 BE für die Begründung mit dem Ladungsvorzeichen."
+          "titel": "2a) Feld- und Kraftrichtung (3 BE)",
+          "inhalt": "Das Feld zeigt von der positiven oberen zur negativen unteren Platte, also nach unten. Die Feldrichtung gibt die Kraft auf positive Ladungen an. Das Elektron ist negativ, die Kraft auf es zeigt deshalb nach oben. Bewertung: 1 BE für die Feldrichtung, 1 BE für die Kraftrichtung, 1 BE für die Begründung mit dem Ladungsvorzeichen."
         },
         {
-          "titel": "2b) Bahnform (4 BE)",
-          "inhalt": "Zwischen den Platten ist das Feld homogen, die Kraft also überall gleich groß und nach oben gerichtet. Nach rechts wirkt keine Kraft, dort bleibt die Geschwindigkeit konstant. Die Überlagerung aus gleichförmiger Bewegung nach rechts und gleichmäßig beschleunigter Bewegung nach oben ergibt eine Parabel, wie beim waagerechten Wurf. Hinter den Platten wirkt keine Kraft mehr, das Elektron fliegt geradeaus in der Richtung weiter, die es beim Austritt hatte. BE: 1 BE für die konstante Kraft nach oben, 1 BE für die gleichförmige Bewegung nach rechts, 1 BE für die Parabel, 1 BE für die Gerade mit Begründung."
+          "titel": "2b) Bahnform (4 BE)",
+          "inhalt": "Zwischen den Platten ist das Feld homogen, die Kraft also überall gleich groß und nach oben gerichtet. Nach rechts wirkt keine Kraft, dort bleibt die Geschwindigkeit konstant. Die Überlagerung aus gleichförmiger Bewegung nach rechts und gleichmäßig beschleunigter Bewegung nach oben ergibt eine Parabel, wie beim waagerechten Wurf. Hinter den Platten wirkt keine Kraft mehr, das Elektron fliegt geradeaus in der Richtung weiter, die es beim Austritt hatte. Bewertung: 1 BE für die konstante Kraft nach oben, 1 BE für die gleichförmige Bewegung nach rechts, 1 BE für die Parabel, 1 BE für die Gerade mit Begründung."
         },
         {
-          "titel": "2c) Ablenkung zwischen den Platten (4 BE), Teil 1",
-          "inhalt": "Die Beschleunigung nach oben ist $a = \\frac{e \\cdot E}{m} = \\frac{e \\cdot U_y}{m \\cdot d}$, die Flugzeit $t = \\frac{l}{v}$. Beides wird in $y = \\frac{1}{2} a t^2$ eingesetzt. BE: 1 BE für die Beschleunigung, 1 BE für die Flugzeit und das Einsetzen.",
+          "titel": "2c) Ablenkung zwischen den Platten (4 BE), Teil 1",
+          "inhalt": "Die Beschleunigung nach oben ist $a = \\frac{e \\cdot E}{m} = \\frac{e \\cdot U_y}{m \\cdot d}$, die Flugzeit $t = \\frac{l}{v}$. Beides wird in $y = \\frac{1}{2} a t^2$ eingesetzt. Bewertung: 1 BE für die Beschleunigung, 1 BE für die Flugzeit und das Einsetzen.",
           "formel": "y = \\frac{1}{2} \\cdot \\frac{e \\cdot U_y}{m \\cdot d} \\cdot \\frac{l^2}{v^2}"
         },
         {
-          "titel": "2c) Ablenkung zwischen den Platten (4 BE), Teil 2",
-          "inhalt": "Mit $v^2 = \\frac{2 e U_A}{m}$ kürzen sich $e$ und $m$. BE: 1 BE für das Ersetzen von $v^2$, 1 BE für das Ergebnis.",
+          "titel": "2c) Ablenkung zwischen den Platten (4 BE), Teil 2",
+          "inhalt": "Mit $v^2 = \\frac{2 e U_A}{m}$ kürzen sich $e$ und $m$. Bewertung: 1 BE für das Ersetzen von $v^2$, 1 BE für das Ergebnis.",
           "formel": "y = \\frac{U_y \\cdot l^2}{4 \\cdot d \\cdot U_A} = \\frac{100\\,\\text{V} \\cdot (0{,}040\\,\\text{m})^2}{4 \\cdot 0{,}010\\,\\text{m} \\cdot 2000\\,\\text{V}} = 2{,}0 \\cdot 10^{-3}\\,\\text{m} = 2{,}0\\,\\text{mm}"
         },
         {
-          "titel": "3a) Auswertung der Tabelle (3 BE)",
-          "inhalt": "Die Quotienten $\\frac{Y}{U_y}$ sind im Rahmen der Messgenauigkeit gleich: 0,0225; 0,0218; 0,0222; 0,0219; 0,0221 (in cm pro V). Also ist $Y$ proportional zu $U_y$, der Mittelwert ist $0{,}022\\,\\frac{\\text{cm}}{\\text{V}}$. BE: 1 BE für die Quotienten, 1 BE für die Proportionalität, 1 BE für die Vorhersage.",
+          "titel": "3a) Auswertung der Tabelle (3 BE)",
+          "inhalt": "Die Quotienten $\\frac{Y}{U_y}$ sind im Rahmen der Messgenauigkeit gleich: 0,0225; 0,0218; 0,0222; 0,0219; 0,0221 (in cm pro V). Also ist $Y$ proportional zu $U_y$, der Mittelwert ist $0{,}022\\,\\frac{\\text{cm}}{\\text{V}}$. Bewertung: 1 BE für die Quotienten, 1 BE für die Proportionalität, 1 BE für die Vorhersage.",
           "formel": "Y(50\\,\\text{V}) = 0{,}022\\,\\frac{\\text{cm}}{\\text{V}} \\cdot 50\\,\\text{V} = 1{,}1\\,\\text{cm}"
         },
         {
-          "titel": "3b) Ausschlag und Ablenkung (2 BE)",
-          "inhalt": "$y$ ist nur die Ablenkung am Ende der Platten. Beim Austritt fliegt das Elektron schräg nach oben und legt bis zum Schirm noch 20 cm geradeaus zurück, dabei entfernt es sich weiter von der Achse. BE: 1 BE für die Bedeutung von $y$, 1 BE für die schräge Gerade bis zum Schirm."
+          "titel": "3b) Ausschlag und Ablenkung (2 BE)",
+          "inhalt": "$y$ ist nur die Ablenkung am Ende der Platten. Beim Austritt fliegt das Elektron schräg nach oben und legt bis zum Schirm noch 20 cm geradeaus zurück, dabei entfernt es sich weiter von der Achse. Bewertung: 1 BE für die Bedeutung von $y$, 1 BE für die schräge Gerade bis zum Schirm."
         },
         {
-          "titel": "4a) Richtung der Lorentzkraft (2 BE)",
-          "inhalt": "Linke Hand, weil Elektronen negativ sind: Daumen nach rechts, Zeigefinger aus der Ebene heraus, der Mittelfinger zeigt nach oben. Die Lorentzkraft wirkt also nach oben. BE: 1 BE für die Richtung, 1 BE für die Begründung mit der Regel.",
+          "titel": "4a) Richtung der Lorentzkraft (2 BE)",
+          "inhalt": "Linke Hand, weil Elektronen negativ sind: Daumen nach rechts, Zeigefinger aus der Ebene heraus, der Mittelfinger zeigt nach oben. Die Lorentzkraft wirkt also nach oben. Bewertung: 1 BE für die Richtung, 1 BE für die Begründung mit der Regel.",
           "formel": "\\vec{F}_L = -e \\cdot (\\vec{v} \\times \\vec{B})"
         },
         {
-          "titel": "4b) Kreisbogen (3 BE)",
-          "inhalt": "Die Lorentzkraft steht immer senkrecht zur Geschwindigkeit. Sie verrichtet deshalb keine Arbeit, der Betrag der Geschwindigkeit bleibt gleich. Damit ist auch $F_L = e v B$ konstant. Eine Kraft mit konstantem Betrag, die immer senkrecht zur Bewegung steht, wirkt als Zentripetalkraft und führt auf eine Kreisbahn. BE: 1 BE für die Kraft senkrecht zur Bewegung, 1 BE für die konstante Geschwindigkeit, 1 BE für die Zentripetalkraft."
+          "titel": "4b) Kreisbogen (3 BE)",
+          "inhalt": "Die Lorentzkraft steht immer senkrecht zur Geschwindigkeit. Sie verrichtet deshalb keine Arbeit, der Betrag der Geschwindigkeit bleibt gleich. Damit ist auch $F_L = e v B$ konstant. Eine Kraft mit konstantem Betrag, die immer senkrecht zur Bewegung steht, wirkt als Zentripetalkraft und führt auf eine Kreisbahn. Bewertung: 1 BE für die Kraft senkrecht zur Bewegung, 1 BE für die konstante Geschwindigkeit, 1 BE für die Zentripetalkraft."
         },
         {
-          "titel": "5a) Beurteilung der höheren Spannung (5 BE), Teil 1",
-          "inhalt": "Wegen $y \\sim \\frac{1}{U_A}$ sinkt die Ablenkung bei zehnfacher Spannung auf ein Zehntel. Anschaulich sind die Elektronen schneller und nur kürzer im Feld. Für denselben Ausschlag müsste man $U_y$ verzehnfachen. BE: 1 BE für die Abhängigkeit, 1 BE für die Begründung mit der kürzeren Zeit.",
+          "titel": "5a) Beurteilung der höheren Spannung (5 BE), Teil 1",
+          "inhalt": "Wegen $y \\sim \\frac{1}{U_A}$ sinkt die Ablenkung bei zehnfacher Spannung auf ein Zehntel. Anschaulich sind die Elektronen schneller und nur kürzer im Feld. Für denselben Ausschlag müsste man $U_y$ verzehnfachen. Bewertung: 1 BE für die Abhängigkeit, 1 BE für die Begründung mit der kürzeren Zeit.",
           "formel": "\\frac{y_{neu}}{y_{alt}} = \\frac{2\\,\\text{kV}}{20\\,\\text{kV}} = \\frac{1}{10}"
         },
         {
-          "titel": "5a) Beurteilung der höheren Spannung (5 BE), Teil 2",
-          "inhalt": "Die Formel liefert eine Geschwindigkeit von etwa 28 % der Lichtgeschwindigkeit. Das liegt deutlich über 10 %, die nichtrelativistische Rechnung ist dann nur noch eine grobe Näherung. Urteil: Der Strahl wird energiereicher, der Ausschlag aber viel kleiner, und für genaue Werte reichen die Formeln nicht mehr. Ohne Anpassung von $U_y$ ist der Vorschlag ungeeignet. BE: 1 BE für die Geschwindigkeit, 1 BE für die Grenze der Formel, 1 BE für ein begründetes Urteil.",
+          "titel": "5a) Beurteilung der höheren Spannung (5 BE), Teil 2",
+          "inhalt": "Die Formel liefert eine Geschwindigkeit von etwa 28 % der Lichtgeschwindigkeit. Das liegt deutlich über 10 %, die nichtrelativistische Rechnung ist dann nur noch eine grobe Näherung. Urteil: Der Strahl wird energiereicher, der Ausschlag aber viel kleiner, und für genaue Werte reichen die Formeln nicht mehr. Ohne Anpassung von $U_y$ ist der Vorschlag ungeeignet. Bewertung: 1 BE für die Geschwindigkeit, 1 BE für die Grenze der Formel, 1 BE für ein begründetes Urteil.",
           "formel": "v = \\sqrt{\\frac{2 e \\cdot 20\\,000\\,\\text{V}}{m}} \\approx 8{,}4 \\cdot 10^{7}\\,\\frac{\\text{m}}{\\text{s}} \\approx 0{,}28\\,c"
         },
         {
-          "titel": "5b) Ausgleich durch ein Magnetfeld (4 BE), Teil 1",
-          "inhalt": "Die elektrische Kraft zeigt nach oben. Die Lorentzkraft muss also nach unten zeigen und gleich groß sein. Linke Hand: Daumen nach rechts, Mittelfinger nach unten, dann zeigt der Zeigefinger in die Zeichenebene hinein. Das Magnetfeld muss also entgegengesetzt zu M3 gerichtet sein. BE: 1 BE für das Kräftegleichgewicht, 1 BE für die Richtung von $\\vec{B}$ mit Begründung."
+          "titel": "5b) Ausgleich durch ein Magnetfeld (4 BE), Teil 1",
+          "inhalt": "Die elektrische Kraft zeigt nach oben. Die Lorentzkraft muss also nach unten zeigen und gleich groß sein. Linke Hand: Daumen nach rechts, Mittelfinger nach unten, dann zeigt der Zeigefinger in die Zeichenebene hinein. Das Magnetfeld muss also entgegengesetzt zu M3 gerichtet sein. Bewertung: 1 BE für das Kräftegleichgewicht, 1 BE für die Richtung von $\\vec{B}$ mit Begründung."
         },
         {
-          "titel": "5b) Ausgleich durch ein Magnetfeld (4 BE), Teil 2",
-          "inhalt": "Aus $e \\cdot E = e \\cdot v \\cdot B$ folgt $B = \\frac{E}{v}$ mit $E = \\frac{U_y}{d} = 1{,}0 \\cdot 10^{4}\\,\\frac{\\text{V}}{\\text{m}}$. BE: 1 BE für den Ansatz, 1 BE für das Ergebnis.",
+          "titel": "5b) Ausgleich durch ein Magnetfeld (4 BE), Teil 2",
+          "inhalt": "Aus $e \\cdot E = e \\cdot v \\cdot B$ folgt $B = \\frac{E}{v}$ mit $E = \\frac{U_y}{d} = 1{,}0 \\cdot 10^{4}\\,\\frac{\\text{V}}{\\text{m}}$. Bewertung: 1 BE für den Ansatz, 1 BE für das Ergebnis.",
           "formel": "B = \\frac{E}{v} = \\frac{1{,}0 \\cdot 10^{4}\\,\\frac{\\text{V}}{\\text{m}}}{2{,}65 \\cdot 10^{7}\\,\\frac{\\text{m}}{\\text{s}}} \\approx 3{,}8 \\cdot 10^{-4}\\,\\text{T} = 0{,}38\\,\\text{mT}"
         }
       ],
@@ -89,83 +89,83 @@
     {
       "id": "ph8-abituraufgaben-a02",
       "titel": "Ionen im Isotopenlabor",
-      "aufgabe": "Ein Labor bestimmt, welche Kohlenstoff-Isotope in einer Holzprobe vorkommen. Dazu werden einfach positiv geladene Ionen ($q = +e$) mit verschiedenen Geschwindigkeiten erzeugt, gefiltert und im Magnetfeld getrennt. Besonders seltene Ionen werden zusätzlich in einem Zyklotron beschleunigt. Alle Bereiche sind luftleer.\n\nMaterialien:\nM1: Wien-Filter und Massenspektrometer\nM2: Signal des Detektors, $x$ ist der Abstand vom Spalt S\nM3: Zyklotron, das Magnetfeld zeigt in die Zeichenebene hinein\n\n1 Wien-Filter\n1a) Geben Sie die Richtungen der elektrischen Kraft und der Lorentzkraft auf ein Ion im Wien-Filter an. Begründen Sie beide Richtungen. (4 BE)\n1b) Leiten Sie die Bedingung her, unter der ein Ion geradeaus fliegt, und berechnen Sie die zugehörige Geschwindigkeit. [Kontrollwert: $2{,}0 \\cdot 10^{5}\\,\\frac{\\text{m}}{\\text{s}}$] (4 BE)\n1c) Ein Ion tritt mit $1{,}5 \\cdot 10^{5}\\,\\frac{\\text{m}}{\\text{s}}$ in den Filter ein. Erklären Sie, was mit ihm geschieht. (3 BE)\n\n2 Massenspektrometer\n2a) Erklären Sie die Bahn der Ionen hinter dem Spalt S und geben Sie an, in welchem Drehsinn sie durchlaufen wird. (3 BE)\n2b) Leiten Sie die Formel für den Bahnradius her und berechnen Sie ihn für $^{12}\\text{C}^+$ mit $m = 1{,}99 \\cdot 10^{-26}\\,\\text{kg}$. (4 BE)\n2c) Analysieren Sie M2: Ordnen Sie den linken Ausschlag zu und bestimmen Sie aus dem rechten Ausschlag die Masse der zweiten Ionensorte in der Einheit $u$. (4 BE)\n2d) Begründen Sie, warum man ohne den Wien-Filter aus $x$ nicht eindeutig auf die Masse schließen könnte. (3 BE)\n\n3 Zyklotron\n3a) Beschreiben Sie, welche Aufgabe das elektrische Feld und welche das Magnetfeld im Zyklotron (M3) hat und warum die Spannung umgepolt wird. (4 BE)\n3b) Berechnen Sie die nötige Frequenz der Wechselspannung für $^{14}\\text{C}^+$ mit $m = 2{,}33 \\cdot 10^{-26}\\,\\text{kg}$ bei $B = 1{,}0\\,\\text{T}$. (2 BE)\n\n4 Beurteilung\n4a) In der Probe können auch Stickstoff-Ionen $^{14}\\text{N}^+$ vorkommen. Sie haben fast genau dieselbe Masse wie $^{14}\\text{C}^+$. Beurteilen Sie, ob die Anlage aus M1 beide Sorten unterscheiden kann. (4 BE)\n4b) Jemand behauptet: „Mit einer höheren Spannung im Spalt verlassen die Ionen das Zyklotron mit mehr Energie.“ Der größte Bahnradius ist $0{,}40\\,\\text{m}$, sonst gelten die Werte aus 3b). Beurteilen Sie die Behauptung und berechnen Sie die Endenergie. (5 BE)",
+      "aufgabe": "Ein Labor bestimmt, welche Kohlenstoff-Isotope in einer Holzprobe vorkommen. Dazu werden einfach positiv geladene Ionen ($q = +e$) mit verschiedenen Geschwindigkeiten erzeugt, gefiltert und im Magnetfeld getrennt. Besonders seltene Ionen werden zusätzlich in einem Zyklotron beschleunigt. Alle Bereiche sind luftleer.\n\nMaterialien:\nM1: Wien-Filter und Massenspektrometer\nM2: Signal des Detektors, $x$ ist der Abstand vom Spalt S\nM3: Zyklotron, das Magnetfeld zeigt in die Zeichenebene hinein\n\n1 Wien-Filter\n1a) Geben Sie die Richtungen der elektrischen Kraft und der Lorentzkraft auf ein Ion im Wien-Filter an. Begründen Sie beide Richtungen. (4 BE)\n1b) Leiten Sie die Bedingung her, unter der ein Ion geradeaus fliegt, und berechnen Sie die zugehörige Geschwindigkeit. [Kontrollwert: $2{,}0 \\cdot 10^{5}\\,\\frac{\\text{m}}{\\text{s}}$] (4 BE)\n1c) Ein Ion tritt mit $1{,}5 \\cdot 10^{5}\\,\\frac{\\text{m}}{\\text{s}}$ in den Filter ein. Erklären Sie, was mit ihm geschieht. (3 BE)\n\n2 Massenspektrometer\n2a) Erklären Sie die Bahn der Ionen hinter dem Spalt S und geben Sie an, in welchem Drehsinn sie durchlaufen wird. (3 BE)\n2b) Leiten Sie die Formel für den Bahnradius her und berechnen Sie ihn für $^{12}\\text{C}^+$ mit $m = 1{,}99 \\cdot 10^{-26}\\,\\text{kg}$. (4 BE)\n2c) Analysieren Sie M2: Ordnen Sie den linken Ausschlag zu und bestimmen Sie aus dem rechten Ausschlag die Masse der zweiten Ionensorte in der Einheit $u$. (4 BE)\n2d) Begründen Sie, warum man ohne den Wien-Filter aus $x$ nicht eindeutig auf die Masse schließen könnte. (3 BE)\n\n3 Zyklotron\n3a) Beschreiben Sie, welche Aufgabe das elektrische Feld und welche das Magnetfeld im Zyklotron (M3) hat und warum die Spannung umgepolt wird. (4 BE)\n3b) Berechnen Sie die nötige Frequenz der Wechselspannung für $^{14}\\text{C}^+$ mit $m = 2{,}33 \\cdot 10^{-26}\\,\\text{kg}$ bei $B = 1{,}0\\,\\text{T}$. (2 BE)\n\n4 Beurteilung\n4a) In der Probe können auch Stickstoff-Ionen $^{14}\\text{N}^+$ vorkommen. Sie haben fast genau dieselbe Masse wie $^{14}\\text{C}^+$. Beurteilen Sie, ob die Anlage aus M1 beide Sorten unterscheiden kann. (4 BE)\n4b) Jemand behauptet: „Mit einer höheren Spannung im Spalt verlassen die Ionen das Zyklotron mit mehr Energie.“ Der größte Bahnradius ist $0{,}40\\,\\text{m}$, sonst gelten die Werte aus 3b). Beurteilen Sie die Behauptung und berechnen Sie die Endenergie. (5 BE)",
       "gegeben": "$e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, $u = 1{,}66 \\cdot 10^{-27}\\,\\text{kg}$; Wien-Filter: $U = 1000\\,\\text{V}$, $d = 2{,}0\\,\\text{cm}$, $B_1 = 0{,}25\\,\\text{T}$; Massenspektrometer: $B_2 = 0{,}50\\,\\text{T}$",
       "schwierigkeit": 2,
       "schritte": [
         {
-          "titel": "1a) Kraftrichtungen (4 BE)",
-          "inhalt": "Das elektrische Feld zeigt von der positiven oberen zur negativen unteren Platte. Auf das positive Ion wirkt die elektrische Kraft in Feldrichtung, also nach unten. Lorentzkraft: rechte Hand, weil das Ion positiv ist. Daumen nach rechts, Zeigefinger in die Zeichenebene hinein, der Mittelfinger zeigt nach oben. BE: 1 BE für $F_{el}$ nach unten, 1 BE für die Begründung, 1 BE für $F_L$ nach oben, 1 BE für die Begründung mit der Regel.",
+          "titel": "1a) Kraftrichtungen (4 BE)",
+          "inhalt": "Das elektrische Feld zeigt von der positiven oberen zur negativen unteren Platte. Auf das positive Ion wirkt die elektrische Kraft in Feldrichtung, also nach unten. Lorentzkraft: rechte Hand, weil das Ion positiv ist. Daumen nach rechts, Zeigefinger in die Zeichenebene hinein, der Mittelfinger zeigt nach oben. Bewertung: 1 BE für $F_{el}$ nach unten, 1 BE für die Begründung, 1 BE für $F_L$ nach oben, 1 BE für die Begründung mit der Regel.",
           "formel": "\\vec{F}_L = q \\cdot (\\vec{v} \\times \\vec{B}_1)"
         },
         {
-          "titel": "1b) Durchlassgeschwindigkeit (4 BE), Teil 1",
-          "inhalt": "Geradeaus fliegt das Ion, wenn beide Kräfte gleich groß sind: $q \\cdot E = q \\cdot v \\cdot B_1$. Die Ladung kürzt sich, es folgt $v = \\frac{E}{B_1}$. BE: 1 BE für das Kräftegleichgewicht, 1 BE für die Umformung.",
+          "titel": "1b) Durchlassgeschwindigkeit (4 BE), Teil 1",
+          "inhalt": "Geradeaus fliegt das Ion, wenn beide Kräfte gleich groß sind: $q \\cdot E = q \\cdot v \\cdot B_1$. Die Ladung kürzt sich, es folgt $v = \\frac{E}{B_1}$. Bewertung: 1 BE für das Kräftegleichgewicht, 1 BE für die Umformung.",
           "formel": "E = \\frac{U}{d} = \\frac{1000\\,\\text{V}}{0{,}020\\,\\text{m}} = 5{,}0 \\cdot 10^{4}\\,\\frac{\\text{V}}{\\text{m}}"
         },
         {
-          "titel": "1b) Durchlassgeschwindigkeit (4 BE), Teil 2",
-          "inhalt": "Feldstärke und Flussdichte einsetzen. BE: 1 BE für die Feldstärke, 1 BE für die Geschwindigkeit.",
+          "titel": "1b) Durchlassgeschwindigkeit (4 BE), Teil 2",
+          "inhalt": "Feldstärke und Flussdichte einsetzen. Bewertung: 1 BE für die Feldstärke, 1 BE für die Geschwindigkeit.",
           "formel": "v = \\frac{E}{B_1} = \\frac{5{,}0 \\cdot 10^{4}\\,\\frac{\\text{V}}{\\text{m}}}{0{,}25\\,\\text{T}} = 2{,}0 \\cdot 10^{5}\\,\\frac{\\text{m}}{\\text{s}}"
         },
         {
-          "titel": "1c) Zu langsames Ion (3 BE)",
-          "inhalt": "Die elektrische Kraft hängt nicht von der Geschwindigkeit ab, die Lorentzkraft ist proportional zu ihr. Bei drei Vierteln der Durchlassgeschwindigkeit beträgt $F_L$ nur drei Viertel von $F_{el}$. Die resultierende Kraft zeigt nach unten, das Ion wird zur negativen Platte abgelenkt und trifft auf die Wand neben dem Spalt oder auf die Platte. BE: 1 BE für die Abhängigkeit von $v$, 1 BE für den Kräftevergleich, 1 BE für die Folge.",
+          "titel": "1c) Zu langsames Ion (3 BE)",
+          "inhalt": "Die elektrische Kraft hängt nicht von der Geschwindigkeit ab, die Lorentzkraft ist proportional zu ihr. Bei drei Vierteln der Durchlassgeschwindigkeit beträgt $F_L$ nur drei Viertel von $F_{el}$. Die resultierende Kraft zeigt nach unten, das Ion wird zur negativen Platte abgelenkt und trifft auf die Wand neben dem Spalt oder auf die Platte. Bewertung: 1 BE für die Abhängigkeit von $v$, 1 BE für den Kräftevergleich, 1 BE für die Folge.",
           "formel": "\\frac{F_L}{F_{el}} = \\frac{v \\cdot B_1}{E} = \\frac{1{,}5 \\cdot 10^{5} \\cdot 0{,}25}{5{,}0 \\cdot 10^{4}} = 0{,}75"
         },
         {
-          "titel": "2a) Halbkreis im Magnetfeld (3 BE)",
-          "inhalt": "Hinter dem Spalt wirkt nur noch die Lorentzkraft. Sie steht immer senkrecht zur Geschwindigkeit und hat konstanten Betrag, wirkt also als Zentripetalkraft. Am Spalt zeigt sie nach oben, der Mittelpunkt liegt über dem Spalt. Die Ionen durchlaufen einen Halbkreis gegen den Uhrzeigersinn und treffen oberhalb von S auf den Detektor. BE: 1 BE für die Lorentzkraft als Zentripetalkraft, 1 BE für den konstanten Betrag, 1 BE für den Drehsinn."
+          "titel": "2a) Halbkreis im Magnetfeld (3 BE)",
+          "inhalt": "Hinter dem Spalt wirkt nur noch die Lorentzkraft. Sie steht immer senkrecht zur Geschwindigkeit und hat konstanten Betrag, wirkt also als Zentripetalkraft. Am Spalt zeigt sie nach oben, der Mittelpunkt liegt über dem Spalt. Die Ionen durchlaufen einen Halbkreis gegen den Uhrzeigersinn und treffen oberhalb von S auf den Detektor. Bewertung: 1 BE für die Lorentzkraft als Zentripetalkraft, 1 BE für den konstanten Betrag, 1 BE für den Drehsinn."
         },
         {
-          "titel": "2b) Bahnradius (4 BE), Teil 1",
-          "inhalt": "Ansatz: Lorentzkraft gleich Zentripetalkraft, $q \\cdot v \\cdot B_2 = \\frac{m v^2}{r}$, dann nach $r$ umstellen. BE: 1 BE für den Ansatz, 1 BE für das Umstellen.",
+          "titel": "2b) Bahnradius (4 BE), Teil 1",
+          "inhalt": "Ansatz: Lorentzkraft gleich Zentripetalkraft, $q \\cdot v \\cdot B_2 = \\frac{m v^2}{r}$, dann nach $r$ umstellen. Bewertung: 1 BE für den Ansatz, 1 BE für das Umstellen.",
           "formel": "r = \\frac{m \\cdot v}{q \\cdot B_2}"
         },
         {
-          "titel": "2b) Bahnradius (4 BE), Teil 2",
-          "inhalt": "Werte einsetzen. BE: 1 BE für das Einsetzen, 1 BE für das Ergebnis.",
+          "titel": "2b) Bahnradius (4 BE), Teil 2",
+          "inhalt": "Werte einsetzen. Bewertung: 1 BE für das Einsetzen, 1 BE für das Ergebnis.",
           "formel": "r = \\frac{1{,}99 \\cdot 10^{-26}\\,\\text{kg} \\cdot 2{,}0 \\cdot 10^{5}\\,\\frac{\\text{m}}{\\text{s}}}{1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 0{,}50\\,\\text{T}} \\approx 0{,}0497\\,\\text{m} \\approx 5{,}0\\,\\text{cm}"
         },
         {
-          "titel": "2c) Auswertung des Signals (4 BE), Teil 1",
-          "inhalt": "$x$ ist der Durchmesser der Bahn, also $x = 2r$. Der linke Ausschlag bei 9,95 cm gehört zu $r \\approx 4{,}98\\,\\text{cm}$, das passt zu $^{12}\\text{C}^+$. BE: 1 BE für $x = 2r$, 1 BE für die Zuordnung."
+          "titel": "2c) Auswertung des Signals (4 BE), Teil 1",
+          "inhalt": "$x$ ist der Durchmesser der Bahn, also $x = 2r$. Der linke Ausschlag bei 9,95 cm gehört zu $r \\approx 4{,}98\\,\\text{cm}$, das passt zu $^{12}\\text{C}^+$. Bewertung: 1 BE für $x = 2r$, 1 BE für die Zuordnung."
         },
         {
-          "titel": "2c) Auswertung des Signals (4 BE), Teil 2",
-          "inhalt": "Für den rechten Ausschlag ist $r = 5{,}39\\,\\text{cm}$. Umstellen nach der Masse liefert rund 13 u, also $^{13}\\text{C}^+$. Der kleinere Ausschlag zeigt, dass dieses Isotop seltener ist. BE: 1 BE für die Masse, 1 BE für die Deutung.",
+          "titel": "2c) Auswertung des Signals (4 BE), Teil 2",
+          "inhalt": "Für den rechten Ausschlag ist $r = 5{,}39\\,\\text{cm}$. Umstellen nach der Masse liefert rund 13 u, also $^{13}\\text{C}^+$. Der kleinere Ausschlag zeigt, dass dieses Isotop seltener ist. Bewertung: 1 BE für die Masse, 1 BE für die Deutung.",
           "formel": "m = \\frac{q \\cdot B_2 \\cdot r}{v} = \\frac{1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 0{,}50\\,\\text{T} \\cdot 0{,}0539\\,\\text{m}}{2{,}0 \\cdot 10^{5}\\,\\frac{\\text{m}}{\\text{s}}} \\approx 2{,}16 \\cdot 10^{-26}\\,\\text{kg} \\approx 13\\,u"
         },
         {
-          "titel": "2d) Notwendigkeit des Filters (3 BE)",
-          "inhalt": "Nach $r = \\frac{m v}{q B_2}$ hängt der Radius von Masse, Geschwindigkeit und Ladung ab. $r \\sim m$ gilt nur, wenn $v$, $q$ und $B_2$ für alle Ionen gleich sind. Ohne Filter könnte ein leichtes, schnelles Ion am selben Ort auftreffen wie ein schweres, langsames. BE: 1 BE für die Abhängigkeit, 1 BE für die Bedingung gleicher Geschwindigkeit, 1 BE für das Gegenbeispiel."
+          "titel": "2d) Notwendigkeit des Filters (3 BE)",
+          "inhalt": "Nach $r = \\frac{m v}{q B_2}$ hängt der Radius von Masse, Geschwindigkeit und Ladung ab. $r \\sim m$ gilt nur, wenn $v$, $q$ und $B_2$ für alle Ionen gleich sind. Ohne Filter könnte ein leichtes, schnelles Ion am selben Ort auftreffen wie ein schweres, langsames. Bewertung: 1 BE für die Abhängigkeit, 1 BE für die Bedingung gleicher Geschwindigkeit, 1 BE für das Gegenbeispiel."
         },
         {
-          "titel": "3a) Funktion des Zyklotrons (4 BE)",
-          "inhalt": "Das elektrische Feld im Spalt zwischen den Dosen beschleunigt das Ion bei jedem Durchgang. In den Dosen wirkt nur das Magnetfeld, es führt das Ion auf einen Halbkreis zurück zum Spalt, ohne seine Energie zu ändern. Beim nächsten Durchgang fliegt das Ion in entgegengesetzter Richtung. Damit die Kraft wieder in Flugrichtung zeigt, muss die Spannung inzwischen umgepolt sein. BE: 1 BE für das elektrische Feld, 1 BE für das Magnetfeld, 1 BE für die gleichbleibende Energie in den Dosen, 1 BE für das Umpolen."
+          "titel": "3a) Funktion des Zyklotrons (4 BE)",
+          "inhalt": "Das elektrische Feld im Spalt zwischen den Dosen beschleunigt das Ion bei jedem Durchgang. In den Dosen wirkt nur das Magnetfeld, es führt das Ion auf einen Halbkreis zurück zum Spalt, ohne seine Energie zu ändern. Beim nächsten Durchgang fliegt das Ion in entgegengesetzter Richtung. Damit die Kraft wieder in Flugrichtung zeigt, muss die Spannung inzwischen umgepolt sein. Bewertung: 1 BE für das elektrische Feld, 1 BE für das Magnetfeld, 1 BE für die gleichbleibende Energie in den Dosen, 1 BE für das Umpolen."
         },
         {
-          "titel": "3b) Zyklotronfrequenz (2 BE)",
-          "inhalt": "Aus $\\frac{v}{r} = \\frac{q B}{m}$ und $v = \\frac{2\\pi r}{T}$ folgt die Umlauffrequenz. BE: 1 BE für den Ansatz, 1 BE für das Ergebnis.",
+          "titel": "3b) Zyklotronfrequenz (2 BE)",
+          "inhalt": "Aus $\\frac{v}{r} = \\frac{q B}{m}$ und $v = \\frac{2\\pi r}{T}$ folgt die Umlauffrequenz. Bewertung: 1 BE für den Ansatz, 1 BE für das Ergebnis.",
           "formel": "f = \\frac{q \\cdot B}{2\\pi \\cdot m} = \\frac{1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 1{,}0\\,\\text{T}}{2\\pi \\cdot 2{,}33 \\cdot 10^{-26}\\,\\text{kg}} \\approx 1{,}1 \\cdot 10^{6}\\,\\text{Hz} = 1{,}1\\,\\text{MHz}"
         },
         {
-          "titel": "4a) Trennung von Kohlenstoff und Stickstoff (4 BE)",
-          "inhalt": "Der Wien-Filter lässt beide durch, denn $v = \\frac{E}{B_1}$ hängt weder von Masse noch Ladung ab. Im Massenspektrometer bestimmt bei gleichem $v$ und $B_2$ nur der Quotient $\\frac{m}{q}$ den Radius. Beide Ionen haben dieselbe Ladung und fast dieselbe Masse, also praktisch denselben Radius. Urteil: Ihre Auftreffpunkte fallen zusammen, ein Ausschlag bei der Masse 14 u lässt sich nicht eindeutig dem Kohlenstoff zuordnen. Man bräuchte ein zusätzliches Verfahren. BE: 1 BE für den Wien-Filter, 1 BE für die Abhängigkeit von $\\frac{m}{q}$, 1 BE für den Vergleich der Radien, 1 BE für das Urteil."
+          "titel": "4a) Trennung von Kohlenstoff und Stickstoff (4 BE)",
+          "inhalt": "Der Wien-Filter lässt beide durch, denn $v = \\frac{E}{B_1}$ hängt weder von Masse noch Ladung ab. Im Massenspektrometer bestimmt bei gleichem $v$ und $B_2$ nur der Quotient $\\frac{m}{q}$ den Radius. Beide Ionen haben dieselbe Ladung und fast dieselbe Masse, also praktisch denselben Radius. Urteil: Ihre Auftreffpunkte fallen zusammen, ein Ausschlag bei der Masse 14 u lässt sich nicht eindeutig dem Kohlenstoff zuordnen. Man bräuchte ein zusätzliches Verfahren. Bewertung: 1 BE für den Wien-Filter, 1 BE für die Abhängigkeit von $\\frac{m}{q}$, 1 BE für den Vergleich der Radien, 1 BE für das Urteil."
         },
         {
-          "titel": "4b) Beurteilung der Endenergie (5 BE), Teil 1",
-          "inhalt": "Das Ion verlässt das Zyklotron, wenn sein Radius den größten möglichen Wert $R$ erreicht. Dann ist seine Geschwindigkeit durch $R$, $B$, $q$ und $m$ festgelegt. Die Spannung kommt darin nicht vor. BE: 1 BE für die Bedingung am Rand, 1 BE für die Geschwindigkeit.",
+          "titel": "4b) Beurteilung der Endenergie (5 BE), Teil 1",
+          "inhalt": "Das Ion verlässt das Zyklotron, wenn sein Radius den größten möglichen Wert $R$ erreicht. Dann ist seine Geschwindigkeit durch $R$, $B$, $q$ und $m$ festgelegt. Die Spannung kommt darin nicht vor. Bewertung: 1 BE für die Bedingung am Rand, 1 BE für die Geschwindigkeit.",
           "formel": "v = \\frac{q \\cdot B \\cdot R}{m} = \\frac{1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 1{,}0\\,\\text{T} \\cdot 0{,}40\\,\\text{m}}{2{,}33 \\cdot 10^{-26}\\,\\text{kg}} \\approx 2{,}75 \\cdot 10^{6}\\,\\frac{\\text{m}}{\\text{s}}"
         },
         {
-          "titel": "4b) Beurteilung der Endenergie (5 BE), Teil 2",
-          "inhalt": "Die Geschwindigkeit liegt unter 1 % der Lichtgeschwindigkeit, die klassische Formel für die Bewegungsenergie gilt also. BE: 1 BE für die Energie.",
+          "titel": "4b) Beurteilung der Endenergie (5 BE), Teil 2",
+          "inhalt": "Die Geschwindigkeit liegt unter 1 % der Lichtgeschwindigkeit, die klassische Formel für die Bewegungsenergie gilt also. Bewertung: 1 BE für die Energie.",
           "formel": "W_{kin} = \\frac{1}{2} m v^2 \\approx 8{,}8 \\cdot 10^{-14}\\,\\text{J} \\approx 550\\,\\text{keV}"
         },
         {
-          "titel": "4b) Beurteilung der Endenergie (5 BE), Teil 3",
-          "inhalt": "Urteil: Die Behauptung ist falsch. Bei höherer Spannung gewinnt das Ion pro Durchgang mehr Energie, der Radius wächst schneller und es braucht weniger Umläufe. Die Endenergie bleibt gleich, erhöhen könnte man sie mit größerem $B$ oder $R$. BE: 1 BE für die geringere Zahl der Umläufe, 1 BE für das Urteil."
+          "titel": "4b) Beurteilung der Endenergie (5 BE), Teil 3",
+          "inhalt": "Urteil: Die Behauptung ist falsch. Bei höherer Spannung gewinnt das Ion pro Durchgang mehr Energie, der Radius wächst schneller und es braucht weniger Umläufe. Die Endenergie bleibt gleich, erhöhen könnte man sie mit größerem $B$ oder $R$. Bewertung: 1 BE für die geringere Zahl der Umläufe, 1 BE für das Urteil."
         }
       ],
       "ergebnis": "1a) $F_{el}$ nach unten, $F_L$ nach oben; 1b) $v = 2{,}0 \\cdot 10^{5}\\,\\frac{\\text{m}}{\\text{s}}$; 1c) Ablenkung nach unten; 2a) gegen den Uhrzeigersinn; 2b) $r \\approx 5{,}0\\,\\text{cm}$; 2c) $m \\approx 13\\,u$; 3b) $f \\approx 1{,}1\\,\\text{MHz}$; 4a) nicht unterscheidbar; 4b) Behauptung falsch, $W_{kin} \\approx 550\\,\\text{keV}$.",
@@ -175,96 +175,96 @@
     {
       "id": "ph8-abituraufgaben-a03",
       "titel": "Messzelle für geladene Öltröpfchen",
-      "aufgabe": "Eine Firma entwickelt eine Messzelle, mit der sich die Ladung winziger Öltröpfchen aus der Raumluft bestimmen lässt. Sie besteht aus einem waagerecht liegenden Plattenkondensator mit runden Platten. Die untere Platte ist geerdet, dort ist das Potenzial null. Ein ausgewähltes Tröpfchen schwebt bei der Spannung $U = 230\\,\\text{V}$.\n\nMaterialien:\nM1: Aufbau der Messzelle\nM2: Mit der Messzelle bestimmte Ladungsbeträge\n\n1 Feld und Potenzial\n1a) Skizzieren Sie die Feldlinien und drei Äquipotenziallinien zwischen den Platten und beschreiben Sie ihren Verlauf. (4 BE)\n1b) Berechnen Sie die Feldstärke, die Kapazität und die Ladung des Kondensators. (4 BE)\n1c) Begründen Sie, dass $E = \\frac{U}{d}$ in der Mitte der Messzelle gilt, am Rand der Platten aber nicht. (3 BE)\n1d) Bestimmen Sie das Potenzial im Punkt P. Erklären Sie, wie sich die elektrische Energie eines negativen Tröpfchens ändert, wenn es von P zur oberen Platte gelangt. (3 BE)\n\n2 Schwebendes und sinkendes Tröpfchen\n2a) Geben Sie die Kräfte auf das schwebende Tröpfchen mit ihren Richtungen an und begründen Sie, welches Vorzeichen seine Ladung hat. (4 BE)\n2b) Die Spannung wird abgeschaltet und der Kondensator entladen. Erklären Sie die Bewegung des Tröpfchens vom Abschalten bis zur konstanten Sinkgeschwindigkeit. (4 BE)\n2c) Das Tröpfchen ist eine Kugel mit dem Radius $0{,}80\\,\\mu\\text{m}$. Berechnen Sie seine Ladung und geben Sie an, wie viele Elementarladungen das sind. Begründen Sie, warum der Auftrieb in Luft vernachlässigt werden darf. (5 BE)\n\n3 Auswertung der Messreihe\n3a) Analysieren Sie die Messwerte in M2. Bestimmen Sie daraus einen Wert für die Elementarladung und begründen Sie Ihr Vorgehen. (4 BE)\n\n4 Kondensator ohne Quelle\n4a) Während ein Tröpfchen schwebt, wird der geladene Kondensator von der Quelle getrennt und der Plattenabstand langsam auf $9{,}0\\,\\text{mm}$ vergrößert. Analysieren Sie, ob das Tröpfchen weiter schwebt. Vergleichen Sie mit dem Fall, dass der Kondensator an der Quelle bleibt. (5 BE)\n4b) Ein Mitarbeiter meint: „Die Ladung bleibt beim Auseinanderziehen gleich, also bleibt auch die gespeicherte Energie gleich.“ Beurteilen Sie diese Aussage für den getrennten Kondensator, auch mit einer Rechnung. (4 BE)",
+      "aufgabe": "Eine Firma entwickelt eine Messzelle, mit der sich die Ladung winziger Öltröpfchen aus der Raumluft bestimmen lässt. Sie besteht aus einem waagerecht liegenden Plattenkondensator mit runden Platten. Die untere Platte ist geerdet, dort ist das Potenzial null. Ein ausgewähltes Tröpfchen schwebt bei der Spannung $U = 230\\,\\text{V}$.\n\nMaterialien:\nM1: Aufbau der Messzelle\nM2: Mit der Messzelle bestimmte Ladungsbeträge\n\n1 Feld und Potenzial\n1a) Skizzieren Sie die Feldlinien und drei Äquipotenziallinien zwischen den Platten und beschreiben Sie ihren Verlauf. (4 BE)\n1b) Berechnen Sie die Feldstärke, die Kapazität und die Ladung des Kondensators. (4 BE)\n1c) Begründen Sie, dass $E = \\frac{U}{d}$ in der Mitte der Messzelle gilt, am Rand der Platten aber nicht. (3 BE)\n1d) Bestimmen Sie das Potenzial im Punkt P. Erklären Sie, wie sich die elektrische Energie eines negativen Tröpfchens ändert, wenn es von P zur oberen Platte gelangt. (3 BE)\n\n2 Schwebendes und sinkendes Tröpfchen\n2a) Geben Sie die Kräfte auf das schwebende Tröpfchen mit ihren Richtungen an und begründen Sie, welches Vorzeichen seine Ladung hat. (4 BE)\n2b) Die Spannung wird abgeschaltet und der Kondensator entladen. Erklären Sie die Bewegung des Tröpfchens vom Abschalten bis zur konstanten Sinkgeschwindigkeit. (4 BE)\n2c) Das Tröpfchen ist eine Kugel mit dem Radius $0{,}80\\,\\mu\\text{m}$. Berechnen Sie seine Ladung und geben Sie an, wie viele Elementarladungen das sind. Begründen Sie, warum der Auftrieb in Luft vernachlässigt werden darf. (5 BE)\n\n3 Auswertung der Messreihe\n3a) Analysieren Sie die Messwerte in M2. Bestimmen Sie daraus einen Wert für die Elementarladung und begründen Sie Ihr Vorgehen. (4 BE)\n\n4 Kondensator ohne Quelle\n4a) Während ein Tröpfchen schwebt, wird der geladene Kondensator von der Quelle getrennt und der Plattenabstand langsam auf $9{,}0\\,\\text{mm}$ vergrößert. Analysieren Sie, ob das Tröpfchen weiter schwebt. Vergleichen Sie mit dem Fall, dass der Kondensator an der Quelle bleibt. (5 BE)\n4b) Ein Mitarbeiter meint: „Die Ladung bleibt beim Auseinanderziehen gleich, also bleibt auch die gespeicherte Energie gleich.“ Beurteilen Sie diese Aussage für den getrennten Kondensator, auch mit einer Rechnung. (4 BE)",
       "gegeben": "$A = 0{,}020\\,\\text{m}^2$, $d = 6{,}0\\,\\text{mm}$, $U = 230\\,\\text{V}$, $\\varepsilon_0 = 8{,}85 \\cdot 10^{-12}\\,\\frac{\\text{F}}{\\text{m}}$, $\\rho_{\\text{Öl}} = 875\\,\\frac{\\text{kg}}{\\text{m}^3}$, $\\rho_{Luft} = 1{,}2\\,\\frac{\\text{kg}}{\\text{m}^3}$, $g = 9{,}81\\,\\frac{\\text{m}}{\\text{s}^2}$, $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$",
       "schwierigkeit": 2,
       "schritte": [
         {
-          "titel": "1a) Feldlinien und Äquipotenziallinien (4 BE)",
-          "inhalt": "Skizze: Zwischen den Platten verlaufen gerade, parallele Feldlinien mit gleichem Abstand von oben nach unten, also von plus nach minus. Die Äquipotenziallinien sind waagerechte Geraden, sie stehen senkrecht auf den Feldlinien. Liegen sie bei gleichen Spannungsschritten, haben sie gleiche Abstände, denn das Potenzial steigt gleichmäßig von 0 V unten auf 230 V oben. BE: 1 BE für parallele Feldlinien mit gleichem Abstand, 1 BE für die Richtung nach unten, 1 BE für waagerechte Äquipotenziallinien, 1 BE für die Beschreibung."
+          "titel": "1a) Feldlinien und Äquipotenziallinien (4 BE)",
+          "inhalt": "Skizze: Zwischen den Platten verlaufen gerade, parallele Feldlinien mit gleichem Abstand von oben nach unten, also von plus nach minus. Die Äquipotenziallinien sind waagerechte Geraden, sie stehen senkrecht auf den Feldlinien. Liegen sie bei gleichen Spannungsschritten, haben sie gleiche Abstände, denn das Potenzial steigt gleichmäßig von 0 V unten auf 230 V oben. Bewertung: 1 BE für parallele Feldlinien mit gleichem Abstand, 1 BE für die Richtung nach unten, 1 BE für waagerechte Äquipotenziallinien, 1 BE für die Beschreibung."
         },
         {
-          "titel": "1b) Feldstärke, Kapazität, Ladung (4 BE), Teil 1",
-          "inhalt": "Zuerst die Feldstärke im homogenen Feld. BE: 1 BE für die Feldstärke.",
+          "titel": "1b) Feldstärke, Kapazität, Ladung (4 BE), Teil 1",
+          "inhalt": "Zuerst die Feldstärke im homogenen Feld. Bewertung: 1 BE für die Feldstärke.",
           "formel": "E = \\frac{U}{d} = \\frac{230\\,\\text{V}}{6{,}0 \\cdot 10^{-3}\\,\\text{m}} \\approx 3{,}8 \\cdot 10^{4}\\,\\frac{\\text{V}}{\\text{m}}"
         },
         {
-          "titel": "1b) Feldstärke, Kapazität, Ladung (4 BE), Teil 2",
-          "inhalt": "Für Luft ist $\\varepsilon_r \\approx 1$. BE: 1 BE für den Ansatz, 1 BE für die Kapazität.",
+          "titel": "1b) Feldstärke, Kapazität, Ladung (4 BE), Teil 2",
+          "inhalt": "Für Luft ist $\\varepsilon_r \\approx 1$. Bewertung: 1 BE für den Ansatz, 1 BE für die Kapazität.",
           "formel": "C = \\varepsilon_0 \\cdot \\frac{A}{d} = 8{,}85 \\cdot 10^{-12}\\,\\frac{\\text{F}}{\\text{m}} \\cdot \\frac{0{,}020\\,\\text{m}^2}{6{,}0 \\cdot 10^{-3}\\,\\text{m}} \\approx 3{,}0 \\cdot 10^{-11}\\,\\text{F} = 30\\,\\text{pF}"
         },
         {
-          "titel": "1b) Feldstärke, Kapazität, Ladung (4 BE), Teil 3",
-          "inhalt": "Ladung aus Kapazität und Spannung. BE: 1 BE für die Ladung.",
+          "titel": "1b) Feldstärke, Kapazität, Ladung (4 BE), Teil 3",
+          "inhalt": "Ladung aus Kapazität und Spannung. Bewertung: 1 BE für die Ladung.",
           "formel": "Q = C \\cdot U \\approx 6{,}8 \\cdot 10^{-9}\\,\\text{C} = 6{,}8\\,\\text{nC}"
         },
         {
-          "titel": "1c) Gültigkeit der Formel (3 BE)",
-          "inhalt": "Die Formel setzt ein homogenes Feld voraus, denn nur dann ist die Kraft auf dem ganzen Weg $d$ gleich und die Arbeit $W = F \\cdot d$. Die Platten haben einen Durchmesser von etwa 16 cm, ihr Abstand ist mit 6 mm viel kleiner, in der Mitte ist das Feld also homogen. Am Rand wölben sich die Feldlinien nach außen, die Feldstärke ändert sich von Ort zu Ort und die Formel gilt nicht. BE: 1 BE für die Voraussetzung, 1 BE für den Größenvergleich, 1 BE für das Randfeld.",
+          "titel": "1c) Gültigkeit der Formel (3 BE)",
+          "inhalt": "Die Formel setzt ein homogenes Feld voraus, denn nur dann ist die Kraft auf dem ganzen Weg $d$ gleich und die Arbeit $W = F \\cdot d$. Die Platten haben einen Durchmesser von etwa 16 cm, ihr Abstand ist mit 6 mm viel kleiner, in der Mitte ist das Feld also homogen. Am Rand wölben sich die Feldlinien nach außen, die Feldstärke ändert sich von Ort zu Ort und die Formel gilt nicht. Bewertung: 1 BE für die Voraussetzung, 1 BE für den Größenvergleich, 1 BE für das Randfeld.",
           "formel": "2 \\cdot \\sqrt{\\frac{A}{\\pi}} = 2 \\cdot \\sqrt{\\frac{0{,}020\\,\\text{m}^2}{\\pi}} \\approx 0{,}16\\,\\text{m}"
         },
         {
-          "titel": "1d) Potenzial und Energie (3 BE), Teil 1",
-          "inhalt": "Das Potenzial wächst im homogenen Feld proportional zur Höhe über der geerdeten Platte. BE: 1 BE für das Potenzial.",
+          "titel": "1d) Potenzial und Energie (3 BE), Teil 1",
+          "inhalt": "Das Potenzial wächst im homogenen Feld proportional zur Höhe über der geerdeten Platte. Bewertung: 1 BE für das Potenzial.",
           "formel": "\\varphi_P = E \\cdot 4{,}0\\,\\text{mm} = 230\\,\\text{V} \\cdot \\frac{4{,}0}{6{,}0} \\approx 153\\,\\text{V}"
         },
         {
-          "titel": "1d) Potenzial und Energie (3 BE), Teil 2",
-          "inhalt": "Auf das negative Tröpfchen wirkt die elektrische Kraft nach oben, also in Bewegungsrichtung. Seine elektrische Energie nimmt deshalb ab, obwohl das Potenzial steigt. Bei negativer Ladung sind Potenzial und Energie gegenläufig. BE: 1 BE für die Abnahme, 1 BE für die Begründung.",
+          "titel": "1d) Potenzial und Energie (3 BE), Teil 2",
+          "inhalt": "Auf das negative Tröpfchen wirkt die elektrische Kraft nach oben, also in Bewegungsrichtung. Seine elektrische Energie nimmt deshalb ab, obwohl das Potenzial steigt. Bei negativer Ladung sind Potenzial und Energie gegenläufig. Bewertung: 1 BE für die Abnahme, 1 BE für die Begründung.",
           "formel": "\\Delta W = q \\cdot \\Delta\\varphi < 0 \\quad\\text{für } q < 0,\\ \\Delta\\varphi > 0"
         },
         {
-          "titel": "2a) Kräfte im Schwebezustand (4 BE)",
-          "inhalt": "Die Gewichtskraft zeigt nach unten. Die elektrische Kraft muss nach oben zeigen und gleich groß sein, denn das Tröpfchen bleibt in Ruhe. Das Feld zeigt nach unten, die Kraft ist also entgegen der Feldrichtung gerichtet. Deshalb ist das Tröpfchen negativ geladen. BE: 1 BE für die Gewichtskraft, 1 BE für die elektrische Kraft nach oben, 1 BE für das Gleichgewicht, 1 BE für das Vorzeichen mit Begründung.",
+          "titel": "2a) Kräfte im Schwebezustand (4 BE)",
+          "inhalt": "Die Gewichtskraft zeigt nach unten. Die elektrische Kraft muss nach oben zeigen und gleich groß sein, denn das Tröpfchen bleibt in Ruhe. Das Feld zeigt nach unten, die Kraft ist also entgegen der Feldrichtung gerichtet. Deshalb ist das Tröpfchen negativ geladen. Bewertung: 1 BE für die Gewichtskraft, 1 BE für die elektrische Kraft nach oben, 1 BE für das Gleichgewicht, 1 BE für das Vorzeichen mit Begründung.",
           "formel": "F_{el} = G"
         },
         {
-          "titel": "2b) Bewegung nach dem Abschalten (4 BE)",
-          "inhalt": "Nach dem Abschalten fehlt die elektrische Kraft, die Gewichtskraft beschleunigt das Tröpfchen nach unten. Sobald es sich bewegt, wirkt die Reibungskraft der Luft nach oben. Sie wächst mit der Geschwindigkeit, die resultierende Kraft und damit die Beschleunigung werden also immer kleiner. Wenn die Reibungskraft so groß ist wie die Gewichtskraft, ist die resultierende Kraft null und das Tröpfchen sinkt mit konstanter Geschwindigkeit. BE: 1 BE für den Wegfall der elektrischen Kraft, 1 BE für die Richtung der Reibung, 1 BE für ihr Anwachsen, 1 BE für das neue Gleichgewicht.",
+          "titel": "2b) Bewegung nach dem Abschalten (4 BE)",
+          "inhalt": "Nach dem Abschalten fehlt die elektrische Kraft, die Gewichtskraft beschleunigt das Tröpfchen nach unten. Sobald es sich bewegt, wirkt die Reibungskraft der Luft nach oben. Sie wächst mit der Geschwindigkeit, die resultierende Kraft und damit die Beschleunigung werden also immer kleiner. Wenn die Reibungskraft so groß ist wie die Gewichtskraft, ist die resultierende Kraft null und das Tröpfchen sinkt mit konstanter Geschwindigkeit. Bewertung: 1 BE für den Wegfall der elektrischen Kraft, 1 BE für die Richtung der Reibung, 1 BE für ihr Anwachsen, 1 BE für das neue Gleichgewicht.",
           "formel": "6\\pi \\cdot \\eta \\cdot r \\cdot v = m \\cdot g"
         },
         {
-          "titel": "2c) Ladung des Tröpfchens (5 BE), Teil 1",
-          "inhalt": "Masse aus Volumen und Dichte. BE: 1 BE für die Masse.",
+          "titel": "2c) Ladung des Tröpfchens (5 BE), Teil 1",
+          "inhalt": "Masse aus Volumen und Dichte. Bewertung: 1 BE für die Masse.",
           "formel": "m = \\frac{4}{3}\\pi r^3 \\cdot \\rho = \\frac{4}{3}\\pi \\cdot (0{,}80 \\cdot 10^{-6}\\,\\text{m})^3 \\cdot 875\\,\\frac{\\text{kg}}{\\text{m}^3} \\approx 1{,}88 \\cdot 10^{-15}\\,\\text{kg}"
         },
         {
-          "titel": "2c) Ladung des Tröpfchens (5 BE), Teil 2",
-          "inhalt": "Schwebezustand: $q \\cdot \\frac{U}{d} = m \\cdot g$. Das Tröpfchen trägt drei überschüssige Elektronen, seine Ladung ist $q = -3e$. BE: 1 BE für den Ansatz, 1 BE für die Ladung, 1 BE für die Anzahl.",
+          "titel": "2c) Ladung des Tröpfchens (5 BE), Teil 2",
+          "inhalt": "Schwebezustand: $q \\cdot \\frac{U}{d} = m \\cdot g$. Das Tröpfchen trägt drei überschüssige Elektronen, seine Ladung ist $q = -3e$. Bewertung: 1 BE für den Ansatz, 1 BE für die Ladung, 1 BE für die Anzahl.",
           "formel": "|q| = \\frac{m \\cdot g \\cdot d}{U} = \\frac{1{,}88 \\cdot 10^{-15}\\,\\text{kg} \\cdot 9{,}81\\,\\frac{\\text{m}}{\\text{s}^2} \\cdot 6{,}0 \\cdot 10^{-3}\\,\\text{m}}{230\\,\\text{V}} \\approx 4{,}8 \\cdot 10^{-19}\\,\\text{C} \\approx 3e"
         },
         {
-          "titel": "2c) Ladung des Tröpfchens (5 BE), Teil 3",
-          "inhalt": "Der Auftrieb verhält sich zur Gewichtskraft wie die Dichte der Luft zur Dichte des Öls. Das sind nur etwa 0,14 %. BE: 1 BE für den Dichtevergleich.",
+          "titel": "2c) Ladung des Tröpfchens (5 BE), Teil 3",
+          "inhalt": "Der Auftrieb verhält sich zur Gewichtskraft wie die Dichte der Luft zur Dichte des Öls. Das sind nur etwa 0,14 %. Bewertung: 1 BE für den Dichtevergleich.",
           "formel": "\\frac{\\rho_{Luft}}{\\rho_{\\text{Öl}}} = \\frac{1{,}2}{875} \\approx 0{,}0014"
         },
         {
-          "titel": "3a) Elementarladung aus Messwerten (4 BE), Teil 1",
-          "inhalt": "Die Werte häufen sich bei etwa 3,2; 4,8; 6,4 und 8,0 (in $10^{-19}\\,\\text{C}$). Benachbarte Werte unterscheiden sich um rund $1{,}6 \\cdot 10^{-19}\\,\\text{C}$. Alle Ladungen lassen sich als ganzzahlige Vielfache davon schreiben: 2, 3, 4, 3, 5 und 2. BE: 1 BE für die Häufung, 1 BE für die Differenzen, 1 BE für die Vielfachen."
+          "titel": "3a) Elementarladung aus Messwerten (4 BE), Teil 1",
+          "inhalt": "Die Werte häufen sich bei etwa 3,2; 4,8; 6,4 und 8,0 (in $10^{-19}\\,\\text{C}$). Benachbarte Werte unterscheiden sich um rund $1{,}6 \\cdot 10^{-19}\\,\\text{C}$. Alle Ladungen lassen sich als ganzzahlige Vielfache davon schreiben: 2, 3, 4, 3, 5 und 2. Bewertung: 1 BE für die Häufung, 1 BE für die Differenzen, 1 BE für die Vielfachen."
         },
         {
-          "titel": "3a) Elementarladung aus Messwerten (4 BE), Teil 2",
-          "inhalt": "Einen genaueren Wert erhält man, wenn man die Summe aller Ladungen durch die Summe der Vielfachen teilt. Der kleinste gemessene Wert ist hier nicht die Elementarladung, sondern das Doppelte. BE: 1 BE für den Wert.",
+          "titel": "3a) Elementarladung aus Messwerten (4 BE), Teil 2",
+          "inhalt": "Einen genaueren Wert erhält man, wenn man die Summe aller Ladungen durch die Summe der Vielfachen teilt. Der kleinste gemessene Wert ist hier nicht die Elementarladung, sondern das Doppelte. Bewertung: 1 BE für den Wert.",
           "formel": "e \\approx \\frac{30{,}45 \\cdot 10^{-19}\\,\\text{C}}{19} \\approx 1{,}60 \\cdot 10^{-19}\\,\\text{C}"
         },
         {
-          "titel": "4a) Schweben bei verändertem Abstand (5 BE), Teil 1",
-          "inhalt": "Von der Quelle getrennt kann die Ladung $Q$ nicht abfließen. Damit bleibt die Flächenladungsdichte gleich und wegen $\\sigma = \\varepsilon_0 \\cdot E$ auch die Feldstärke. Die elektrische Kraft auf das Tröpfchen ändert sich nicht, es schwebt weiter. BE: 1 BE für die konstante Ladung, 1 BE für die konstante Feldstärke, 1 BE für die Folgerung.",
+          "titel": "4a) Schweben bei verändertem Abstand (5 BE), Teil 1",
+          "inhalt": "Von der Quelle getrennt kann die Ladung $Q$ nicht abfließen. Damit bleibt die Flächenladungsdichte gleich und wegen $\\sigma = \\varepsilon_0 \\cdot E$ auch die Feldstärke. Die elektrische Kraft auf das Tröpfchen ändert sich nicht, es schwebt weiter. Bewertung: 1 BE für die konstante Ladung, 1 BE für die konstante Feldstärke, 1 BE für die Folgerung.",
           "formel": "E = \\frac{Q}{\\varepsilon_0 \\cdot A} = \\text{konstant}"
         },
         {
-          "titel": "4a) Schweben bei verändertem Abstand (5 BE), Teil 2",
-          "inhalt": "Bleibt die Quelle angeschlossen, ist die Spannung konstant. Die Feldstärke sinkt auf zwei Drittel, die elektrische Kraft ist dann kleiner als die Gewichtskraft und das Tröpfchen sinkt. BE: 1 BE für die kleinere Feldstärke, 1 BE für die Folgerung.",
+          "titel": "4a) Schweben bei verändertem Abstand (5 BE), Teil 2",
+          "inhalt": "Bleibt die Quelle angeschlossen, ist die Spannung konstant. Die Feldstärke sinkt auf zwei Drittel, die elektrische Kraft ist dann kleiner als die Gewichtskraft und das Tröpfchen sinkt. Bewertung: 1 BE für die kleinere Feldstärke, 1 BE für die Folgerung.",
           "formel": "E_{neu} = \\frac{U}{d_{neu}} = \\frac{230\\,\\text{V}}{9{,}0\\,\\text{mm}} \\approx 2{,}6 \\cdot 10^{4}\\,\\frac{\\text{V}}{\\text{m}} = \\frac{2}{3}\\,E"
         },
         {
-          "titel": "4b) Beurteilung der Energie (4 BE), Teil 1",
-          "inhalt": "Vorher ist die Energie $W_1 = \\frac{1}{2} Q U$. Nachher ist die Ladung gleich, wegen $U = E \\cdot d$ ist die Spannung aber auf das 1,5-Fache gestiegen, also auf 345 V. BE: 1 BE für die neue Spannung, 1 BE für die Energien.",
+          "titel": "4b) Beurteilung der Energie (4 BE), Teil 1",
+          "inhalt": "Vorher ist die Energie $W_1 = \\frac{1}{2} Q U$. Nachher ist die Ladung gleich, wegen $U = E \\cdot d$ ist die Spannung aber auf das 1,5-Fache gestiegen, also auf 345 V. Bewertung: 1 BE für die neue Spannung, 1 BE für die Energien.",
           "formel": "W_1 = \\frac{1}{2} Q U \\approx 7{,}8 \\cdot 10^{-7}\\,\\text{J}, \\quad W_2 = 1{,}5 \\cdot W_1 \\approx 1{,}2 \\cdot 10^{-6}\\,\\text{J}"
         },
         {
-          "titel": "4b) Beurteilung der Energie (4 BE), Teil 2",
-          "inhalt": "Urteil: Die Aussage ist falsch, die Energie wächst um 50 %. Die Platten ziehen sich an, beim Auseinanderziehen verrichtet man Arbeit gegen diese Kraft. Diese Arbeit steckt im vergrößerten Feldraum. BE: 1 BE für das Urteil, 1 BE für die Herkunft der Energie."
+          "titel": "4b) Beurteilung der Energie (4 BE), Teil 2",
+          "inhalt": "Urteil: Die Aussage ist falsch, die Energie wächst um 50 %. Die Platten ziehen sich an, beim Auseinanderziehen verrichtet man Arbeit gegen diese Kraft. Diese Arbeit steckt im vergrößerten Feldraum. Bewertung: 1 BE für das Urteil, 1 BE für die Herkunft der Energie."
         }
       ],
       "ergebnis": "1b) $E \\approx 3{,}8 \\cdot 10^{4}\\,\\frac{\\text{V}}{\\text{m}}$, $C \\approx 30\\,\\text{pF}$, $Q \\approx 6{,}8\\,\\text{nC}$; 1d) $\\varphi_P \\approx 153\\,\\text{V}$; 2a) negativ; 2c) $|q| \\approx 4{,}8 \\cdot 10^{-19}\\,\\text{C} \\approx 3e$; 3a) $e \\approx 1{,}60 \\cdot 10^{-19}\\,\\text{C}$; 4a) schwebt weiter, mit Quelle sinkt es; 4b) falsch, die Energie steigt auf das 1,5-Fache.",
@@ -274,87 +274,87 @@
     {
       "id": "ph8-abituraufgaben-a04",
       "titel": "Kalibrierung einer Hall-Sonde",
-      "aufgabe": "Ein Hersteller von E-Bike-Motoren will Magnetfelder mit einer Hall-Sonde überwachen. Vor dem Einsatz wird die Sonde in einer langen Spule ohne Eisenkern kalibriert, deren Feld man berechnen kann. Zur Kontrolle misst man das Feld zusätzlich über die Kraft auf ein Leiterstück.\n\nMaterialien:\nM1: Spule im Längsschnitt mit eingebrachtem Leiterstück, $\\vec{B}$ zeigt nach rechts\nM2: Kraft $F$ auf das Leiterstück bei verschiedenen Stromstärken $I_L$ im Leiterstück\nM3: Plättchen der Hall-Sonde\nM4: Hallspannung, wenn die Sonde längs der Spulenachse verschoben wird ($x = 0$ ist die Spulenmitte)\n\n1 Feld der Spule\n1a) Beschreiben Sie das Magnetfeld im Inneren und an den Enden der stromdurchflossenen Spule. (3 BE)\n1b) Berechnen Sie die Flussdichte in der Mitte der Spule. [Kontrollwert: $6{,}7\\,\\text{mT}$] (2 BE)\n1c) Begründen Sie mithilfe von M4, in welchem Bereich die Formel aus 1b) verwendet werden darf und wo nicht. (3 BE)\n\n2 Kraft auf ein Leiterstück\n2a) Im waagerechten Leiterstück (M1) fließen die Elektronen aus der Zeichenebene heraus auf den Betrachter zu. Geben Sie die Richtung der Kraft an und begründen Sie. (3 BE)\n2b) Leiten Sie aus $F = B \\cdot I_L \\cdot s$ die Lorentzkraft auf ein einzelnes Elektron her. (4 BE)\n2c) Analysieren Sie die Messwerte in M2, bestimmen Sie daraus die Flussdichte und vergleichen Sie mit 1b). (4 BE)\n\n3 Hall-Sonde\n3a) Erklären Sie Schritt für Schritt, wie in M3 die Hallspannung entsteht und warum sie einen festen Wert annimmt. Geben Sie an, welcher Rand negativ wird. (5 BE)\n3b) Berechnen Sie die Hallspannung in der Spulenmitte mit $U_H = \\frac{1}{n_e \\cdot e} \\cdot \\frac{B \\cdot I}{d}$. Berechnen Sie außerdem die Geschwindigkeit der Elektronen im Plättchen. (4 BE)\n3c) Erklären Sie, warum man für die Sonde einen Halbleiter und kein Kupfer verwendet. In Kupfer ist die Elektronendichte etwa $8{,}5 \\cdot 10^{28}\\,\\text{m}^{-3}$. (3 BE)\n\n4 Beurteilung der Verfahren\n4a) Während einer Messung sinkt die Anzeige der Sonde auf die Hälfte. Ein Mitarbeiter schließt daraus: „Das Magnetfeld ist nur noch halb so stark.“ Beurteilen Sie diesen Schluss. (4 BE)\n4b) Das Feld am Spulenende soll genau ausgemessen werden. Beurteilen Sie, ob dafür die Kraftmessung am $4{,}0\\,\\text{cm}$ langen Leiterstück oder die Hall-Sonde besser geeignet ist. (5 BE)",
+      "aufgabe": "Ein Hersteller von E-Bike-Motoren will Magnetfelder mit einer Hall-Sonde überwachen. Vor dem Einsatz wird die Sonde in einer langen Spule ohne Eisenkern kalibriert, deren Feld man berechnen kann. Zur Kontrolle misst man das Feld zusätzlich über die Kraft auf ein Leiterstück.\n\nMaterialien:\nM1: Spule im Längsschnitt mit eingebrachtem Leiterstück, $\\vec{B}$ zeigt nach rechts\nM2: Kraft $F$ auf das Leiterstück bei verschiedenen Stromstärken $I_L$ im Leiterstück\nM3: Plättchen der Hall-Sonde\nM4: Hallspannung, wenn die Sonde längs der Spulenachse verschoben wird ($x = 0$ ist die Spulenmitte)\n\n1 Feld der Spule\n1a) Beschreiben Sie das Magnetfeld im Inneren und an den Enden der stromdurchflossenen Spule. (3 BE)\n1b) Berechnen Sie die Flussdichte in der Mitte der Spule. [Kontrollwert: $6{,}7\\,\\text{mT}$] (2 BE)\n1c) Begründen Sie mithilfe von M4, in welchem Bereich die Formel aus 1b) verwendet werden darf und wo nicht. (3 BE)\n\n2 Kraft auf ein Leiterstück\n2a) Im waagerechten Leiterstück (M1) fließen die Elektronen aus der Zeichenebene heraus auf den Betrachter zu. Geben Sie die Richtung der Kraft an und begründen Sie. (3 BE)\n2b) Leiten Sie aus $F = B \\cdot I_L \\cdot s$ die Lorentzkraft auf ein einzelnes Elektron her. (4 BE)\n2c) Analysieren Sie die Messwerte in M2, bestimmen Sie daraus die Flussdichte und vergleichen Sie mit 1b). (4 BE)\n\n3 Hall-Sonde\n3a) Erklären Sie Schritt für Schritt, wie in M3 die Hallspannung entsteht und warum sie einen festen Wert annimmt. Geben Sie an, welcher Rand negativ wird. (5 BE)\n3b) Berechnen Sie die Hallspannung in der Spulenmitte mit $U_H = \\frac{1}{n_e \\cdot e} \\cdot \\frac{B \\cdot I}{d}$. Berechnen Sie außerdem die Geschwindigkeit der Elektronen im Plättchen. (4 BE)\n3c) Erklären Sie, warum man für die Sonde einen Halbleiter und kein Kupfer verwendet. In Kupfer ist die Elektronendichte etwa $8{,}5 \\cdot 10^{28}\\,\\text{m}^{-3}$. (3 BE)\n\n4 Beurteilung der Verfahren\n4a) Während einer Messung sinkt die Anzeige der Sonde auf die Hälfte. Ein Mitarbeiter schließt daraus: „Das Magnetfeld ist nur noch halb so stark.“ Beurteilen Sie diesen Schluss. (4 BE)\n4b) Das Feld am Spulenende soll genau ausgemessen werden. Beurteilen Sie, ob dafür die Kraftmessung am $4{,}0\\,\\text{cm}$ langen Leiterstück oder die Hall-Sonde besser geeignet ist. (5 BE)",
       "gegeben": "Spule: $n = 800$ Windungen, $l = 60\\,\\text{cm}$, $I = 4{,}0\\,\\text{A}$, $\\mu_0 = 1{,}257 \\cdot 10^{-6}\\,\\frac{\\text{V s}}{\\text{A m}}$; Leiterstück: $s = 4{,}0\\,\\text{cm}$; Sonde: Elektronendichte $n_e = 1{,}5 \\cdot 10^{21}\\,\\text{m}^{-3}$, Höhe $h = 4{,}0\\,\\text{mm}$, Dicke $d = 0{,}20\\,\\text{mm}$, Sondenstrom $I = 10\\,\\text{mA}$; $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$",
       "schwierigkeit": 2,
       "schritte": [
         {
-          "titel": "1a) Feld einer langen Spule (3 BE)",
-          "inhalt": "Im Inneren verlaufen die Feldlinien gerade und parallel zur Achse, das Feld ist dort homogen. An den Enden laufen sie auseinander, das Feld wird schwächer und ist nicht mehr homogen. Außen ist es viel schwächer als innen. BE: 1 BE für die parallelen Feldlinien, 1 BE für das homogene Feld innen, 1 BE für die Enden."
+          "titel": "1a) Feld einer langen Spule (3 BE)",
+          "inhalt": "Im Inneren verlaufen die Feldlinien gerade und parallel zur Achse, das Feld ist dort homogen. An den Enden laufen sie auseinander, das Feld wird schwächer und ist nicht mehr homogen. Außen ist es viel schwächer als innen. Bewertung: 1 BE für die parallelen Feldlinien, 1 BE für das homogene Feld innen, 1 BE für die Enden."
         },
         {
-          "titel": "1b) Flussdichte der Spule (2 BE)",
-          "inhalt": "Formel für die lange Spule ohne Kern. BE: 1 BE für den Ansatz, 1 BE für das Ergebnis.",
+          "titel": "1b) Flussdichte der Spule (2 BE)",
+          "inhalt": "Formel für die lange Spule ohne Kern. Bewertung: 1 BE für den Ansatz, 1 BE für das Ergebnis.",
           "formel": "B = \\mu_0 \\cdot n \\cdot \\frac{I}{l} = 1{,}257 \\cdot 10^{-6}\\,\\frac{\\text{V s}}{\\text{A m}} \\cdot 800 \\cdot \\frac{4{,}0\\,\\text{A}}{0{,}60\\,\\text{m}} \\approx 6{,}7 \\cdot 10^{-3}\\,\\text{T}"
         },
         {
-          "titel": "1c) Gültigkeit der Spulenformel (3 BE)",
-          "inhalt": "Die Formel setzt eine lange, schlanke Spule und ein homogenes Feld voraus. Mit 60 cm Länge und 5 cm Durchmesser ist die Spule schlank. M4 zeigt bis etwa 20 cm von der Mitte eine praktisch konstante Hallspannung, dort ist $B$ konstant und die Formel gilt. Am Spulenende bei 30 cm ist die Spannung nur noch halb so groß, dort liefert die Formel einen viel zu großen Wert. BE: 1 BE für die Voraussetzung, 1 BE für den gültigen Bereich, 1 BE für das Spulenende."
+          "titel": "1c) Gültigkeit der Spulenformel (3 BE)",
+          "inhalt": "Die Formel setzt eine lange, schlanke Spule und ein homogenes Feld voraus. Mit 60 cm Länge und 5 cm Durchmesser ist die Spule schlank. M4 zeigt bis etwa 20 cm von der Mitte eine praktisch konstante Hallspannung, dort ist $B$ konstant und die Formel gilt. Am Spulenende bei 30 cm ist die Spannung nur noch halb so groß, dort liefert die Formel einen viel zu großen Wert. Bewertung: 1 BE für die Voraussetzung, 1 BE für den gültigen Bereich, 1 BE für das Spulenende."
         },
         {
-          "titel": "2a) Kraftrichtung am Leiterstück (3 BE)",
-          "inhalt": "Auf die bewegten Elektronen wirkt die Lorentzkraft. Linke Hand, weil Elektronen negativ sind: Daumen zum Betrachter hin, Zeigefinger nach rechts in Richtung von $\\vec{B}$, der Mittelfinger zeigt nach unten. Das Leiterstück wird also nach unten gezogen. BE: 1 BE für die Lorentzkraft als Ursache, 1 BE für die Anwendung der Regel, 1 BE für die Richtung.",
+          "titel": "2a) Kraftrichtung am Leiterstück (3 BE)",
+          "inhalt": "Auf die bewegten Elektronen wirkt die Lorentzkraft. Linke Hand, weil Elektronen negativ sind: Daumen zum Betrachter hin, Zeigefinger nach rechts in Richtung von $\\vec{B}$, der Mittelfinger zeigt nach unten. Das Leiterstück wird also nach unten gezogen. Bewertung: 1 BE für die Lorentzkraft als Ursache, 1 BE für die Anwendung der Regel, 1 BE für die Richtung.",
           "formel": "\\vec{F}_L = -e \\cdot (\\vec{v} \\times \\vec{B})"
         },
         {
-          "titel": "2b) Lorentzkraft auf ein Elektron (4 BE), Teil 1",
-          "inhalt": "Im Leiterstück der Länge $s$ befinden sich $N$ bewegliche Elektronen mit der Ladung $N \\cdot e$ (Betrag). Sie wandern mit der Driftgeschwindigkeit $v$ und durchlaufen das Stück in der Zeit $t = \\frac{s}{v}$. BE: 1 BE für die Ladung, 1 BE für die Zeit.",
+          "titel": "2b) Lorentzkraft auf ein Elektron (4 BE), Teil 1",
+          "inhalt": "Im Leiterstück der Länge $s$ befinden sich $N$ bewegliche Elektronen mit der Ladung $N \\cdot e$ (Betrag). Sie wandern mit der Driftgeschwindigkeit $v$ und durchlaufen das Stück in der Zeit $t = \\frac{s}{v}$. Bewertung: 1 BE für die Ladung, 1 BE für die Zeit.",
           "formel": "I_L = \\frac{Q}{t} = \\frac{N \\cdot e \\cdot v}{s}"
         },
         {
-          "titel": "2b) Lorentzkraft auf ein Elektron (4 BE), Teil 2",
-          "inhalt": "Einsetzen, die Länge $s$ kürzt sich. Teilen durch die Zahl der Elektronen ergibt die Kraft auf eines. BE: 1 BE für das Einsetzen, 1 BE für die Kraft auf ein Elektron.",
+          "titel": "2b) Lorentzkraft auf ein Elektron (4 BE), Teil 2",
+          "inhalt": "Einsetzen, die Länge $s$ kürzt sich. Teilen durch die Zahl der Elektronen ergibt die Kraft auf eines. Bewertung: 1 BE für das Einsetzen, 1 BE für die Kraft auf ein Elektron.",
           "formel": "F = B \\cdot \\frac{N \\cdot e \\cdot v}{s} \\cdot s = N \\cdot e \\cdot v \\cdot B \\;\\Rightarrow\\; F_L = e \\cdot v \\cdot B"
         },
         {
-          "titel": "2c) Auswertung der Kraftmessung (4 BE), Teil 1",
-          "inhalt": "Die Quotienten $\\frac{F}{I_L}$ sind 0,265; 0,270; 0,267; 0,269; 0,267 (in mN pro A), also nahezu konstant. $F$ ist proportional zu $I_L$, der Mittelwert ist $0{,}268\\,\\frac{\\text{mN}}{\\text{A}}$. BE: 1 BE für die Quotienten, 1 BE für die Proportionalität."
+          "titel": "2c) Auswertung der Kraftmessung (4 BE), Teil 1",
+          "inhalt": "Die Quotienten $\\frac{F}{I_L}$ sind 0,265; 0,270; 0,267; 0,269; 0,267 (in mN pro A), also nahezu konstant. $F$ ist proportional zu $I_L$, der Mittelwert ist $0{,}268\\,\\frac{\\text{mN}}{\\text{A}}$. Bewertung: 1 BE für die Quotienten, 1 BE für die Proportionalität."
         },
         {
-          "titel": "2c) Auswertung der Kraftmessung (4 BE), Teil 2",
-          "inhalt": "Der Wert stimmt mit dem berechneten Wert von 6,7 mT überein. BE: 1 BE für die Flussdichte, 1 BE für den Vergleich.",
+          "titel": "2c) Auswertung der Kraftmessung (4 BE), Teil 2",
+          "inhalt": "Der Wert stimmt mit dem berechneten Wert von 6,7 mT überein. Bewertung: 1 BE für die Flussdichte, 1 BE für den Vergleich.",
           "formel": "B = \\frac{F}{I_L \\cdot s} = \\frac{0{,}268 \\cdot 10^{-3}\\,\\frac{\\text{N}}{\\text{A}}}{0{,}040\\,\\text{m}} \\approx 6{,}7 \\cdot 10^{-3}\\,\\text{T}"
         },
         {
-          "titel": "3a) Entstehung der Hallspannung (5 BE), Teil 1",
-          "inhalt": "Die Elektronen bewegen sich nach rechts, $\\vec{B}$ zeigt in die Zeichenebene hinein. Nach der Drei-Finger-Regel der linken Hand wirkt die Lorentzkraft nach unten. Am unteren Rand sammeln sich Elektronen, er wird negativ, der obere Rand wird durch den Mangel positiv. BE: 1 BE für die Lorentzkraft nach unten, 1 BE für die Ladungstrennung, 1 BE für den negativen unteren Rand."
+          "titel": "3a) Entstehung der Hallspannung (5 BE), Teil 1",
+          "inhalt": "Die Elektronen bewegen sich nach rechts, $\\vec{B}$ zeigt in die Zeichenebene hinein. Nach der Drei-Finger-Regel der linken Hand wirkt die Lorentzkraft nach unten. Am unteren Rand sammeln sich Elektronen, er wird negativ, der obere Rand wird durch den Mangel positiv. Bewertung: 1 BE für die Lorentzkraft nach unten, 1 BE für die Ladungstrennung, 1 BE für den negativen unteren Rand."
         },
         {
-          "titel": "3a) Entstehung der Hallspannung (5 BE), Teil 2",
-          "inhalt": "Die getrennten Ladungen erzeugen ein elektrisches Feld von oben nach unten. Es übt auf die Elektronen eine Kraft nach oben aus, die mit jeder weiteren Ladung wächst. Sobald sie so groß ist wie die Lorentzkraft, fließen die Elektronen geradeaus weiter und die Spannung bleibt konstant. BE: 1 BE für das elektrische Gegenfeld, 1 BE für das Kräftegleichgewicht.",
+          "titel": "3a) Entstehung der Hallspannung (5 BE), Teil 2",
+          "inhalt": "Die getrennten Ladungen erzeugen ein elektrisches Feld von oben nach unten. Es übt auf die Elektronen eine Kraft nach oben aus, die mit jeder weiteren Ladung wächst. Sobald sie so groß ist wie die Lorentzkraft, fließen die Elektronen geradeaus weiter und die Spannung bleibt konstant. Bewertung: 1 BE für das elektrische Gegenfeld, 1 BE für das Kräftegleichgewicht.",
           "formel": "e \\cdot \\frac{U_H}{h} = e \\cdot v \\cdot B"
         },
         {
-          "titel": "3b) Hallspannung und Geschwindigkeit (4 BE), Teil 1",
-          "inhalt": "Werte der Sonde einsetzen. BE: 1 BE für das Einsetzen, 1 BE für das Ergebnis. Das passt zu M4.",
+          "titel": "3b) Hallspannung und Geschwindigkeit (4 BE), Teil 1",
+          "inhalt": "Werte der Sonde einsetzen. Bewertung: 1 BE für das Einsetzen, 1 BE für das Ergebnis. Das passt zu M4.",
           "formel": "U_H = \\frac{6{,}7 \\cdot 10^{-3}\\,\\text{T} \\cdot 0{,}010\\,\\text{A}}{1{,}5 \\cdot 10^{21}\\,\\text{m}^{-3} \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 2{,}0 \\cdot 10^{-4}\\,\\text{m}} \\approx 1{,}4 \\cdot 10^{-3}\\,\\text{V} = 1{,}4\\,\\text{mV}"
         },
         {
-          "titel": "3b) Hallspannung und Geschwindigkeit (4 BE), Teil 2",
-          "inhalt": "Aus dem Kräftegleichgewicht folgt $U_H = v \\cdot B \\cdot h$. BE: 1 BE für den Ansatz, 1 BE für das Ergebnis.",
+          "titel": "3b) Hallspannung und Geschwindigkeit (4 BE), Teil 2",
+          "inhalt": "Aus dem Kräftegleichgewicht folgt $U_H = v \\cdot B \\cdot h$. Bewertung: 1 BE für den Ansatz, 1 BE für das Ergebnis.",
           "formel": "v = \\frac{U_H}{B \\cdot h} = \\frac{1{,}4 \\cdot 10^{-3}\\,\\text{V}}{6{,}7 \\cdot 10^{-3}\\,\\text{T} \\cdot 4{,}0 \\cdot 10^{-3}\\,\\text{m}} \\approx 52\\,\\frac{\\text{m}}{\\text{s}}"
         },
         {
-          "titel": "3c) Wahl des Materials (3 BE)",
-          "inhalt": "Bei gleicher Stromstärke bewegen sich die Elektronen umso langsamer, je mehr es davon gibt. Langsame Elektronen erfahren nur eine kleine Lorentzkraft, dann genügt schon eine winzige Hallspannung für das Gleichgewicht. In Kupfer ist die Elektronendichte fast $10^{8}$-mal so groß, die Hallspannung läge bei nur etwa $2{,}5 \\cdot 10^{-11}\\,\\text{V}$ und wäre praktisch nicht messbar. BE: 1 BE für die kleinere Geschwindigkeit, 1 BE für die kleinere Lorentzkraft, 1 BE für die Folge für die Messung.",
+          "titel": "3c) Wahl des Materials (3 BE)",
+          "inhalt": "Bei gleicher Stromstärke bewegen sich die Elektronen umso langsamer, je mehr es davon gibt. Langsame Elektronen erfahren nur eine kleine Lorentzkraft, dann genügt schon eine winzige Hallspannung für das Gleichgewicht. In Kupfer ist die Elektronendichte fast $10^{8}$-mal so groß, die Hallspannung läge bei nur etwa $2{,}5 \\cdot 10^{-11}\\,\\text{V}$ und wäre praktisch nicht messbar. Bewertung: 1 BE für die kleinere Geschwindigkeit, 1 BE für die kleinere Lorentzkraft, 1 BE für die Folge für die Messung.",
           "formel": "U_H \\sim \\frac{1}{n_e}"
         },
         {
-          "titel": "4a) Beurteilung einer Anzeige (4 BE), Teil 1",
-          "inhalt": "Der Schluss ist nur zulässig, wenn sich sonst nichts geändert hat. Es gilt $U_H \\sim B \\cdot I$, und für $B$ zählt nur der Anteil senkrecht zum Plättchen. Die Anzeige halbiert sich zum Beispiel auch, wenn die Sonde um 60° gedreht wird oder der Sondenstrom auf die Hälfte sinkt. BE: 1 BE für den Anteil senkrecht zum Plättchen, 1 BE für ein Gegenbeispiel, 1 BE für die Rolle des Sondenstroms.",
+          "titel": "4a) Beurteilung einer Anzeige (4 BE), Teil 1",
+          "inhalt": "Der Schluss ist nur zulässig, wenn sich sonst nichts geändert hat. Es gilt $U_H \\sim B \\cdot I$, und für $B$ zählt nur der Anteil senkrecht zum Plättchen. Die Anzeige halbiert sich zum Beispiel auch, wenn die Sonde um 60° gedreht wird oder der Sondenstrom auf die Hälfte sinkt. Bewertung: 1 BE für den Anteil senkrecht zum Plättchen, 1 BE für ein Gegenbeispiel, 1 BE für die Rolle des Sondenstroms.",
           "formel": "\\cos 60^\\circ = 0{,}5"
         },
         {
-          "titel": "4a) Beurteilung einer Anzeige (4 BE), Teil 2",
-          "inhalt": "Urteil: Der Schluss ist voreilig. Man muss den Sondenstrom prüfen und die Sonde drehen, bis die Anzeige maximal ist. Erst dieser Wert ist ein Maß für $B$. BE: 1 BE für das Urteil mit Prüfvorschlag."
+          "titel": "4a) Beurteilung einer Anzeige (4 BE), Teil 2",
+          "inhalt": "Urteil: Der Schluss ist voreilig. Man muss den Sondenstrom prüfen und die Sonde drehen, bis die Anzeige maximal ist. Erst dieser Wert ist ein Maß für $B$. Bewertung: 1 BE für das Urteil mit Prüfvorschlag."
         },
         {
-          "titel": "4b) Vergleich der Messverfahren (5 BE), Teil 1",
-          "inhalt": "Am Spulenende ist das Feld nicht homogen, seine Stärke und Richtung ändern sich schon auf wenigen Zentimetern. $F = B \\cdot I_L \\cdot s$ gilt aber nur, wenn $\\vec{B}$ auf dem ganzen Leiterstück gleich und senkrecht zu ihm ist. Die Kraftmessung liefert dort höchstens einen Mittelwert, außerdem sind die Kräfte mit wenigen Millinewton klein. BE: 1 BE für das inhomogene Feld, 1 BE für die verletzte Voraussetzung, 1 BE für den Mittelwert."
+          "titel": "4b) Vergleich der Messverfahren (5 BE), Teil 1",
+          "inhalt": "Am Spulenende ist das Feld nicht homogen, seine Stärke und Richtung ändern sich schon auf wenigen Zentimetern. $F = B \\cdot I_L \\cdot s$ gilt aber nur, wenn $\\vec{B}$ auf dem ganzen Leiterstück gleich und senkrecht zu ihm ist. Die Kraftmessung liefert dort höchstens einen Mittelwert, außerdem sind die Kräfte mit wenigen Millinewton klein. Bewertung: 1 BE für das inhomogene Feld, 1 BE für die verletzte Voraussetzung, 1 BE für den Mittelwert."
         },
         {
-          "titel": "4b) Vergleich der Messverfahren (5 BE), Teil 2",
-          "inhalt": "Das Hall-Plättchen ist nur wenige Millimeter groß und misst fast punktförmig, das Feld ist darin nahezu homogen. Nachteil: Die Sonde muss vorher kalibriert und richtig ausgerichtet werden. Urteil: Für das Spulenende ist die Hall-Sonde besser geeignet, die Kraftmessung eignet sich zur Kontrolle im homogenen Bereich. BE: 1 BE für die Vor- und Nachteile der Sonde, 1 BE für das Urteil."
+          "titel": "4b) Vergleich der Messverfahren (5 BE), Teil 2",
+          "inhalt": "Das Hall-Plättchen ist nur wenige Millimeter groß und misst fast punktförmig, das Feld ist darin nahezu homogen. Nachteil: Die Sonde muss vorher kalibriert und richtig ausgerichtet werden. Urteil: Für das Spulenende ist die Hall-Sonde besser geeignet, die Kraftmessung eignet sich zur Kontrolle im homogenen Bereich. Bewertung: 1 BE für die Vor- und Nachteile der Sonde, 1 BE für das Urteil."
         }
       ],
       "ergebnis": "1b) $B \\approx 6{,}7\\,\\text{mT}$; 2a) nach unten; 2c) $B \\approx 6{,}7\\,\\text{mT}$; 3a) unterer Rand negativ; 3b) $U_H \\approx 1{,}4\\,\\text{mV}$, $v \\approx 52\\,\\frac{\\text{m}}{\\text{s}}$; 4a) voreilig, auch Drehung oder Sondenstrom möglich; 4b) Hall-Sonde.",
@@ -364,92 +364,92 @@
     {
       "id": "ph8-abituraufgaben-a05",
       "titel": "Magnetische Bremse eines Freifallturms",
-      "aufgabe": "Die Gondel eines Freifallturms wird ohne Berührung durch Magnetfelder gebremst. In der Schule wird das Prinzip mit einem Modell untersucht: Ein Metallstab CD gleitet reibungsfrei auf zwei Schienen durch ein homogenes Magnetfeld. Die Schienen sind links über einen Widerstand $R$ verbunden, Stab und Schienen haben keinen nennenswerten Widerstand. Beim Eintritt hat der Stab die Geschwindigkeit $3{,}0\\,\\frac{\\text{m}}{\\text{s}}$, danach wird er nicht mehr angetrieben.\n\nMaterialien:\nM1: Modell der Bremse\nM2: Geschwindigkeit des Stabs, einmal bei geschlossenem und einmal bei unterbrochenem Stromkreis\nM3: Stromstärke beim Einschalten des Elektromagneten, der das Magnetfeld erzeugt\n\n1 Induzierte Spannung\n1a) Geben Sie an, auf welche zwei Arten man den magnetischen Fluss durch eine Leiterschleife ändern kann, und welche hier vorliegt. (3 BE)\n1b) Geben Sie an, welches Ende des Stabs negativ wird. Begründen Sie mit der Kraft auf die Elektronen im Stab. (3 BE)\n1c) Leiten Sie aus dem Induktionsgesetz den Betrag der Spannung $U_{ind} = B \\cdot d \\cdot v$ her und berechnen Sie ihn für den Moment des Eintritts. [Kontrollwert: $0{,}30\\,\\text{V}$] (4 BE)\n1d) Begründen Sie, warum diese Formel nicht mehr gilt, wenn die Feldlinien schräg zur Schienenebene verlaufen. (2 BE)\n\n2 Kraft und Energie\n2a) Berechnen Sie für den Moment des Eintritts die Stromstärke und die magnetische Kraft auf den Stab. (3 BE)\n2b) Erklären Sie, in welche Richtung diese Kraft wirkt. Zeigen Sie, dass das Ergebnis zur lenzschen Regel und zur Energieerhaltung passt. (5 BE)\n2c) Zeigen Sie durch eine Rechnung, dass die mechanische Leistung der Bremskraft beim Eintritt so groß ist wie die elektrische Leistung im Widerstand, und geben Sie die Energieumwandlung an. (3 BE)\n\n3 Bewegung des Stabs\n3a) Analysieren Sie M2: Ordnen Sie beide Kurven begründet zu und erklären Sie den Verlauf von Kurve B. (5 BE)\n\n4 Elektromagnet\n4a) Beschreiben Sie den Verlauf in M3 und geben Sie die Ursache dafür an. (3 BE)\n4b) Der Elektromagnet liegt an $12\\,\\text{V}$. Bestimmen Sie mithilfe der Tangente in M3 seine Induktivität und die Energie, die am Ende im Magnetfeld steckt. Begründen Sie Ihren Ansatz. (4 BE)\n\n5 Beurteilung der Bremse\n5a) Beurteilen Sie, ob eine solche Bremse allein genügt, um die Gondel sicher zum Stillstand zu bringen und dort festzuhalten. Beurteilen Sie auch, ob dafür Elektromagnete oder Dauermagnete besser geeignet sind. (5 BE)",
+      "aufgabe": "Die Gondel eines Freifallturms wird ohne Berührung durch Magnetfelder gebremst. In der Schule wird das Prinzip mit einem Modell untersucht: Ein Metallstab CD gleitet reibungsfrei auf zwei Schienen durch ein homogenes Magnetfeld. Die Schienen sind links über einen Widerstand $R$ verbunden, Stab und Schienen haben keinen nennenswerten Widerstand. Beim Eintritt hat der Stab die Geschwindigkeit $3{,}0\\,\\frac{\\text{m}}{\\text{s}}$, danach wird er nicht mehr angetrieben.\n\nMaterialien:\nM1: Modell der Bremse\nM2: Geschwindigkeit des Stabs, einmal bei geschlossenem und einmal bei unterbrochenem Stromkreis\nM3: Stromstärke beim Einschalten des Elektromagneten, der das Magnetfeld erzeugt\n\n1 Induzierte Spannung\n1a) Geben Sie an, auf welche zwei Arten man den magnetischen Fluss durch eine Leiterschleife ändern kann, und welche hier vorliegt. (3 BE)\n1b) Geben Sie an, welches Ende des Stabs negativ wird. Begründen Sie mit der Kraft auf die Elektronen im Stab. (3 BE)\n1c) Leiten Sie aus dem Induktionsgesetz den Betrag der Spannung $U_{ind} = B \\cdot d \\cdot v$ her und berechnen Sie ihn für den Moment des Eintritts. [Kontrollwert: $0{,}30\\,\\text{V}$] (4 BE)\n1d) Begründen Sie, warum diese Formel nicht mehr gilt, wenn die Feldlinien schräg zur Schienenebene verlaufen. (2 BE)\n\n2 Kraft und Energie\n2a) Berechnen Sie für den Moment des Eintritts die Stromstärke und die magnetische Kraft auf den Stab. (3 BE)\n2b) Erklären Sie, in welche Richtung diese Kraft wirkt. Zeigen Sie, dass das Ergebnis zur lenzschen Regel und zur Energieerhaltung passt. (5 BE)\n2c) Zeigen Sie durch eine Rechnung, dass die mechanische Leistung der Bremskraft beim Eintritt so groß ist wie die elektrische Leistung im Widerstand, und geben Sie die Energieumwandlung an. (3 BE)\n\n3 Bewegung des Stabs\n3a) Analysieren Sie M2: Ordnen Sie beide Kurven begründet zu und erklären Sie den Verlauf von Kurve B. (5 BE)\n\n4 Elektromagnet\n4a) Beschreiben Sie den Verlauf in M3 und geben Sie die Ursache dafür an. (3 BE)\n4b) Der Elektromagnet liegt an $12\\,\\text{V}$. Bestimmen Sie mithilfe der Tangente in M3 seine Induktivität und die Energie, die am Ende im Magnetfeld steckt. Begründen Sie Ihren Ansatz. (4 BE)\n\n5 Beurteilung der Bremse\n5a) Beurteilen Sie, ob eine solche Bremse allein genügt, um die Gondel sicher zum Stillstand zu bringen und dort festzuhalten. Beurteilen Sie auch, ob dafür Elektromagnete oder Dauermagnete besser geeignet sind. (5 BE)",
       "gegeben": "$B = 0{,}50\\,\\text{T}$, $d = 0{,}20\\,\\text{m}$, $R = 0{,}10\\,\\Omega$, $v = 3{,}0\\,\\frac{\\text{m}}{\\text{s}}$",
       "schwierigkeit": 2,
       "schritte": [
         {
-          "titel": "1a) Änderung des Flusses (3 BE)",
-          "inhalt": "Man kann die Flussdichte $B$ ändern oder die Fläche $A_s$, die senkrecht vom Feld durchsetzt wird (auch durch Drehen). Hier ist $B$ konstant. Der Stab bewegt sich nach rechts, die Fläche zwischen Stab und Widerstand wird größer, also ändert sich $A_s$. BE: 1 BE für die Flussdichte, 1 BE für die Fläche, 1 BE für die Zuordnung.",
+          "titel": "1a) Änderung des Flusses (3 BE)",
+          "inhalt": "Man kann die Flussdichte $B$ ändern oder die Fläche $A_s$, die senkrecht vom Feld durchsetzt wird (auch durch Drehen). Hier ist $B$ konstant. Der Stab bewegt sich nach rechts, die Fläche zwischen Stab und Widerstand wird größer, also ändert sich $A_s$. Bewertung: 1 BE für die Flussdichte, 1 BE für die Fläche, 1 BE für die Zuordnung.",
           "formel": "\\Phi = B \\cdot A_s"
         },
         {
-          "titel": "1b) Polung des Stabs (3 BE)",
-          "inhalt": "Die Elektronen bewegen sich mit dem Stab nach rechts, $\\vec{B}$ zeigt aus der Zeichenebene heraus. Linke Hand: Daumen nach rechts, Zeigefinger zum Betrachter, der Mittelfinger zeigt nach oben. Die Lorentzkraft treibt die Elektronen nach oben, das Ende C wird negativ. BE: 1 BE für die Bewegung der Elektronen mit dem Stab, 1 BE für die Kraftrichtung, 1 BE für das Ende C.",
+          "titel": "1b) Polung des Stabs (3 BE)",
+          "inhalt": "Die Elektronen bewegen sich mit dem Stab nach rechts, $\\vec{B}$ zeigt aus der Zeichenebene heraus. Linke Hand: Daumen nach rechts, Zeigefinger zum Betrachter, der Mittelfinger zeigt nach oben. Die Lorentzkraft treibt die Elektronen nach oben, das Ende C wird negativ. Bewertung: 1 BE für die Bewegung der Elektronen mit dem Stab, 1 BE für die Kraftrichtung, 1 BE für das Ende C.",
           "formel": "\\vec{F}_L = -e \\cdot (\\vec{v} \\times \\vec{B})"
         },
         {
-          "titel": "1c) Induktionsspannung (4 BE), Teil 1",
-          "inhalt": "In der Zeit $\\Delta t$ rückt der Stab um $\\Delta s = v \\cdot \\Delta t$ vor, die Fläche wächst um $\\Delta A = d \\cdot v \\cdot \\Delta t$. BE: 1 BE für die Flächenänderung, 1 BE für das Einsetzen in das Induktionsgesetz.",
+          "titel": "1c) Induktionsspannung (4 BE), Teil 1",
+          "inhalt": "In der Zeit $\\Delta t$ rückt der Stab um $\\Delta s = v \\cdot \\Delta t$ vor, die Fläche wächst um $\\Delta A = d \\cdot v \\cdot \\Delta t$. Bewertung: 1 BE für die Flächenänderung, 1 BE für das Einsetzen in das Induktionsgesetz.",
           "formel": "|U_{ind}| = \\frac{\\Delta\\Phi}{\\Delta t} = \\frac{B \\cdot d \\cdot v \\cdot \\Delta t}{\\Delta t} = B \\cdot d \\cdot v"
         },
         {
-          "titel": "1c) Induktionsspannung (4 BE), Teil 2",
-          "inhalt": "Werte einsetzen. BE: 1 BE für das Einsetzen, 1 BE für das Ergebnis.",
+          "titel": "1c) Induktionsspannung (4 BE), Teil 2",
+          "inhalt": "Werte einsetzen. Bewertung: 1 BE für das Einsetzen, 1 BE für das Ergebnis.",
           "formel": "|U_{ind}| = 0{,}50\\,\\text{T} \\cdot 0{,}20\\,\\text{m} \\cdot 3{,}0\\,\\frac{\\text{m}}{\\text{s}} = 0{,}30\\,\\text{V}"
         },
         {
-          "titel": "1d) Voraussetzung der Formel (2 BE)",
-          "inhalt": "Die Formel setzt voraus, dass Stab, Geschwindigkeit und Feldlinien paarweise senkrecht aufeinander stehen. Bei schrägen Feldlinien trägt nur der Anteil von $\\vec{B}$ senkrecht zur Schienenebene zum Fluss bei, die Spannung ist kleiner. BE: 1 BE für die Voraussetzung, 1 BE für die Folge."
+          "titel": "1d) Voraussetzung der Formel (2 BE)",
+          "inhalt": "Die Formel setzt voraus, dass Stab, Geschwindigkeit und Feldlinien paarweise senkrecht aufeinander stehen. Bei schrägen Feldlinien trägt nur der Anteil von $\\vec{B}$ senkrecht zur Schienenebene zum Fluss bei, die Spannung ist kleiner. Bewertung: 1 BE für die Voraussetzung, 1 BE für die Folge."
         },
         {
-          "titel": "2a) Stromstärke und Kraft (3 BE), Teil 1",
-          "inhalt": "Ohmsches Gesetz für den geschlossenen Kreis. BE: 1 BE für die Stromstärke.",
+          "titel": "2a) Stromstärke und Kraft (3 BE), Teil 1",
+          "inhalt": "Ohmsches Gesetz für den geschlossenen Kreis. Bewertung: 1 BE für die Stromstärke.",
           "formel": "I = \\frac{U_{ind}}{R} = \\frac{0{,}30\\,\\text{V}}{0{,}10\\,\\Omega} = 3{,}0\\,\\text{A}"
         },
         {
-          "titel": "2a) Stromstärke und Kraft (3 BE), Teil 2",
-          "inhalt": "Kraft auf den stromdurchflossenen Stab. BE: 1 BE für den Ansatz, 1 BE für das Ergebnis.",
+          "titel": "2a) Stromstärke und Kraft (3 BE), Teil 2",
+          "inhalt": "Kraft auf den stromdurchflossenen Stab. Bewertung: 1 BE für den Ansatz, 1 BE für das Ergebnis.",
           "formel": "F = B \\cdot I \\cdot d = 0{,}50\\,\\text{T} \\cdot 3{,}0\\,\\text{A} \\cdot 0{,}20\\,\\text{m} = 0{,}30\\,\\text{N}"
         },
         {
-          "titel": "2b) Richtung der Bremskraft (5 BE), Teil 1",
-          "inhalt": "Im geschlossenen Kreis fließen die Elektronen im Stab nach oben. Linke Hand: Daumen nach oben, Zeigefinger zum Betrachter, der Mittelfinger zeigt nach links. Die Kraft wirkt entgegen der Bewegung und bremst den Stab. BE: 1 BE für die Stromrichtung, 1 BE für die Kraft nach links.",
+          "titel": "2b) Richtung der Bremskraft (5 BE), Teil 1",
+          "inhalt": "Im geschlossenen Kreis fließen die Elektronen im Stab nach oben. Linke Hand: Daumen nach oben, Zeigefinger zum Betrachter, der Mittelfinger zeigt nach links. Die Kraft wirkt entgegen der Bewegung und bremst den Stab. Bewertung: 1 BE für die Stromrichtung, 1 BE für die Kraft nach links.",
           "formel": "\\vec{F} = -N e \\cdot (\\vec{v}_{Drift} \\times \\vec{B})"
         },
         {
-          "titel": "2b) Richtung der Bremskraft (5 BE), Teil 2",
-          "inhalt": "Lenzsche Regel: Der Induktionsstrom wirkt seiner Ursache entgegen, hier der Bewegung, die den Fluss vergrößert. Energie: Würde die Kraft nach rechts zeigen, würde der Stab schneller, Spannung und Strom stiegen weiter und man erhielte Energie aus dem Nichts. BE: 1 BE für die lenzsche Regel, 1 BE für die Annahme der umgekehrten Richtung, 1 BE für den Widerspruch zur Energieerhaltung."
+          "titel": "2b) Richtung der Bremskraft (5 BE), Teil 2",
+          "inhalt": "Lenzsche Regel: Der Induktionsstrom wirkt seiner Ursache entgegen, hier der Bewegung, die den Fluss vergrößert. Energie: Würde die Kraft nach rechts zeigen, würde der Stab schneller, Spannung und Strom stiegen weiter und man erhielte Energie aus dem Nichts. Bewertung: 1 BE für die lenzsche Regel, 1 BE für die Annahme der umgekehrten Richtung, 1 BE für den Widerspruch zur Energieerhaltung."
         },
         {
-          "titel": "2c) Leistungsbilanz (3 BE)",
-          "inhalt": "Beide Leistungen sind gleich groß. Die Bewegungsenergie des Stabs wird vollständig in elektrische Energie und im Widerstand in Wärme umgewandelt. BE: 1 BE für die mechanische Leistung, 1 BE für die elektrische Leistung, 1 BE für die Energieumwandlung.",
+          "titel": "2c) Leistungsbilanz (3 BE)",
+          "inhalt": "Beide Leistungen sind gleich groß. Die Bewegungsenergie des Stabs wird vollständig in elektrische Energie und im Widerstand in Wärme umgewandelt. Bewertung: 1 BE für die mechanische Leistung, 1 BE für die elektrische Leistung, 1 BE für die Energieumwandlung.",
           "formel": "P_{mech} = F \\cdot v = 0{,}30\\,\\text{N} \\cdot 3{,}0\\,\\frac{\\text{m}}{\\text{s}} = 0{,}90\\,\\text{W}, \\quad P_{el} = U_{ind} \\cdot I = 0{,}30\\,\\text{V} \\cdot 3{,}0\\,\\text{A} = 0{,}90\\,\\text{W}"
         },
         {
-          "titel": "3a) Auswertung des Diagramms (5 BE), Teil 1",
-          "inhalt": "Kurve A gehört zum unterbrochenen Kreis. Es wird zwar eine Spannung induziert, aber es fließt kein dauernder Strom, also wirkt keine Bremskraft und die Geschwindigkeit bleibt konstant. Kurve B gehört zum geschlossenen Kreis. BE: 1 BE für die Zuordnung, 1 BE für die Begründung bei A."
+          "titel": "3a) Auswertung des Diagramms (5 BE), Teil 1",
+          "inhalt": "Kurve A gehört zum unterbrochenen Kreis. Es wird zwar eine Spannung induziert, aber es fließt kein dauernder Strom, also wirkt keine Bremskraft und die Geschwindigkeit bleibt konstant. Kurve B gehört zum geschlossenen Kreis. Bewertung: 1 BE für die Zuordnung, 1 BE für die Begründung bei A."
         },
         {
-          "titel": "3a) Auswertung des Diagramms (5 BE), Teil 2",
-          "inhalt": "Verlauf von B: Am Anfang ist die Geschwindigkeit groß, damit sind auch Spannung, Strom und Bremskraft groß und $v$ fällt schnell. Mit der Geschwindigkeit nimmt die Bremskraft ab, der Stab wird immer schwächer gebremst und die Kurve flacher. Etwa alle 0,35 s halbiert sich die Geschwindigkeit. BE: 1 BE für die große Kraft am Anfang, 1 BE für die Kette $v$, $U$, $I$, $F$, 1 BE für das Abflachen.",
+          "titel": "3a) Auswertung des Diagramms (5 BE), Teil 2",
+          "inhalt": "Verlauf von B: Am Anfang ist die Geschwindigkeit groß, damit sind auch Spannung, Strom und Bremskraft groß und $v$ fällt schnell. Mit der Geschwindigkeit nimmt die Bremskraft ab, der Stab wird immer schwächer gebremst und die Kurve flacher. Etwa alle 0,35 s halbiert sich die Geschwindigkeit. Bewertung: 1 BE für die große Kraft am Anfang, 1 BE für die Kette $v$, $U$, $I$, $F$, 1 BE für das Abflachen.",
           "formel": "F = \\frac{B^2 \\cdot d^2 \\cdot v}{R} \\sim v"
         },
         {
-          "titel": "4a) Einschaltstrom (3 BE)",
-          "inhalt": "Die Stromstärke springt nicht sofort auf ihren Endwert, sondern steigt erst schnell und dann immer langsamer auf 2,0 A. Ursache ist die Selbstinduktion: Der wachsende Strom erhöht den Fluss in der Spule, das induziert eine Spannung, die dem Anstieg entgegenwirkt. BE: 1 BE für den Verlauf, 1 BE für die Selbstinduktion, 1 BE für die Gegenwirkung."
+          "titel": "4a) Einschaltstrom (3 BE)",
+          "inhalt": "Die Stromstärke springt nicht sofort auf ihren Endwert, sondern steigt erst schnell und dann immer langsamer auf 2,0 A. Ursache ist die Selbstinduktion: Der wachsende Strom erhöht den Fluss in der Spule, das induziert eine Spannung, die dem Anstieg entgegenwirkt. Bewertung: 1 BE für den Verlauf, 1 BE für die Selbstinduktion, 1 BE für die Gegenwirkung."
         },
         {
-          "titel": "4b) Induktivität und Energie (4 BE), Teil 1",
-          "inhalt": "Bei $t = 0$ ist noch $I = 0$, am ohmschen Widerstand der Spule liegt also keine Spannung. Die Selbstinduktionsspannung ist dann genauso groß wie die angelegte Spannung: $12\\,\\text{V} = L \\cdot \\dot I(0)$. BE: 1 BE für die Begründung des Ansatzes."
+          "titel": "4b) Induktivität und Energie (4 BE), Teil 1",
+          "inhalt": "Bei $t = 0$ ist noch $I = 0$, am ohmschen Widerstand der Spule liegt also keine Spannung. Die Selbstinduktionsspannung ist dann genauso groß wie die angelegte Spannung: $12\\,\\text{V} = L \\cdot \\dot I(0)$. Bewertung: 1 BE für die Begründung des Ansatzes."
         },
         {
-          "titel": "4b) Induktivität und Energie (4 BE), Teil 2",
-          "inhalt": "Die Tangente steigt in 0,5 s um 2,0 A. BE: 1 BE für die Steigung, 1 BE für die Induktivität.",
+          "titel": "4b) Induktivität und Energie (4 BE), Teil 2",
+          "inhalt": "Die Tangente steigt in 0,5 s um 2,0 A. Bewertung: 1 BE für die Steigung, 1 BE für die Induktivität.",
           "formel": "\\dot I(0) = \\frac{2{,}0\\,\\text{A}}{0{,}5\\,\\text{s}} = 4{,}0\\,\\frac{\\text{A}}{\\text{s}} \\;\\Rightarrow\\; L = \\frac{12\\,\\text{V}}{4{,}0\\,\\frac{\\text{A}}{\\text{s}}} = 3{,}0\\,\\text{H}"
         },
         {
-          "titel": "4b) Induktivität und Energie (4 BE), Teil 3",
-          "inhalt": "Energie bei $I = 2{,}0\\,\\text{A}$. BE: 1 BE für die Energie.",
+          "titel": "4b) Induktivität und Energie (4 BE), Teil 3",
+          "inhalt": "Energie bei $I = 2{,}0\\,\\text{A}$. Bewertung: 1 BE für die Energie.",
           "formel": "W_{mag} = \\frac{1}{2} L I^2 = \\frac{1}{2} \\cdot 3{,}0\\,\\text{H} \\cdot (2{,}0\\,\\text{A})^2 = 6{,}0\\,\\text{J}"
         },
         {
-          "titel": "5a) Beurteilung der Sicherheit (5 BE), Teil 1",
-          "inhalt": "Die Bremskraft ist proportional zur Geschwindigkeit. Bei hoher Geschwindigkeit bremst sie stark und ohne Abrieb. Wird die Gondel langsam, geht die Kraft gegen null, bei $v = 0$ wirkt keine. Gegen die ständige Gewichtskraft kann die Bremse die Gondel also nur auf eine kleine Sinkgeschwindigkeit bringen, nicht festhalten. Man braucht zusätzlich eine mechanische Bremse. BE: 1 BE für $F \\sim v$, 1 BE für den Fall kleiner Geschwindigkeit, 1 BE für die zusätzliche Bremse."
+          "titel": "5a) Beurteilung der Sicherheit (5 BE), Teil 1",
+          "inhalt": "Die Bremskraft ist proportional zur Geschwindigkeit. Bei hoher Geschwindigkeit bremst sie stark und ohne Abrieb. Wird die Gondel langsam, geht die Kraft gegen null, bei $v = 0$ wirkt keine. Gegen die ständige Gewichtskraft kann die Bremse die Gondel also nur auf eine kleine Sinkgeschwindigkeit bringen, nicht festhalten. Man braucht zusätzlich eine mechanische Bremse. Bewertung: 1 BE für $F \\sim v$, 1 BE für den Fall kleiner Geschwindigkeit, 1 BE für die zusätzliche Bremse."
         },
         {
-          "titel": "5a) Beurteilung der Sicherheit (5 BE), Teil 2",
-          "inhalt": "Elektromagnete fallen bei Stromausfall aus, und ihr Feld baut sich wegen der Selbstinduktion erst verzögert auf. Dauermagnete wirken ohne Strom und sofort. Urteil: Aus Sicherheitsgründen sind Dauermagnete vorzuziehen, ergänzt um eine mechanische Haltebremse. BE: 1 BE für den Vergleich, 1 BE für das Urteil."
+          "titel": "5a) Beurteilung der Sicherheit (5 BE), Teil 2",
+          "inhalt": "Elektromagnete fallen bei Stromausfall aus, und ihr Feld baut sich wegen der Selbstinduktion erst verzögert auf. Dauermagnete wirken ohne Strom und sofort. Urteil: Aus Sicherheitsgründen sind Dauermagnete vorzuziehen, ergänzt um eine mechanische Haltebremse. Bewertung: 1 BE für den Vergleich, 1 BE für das Urteil."
         }
       ],
       "ergebnis": "1b) C wird negativ; 1c) $|U_{ind}| = 0{,}30\\,\\text{V}$; 2a) $I = 3{,}0\\,\\text{A}$, $F = 0{,}30\\,\\text{N}$; 2b) nach links; 2c) beide $0{,}90\\,\\text{W}$; 3a) A offen, B geschlossen; 4b) $L = 3{,}0\\,\\text{H}$, $W_{mag} = 6{,}0\\,\\text{J}$; 5a) nur mit mechanischer Haltebremse, besser Dauermagnete.",
@@ -459,99 +459,99 @@
     {
       "id": "ph8-abituraufgaben-a06",
       "titel": "Wahlpflicht: Stromversorgung einer Berghütte",
-      "aufgabe": "Eine Berghütte wird von einem kleinen Wasserkraftwerk mit Wechselspannung versorgt. Der Generator besteht aus einer Spule, die sich gleichmäßig in einem homogenen Magnetfeld dreht. Eine lange Leitung führt zur Hütte, wo unter anderem ein Motor betrieben wird. Er verhält sich wie ein Widerstand $R$ und eine ideale Spule $L$ in Reihe.\n\nMaterialien:\nM1: Stellung der Generatorspule zum Zeitpunkt $t = 0$\nM2: Spannung und Stromstärke am Motor\nM3: Übertragung vom Generator zur Hütte\n\n1 Generator\n1a) Beschreiben Sie, wie im Generator eine Wechselspannung entsteht. (4 BE)\n1b) Begründen Sie, ob in der Stellung aus M1 die Spannung maximal oder null ist, und geben Sie die Stellung für den anderen Fall an. (3 BE)\n1c) Berechnen Sie die Scheitelspannung und die Effektivspannung des Generators. [Kontrollwert: $U_{eff} \\approx 178\\,\\text{V}$] (3 BE)\n1d) Begründen Sie, warum man hier $U_{eff} = \\frac{\\hat U}{\\sqrt{2}}$ verwenden darf und bei einer beliebigen Wechselspannung nicht. (2 BE)\n\n2 Motor\n2a) Analysieren Sie M2: Bestimmen Sie die Periodendauer, die zeitliche Verschiebung und den Phasenwinkel. Begründen Sie, dass der Motor eine Spule enthalten muss. (4 BE)\n2b) Erklären Sie, warum in einer Spule der Strom der Spannung nacheilt. (3 BE)\n2c) Berechnen Sie den induktiven Widerstand, den Scheinwiderstand und die effektive Stromstärke des Motors an $230\\,\\text{V}$. (3 BE)\n\n3 Transformator und Leitung\n3a) Trafo 1 in M3 soll die $178\\,\\text{V}$ des Generators auf $1780\\,\\text{V}$ erhöhen. Geben Sie die nötige Windungszahl der Sekundärspule an. (2 BE)\n3b) Erklären Sie, wie die Energie von der Primär- auf die Sekundärspule übertragen wird und warum das mit Gleichspannung nicht funktioniert. (4 BE)\n3c) Der Generator liefert $1{,}8\\,\\text{kW}$. Vergleichen Sie rechnerisch die Verluste in der Leitung mit und ohne Transformatoren. Betrachten Sie die Leistung als reine Wirkleistung und die Transformatoren als ideal. (3 BE)\n\n4 Beurteilung von Verbesserungen\n4a) Zum Motor soll ein Kondensator in Reihe geschaltet werden, sodass Strom und Spannung bei $50\\,\\text{Hz}$ in Phase sind. Bestimmen Sie die nötige Kapazität und die Effektivspannung am Kondensator. Beurteilen Sie, ob ein Kondensator genügt, der für höchstens $250\\,\\text{V}$ (Effektivwert) zugelassen ist. (5 BE)\n4b) Bei starker Wasserzufuhr dreht sich der Generator 20 % schneller. Beurteilen Sie ohne den Kondensator aus 4a), ob der Strom durch den Motor dadurch ebenfalls um 20 % steigt. (4 BE)",
+      "aufgabe": "Eine Berghütte wird von einem kleinen Wasserkraftwerk mit Wechselspannung versorgt. Der Generator besteht aus einer Spule, die sich gleichmäßig in einem homogenen Magnetfeld dreht. Eine lange Leitung führt zur Hütte, wo unter anderem ein Motor betrieben wird. Er verhält sich wie ein Widerstand $R$ und eine ideale Spule $L$ in Reihe.\n\nMaterialien:\nM1: Stellung der Generatorspule zum Zeitpunkt $t = 0$\nM2: Spannung und Stromstärke am Motor\nM3: Übertragung vom Generator zur Hütte\n\n1 Generator\n1a) Beschreiben Sie, wie im Generator eine Wechselspannung entsteht. (4 BE)\n1b) Begründen Sie, ob in der Stellung aus M1 die Spannung maximal oder null ist, und geben Sie die Stellung für den anderen Fall an. (3 BE)\n1c) Berechnen Sie die Scheitelspannung und die Effektivspannung des Generators. [Kontrollwert: $U_{eff} \\approx 178\\,\\text{V}$] (3 BE)\n1d) Begründen Sie, warum man hier $U_{eff} = \\frac{\\hat U}{\\sqrt{2}}$ verwenden darf und bei einer beliebigen Wechselspannung nicht. (2 BE)\n\n2 Motor\n2a) Analysieren Sie M2: Bestimmen Sie die Periodendauer, die zeitliche Verschiebung und den Phasenwinkel. Begründen Sie, dass der Motor eine Spule enthalten muss. (4 BE)\n2b) Erklären Sie, warum in einer Spule der Strom der Spannung nacheilt. (3 BE)\n2c) Berechnen Sie den induktiven Widerstand, den Scheinwiderstand und die effektive Stromstärke des Motors an $230\\,\\text{V}$. (3 BE)\n\n3 Transformator und Leitung\n3a) Trafo 1 in M3 soll die $178\\,\\text{V}$ des Generators auf $1780\\,\\text{V}$ erhöhen. Geben Sie die nötige Windungszahl der Sekundärspule an. (2 BE)\n3b) Erklären Sie, wie die Energie von der Primär- auf die Sekundärspule übertragen wird und warum das mit Gleichspannung nicht funktioniert. (4 BE)\n3c) Der Generator liefert $1{,}8\\,\\text{kW}$. Vergleichen Sie rechnerisch die Verluste in der Leitung mit und ohne Transformatoren. Betrachten Sie die Leistung als reine Wirkleistung und die Transformatoren als ideal. (3 BE)\n\n4 Beurteilung von Verbesserungen\n4a) Zum Motor soll ein Kondensator in Reihe geschaltet werden, sodass Strom und Spannung bei $50\\,\\text{Hz}$ in Phase sind. Bestimmen Sie die nötige Kapazität und die Effektivspannung am Kondensator. Beurteilen Sie, ob ein Kondensator genügt, der für höchstens $250\\,\\text{V}$ (Effektivwert) zugelassen ist. (5 BE)\n4b) Bei starker Wasserzufuhr dreht sich der Generator 20 % schneller. Beurteilen Sie ohne den Kondensator aus 4a), ob der Strom durch den Motor dadurch ebenfalls um 20 % steigt. (4 BE)",
       "gegeben": "Generator: $n = 200$, $A = 0{,}020\\,\\text{m}^2$, $B = 0{,}20\\,\\text{T}$, $f = 50\\,\\text{Hz}$; Motor: $R = 40\\,\\Omega$, $L = 0{,}15\\,\\text{H}$; Trafo 1: $n_1 = 150$; Leitung: $R_{Ltg} = 2{,}0\\,\\Omega$",
       "schwierigkeit": 2,
       "schritte": [
         {
-          "titel": "1a) Entstehung der Wechselspannung (4 BE)",
-          "inhalt": "Durch die Drehung ändert sich die Fläche, die senkrecht von den Feldlinien durchsetzt wird. Dadurch ändert sich der magnetische Fluss durch die Spule und es wird eine Spannung induziert. In einer halben Drehung nimmt der Fluss ab, in der nächsten nimmt er zu, deshalb wechselt die Spannung ihr Vorzeichen. Bei gleichmäßiger Drehung verläuft sie sinusförmig. BE: 1 BE für die veränderliche Fläche, 1 BE für die Induktion durch Flussänderung, 1 BE für den Vorzeichenwechsel, 1 BE für den Sinusverlauf.",
+          "titel": "1a) Entstehung der Wechselspannung (4 BE)",
+          "inhalt": "Durch die Drehung ändert sich die Fläche, die senkrecht von den Feldlinien durchsetzt wird. Dadurch ändert sich der magnetische Fluss durch die Spule und es wird eine Spannung induziert. In einer halben Drehung nimmt der Fluss ab, in der nächsten nimmt er zu, deshalb wechselt die Spannung ihr Vorzeichen. Bei gleichmäßiger Drehung verläuft sie sinusförmig. Bewertung: 1 BE für die veränderliche Fläche, 1 BE für die Induktion durch Flussänderung, 1 BE für den Vorzeichenwechsel, 1 BE für den Sinusverlauf.",
           "formel": "\\Phi(t) = B \\cdot A \\cdot \\cos(\\omega t), \\quad U_{ind}(t) = n B A \\omega \\cdot \\sin(\\omega t)"
         },
         {
-          "titel": "1b) Stellung und Spannung (3 BE)",
-          "inhalt": "In M1 steht die Spulenfläche senkrecht zu den Feldlinien. Der Fluss ist maximal, ändert sich in diesem Moment aber nicht, seine Ableitung ist null. Die Spannung ist also null. Maximal ist sie eine Vierteldrehung später, wenn die Fläche parallel zu den Feldlinien steht und sich der Fluss am schnellsten ändert. BE: 1 BE für den maximalen Fluss, 1 BE für die Änderungsrate null, 1 BE für die Stellung mit maximaler Spannung."
+          "titel": "1b) Stellung und Spannung (3 BE)",
+          "inhalt": "In M1 steht die Spulenfläche senkrecht zu den Feldlinien. Der Fluss ist maximal, ändert sich in diesem Moment aber nicht, seine Ableitung ist null. Die Spannung ist also null. Maximal ist sie eine Vierteldrehung später, wenn die Fläche parallel zu den Feldlinien steht und sich der Fluss am schnellsten ändert. Bewertung: 1 BE für den maximalen Fluss, 1 BE für die Änderungsrate null, 1 BE für die Stellung mit maximaler Spannung."
         },
         {
-          "titel": "1c) Scheitel- und Effektivspannung (3 BE), Teil 1",
-          "inhalt": "Kreisfrequenz $\\omega = 2\\pi f = 314\\,\\text{s}^{-1}$. BE: 1 BE für die Kreisfrequenz, 1 BE für die Scheitelspannung.",
+          "titel": "1c) Scheitel- und Effektivspannung (3 BE), Teil 1",
+          "inhalt": "Kreisfrequenz $\\omega = 2\\pi f = 314\\,\\text{s}^{-1}$. Bewertung: 1 BE für die Kreisfrequenz, 1 BE für die Scheitelspannung.",
           "formel": "\\hat U = n \\cdot B \\cdot A \\cdot \\omega = 200 \\cdot 0{,}20\\,\\text{T} \\cdot 0{,}020\\,\\text{m}^2 \\cdot 314\\,\\text{s}^{-1} \\approx 251\\,\\text{V}"
         },
         {
-          "titel": "1c) Scheitel- und Effektivspannung (3 BE), Teil 2",
-          "inhalt": "Effektivwert einer Sinusspannung. BE: 1 BE für die Effektivspannung.",
+          "titel": "1c) Scheitel- und Effektivspannung (3 BE), Teil 2",
+          "inhalt": "Effektivwert einer Sinusspannung. Bewertung: 1 BE für die Effektivspannung.",
           "formel": "U_{eff} = \\frac{\\hat U}{\\sqrt{2}} \\approx 178\\,\\text{V}"
         },
         {
-          "titel": "1d) Gültigkeit des Effektivwerts (2 BE)",
-          "inhalt": "Der Faktor $\\frac{1}{\\sqrt{2}}$ folgt daraus, dass bei sinusförmigem Verlauf die mittlere Leistung an einem Widerstand halb so groß ist wie die maximale. Die Spule dreht sich gleichmäßig im homogenen Feld, die Spannung ist also sinusförmig. Bei anderer Form ist das Verhältnis von mittlerer zu maximaler Leistung im Allgemeinen ein anderes. BE: 1 BE für die Bedingung Sinusform, 1 BE für die Begründung über die mittlere Leistung.",
+          "titel": "1d) Gültigkeit des Effektivwerts (2 BE)",
+          "inhalt": "Der Faktor $\\frac{1}{\\sqrt{2}}$ folgt daraus, dass bei sinusförmigem Verlauf die mittlere Leistung an einem Widerstand halb so groß ist wie die maximale. Die Spule dreht sich gleichmäßig im homogenen Feld, die Spannung ist also sinusförmig. Bei anderer Form ist das Verhältnis von mittlerer zu maximaler Leistung im Allgemeinen ein anderes. Bewertung: 1 BE für die Bedingung Sinusform, 1 BE für die Begründung über die mittlere Leistung.",
           "formel": "\\bar P = \\frac{\\hat U^2}{2R} = \\frac{U_{eff}^2}{R}"
         },
         {
-          "titel": "2a) Auswertung des Diagramms (4 BE), Teil 1",
-          "inhalt": "Periodendauer $T = 20\\,\\text{ms}$. Der Strom geht etwa 2,8 ms nach der Spannung durch null. BE: 1 BE für die Periodendauer, 1 BE für die Verschiebung, 1 BE für den Winkel.",
+          "titel": "2a) Auswertung des Diagramms (4 BE), Teil 1",
+          "inhalt": "Periodendauer $T = 20\\,\\text{ms}$. Der Strom geht etwa 2,8 ms nach der Spannung durch null. Bewertung: 1 BE für die Periodendauer, 1 BE für die Verschiebung, 1 BE für den Winkel.",
           "formel": "\\varphi = \\frac{2{,}8\\,\\text{ms}}{20\\,\\text{ms}} \\cdot 360^\\circ \\approx 50^\\circ"
         },
         {
-          "titel": "2a) Auswertung des Diagramms (4 BE), Teil 2",
-          "inhalt": "Bei einem reinen Widerstand wären $U$ und $I$ in Phase, mit einem Kondensator würde der Strom vorauseilen. Hier hinkt er nach, das ist typisch für eine Spule. BE: 1 BE für die Begründung."
+          "titel": "2a) Auswertung des Diagramms (4 BE), Teil 2",
+          "inhalt": "Bei einem reinen Widerstand wären $U$ und $I$ in Phase, mit einem Kondensator würde der Strom vorauseilen. Hier hinkt er nach, das ist typisch für eine Spule. Bewertung: 1 BE für die Begründung."
         },
         {
-          "titel": "2b) Nacheilen des Stroms (3 BE)",
-          "inhalt": "Ändert sich der Strom, ändert sich auch der magnetische Fluss in der Spule. Dadurch entsteht eine Selbstinduktionsspannung, die nach Lenz der Stromänderung entgegenwirkt. Der Strom kann der Spannung deshalb nicht sofort folgen, er wächst weiter, solange die Spannung an der Spule positiv ist, und erreicht sein Maximum später. BE: 1 BE für die Selbstinduktion, 1 BE für die lenzsche Regel, 1 BE für das spätere Maximum.",
+          "titel": "2b) Nacheilen des Stroms (3 BE)",
+          "inhalt": "Ändert sich der Strom, ändert sich auch der magnetische Fluss in der Spule. Dadurch entsteht eine Selbstinduktionsspannung, die nach Lenz der Stromänderung entgegenwirkt. Der Strom kann der Spannung deshalb nicht sofort folgen, er wächst weiter, solange die Spannung an der Spule positiv ist, und erreicht sein Maximum später. Bewertung: 1 BE für die Selbstinduktion, 1 BE für die lenzsche Regel, 1 BE für das spätere Maximum.",
           "formel": "U_{ind} = -L \\cdot \\dot I(t)"
         },
         {
-          "titel": "2c) Widerstände und Stromstärke (3 BE), Teil 1",
-          "inhalt": "Induktiver Widerstand bei 50 Hz. BE: 1 BE für $X_L$.",
+          "titel": "2c) Widerstände und Stromstärke (3 BE), Teil 1",
+          "inhalt": "Induktiver Widerstand bei 50 Hz. Bewertung: 1 BE für $X_L$.",
           "formel": "X_L = \\omega L = 314\\,\\text{s}^{-1} \\cdot 0{,}15\\,\\text{H} \\approx 47\\,\\Omega"
         },
         {
-          "titel": "2c) Widerstände und Stromstärke (3 BE), Teil 2",
-          "inhalt": "Die Zeiger von $U_R$ und $U_L$ stehen senkrecht aufeinander, deshalb Pythagoras. BE: 1 BE für den Scheinwiderstand, 1 BE für die Stromstärke.",
+          "titel": "2c) Widerstände und Stromstärke (3 BE), Teil 2",
+          "inhalt": "Die Zeiger von $U_R$ und $U_L$ stehen senkrecht aufeinander, deshalb Pythagoras. Bewertung: 1 BE für den Scheinwiderstand, 1 BE für die Stromstärke.",
           "formel": "Z = \\sqrt{R^2 + X_L^2} = \\sqrt{40^2 + 47^2}\\,\\Omega \\approx 62\\,\\Omega, \\quad I_{eff} = \\frac{230\\,\\text{V}}{62\\,\\Omega} \\approx 3{,}7\\,\\text{A}"
         },
         {
-          "titel": "3a) Windungszahl (2 BE)",
-          "inhalt": "Die Spannungen verhalten sich wie die Windungszahlen. BE: 1 BE für den Ansatz, 1 BE für das Ergebnis.",
+          "titel": "3a) Windungszahl (2 BE)",
+          "inhalt": "Die Spannungen verhalten sich wie die Windungszahlen. Bewertung: 1 BE für den Ansatz, 1 BE für das Ergebnis.",
           "formel": "n_2 = n_1 \\cdot \\frac{U_2}{U_1} = 150 \\cdot \\frac{1780\\,\\text{V}}{178\\,\\text{V}} = 1500"
         },
         {
-          "titel": "3b) Energieübertragung im Transformator (4 BE)",
-          "inhalt": "Der Wechselstrom in der Primärspule erzeugt einen ständig wechselnden magnetischen Fluss. Der geschlossene Eisenkern führt ihn durch die Sekundärspule. Dort induziert die Flussänderung eine Wechselspannung, die einen Strom antreibt. Bei Gleichspannung wäre der Fluss nach dem Einschalten konstant, ohne Flussänderung wird keine Spannung induziert. BE: 1 BE für den wechselnden Fluss, 1 BE für die Rolle des Eisenkerns, 1 BE für die Induktion, 1 BE für die Gleichspannung."
+          "titel": "3b) Energieübertragung im Transformator (4 BE)",
+          "inhalt": "Der Wechselstrom in der Primärspule erzeugt einen ständig wechselnden magnetischen Fluss. Der geschlossene Eisenkern führt ihn durch die Sekundärspule. Dort induziert die Flussänderung eine Wechselspannung, die einen Strom antreibt. Bei Gleichspannung wäre der Fluss nach dem Einschalten konstant, ohne Flussänderung wird keine Spannung induziert. Bewertung: 1 BE für den wechselnden Fluss, 1 BE für die Rolle des Eisenkerns, 1 BE für die Induktion, 1 BE für die Gleichspannung."
         },
         {
-          "titel": "3c) Leitungsverluste (3 BE), Teil 1",
-          "inhalt": "Ohne Transformatoren fließen rund 10 A. BE: 1 BE für den Verlust ohne Transformatoren.",
+          "titel": "3c) Leitungsverluste (3 BE), Teil 1",
+          "inhalt": "Ohne Transformatoren fließen rund 10 A. Bewertung: 1 BE für den Verlust ohne Transformatoren.",
           "formel": "I = \\frac{1800\\,\\text{W}}{178\\,\\text{V}} \\approx 10\\,\\text{A}, \\quad P_V = I^2 \\cdot R_{Ltg} \\approx 0{,}20\\,\\text{kW}"
         },
         {
-          "titel": "3c) Leitungsverluste (3 BE), Teil 2",
-          "inhalt": "Mit Transformatoren fließt nur ein Zehntel des Stroms, der Verlust sinkt auf ein Hundertstel. BE: 1 BE für den Verlust mit Transformatoren, 1 BE für den Vergleich.",
+          "titel": "3c) Leitungsverluste (3 BE), Teil 2",
+          "inhalt": "Mit Transformatoren fließt nur ein Zehntel des Stroms, der Verlust sinkt auf ein Hundertstel. Bewertung: 1 BE für den Verlust mit Transformatoren, 1 BE für den Vergleich.",
           "formel": "I = \\frac{1800\\,\\text{W}}{1780\\,\\text{V}} \\approx 1{,}0\\,\\text{A}, \\quad P_V \\approx 2{,}0\\,\\text{W}"
         },
         {
-          "titel": "4a) Kompensation mit Kondensator (5 BE), Teil 1",
-          "inhalt": "In Phase sind beide, wenn sich $U_L$ und $U_C$ aufheben, also bei $X_C = X_L$. BE: 1 BE für die Bedingung, 1 BE für die Kapazität.",
+          "titel": "4a) Kompensation mit Kondensator (5 BE), Teil 1",
+          "inhalt": "In Phase sind beide, wenn sich $U_L$ und $U_C$ aufheben, also bei $X_C = X_L$. Bewertung: 1 BE für die Bedingung, 1 BE für die Kapazität.",
           "formel": "C = \\frac{1}{\\omega^2 L} = \\frac{1}{(314\\,\\text{s}^{-1})^2 \\cdot 0{,}15\\,\\text{H}} \\approx 6{,}8 \\cdot 10^{-5}\\,\\text{F} = 68\\,\\mu\\text{F}"
         },
         {
-          "titel": "4a) Kompensation mit Kondensator (5 BE), Teil 2",
-          "inhalt": "Jetzt begrenzt nur noch $R$ den Strom. BE: 1 BE für die Stromstärke, 1 BE für die Spannung am Kondensator.",
+          "titel": "4a) Kompensation mit Kondensator (5 BE), Teil 2",
+          "inhalt": "Jetzt begrenzt nur noch $R$ den Strom. Bewertung: 1 BE für die Stromstärke, 1 BE für die Spannung am Kondensator.",
           "formel": "I_{eff} = \\frac{230\\,\\text{V}}{40\\,\\Omega} = 5{,}75\\,\\text{A}, \\quad U_C = X_C \\cdot I_{eff} \\approx 47\\,\\Omega \\cdot 5{,}75\\,\\text{A} \\approx 271\\,\\text{V}"
         },
         {
-          "titel": "4a) Kompensation mit Kondensator (5 BE), Teil 3",
-          "inhalt": "Urteil: Der Kondensator genügt nicht. Seine Spannung ist größer als die 230 V der Quelle. Das ist möglich, weil die Teilspannungen von Spule und Kondensator entgegengesetzt gerichtet sind und sich nach außen aufheben. BE: 1 BE für das begründete Urteil."
+          "titel": "4a) Kompensation mit Kondensator (5 BE), Teil 3",
+          "inhalt": "Urteil: Der Kondensator genügt nicht. Seine Spannung ist größer als die 230 V der Quelle. Das ist möglich, weil die Teilspannungen von Spule und Kondensator entgegengesetzt gerichtet sind und sich nach außen aufheben. Bewertung: 1 BE für das begründete Urteil."
         },
         {
-          "titel": "4b) Beurteilung einer höheren Drehzahl (4 BE), Teil 1",
-          "inhalt": "Wegen $\\hat U = n B A \\omega$ steigt die Spannung am Motor um 20 % auf 276 V. Gleichzeitig steigt die Frequenz auf 60 Hz und damit auch der induktive Widerstand um 20 % auf 56,5 Ohm. BE: 1 BE für die höhere Spannung, 1 BE für den höheren induktiven Widerstand.",
+          "titel": "4b) Beurteilung einer höheren Drehzahl (4 BE), Teil 1",
+          "inhalt": "Wegen $\\hat U = n B A \\omega$ steigt die Spannung am Motor um 20 % auf 276 V. Gleichzeitig steigt die Frequenz auf 60 Hz und damit auch der induktive Widerstand um 20 % auf 56,5 Ohm. Bewertung: 1 BE für die höhere Spannung, 1 BE für den höheren induktiven Widerstand.",
           "formel": "Z = \\sqrt{40^2 + 56{,}5^2}\\,\\Omega \\approx 69\\,\\Omega"
         },
         {
-          "titel": "4b) Beurteilung einer höheren Drehzahl (4 BE), Teil 2",
-          "inhalt": "Der Strom steigt nur von 3,7 A auf 4,0 A, also um etwa 7 %. Urteil: Die Annahme ist falsch, sie gälte nur für einen rein ohmschen Verbraucher. Eine reine Spule würde den Anstieg sogar ganz ausgleichen. BE: 1 BE für die neue Stromstärke, 1 BE für das begründete Urteil.",
+          "titel": "4b) Beurteilung einer höheren Drehzahl (4 BE), Teil 2",
+          "inhalt": "Der Strom steigt nur von 3,7 A auf 4,0 A, also um etwa 7 %. Urteil: Die Annahme ist falsch, sie gälte nur für einen rein ohmschen Verbraucher. Eine reine Spule würde den Anstieg sogar ganz ausgleichen. Bewertung: 1 BE für die neue Stromstärke, 1 BE für das begründete Urteil.",
           "formel": "I_{eff} = \\frac{276\\,\\text{V}}{69\\,\\Omega} \\approx 4{,}0\\,\\text{A}"
         }
       ],
