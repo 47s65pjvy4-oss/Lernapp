@@ -80,8 +80,13 @@ export default function ThemaSeite() {
   if (!fach || !thema) return <NichtGefunden />
   const eigenesThema = thema.id.startsWith('eigenes-thema-')
 
-  // Ohne Inhalte ist der Lehrplan das Einzige, was es zu sehen gibt.
-  const standard: Tab = !eigenesThema && thema.karten.length === 0 && thema.aufgaben.length === 0 ? 'lehrplan' : 'karten'
+  // Ohne Karten öffnen sich direkt die Aufgaben. Ohne beides ist der Lehrplan das Einzige, was es zu sehen gibt.
+  const standard: Tab =
+    thema.karten.length > 0 || (eigenesThema && thema.aufgaben.length === 0)
+      ? 'karten'
+      : thema.aufgaben.length > 0
+        ? 'aufgaben'
+        : 'lehrplan'
   const gewuenscht = sp.get('tab')
   const versuche = thema.versuche ?? []
   const tabs: [Tab, string, number | null][] = [

@@ -71,7 +71,7 @@ export default function AufgabeDetail() {
         {['', 'leicht', 'mittel', 'schwer'][aufgabe.schwierigkeit]}
       </div>
 
-      <p className="leading-relaxed">
+      <p className="leading-relaxed whitespace-pre-line">
         <Text>{aufgabe.aufgabe}</Text>
       </p>
       <Bild pfad={aufgabe.bild} />
