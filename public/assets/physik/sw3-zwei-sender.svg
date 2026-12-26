@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 320" width="460" height="320" font-family="Arial, Helvetica, sans-serif" font-size="17">
+<rect width="460" height="320" fill="#fff"/>
+<line x1="380.0" y1="40.0" x2="380.0" y2="275.0" stroke="#222" stroke-width="1.6"/>
+<text x="392.0" y="52.0" fill="#777" text-anchor="start" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">r</text>
+<line x1="50.0" y1="140.0" x2="380.0" y2="140.0" stroke="#777" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="50.0" y1="90.0" x2="380.0" y2="140.0" stroke="#777" stroke-width="1.5"/>
+<circle cx="50.0" cy="90.0" r="6" fill="#c25e00" stroke="#c25e00" stroke-width="2"/>
+<text x="26.0" y="96.0" fill="#c25e00" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">S₁</text>
+<line x1="50.0" y1="190.0" x2="380.0" y2="140.0" stroke="#777" stroke-width="1.5"/>
+<circle cx="50.0" cy="190.0" r="6" fill="#c25e00" stroke="#c25e00" stroke-width="2"/>
+<text x="26.0" y="196.0" fill="#c25e00" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">S₂</text>
+<line x1="50.0" y1="90.0" x2="380.0" y2="235.0" stroke="#1557b0" stroke-width="2.6"/>
+<line x1="50.0" y1="190.0" x2="380.0" y2="235.0" stroke="#c62828" stroke-width="2.6"/>
+<text x="96.0" y="136.0" fill="#1557b0" text-anchor="start" font-size="19" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">s₁</text>
+<text x="190.0" y="238.0" fill="#c62828" text-anchor="start" font-size="19" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">s₂</text>
+<circle cx="380.0" cy="140.0" r="5" fill="#222" stroke="#222" stroke-width="2"/>
+<circle cx="380.0" cy="235.0" r="5" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="392.0" y="130.0" fill="#222" text-anchor="start" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">M laut</text>
+<text x="392.0" y="241.0" fill="#222" text-anchor="start" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Z₁ leise</text>
+<line x1="400.0" y1="185.0" x2="400.0" y2="154.0" stroke="#777" stroke-width="1.6"/>
+<polygon points="400.0,146.0 404.0,154.0 396.0,154.0" fill="#777"/>
+<line x1="400.0" y1="185.0" x2="400.0" y2="216.0" stroke="#777" stroke-width="1.6"/>
+<polygon points="400.0,224.0 396.0,216.0 404.0,216.0" fill="#777"/>
+<text x="416.0" y="192.0" fill="#777" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">d</text>
+<line x1="215.0" y1="294.0" x2="58.0" y2="294.0" stroke="#777" stroke-width="1.6"/>
+<polygon points="50.0,294.0 58.0,290.0 58.0,298.0" fill="#777"/>
+<line x1="215.0" y1="294.0" x2="372.0" y2="294.0" stroke="#777" stroke-width="1.6"/>
+<polygon points="380.0,294.0 372.0,298.0 372.0,290.0" fill="#777"/>
+<text x="215.0" y="313.0" fill="#777" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">a</text>
+<text x="230.0" y="24.0" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">An Z₁ gilt: s₁ − s₂ = λ/2</text>
+</svg>
