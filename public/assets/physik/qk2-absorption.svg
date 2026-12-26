@@ -30,11 +30,11 @@
 <rect x="20" y="199" width="420" height="40" fill="url(#g)" stroke="#222" stroke-width="1.5"/>
 <text x="20.0" y="265.0" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Licht des Gases von der Seite: helle Linien</text>
 <rect x="20" y="274" width="420" height="40" fill="#111" stroke="#222" stroke-width="1.5"/>
-<line x1="95.6" y1="200.0" x2="95.6" y2="238.0" stroke="#161616" stroke-width="5"/>
+<line x1="95.6" y1="200.0" x2="95.6" y2="238.0" stroke="#161616" stroke-opacity="0.7" stroke-width="5"/>
 <line x1="95.6" y1="275.0" x2="95.6" y2="313.0" stroke="#4a6cff" stroke-width="5"/>
-<line x1="209.0" y1="200.0" x2="209.0" y2="238.0" stroke="#161616" stroke-width="5"/>
+<line x1="209.0" y1="200.0" x2="209.0" y2="238.0" stroke="#161616" stroke-opacity="0.7" stroke-width="5"/>
 <line x1="209.0" y1="275.0" x2="209.0" y2="313.0" stroke="#30d59a" stroke-width="5"/>
-<line x1="339.2" y1="200.0" x2="339.2" y2="238.0" stroke="#161616" stroke-width="5"/>
+<line x1="339.2" y1="200.0" x2="339.2" y2="238.0" stroke="#161616" stroke-opacity="0.7" stroke-width="5"/>
 <line x1="339.2" y1="275.0" x2="339.2" y2="313.0" stroke="#ffc02a" stroke-width="5"/>
 <line x1="20.0" y1="332.0" x2="140.0" y2="332.0" stroke="#222" stroke-width="2.4"/>
 <polygon points="150.0,332.0 140.0,337.0 140.0,327.0" fill="#222"/>

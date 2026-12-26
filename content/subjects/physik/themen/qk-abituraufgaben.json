@@ -1,0 +1,91 @@
+{
+  "id": "qk-abituraufgaben",
+  "titel": "Aufgaben im Abiturstil: Quantenphysik",
+  "bereich": "Quantenphysik",
+  "baustein": "pflicht",
+  "karten": [],
+  "aufgaben": [
+    {
+      "id": "qk-abituraufgaben-a01",
+      "titel": "UV-Flammenwächter",
+      "aufgabe": "In einer Heizungsanlage überwacht ein Sensor, ob die Gasflamme brennt. Er enthält eine UV-Röhre, in der UV-Licht der Flamme einen Fotostrom auslöst (M1). Auf Tageslicht und auf das Glühen der heißen Wände soll der Sensor nicht ansprechen.\n\nMaterialien:\nM1: Aufbau der UV-Röhre, das UV-Licht fällt durch ein UV-durchlässiges Fenster auf die Kathode\nM2: Maximale Energie $W_{max}$ der Fotoelektronen bei verschiedenen Frequenzen des Lichts\nM3: Austrittsenergien (Ablöseenergien) $W_A$ einiger Metalle\n\nMessverfahren zu M2: Für diese Messung wird eine regelbare Spannung umgekehrt gepolt (Kathode am Pluspol, Anode am Minuspol). Man erhöht diese Gegenspannung, bis gerade kein Elektron mehr die Anode erreicht. Ihr Wert ist dann $U_G$. Der Einfluss der verschiedenen Metalle von Kathode und Anode (Kontaktspannung) ist in den Werten schon herausgerechnet.\n\n1 Vorgänge in der Röhre\n1a) Beschreiben Sie die Vorgänge in der Röhre, vom Auftreffen des UV-Lichts auf die Kathode bis zum Strom im Messgerät. (4 BE)\n1b) Geben Sie die Richtung des elektrischen Feldes zwischen Kathode und Anode in M1 an. Begründen Sie damit die Richtung der Kraft auf ein Elektron und erklären Sie, warum bei umgekehrt angeschlossener $50\\,\\text{V}$-Quelle trotz UV-Licht kein Fotostrom fließt. (3 BE)\n1c) Geben Sie die Energiebilanz für ein Photon und das von ihm ausgelöste Elektron an und erläutern Sie die drei Größen. (3 BE)\n\n2 Auswertung der Messwerte\n2a) Bei $f = 1{,}30 \\cdot 10^{15}\\,\\text{Hz}$ wurde $U_G = 0{,}84\\,\\text{V}$ gemessen. Begründen Sie, warum daraus $W_{max} = 0{,}84\\,\\text{eV}$ folgt. (2 BE)\n2b) Bestimmen Sie mit einer Ausgleichsgeraden zu M2 die Planck-Konstante $h$ in $\\text{J}\\,\\text{s}$. (3 BE)\n2c) Bestimmen Sie aus M2 die Austrittsenergie $W_A$ des Kathodenmaterials und die größte Wellenlänge, die noch Elektronen auslöst. [Kontrollwerte: $4{,}5\\,\\text{eV}$, $273\\,\\text{nm}$] (3 BE)\n\n3 Licht und Fotostrom\nIm Labor wird die Röhre aus M1 geprüft. Sehr helles sichtbares Licht löst auch nach Stunden keinen Fotostrom aus. Schwaches UV-Licht mit $250\\,\\text{nm}$ löst sofort einen Fotostrom aus.\n3a) Nennen Sie zwei Erwartungen der klassischen Wellenvorstellung für diese Prüfung. Vergleichen Sie sie mit den Beobachtungen und erklären Sie die Beobachtungen mit Photonen. (4 BE)\n3b) UV-Licht mit $250\\,\\text{nm}$ und der Leistung $5{,}0\\,\\mu\\text{W}$ trifft auf die Kathode. Der Fotostrom beträgt $0{,}10\\,\\text{nA}$, alle ausgelösten Elektronen erreichen die Anode. Berechnen Sie, wie viele Photonen pro Sekunde auftreffen und welcher Anteil davon ein Elektron auslöst. (4 BE)\n3c) Erklären Sie, wie sich der Fotostrom und $W_{max}$ ändern, wenn man bei $250\\,\\text{nm}$ die Lichtleistung verdoppelt. Erklären Sie auch, wie sich $W_{max}$ ändert, wenn man stattdessen die Wellenlänge auf $200\\,\\text{nm}$ verkleinert. (3 BE)\n\n4 Beurteilung des Sensors\n4a) Jemand setzt für violettes Licht mit $400\\,\\text{nm}$ in $W_{max} = h \\cdot f - W_A$ ein. Berechnen Sie den Wert für die Kathode aus Teil 2 und begründen Sie, warum die Formel hier nicht gilt. (2 BE)\n4b) Beurteilen Sie mit M3, welche der fünf Metalle sich als Kathode für den Flammenwächter eignen. Geben Sie eine begründete Empfehlung. (5 BE)\n4c) Ein Monteur behauptet: „Im Sommer ist das Tageslicht viel heller als im Winter. Dann bekommen die Elektronen mehr Energie, und der Sensor meldet eine Flamme, obwohl keine brennt.“ Beurteilen Sie die Aussage für die Kathode aus Teil 2. (4 BE)",
+      "gegeben": "$h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, $m_e = 9{,}109 \\cdot 10^{-31}\\,\\text{kg}$ (nicht jede Konstante wird gebraucht). Tageslicht am Boden: Wellenlängen ab etwa $300\\,\\text{nm}$. Glühende Wände: nur sichtbares Licht und Infrarot. UV-Licht der Flamme, das der Sensor nutzen soll: $200\\,\\text{nm}$ bis $280\\,\\text{nm}$.",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "1a) Vorgänge in der Röhre (4 BE)",
+          "inhalt": "Das UV-Licht besteht aus Photonen. Ein Photon wird in der Kathode absorbiert und gibt seine ganze Energie an ein einzelnes Elektron ab. Ist diese Energie größer als die Austrittsenergie, kann das Elektron das Metall verlassen (Fotoeffekt). Die Spannung zwischen den Elektroden treibt die freien Elektronen zur Anode. Von dort fließen sie durch Messgerät und Quelle zurück zur Kathode, das Messgerät zeigt den Fotostrom an. Bewertung: 1 BE für die Abgabe der Photonenenergie an ein Elektron, 1 BE für das Auslösen aus dem Metall, 1 BE für die Bewegung zur Anode, 1 BE für den geschlossenen Stromkreis."
+        },
+        {
+          "titel": "1b) Feld und Kraft (3 BE)",
+          "inhalt": "Das Feld zeigt vom Pluspol zum Minuspol, also von der Anode zur Kathode (in M1 nach links). Das Elektron ist negativ geladen, deshalb wirkt die Kraft gegen die Feldrichtung, also zur Anode (nach rechts). Bei umgekehrter Polung zeigt die Kraft zurück zur Kathode und bremst die Elektronen. Bis zur Anode müssten sie $50\\,\\text{eV}$ aufbringen, nach M2 haben sie aber höchstens etwa $2\\,\\text{eV}$. Sie kehren um, es fließt kein Fotostrom. Bewertung: 1 BE für die Feldrichtung, 1 BE für die Kraftrichtung mit Begründung, 1 BE für die Erklärung bei umgekehrter Polung.",
+          "formel": "\\vec{F} = -e \\cdot \\vec{E}"
+        },
+        {
+          "titel": "1c) Energiebilanz (3 BE)",
+          "inhalt": "$h \\cdot f$ ist die Energie des Photons. $W_A$ ist die Energie, die mindestens nötig ist, um ein Elektron aus dem Metall zu lösen. $W_{max}$ ist die größte Bewegungsenergie, die ein ausgelöstes Elektron haben kann. Elektronen, die im Metall noch Energie verlieren, sind langsamer. Bewertung: 1 BE für die Bilanz mit der Photonenenergie, 1 BE für $W_A$, 1 BE für $W_{max}$ als Höchstwert.",
+          "formel": "h \\cdot f = W_A + W_{max}"
+        },
+        {
+          "titel": "2a) Gegenspannung (2 BE)",
+          "inhalt": "Auf dem Weg zur Anode verliert ein Elektron im Gegenfeld die Energie $e \\cdot U_G$. Bei $U_G$ schaffen es auch die schnellsten Elektronen gerade nicht mehr, ihre ganze Bewegungsenergie $W_{max}$ ist also aufgebraucht. Ein Elektron, das $0{,}84\\,\\text{V}$ durchläuft, ändert seine Energie um $0{,}84\\,\\text{eV}$. Bewertung: 1 BE für den Energieverlust im Gegenfeld, 1 BE für die Gleichheit bei den schnellsten Elektronen.",
+          "formel": "W_{max} = e \\cdot U_G = 0{,}84\\,\\text{eV}"
+        },
+        {
+          "titel": "2b) Planck-Konstante (3 BE)",
+          "inhalt": "Nach $W_{max} = h \\cdot f - W_A$ liegen die Messwerte auf einer Geraden mit der Steigung $h$. Die Ausgleichsgerade verläuft etwa durch $(1{,}10 \\cdot 10^{15}\\,\\text{Hz} \\mid 0\\,\\text{eV})$ und $(1{,}50 \\cdot 10^{15}\\,\\text{Hz} \\mid 1{,}65\\,\\text{eV})$. Mit $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$ rechnet man in Joule um. Das Ergebnis liegt nahe am Tabellenwert $6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$. Je nach Geraden sind kleine Abweichungen möglich. Bewertung: 1 BE für die Ausgleichsgerade mit der Deutung der Steigung, 1 BE für die Steigung, 1 BE für die Umrechnung mit Ergebnis.",
+          "formel": "h = \\frac{1{,}65\\,\\text{eV}}{0{,}40 \\cdot 10^{15}\\,\\text{Hz}} \\approx 4{,}13 \\cdot 10^{-15}\\,\\text{eV}\\,\\text{s} \\approx 6{,}6 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}"
+        },
+        {
+          "titel": "2c) Austrittsenergie und größte Wellenlänge (3 BE)",
+          "inhalt": "Die Gerade schneidet die $f$-Achse bei der Grenzfrequenz $f_G \\approx 1{,}10 \\cdot 10^{15}\\,\\text{Hz}$. Dort ist $W_{max} = 0$, die Photonenenergie reicht also gerade für die Austrittsenergie. Zur kleinsten Frequenz gehört die größte Wellenlänge. Bewertung: 1 BE für die Grenzfrequenz, 1 BE für die Austrittsenergie, 1 BE für die Wellenlänge.",
+          "formel": "\\begin{aligned} W_A &= h \\cdot f_G \\approx 4{,}13 \\cdot 10^{-15}\\,\\text{eV}\\,\\text{s} \\cdot 1{,}10 \\cdot 10^{15}\\,\\text{Hz} \\approx 4{,}5\\,\\text{eV} \\\\ \\lambda_G &= \\frac{c}{f_G} = \\frac{2{,}998 \\cdot 10^8\\,\\text{m/s}}{1{,}10 \\cdot 10^{15}\\,\\text{Hz}} \\approx 273\\,\\text{nm} \\end{aligned}"
+        },
+        {
+          "titel": "3a) Klassische Erwartung (4 BE), Teil 1",
+          "inhalt": "Klassisch gibt eine Lichtwelle ihre Energie gleichmäßig und stetig ab. Erwartung 1: Genügend helles Licht löst bei jeder Frequenz Elektronen aus, auch sichtbares Licht. Erwartung 2: Bei schwachem Licht müssen die Elektronen erst Energie sammeln, der Strom setzt verzögert ein. Bewertung: 1 BE für die Erwartung zum hellen sichtbaren Licht, 1 BE für die Erwartung zur Verzögerung."
+        },
+        {
+          "titel": "3a) Klassische Erwartung (4 BE), Teil 2",
+          "inhalt": "Beide Erwartungen widersprechen den Beobachtungen: Helles sichtbares Licht löst nichts aus, schwaches UV-Licht wirkt sofort. Im Photonenmodell gibt ein unteilbares Photon seine Energie auf einmal an ein Elektron ab. Ein UV-Photon hat genug Energie, deshalb gibt es keine Verzögerung. Ein Photon des sichtbaren Lichts hat zu wenig Energie, und mehr Photonen ändern daran nichts. Bewertung: 1 BE für den Vergleich, 1 BE für die Erklärung mit Photonen."
+        },
+        {
+          "titel": "3b) Zahl der Photonen (4 BE), Teil 1",
+          "inhalt": "Die Lichtleistung ist die Energie aller Photonen, die in einer Sekunde auftreffen. Man teilt sie durch die Energie eines Photons. Bewertung: 1 BE für die Photonenenergie, 1 BE für die Zahl der Photonen pro Sekunde.",
+          "formel": "\\begin{aligned} W &= \\frac{h \\cdot c}{\\lambda} = \\frac{6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s} \\cdot 2{,}998 \\cdot 10^8\\,\\text{m/s}}{250 \\cdot 10^{-9}\\,\\text{m}} \\approx 7{,}95 \\cdot 10^{-19}\\,\\text{J} \\\\ \\frac{N_{Ph}}{t} &= \\frac{P}{W} = \\frac{5{,}0 \\cdot 10^{-6}\\,\\text{W}}{7{,}95 \\cdot 10^{-19}\\,\\text{J}} \\approx 6{,}3 \\cdot 10^{12}\\,\\frac{1}{\\text{s}} \\end{aligned}"
+        },
+        {
+          "titel": "3b) Anteil der wirksamen Photonen (4 BE), Teil 2",
+          "inhalt": "Die Zahl der Elektronen pro Sekunde folgt aus der Stromstärke. Nur etwa jedes zehntausendste Photon löst ein Elektron aus. Bewertung: 1 BE für die Zahl der Elektronen pro Sekunde, 1 BE für den Anteil.",
+          "formel": "\\begin{aligned} \\frac{N_e}{t} &= \\frac{I}{e} = \\frac{1{,}0 \\cdot 10^{-10}\\,\\text{A}}{1{,}602 \\cdot 10^{-19}\\,\\text{C}} \\approx 6{,}2 \\cdot 10^{8}\\,\\frac{1}{\\text{s}} \\\\ \\frac{N_e}{N_{Ph}} &\\approx \\frac{6{,}2 \\cdot 10^{8}}{6{,}3 \\cdot 10^{12}} \\approx 1{,}0 \\cdot 10^{-4} = 0{,}01\\,\\% \\end{aligned}"
+        },
+        {
+          "titel": "3c) Intensität und Frequenz (3 BE)",
+          "inhalt": "Doppelte Leistung bei gleicher Wellenlänge bedeutet doppelt so viele Photonen pro Sekunde. Es werden doppelt so viele Elektronen ausgelöst, der Fotostrom steigt auf $0{,}20\\,\\text{nA}$. Jedes Photon hat aber dieselbe Energie wie vorher, deshalb bleibt $W_{max}$ gleich. Bei $200\\,\\text{nm}$ ist die Frequenz größer und jedes Photon hat mehr Energie ($6{,}20\\,\\text{eV}$ statt $4{,}96\\,\\text{eV}$). Weil $W_A$ gleich bleibt, steigt $W_{max}$ um etwa $1{,}24\\,\\text{eV}$. Bewertung: 1 BE für den doppelten Fotostrom mit Begründung, 1 BE für das gleiche $W_{max}$ mit Begründung, 1 BE für das größere $W_{max}$ bei $200\\,\\text{nm}$ mit Begründung."
+        },
+        {
+          "titel": "4a) Grenze der Formel (2 BE)",
+          "inhalt": "Das Ergebnis ist negativ, eine negative Bewegungsenergie gibt es aber nicht. Die Formel gilt nur, wenn $h \\cdot f \\geq W_A$ ist. Hier reicht die Photonenenergie nicht für die Austrittsenergie, es wird gar kein Elektron ausgelöst. Bewertung: 1 BE für den Wert, 1 BE für die Begründung mit der Gültigkeitsbedingung.",
+          "formel": "\\frac{h \\cdot c}{\\lambda} - W_A \\approx 3{,}10\\,\\text{eV} - 4{,}5\\,\\text{eV} = -1{,}4\\,\\text{eV} < 0"
+        },
+        {
+          "titel": "4b) Wahl des Metalls (5 BE), Teil 1",
+          "inhalt": "Tageslicht hat Photonen bis etwa $4{,}13\\,\\text{eV}$ ($300\\,\\text{nm}$). Die Austrittsenergie muss darüber liegen. Das UV-Licht der Flamme hat Photonen von $4{,}43\\,\\text{eV}$ ($280\\,\\text{nm}$) bis $6{,}20\\,\\text{eV}$ ($200\\,\\text{nm}$). Caesium und Magnesium scheiden aus, denn ihre Austrittsenergie liegt unter $4{,}13\\,\\text{eV}$ und Tageslicht würde den Sensor auslösen. Bewertung: 1 BE für die Energiegrenze des Tageslichts, 1 BE für den Energiebereich der Flamme, 1 BE für den Ausschluss von Caesium und Magnesium.",
+          "formel": "\\begin{aligned} W(300\\,\\text{nm}) &= \\frac{h \\cdot c}{300\\,\\text{nm}} \\approx 4{,}13\\,\\text{eV} \\\\ W(280\\,\\text{nm}) &\\approx 4{,}43\\,\\text{eV}, \\quad W(200\\,\\text{nm}) \\approx 6{,}20\\,\\text{eV} \\end{aligned}"
+        },
+        {
+          "titel": "4b) Wahl des Metalls (5 BE), Teil 2",
+          "inhalt": "Zink, Wolfram und Platin sprechen auf Tageslicht nicht an. Platin nutzt nur Flammenlicht unter etwa $219\\,\\text{nm}$, der größte Teil des UV-Bereichs geht verloren. Zink nutzt den ganzen Bereich, liegt aber nur $0{,}20\\,\\text{eV}$ über der Grenze des Tageslichts. Wolfram hat mit $0{,}42\\,\\text{eV}$ mehr Abstand und nutzt das Flammenlicht bis etwa $273\\,\\text{nm}$. Empfehlung: Wolfram, weil es sicher zwischen Tageslicht und Flamme trennt und fast den ganzen UV-Bereich nutzt. Auch Zink ist mit passender Begründung vertretbar. Bewertung: 1 BE für den Vergleich von Zink, Wolfram und Platin, 1 BE für die begründete Empfehlung.",
+          "formel": "\\lambda_G = \\frac{h \\cdot c}{W_A}: \\quad \\text{Zink } 286\\,\\text{nm}, \\quad \\text{Wolfram } 273\\,\\text{nm}, \\quad \\text{Platin } 219\\,\\text{nm}"
+        },
+        {
+          "titel": "4c) Behauptung des Monteurs (4 BE)",
+          "inhalt": "Richtig ist: Helleres Tageslicht bringt mehr Photonen pro Sekunde auf die Kathode. Falsch ist: Das einzelne Elektron bekommt dadurch nicht mehr Energie, denn die Energie eines Photons hängt nur von der Frequenz ab und ein Elektron nimmt nur ein Photon auf. Auch im Sommer haben die Photonen am Boden höchstens etwa $4{,}13\\,\\text{eV}$. Das ist weniger als die Austrittsenergie von $4{,}5\\,\\text{eV}$, also wird kein Elektron ausgelöst. Urteil: Die Aussage ist falsch, der Sensor meldet auch bei hellem Tageslicht keine Flamme. Bewertung: 1 BE für die größere Photonenzahl, 1 BE für die unveränderte Energie des einzelnen Photons, 1 BE für den Vergleich mit der Austrittsenergie, 1 BE für das Urteil."
+        }
+      ],
+      "ergebnis": "1b) Feld zur Kathode, Kraft zur Anode; 1c) $h \\cdot f = W_A + W_{max}$; 2a) $W_{max} = e \\cdot U_G$; 2b) $h \\approx 6{,}6 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$; 2c) $W_A \\approx 4{,}5\\,\\text{eV}$, $\\lambda_G \\approx 273\\,\\text{nm}$; 3a) kein Strom bei sichtbarem Licht und sofortiger Strom bei UV-Licht widersprechen der klassischen Erwartung; 3b) $6{,}3 \\cdot 10^{12}$ Photonen pro Sekunde, Anteil $0{,}01\\,\\%$; 3c) doppelter Fotostrom bei gleichem $W_{max}$, bei $200\\,\\text{nm}$ steigt $W_{max}$ um $1{,}24\\,\\text{eV}$; 4a) $-1{,}4\\,\\text{eV}$, Formel gilt nicht; 4b) Wolfram empfohlen, Caesium und Magnesium ungeeignet; 4c) Aussage falsch.",
+      "bild": "physik/qk-a01-flammenwaechter.svg",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Quantenphysik.pdf, S. 2–3 (Folgerung ergänzt)"
+    }
+  ]
+}
