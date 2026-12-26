@@ -1,0 +1,228 @@
+import { useState } from 'react'
+import { Link, useNavigate, useParams } from 'react-router-dom'
+import { MotionConfig } from 'framer-motion'
+import { Check } from 'lucide-react'
+import HeuteKarte from '../components/HeuteKarte'
+import { Karte3D, Karte3DEintrag, Karte3DRaster } from '../components/Karte3D'
+import { Balken, knopfPrimaer, knopfSekundaer, Legende, titelKlasse, NichtGefunden, Seite } from '../components/ui'
+import { umschalten, useAuswahl } from '../lib/auswahl'
+import { alleItems, findeFach, kartenItems } from '../lib/content'
+import { legeThemaAn } from '../lib/eigene'
+import { useProgress, verteilung } from '../lib/progress'
+import { themenOptik } from '../lib/themenoptik'
+import { setzeRichtung, useRichtung, type Richtung } from '../lib/richtung'
+import { itemId, type Thema } from '../types'
+
+/** Gruppiert in Reihenfolge des ersten Auftretens. */
+function gruppiere<T>(liste: T[], schluessel: (x: T) => string): [string, T[]][] {
+  const gruppen = new Map<string, T[]>()
+  for (const x of liste) gruppen.set(schluessel(x), [...(gruppen.get(schluessel(x)) ?? []), x])
+  return [...gruppen]
+}
+
+const sachgebiet = (t: Thema) => themenOptik(t.id, t.bereich).sachgebiet.titel
+
+function ThemaNeu({ fach }: { fach: string }) {
+  const [offen, setOffen] = useState(false)
+  const [titel, setTitel] = useState('')
+  const navigate = useNavigate()
+  if (!offen)
+    return (
+      <button type="button" onClick={() => setOffen(true)} className={`${knopfSekundaer} mt-6`}>
+        + Eigenes Thema
+      </button>
+    )
+  return (
+    <form
+      className="mt-6 flex flex-wrap gap-2"
+      onSubmit={(e) => {
+        e.preventDefault()
+        if (!titel.trim()) return
+        navigate(`/${fach}/${legeThemaAn(fach, titel)}`)
+      }}
+    >
+      <input
+        value={titel}
+        onChange={(e) => setTitel(e.target.value)}
+        placeholder="Name des Themas"
+        autoFocus
+        className="min-w-60 rounded-lg border border-line bg-transparent px-3 py-2 text-sm outline-none focus:border-ink"
+      />
+      <button type="submit" disabled={!titel.trim()} className={`${knopfPrimaer} disabled:opacity-40`}>
+        Anlegen
+      </button>
+      <button type="button" onClick={() => setOffen(false)} className={knopfSekundaer}>
+        Abbrechen
+      </button>
+    </form>
+  )
+}
+
+export default function Uebersicht() {
+  const fach = findeFach(useParams().fach)
+  const auswahl = useAuswahl(fach)
+  const progress = useProgress()
+  const richtung = useRichtung()
+  if (!fach) return <NichtGefunden />
+
+  const gewaehlt = new Set(auswahl.map((t) => t.id))
+  const anzahlKarten = kartenItems(auswahl).length
+  const gesamt = verteilung(progress, alleItems(auswahl).map(itemId))
+  const abiThemen = fach.themen.filter((t) => !t.grundlagen)
+  const alleAbi = auswahl.length === abiThemen.length && auswahl.every((t) => !t.grundlagen)
+
+  // Nummer innerhalb der Phase (E1, E2, … / Q1, Q2, …)
+  const nummer = new Map<string, string>()
+  for (const [, themen] of gruppiere(fach.themen, (t) => t.bereich))
+    themen.forEach((t, i) => nummer.set(t.id, `${t.grundlagen ? 'E' : 'Q'}${i + 1}`))
+
+  const karte = (t: Thema) => {
+    const an = gewaehlt.has(t.id)
+    const { sachgebiet, Icon } = themenOptik(t.id, t.bereich)
+    const leer = t.karten.length + t.aufgaben.length === 0
+    return (
+      <Karte3DEintrag key={t.id}>
+        <Karte3D
+          titel={t.titel}
+          to={`/${fach.id}/${t.id}`}
+          thema={sachgebiet.thema}
+          icon={<Icon />}
+          gedimmt={!an}
+          oben={
+            <>
+              <span className="tabular-nums">{nummer.get(t.id)}</span>
+              {t.baustein === 'wahlpflicht' && (
+                <span className="rounded-full bg-white/15 px-2 py-0.5 text-[10px] tracking-wider uppercase">
+                  Wahlpflicht
+                </span>
+              )}
+            </>
+          }
+          beschreibung={
+            leer
+              ? 'Noch kein Material'
+              : `${t.karten.length} Karten · ${t.aufgaben.length} Aufgaben${t.versuche?.length ? ` · ${t.versuche.length} Versuche` : ''}`
+          }
+          unten={leer ? undefined : <Balken v={verteilung(progress, alleItems([t]).map(itemId))} spur="bg-white/20" />}
+          aktion={
+            <button
+              type="button"
+              role="checkbox"
+              aria-checked={an}
+              aria-label={`${t.titel} lernen`}
+              title={an ? 'Wird mitgelernt' : 'Zum Lernen auswählen'}
+              onClick={() => umschalten(fach, t.id)}
+              className={`grid size-8 cursor-pointer place-items-center rounded-full ring-1 backdrop-blur-sm transition ${
+                an ? 'bg-white text-slate-900 ring-white' : 'bg-white/10 text-transparent ring-white/50 hover:bg-white/20'
+              }`}
+            >
+              <Check className="size-4" strokeWidth={3} />
+            </button>
+          }
+        />
+      </Karte3DEintrag>
+    )
+  }
+
+  const phasen = gruppiere(fach.themen, (t) => t.bereich)
+
+  return (
+    <MotionConfig reducedMotion="user">
+      <Seite breit>
+        <header className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2 pt-10 pb-8">
+          <h1 className={titelKlasse}>{fach.titel}</h1>
+        </header>
+
+        <HeuteKarte fachId={fach.id} themen={auswahl} />
+
+        <section className="rounded-2xl border border-line bg-surface p-5">
+          <div className="flex items-center justify-between gap-4">
+            <div>
+              <h2 className="font-medium">Weiterlernen</h2>
+              <p className="text-sm text-muted">
+                {auswahl.length === 0
+                  ? 'Kein Thema ausgewählt'
+                  : `${alleAbi ? 'Alle Abi-Themen' : `${auswahl.length} ${auswahl.length === 1 ? 'Thema' : 'Themen'}`} gemischt, Lücken zuerst`}
+              </p>
+            </div>
+            {anzahlKarten > 0 ? (
+              <Link to={`/${fach.id}/lernen`} className={knopfPrimaer}>
+                Start
+              </Link>
+            ) : (
+              <span className={`${knopfPrimaer} pointer-events-none opacity-40`} aria-disabled="true">
+                Start
+              </span>
+            )}
+          </div>
+          {anzahlKarten > 0 ? (
+            <>
+              <Balken v={gesamt} className="mt-5" />
+              <Legende v={gesamt} className="mt-2.5" />
+            </>
+          ) : (
+            <p className="mt-3 text-sm text-muted">
+              {auswahl.length === 0
+                ? 'Hake unten die Themen an, die du lernen willst.'
+                : 'In deiner Auswahl gibt es noch keine Karten.'}
+            </p>
+          )}
+        </section>
+
+        {fach.themen.some((t) => t.karten.some((k) => k.umgekehrt)) && (
+          <div className="mt-4 flex flex-wrap items-center gap-3 text-sm">
+            <span className="text-muted">Vokabeln abfragen:</span>
+            <div role="radiogroup" aria-label="Richtung der Vokabelkarten" className="flex rounded-full border border-line p-0.5">
+              {(
+                [
+                  ['vor', 'Englisch → Deutsch'],
+                  ['rueck', 'Deutsch → Englisch'],
+                  ['gemischt', 'Gemischt'],
+                ] as [Richtung, string][]
+              ).map(([wert, label]) => (
+                <button
+                  key={wert}
+                  type="button"
+                  role="radio"
+                  aria-checked={richtung === wert}
+                  onClick={() => setzeRichtung(wert)}
+                  className={`rounded-full px-3.5 py-1.5 transition ${richtung === wert ? 'bg-ink text-bg' : 'text-muted hover:text-ink'}`}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {fach.themen.length === 0 && <p className="mt-8 text-muted">Noch keine Themen angelegt.</p>}
+        <ThemaNeu fach={fach.id} />
+
+        {phasen.map(([bereich, themen]) => {
+          const gebiete = gruppiere(themen, sachgebiet)
+          const grundlagenPhase = themen.every((t) => t.grundlagen)
+          return (
+            <section key={bereich} className="mt-12">
+              <h2 className="text-xl font-semibold tracking-tight">
+                {grundlagenPhase ? 'Einführungsphase · Grundlagen üben' : bereich}
+              </h2>
+              {grundlagenPhase && (
+                <p className="mt-1 text-sm text-muted">
+                  Nicht direkt Abi-Stoff, aber gut zum Wiederholen. Mit dem Häkchen lernst du sie mit.
+                </p>
+              )}
+              {gebiete.map(([gebiet, liste]) => (
+                <div key={gebiet} className="mt-6">
+                  {gebiete.length > 1 && (
+                    <h3 className="mb-3 text-xs font-medium tracking-wider text-muted uppercase">{gebiet}</h3>
+                  )}
+                  <Karte3DRaster>{liste.map(karte)}</Karte3DRaster>
+                </div>
+              ))}
+            </section>
+          )
+        })}
+      </Seite>
+    </MotionConfig>
+  )
+}
