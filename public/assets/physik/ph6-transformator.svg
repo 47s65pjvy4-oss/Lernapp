@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" width="480" height="270" font-family="Arial, Helvetica, sans-serif" font-size="17">
+<rect width="480" height="270" fill="#fff"/>
+<path d="M130 40 H350 V220 H130 Z M170 80 V180 H310 V80 Z" fill-rule="evenodd" fill="#dcdcdc" stroke="#222" stroke-width="2"/>
+<line x1="124.0" y1="95.0" x2="176.0" y2="95.0" stroke="#c25e00" stroke-width="5"/>
+<line x1="124.0" y1="119.0" x2="176.0" y2="119.0" stroke="#c25e00" stroke-width="5"/>
+<line x1="124.0" y1="143.0" x2="176.0" y2="143.0" stroke="#c25e00" stroke-width="5"/>
+<line x1="124.0" y1="167.0" x2="176.0" y2="167.0" stroke="#c25e00" stroke-width="5"/>
+<line x1="304.0" y1="90.0" x2="356.0" y2="90.0" stroke="#1557b0" stroke-width="4"/>
+<line x1="304.0" y1="101.5" x2="356.0" y2="101.5" stroke="#1557b0" stroke-width="4"/>
+<line x1="304.0" y1="113.0" x2="356.0" y2="113.0" stroke="#1557b0" stroke-width="4"/>
+<line x1="304.0" y1="124.5" x2="356.0" y2="124.5" stroke="#1557b0" stroke-width="4"/>
+<line x1="304.0" y1="136.0" x2="356.0" y2="136.0" stroke="#1557b0" stroke-width="4"/>
+<line x1="304.0" y1="147.5" x2="356.0" y2="147.5" stroke="#1557b0" stroke-width="4"/>
+<line x1="304.0" y1="159.0" x2="356.0" y2="159.0" stroke="#1557b0" stroke-width="4"/>
+<line x1="304.0" y1="170.5" x2="356.0" y2="170.5" stroke="#1557b0" stroke-width="4"/>
+<path d="M124 95 H50 V113" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M124 167 H50 V149" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="50" cy="131" r="18" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="50.0" y="137.0" fill="#222" text-anchor="middle" font-size="22" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">~</text>
+<path d="M356 90 H420 V113" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M356 170.5 H420 V149" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="420" cy="131" r="18" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="407.0" y1="118.0" x2="433.0" y2="144.0" stroke="#222" stroke-width="1.6"/>
+<line x1="407.0" y1="144.0" x2="433.0" y2="118.0" stroke="#222" stroke-width="1.6"/>
+<text x="82.0" y="136.0" fill="#222" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">U<tspan dy="0.28em" font-size="72%">1</tspan><tspan dy="-0.2em">​</tspan></text>
+<text x="386.0" y="136.0" fill="#222" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">U<tspan dy="0.28em" font-size="72%">2</tspan><tspan dy="-0.2em">​</tspan></text>
+<text x="196.0" y="136.0" fill="#c25e00" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">n<tspan dy="0.28em" font-size="72%">1</tspan><tspan dy="-0.2em">​</tspan></text>
+<text x="284.0" y="136.0" fill="#1557b0" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">n<tspan dy="0.28em" font-size="72%">2</tspan><tspan dy="-0.2em">​</tspan></text>
+<line x1="195.0" y1="60.0" x2="274.0" y2="60.0" stroke="#1b7f3b" stroke-width="2.5"/>
+<polygon points="285.0,60.0 274.0,54.5 274.0,65.5" fill="#1b7f3b"/>
+<line x1="285.0" y1="60.0" x2="206.0" y2="60.0" stroke="#1b7f3b" stroke-width="2.5"/>
+<polygon points="195.0,60.0 206.0,65.5 206.0,54.5" fill="#1b7f3b"/>
+<text x="240.0" y="34.0" fill="#1b7f3b" text-anchor="middle" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Φ wechselt ständig</text>
+<text x="240.0" y="205.0" fill="#222" text-anchor="middle" font-size="15">Eisenkern</text>
+<text x="240.0" y="250.0" fill="#222" text-anchor="middle" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Primärspule links, Sekundärspule rechts</text>
+</svg>

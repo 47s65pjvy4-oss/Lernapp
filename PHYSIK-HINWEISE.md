@@ -48,8 +48,11 @@ Nach dem Lehrplan Physik für Grund- und Leistungsfach in Rheinland-Pfalz
 - S. 19: Elektronenüberschuss bei D, Mangel bei C.
 - S. 20: Fall b ist der offene Schalter. Zwei Kräfte unterscheiden: Die Lorentzkraft von C nach D
   erzeugt die Spannung, die Kraft F = I·B·d quer zum Stab bremst ihn.
+- S. 24: ω ist die Kreisfrequenz, keine „Phasengeschwindigkeit“.
+- S. 25: Beim Maximalwert der Leistung fehlt das Dach, gemeint ist Û²/R.
 - S. 28: U = Wurzel aus R²Î² + (Î/(ωC) − ÎωL)².
-- S. 30: r = m·v/(q·B).
+- S. 29: Beim Transformator sind die Änderungsraten gleich: Φ̇ (mit Punkt), nicht Φ.
+- S. 30: r = m·v/(q·B). Im Massenspektrometer werden Ionen abgelenkt, nicht Elektronen.
 
 Weitere Fehler in der PDF melden, statt sie zu übernehmen.
 
