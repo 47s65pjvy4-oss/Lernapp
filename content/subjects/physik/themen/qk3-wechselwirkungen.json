@@ -1,0 +1,104 @@
+{
+  "id": "qk3-wechselwirkungen",
+  "titel": "Wechselwirkungen von Quantenobjekten",
+  "bereich": "Quantenphysik",
+  "baustein": "wahlpflicht",
+  "karten": [
+    {
+      "id": "qk3-wechselwirkungen-k01",
+      "frage": "Typischer Fehler: „Ein Photon hat Impuls, also muss es auch eine Ruhemasse haben.“ Was ist richtig?",
+      "antwort": "Die Ruhemasse des Photons ist null. Sein Impuls kommt aus seiner Energie: Je größer die Frequenz, desto größer sind Energie und Impuls. $m = \\frac{h \\cdot f}{c^2}$ rechnet nur die Energie in eine Masse um, ein ruhendes Photon mit dieser Masse gibt es nicht.",
+      "formel": "p = \\frac{W}{c} = \\frac{h \\cdot f}{c} = \\frac{h}{\\lambda}",
+      "tags": [
+        "Photon",
+        "Impuls",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 10 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk3-wechselwirkungen-k02",
+      "frage": "Röntgenstrahlung wird an Graphit gestreut. Welche Wellenlänge erwartet man im Wellenmodell, und was zeigt der Versuch?",
+      "antwort": "Im Wellenmodell schwingen die Elektronen mit der Frequenz der Welle mit und strahlen mit derselben Frequenz ab, die Wellenlänge bliebe also gleich. Der Versuch zeigt aber gestreute Strahlung mit größerer Wellenlänge. Das passt zu einem Stoß, bei dem ein einzelnes Photon Energie und Impuls an ein Elektron abgibt.",
+      "bild": "physik/qk3-compton.svg",
+      "tags": [
+        "Compton-Effekt",
+        "Modell",
+        "Vergleich"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 10 (klassische Erwartung ergänzt)"
+    },
+    {
+      "id": "qk3-wechselwirkungen-k03",
+      "frage": "Ein Photon kommt von links, stößt gegen ein ruhendes, quasifreies Elektron und wird nach oben gestreut. Warum bewegt sich das Elektron danach schräg nach unten?",
+      "antwort": "Vor dem Stoß hat nur das Photon Impuls, und der zeigt nach rechts. Nach dem Stoß muss die Vektorsumme beider Impulse wieder genau dieser Vektor sein. Der Impuls des Elektrons gleicht deshalb den Anteil des Photons nach oben aus und zeigt schräg nach rechts unten.",
+      "formel": "\\vec{p} = \\vec{p}\\,' + \\vec{p}_e",
+      "bild": "physik/qk3-impulsdreieck.svg",
+      "tags": [
+        "Compton-Effekt",
+        "Impuls",
+        "Richtung"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 10 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk3-wechselwirkungen-k04",
+      "frage": "Wie ändert sich die Wellenlängenzunahme $\\Delta\\lambda$ beim Compton-Effekt, wenn der Streuwinkel $\\beta$ von 0° über 90° auf 180° wächst?",
+      "antwort": "Sie wächst von null über $2{,}43\\,\\text{pm}$ auf den größten Wert $4{,}85\\,\\text{pm}$. Bei 0° wird das Photon nicht abgelenkt und gibt nichts ab, bei 180° kehrt es um und überträgt am meisten Impuls und Energie. Die Formel gilt nur für anfangs ruhende, quasifreie Elektronen, deren Bindungsenergie gegenüber der Photonenenergie vernachlässigbar ist.",
+      "formel": "\\Delta\\lambda = \\lambda' - \\lambda = \\frac{h}{m_0 \\cdot c} \\cdot (1 - \\cos\\beta)",
+      "tags": [
+        "Compton-Effekt",
+        "Streuwinkel",
+        "Formelwahl"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 10 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk3-wechselwirkungen-k05",
+      "frage": "Warum bemerkt man den Compton-Effekt bei Röntgenstrahlung, bei sichtbarem Licht aber kaum?",
+      "antwort": "Bei gleichem Streuwinkel ist $\\Delta\\lambda$ für jede Strahlung gleich groß, denn es hängt nicht von $\\lambda$ ab. Bei 90° sind $2{,}43\\,\\text{pm}$ für Röntgenstrahlung mit $71\\,\\text{pm}$ eine Zunahme um etwa 3,4 %. Bei Licht mit $500\\,\\text{nm}$ sind es nur etwa 0,0005 %.",
+      "tags": [
+        "Compton-Effekt",
+        "Wellenlänge",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 10 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk3-wechselwirkungen-k06",
+      "frage": "Beim Fotoeffekt und beim Compton-Effekt trifft ein Photon auf ein Elektron. Worin unterscheidet sich, was mit dem Photon passiert?",
+      "antwort": "Beim Fotoeffekt wird das Photon absorbiert und gibt seine ganze Energie ab, danach gibt es kein Photon mehr. Beim Compton-Effekt gibt es nur einen Teil ab. Es bleibt ein gestreutes Photon mit weniger Energie, also mit kleinerer Frequenz und größerer Wellenlänge.",
+      "formel": "h \\cdot f = h \\cdot f' + W_{kin}",
+      "tags": [
+        "Compton-Effekt",
+        "Fotoeffekt",
+        "Vergleich"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 2 und S. 10"
+    }
+  ],
+  "aufgaben": [],
+  "versuche": [
+    {
+      "id": "qk3-wechselwirkungen-v01",
+      "titel": "Compton-Streuung an Graphit",
+      "ziel": "Zeigen, dass Photonen beim Stoß mit Elektronen Energie und Impuls übertragen.",
+      "aufbau": [
+        "Quelle für Röntgenstrahlung mit bekannter Wellenlänge $\\lambda$",
+        "Graphit als Streukörper",
+        "Messgerät für die Wellenlänge der gestreuten Strahlung, einstellbar auf den Streuwinkel $\\beta$"
+      ],
+      "ablauf": [
+        "Die Röntgenstrahlung trifft auf den Graphit.",
+        "Photonen stoßen dort gegen quasifreie Elektronen, die anfangs fast ruhen. Sie geben Energie und Impuls ab und ändern ihre Richtung.",
+        "Man misst die Wellenlänge $\\lambda'$ der Strahlung, die unter dem Winkel $\\beta$ gestreut wird.",
+        "Man vergleicht $\\lambda'$ mit der Wellenlänge $\\lambda$ der einfallenden Strahlung."
+      ],
+      "beobachtung": "Es gibt gestreute Strahlung mit größerer Wellenlänge als die einfallende Strahlung.",
+      "ergebnis": "Das gestreute Photon hat weniger Energie, also eine kleinere Frequenz und eine größere Wellenlänge. Licht überträgt bei der Wechselwirkung mit Materie Energie und Impuls in einzelnen Portionen. Aus Energie- und Impulserhaltung folgt die Compton-Formel für quasifreie, anfangs ruhende Elektronen.",
+      "formel": "\\Delta\\lambda = \\lambda' - \\lambda = \\frac{h}{m_0 \\cdot c} \\cdot (1 - \\cos\\beta)",
+      "bild": "physik/qk3-compton.svg",
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 10 (Bedingung ergänzt)"
+    }
+  ]
+}
