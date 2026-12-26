@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 250" width="460" height="250" font-family="Arial, Helvetica, sans-serif" font-size="16">
+<rect width="460" height="250" fill="#fff"/>
+<rect x="110" y="50" width="210" height="140" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+<text x="215" y="40" fill="#1565c0" text-anchor="middle" font-size="16" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Moderator (z. B. Wasser)</text>
+<circle cx="160" cy="72" r="8" fill="#fff" stroke="#1565c0" stroke-width="2"/>
+<circle cx="188" cy="162" r="8" fill="#fff" stroke="#1565c0" stroke-width="2"/>
+<circle cx="248" cy="80" r="8" fill="#fff" stroke="#1565c0" stroke-width="2"/>
+<circle cx="279" cy="161" r="8" fill="#fff" stroke="#1565c0" stroke-width="2"/>
+<line x1="22.0" y1="80.0" x2="139.0" y2="80.0" stroke="#222" stroke-width="5"/>
+<polygon points="150.0,80.0 139.0,85.5 139.0,74.5" fill="#222"/>
+<line x1="150.0" y1="80.0" x2="184.5" y2="140.4" stroke="#222" stroke-width="4"/>
+<polygon points="190.0,150.0 179.8,143.2 189.3,137.7" fill="#222"/>
+<line x1="190.0" y1="150.0" x2="233.0" y2="98.5" stroke="#222" stroke-width="3"/>
+<polygon points="240.0,90.0 237.2,102.0 228.7,94.9" fill="#222"/>
+<line x1="240.0" y1="90.0" x2="269.5" y2="140.5" stroke="#222" stroke-width="2.4"/>
+<polygon points="275.0,150.0 264.7,143.3 274.2,137.7" fill="#222"/>
+<line x1="275.0" y1="150.0" x2="297.2" y2="127.8" stroke="#222" stroke-width="2"/>
+<polygon points="305.0,120.0 301.1,131.7 293.3,123.9" fill="#222"/>
+<circle cx="22" cy="80" r="6" fill="#888" stroke="#444" stroke-width="2"/>
+<circle cx="322" cy="120" r="6" fill="#888" stroke="#444" stroke-width="2"/>
+<line x1="332.0" y1="120.0" x2="355.0" y2="120.0" stroke="#222" stroke-width="1.8"/>
+<polygon points="366.0,120.0 355.0,125.5 355.0,114.5" fill="#222"/>
+<circle cx="395" cy="120" r="20" fill="#fdebd0" stroke="#e65100" stroke-width="2"/>
+<text x="395" y="126" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">U</text>
+<text x="52" y="112" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">schnelles</text>
+<text x="52" y="132" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Neutron</text>
+<text x="395" y="165" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">U-235</text>
+<text x="395" y="185" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">wird leicht</text>
+<text x="395" y="205" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">gespalten</text>
+<text x="338" y="100" fill="#222" text-anchor="middle" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">langsam</text>
+<text x="215" y="215" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Bei jedem Stoß gibt das Neutron</text>
+<text x="215" y="236" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Bewegungsenergie an leichte Kerne ab.</text>
+</svg>
