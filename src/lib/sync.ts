@@ -5,6 +5,7 @@ import { logStore, type Log } from './log'
 import { eigeneStore, type EigeneStand } from './eigene'
 import { notizenStore, type NotizenStand } from './notizen'
 import { progressStore, type Progress } from './progress'
+import { zeitStore, type Zeiten } from './stoppuhr'
 import { beiAenderung } from './store'
 import { STANDARD_SUPABASE } from './sync-config'
 
@@ -53,6 +54,7 @@ export interface Stand {
   v: 1
   progress: Progress
   log: Log
+  zeiten?: Zeiten
   notizen: NotizenStand
   eigene?: EigeneStand
   ziele: Lernziele
@@ -63,6 +65,7 @@ export function aktuellerStand(): Stand {
     v: 1,
     progress: progressStore.get(),
     log: logStore.get(),
+    zeiten: zeitStore.get(),
     notizen: notizenStore.get(),
     eigene: eigeneStore.get(),
     ziele: zieleStore.get(),
@@ -81,6 +84,7 @@ export function fuehreZusammen(a: Stand, b: Partial<Stand>): Stand {
     progress: neuere(a.progress, b.progress ?? {}, (e) => e.zuletzt),
     // Pro Tag und Gerät wächst der Zähler nur; der größere Wert ist der aktuellere.
     log: neuere(a.log, b.log ?? {}, (t) => t.n),
+    zeiten: neuere(a.zeiten ?? {}, b.zeiten ?? {}, (ms) => ms),
     notizen: {
       notizen: neuere(a.notizen.notizen, b.notizen?.notizen ?? {}, (x) => x.t),
       marken: neuere(a.notizen.marken, b.notizen?.marken ?? {}, (x) => x.t),
@@ -108,6 +112,7 @@ function gleich(a: unknown, b: unknown): boolean {
 function uebernehmen(s: Stand) {
   progressStore.ersetze(s.progress)
   logStore.ersetze(s.log)
+  if (s.zeiten) zeitStore.ersetze(s.zeiten)
   notizenStore.ersetze(s.notizen)
   if (s.eigene) eigeneStore.ersetze(s.eigene)
   zieleStore.ersetze(s.ziele)

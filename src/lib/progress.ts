@@ -28,7 +28,7 @@ export function stufeVon(progress: Progress, id: string): Stufe {
   return progress[id]?.stufe ?? 0
 }
 
-export function bewerten(id: string, stufe: Exclude<Stufe, 0>) {
+export function bewerten(fach: string, id: string, stufe: Exclude<Stufe, 0>) {
   const stand = progressStore.get()
   const alt = stand[id]
   const jetzt = Date.now()
@@ -37,7 +37,7 @@ export function bewerten(id: string, stufe: Exclude<Stufe, 0>) {
     ...stand,
     [id]: { stufe, zuletzt: jetzt, anzahl: (alt?.anzahl ?? 0) + 1, intervall, faellig: tagStart(jetzt + intervall * TAG) },
   })
-  zaehleBewertung(stufe, jetzt)
+  zaehleBewertung(fach, stufe, jetzt)
   aktivitaet(jetzt)
 }
 

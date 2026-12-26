@@ -1,9 +1,9 @@
 import { erstelleStore } from './store'
 import type { Stufe } from '../types'
 
-/** Wie viele Karten und Aufgaben pro Tag bewertet wurden. Ein Eintrag pro Tag
- *  und Gerät (Schlüssel „Datum|Gerät“), damit zwei Geräte am selben Tag beim
- *  Abgleich nichts überschreiben, sondern addiert werden. */
+/** Wie viele Karten und Aufgaben pro Tag bewertet wurden. Ein Eintrag pro Tag,
+ *  Gerät und Fach (Schlüssel „Datum|Gerät|Fach“), damit zwei Geräte am selben Tag
+ *  beim Abgleich nichts überschreiben, sondern addiert werden. */
 export interface Tag {
   /** Bewertungen insgesamt */
   n: number
@@ -13,6 +13,9 @@ export interface Tag {
   k: number
 }
 export type Log = Record<string, Tag>
+
+/** Ältere Einträge („Datum|Gerät“) nennen kein Fach. Damals hatte nur Physik Inhalte. */
+const FACH_OHNE_ANGABE = 'physik'
 
 export const logStore = erstelleStore<Log>('abi-lernapp:log:v1', {})
 export const useLog = logStore.use
@@ -29,7 +32,7 @@ function geraeteId(): string {
     return 'x'
   }
 }
-const GERAET = geraeteId()
+export const GERAET = geraeteId()
 
 export function datumVon(ms: number): string {
   const d = new Date(ms)
@@ -37,8 +40,8 @@ export function datumVon(ms: number): string {
   return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`
 }
 
-export function zaehleBewertung(stufe: Exclude<Stufe, 0>, jetzt = Date.now()) {
-  const key = `${datumVon(jetzt)}|${GERAET}`
+export function zaehleBewertung(fach: string, stufe: Exclude<Stufe, 0>, jetzt = Date.now()) {
+  const key = `${datumVon(jetzt)}|${GERAET}|${fach}`
   const alt = logStore.get()[key] ?? { n: 0, s: 0, m: 0, k: 0 }
   logStore.setze({
     ...logStore.get(),
@@ -51,11 +54,12 @@ export function zaehleBewertung(stufe: Exclude<Stufe, 0>, jetzt = Date.now()) {
   })
 }
 
-/** Alle Geräte zusammengezählt, pro Datum. */
-export function proTag(log: Log): Record<string, Tag> {
+/** Alle Geräte zusammengezählt, pro Datum. Ohne `fach` über alle Fächer. */
+export function proTag(log: Log, fach?: string): Record<string, Tag> {
   const aus: Record<string, Tag> = {}
   for (const [key, t] of Object.entries(log)) {
-    const datum = key.split('|')[0]
+    const [datum, , f = FACH_OHNE_ANGABE] = key.split('|')
+    if (fach !== undefined && f !== fach) continue
     const a = (aus[datum] ??= { n: 0, s: 0, m: 0, k: 0 })
     a.n += t.n
     a.s += t.s

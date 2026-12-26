@@ -17,6 +17,7 @@ import { findeFach, findeThema } from '../lib/content'
 import { MarkeKnopf, NotizFeld } from '../components/Notiz'
 import { ZurueckLink } from '../components/ZurueckLink'
 import { bewerten, stufeVon, useProgress } from '../lib/progress'
+import { useStoppuhr } from '../lib/stoppuhr'
 import { useZurueck } from '../lib/verlauf'
 
 export default function AufgabeDetail() {
@@ -28,6 +29,7 @@ export default function AufgabeDetail() {
   const thema = findeThema(fach, params.thema)
   const index = thema?.aufgaben.findIndex((a) => a.id === params.aufgabe) ?? -1
   const aufgabe = thema?.aufgaben[index]
+  useStoppuhr(fach?.id ?? '', !!aufgabe)
 
   /** Wie viele Lösungsschritte aufgeklappt sind. */
   const [sichtbar, setSichtbar] = useState(0)
@@ -40,18 +42,18 @@ export default function AufgabeDetail() {
   const Weiter = naechsteUrl ? Link : ZurueckLink
 
   useEffect(() => {
-    if (!aufgabe) return
+    if (!fach || !aufgabe) return
     function taste(e: KeyboardEvent) {
       // Bei geöffnetem Vollbild gehören die Tasten dem Bild (Escape schließt es).
       if (document.querySelector('dialog[open]')) return
-      if (e.metaKey || e.ctrlKey || e.altKey || !aufgabe) return
+      if (e.metaKey || e.ctrlKey || e.altKey || !fach || !aufgabe) return
       if (e.key === 'Escape') return geheZurueck(listeUrl)
       if ((e.key === ' ' || e.key === 'Enter') && !alleSichtbar) {
         e.preventDefault()
         setSichtbar((n) => n + 1)
       } else if (alleSichtbar && ['1', '2', '3'].includes(e.key)) {
         e.preventDefault()
-        bewerten(aufgabe.id, Number(e.key) as 1 | 2 | 3)
+        bewerten(fach.id, aufgabe.id, Number(e.key) as 1 | 2 | 3)
         setBewertet(true)
       } else if (bewertet && e.key === 'ArrowRight') {
         if (naechsteUrl) navigate(naechsteUrl)
@@ -60,7 +62,7 @@ export default function AufgabeDetail() {
     }
     window.addEventListener('keydown', taste)
     return () => window.removeEventListener('keydown', taste)
-  }, [aufgabe, alleSichtbar, bewertet, navigate, geheZurueck, listeUrl, naechsteUrl])
+  }, [fach, aufgabe, alleSichtbar, bewertet, navigate, geheZurueck, listeUrl, naechsteUrl])
 
   if (!fach || !thema || !aufgabe) return <NichtGefunden />
 
@@ -138,7 +140,7 @@ export default function AufgabeDetail() {
               <StufenKnoepfe
                 aktuell={stufeVon(progress, aufgabe.id)}
                 onWahl={(s) => {
-                  bewerten(aufgabe.id, s)
+                  bewerten(fach.id, aufgabe.id, s)
                   setBewertet(true)
                 }}
               />
