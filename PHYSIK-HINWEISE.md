@@ -17,6 +17,8 @@ Die Themen sind die 7 Kapitel im Inhaltsverzeichnis der PDF:
 
 ## Pflicht und Wahlpflicht
 
+Ich habe Physik als Leistungsfach. Für `baustein` und `lehrplan` gilt also die Spalte LF.
+
 Nach dem Lehrplan Physik für Grund- und Leistungsfach in Rheinland-Pfalz
 (`Physik_SekII.pdf`, GF = Grundfach, LF = Leistungsfach):
 

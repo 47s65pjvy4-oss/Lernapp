@@ -3,6 +3,32 @@
   "titel": "Feldkonzept für elektrische und magnetische Felder",
   "bereich": "Felder, Induktion und Wechselspannung",
   "baustein": "pflicht",
+  "lehrplan": {
+    "quelle": "Physik_SekII.pdf, S. 55",
+    "inhalte": [
+      "Grundeigenschaften statischer elektrischer und magnetischer Felder",
+      "Feldlinienbilder elektrischer und magnetischer Felder, darunter homogenes Feld und Radialfeld",
+      {
+        "text": "Superposition von Feldern, zum Beispiel elektrischer Dipol und zwei Stabmagnete",
+        "unter": [
+          "zwei Feldvektoren zeichnerisch addieren",
+          "zwei Feldvektoren rechnerisch addieren, wenn sie parallel oder senkrecht zueinander stehen"
+        ]
+      },
+      "Influenz und Polarisation (vor allem im Dielektrikum) als Beispiele elektrischer Wechselwirkung",
+      "Magnetisierung",
+      "Coulomb-Gesetz",
+      "Definition der elektrischen Feldstärke $\\vec{E}$",
+      "Definition der magnetischen Flussdichte $\\vec{B}$"
+    ],
+    "hinweise": [
+      "Das Feldkonzept wird als Nahwirkungstheorie einer Wechselwirkung verstanden.",
+      "Ladung (physikalische Größe) und Ladungsträger (Körper) sind begrifflich zu unterscheiden.",
+      "Elektrische und magnetische Felder werden im Vergleich betrachtet.",
+      "Das Coulomb-Gesetz muss nicht experimentell hergeleitet werden. Es reicht auch, die Formel und ihre Abhängigkeiten zu deuten.",
+      "Die Analogie zum Gravitationsfeld ist nur vorgesehen, wenn der Wahlpflichtbaustein „Gravitation“ gewählt wurde."
+    ]
+  },
   "karten": [
     {
       "id": "ph1-feldkonzept-k01",
