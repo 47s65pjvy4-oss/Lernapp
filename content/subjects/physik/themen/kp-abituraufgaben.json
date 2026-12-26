@@ -192,6 +192,85 @@
       "ergebnis": "1b) ${}^{234}_{92}\\text{U}$ und ${}^{137}_{56}\\text{Ba}$ als Tochterkerne; 1c) Bahn 1 Alpha, Bahn 2 Gamma, Bahn 3 Beta-minus; 1d) Alpha nach oben, Beta-minus nach unten, Gamma geradeaus, nur das elektrische Feld verrichtet Arbeit; 1e) Alphateilchen kommen in Luft keine $10\\,\\text{cm}$ weit; 2a) $v \\approx 1{,}63 \\cdot 10^7\\,\\text{m/s}$; 2b) $\\vec{E}$ nach unten, obere Platte positiv; 2c) $U \\approx 8{,}1\\,\\text{kV}$; 2d) $r \\approx 0{,}68\\,\\text{m}$; 3a) klassisch $1{,}4\\,c$, also für Beta unzulässig, für Alpha ($0{,}054\\,c$) erlaubt; 3b) Energie verteilt sich auf Elektron und Antineutrino; 4a) $d_{1/2} \\approx 5{,}5\\,\\text{mm}$, $\\mu \\approx 0{,}126\\,\\text{mm}^{-1}$; 4b) $d \\approx 37\\,\\text{mm}$; 4c) schmales Bündel, einheitliche Energie; 5a) beide Aussagen falsch begründet, hinter $40\\,\\text{mm}$ Blei bleiben etwa $0{,}6\\,\\%$.",
       "bild": "physik/kp-a02-strahlenquelle.svg",
       "quelle": "Eigene Aufgabe zu Physik_Abitur_Kernphysik.pdf, S. 3–5; Physik_Abitur_Zusammenfassung.pdf, S. 5, S. 13, S. 16 und S. 30 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "kp-abituraufgaben-a03",
+      "titel": "Spaltung und Fusion im Vergleich",
+      "aufgabe": "Ein Informationszentrum zeigt eine Ausstellung zur Energieversorgung einer Stadt. Ein Modell stellt ein Kernkraftwerk dar, ein anderes ein geplantes Fusionskraftwerk. Sie prüfen die Texte der Ausstellung.\n\nMaterialien:\nM1: Massen des Neutrons und einiger neutraler Atome (nicht jeder Wert wird gebraucht)\nM2: Bindungsenergie (Trennenergie) pro Nukleon in Abhängigkeit von der Massenzahl\nM3: Vorgänge im Reaktorkern eines Kernkraftwerks (Schema)\n\n1 Kernspaltung\nIm Kernkraftwerk trifft ein Neutron auf einen Uran-235-Kern. Ein möglicher Ablauf ist: ${}^{1}_{0}\\text{n} + {}^{235}_{\\;92}\\text{U} \\to {}^{141}_{\\;56}\\text{Ba} + {}^{92}_{\\;?}\\text{Kr} + x \\cdot {}^{1}_{0}\\text{n}$\n1a) Bestimmen Sie die Kernladungszahl von Krypton und die Anzahl $x$ der Neutronen. Geben Sie an, welche Erhaltungssätze Sie benutzen. (3 BE)\n1b) Berechnen Sie mit M1 die Energie, die bei dieser Spaltung frei wird, in MeV. [Kontrollwert: $173\\,\\text{MeV}$] (3 BE)\n1c) In M1 stehen Atommassen, die Reaktion läuft aber zwischen Kernen ab. Begründen Sie, warum man in 1b) trotzdem mit Atommassen rechnen darf. (2 BE)\n\n2 Kernfusion\nIm Fusionskraftwerk sollen Deuterium (${}^{2}_{1}\\text{H}$) und Tritium (${}^{3}_{1}\\text{H}$) zu Helium-4 verschmelzen. Dabei entsteht ein weiteres Teilchen.\n2a) Geben Sie die vollständige Reaktionsgleichung an und berechnen Sie mit M1 die frei werdende Energie in MeV. [Kontrollwert: $17{,}6\\,\\text{MeV}$] (3 BE)\n2b) Berechnen Sie für beide Reaktionen die frei werdende Energie pro beteiligtem Nukleon in MeV und pro Kilogramm der Ausgangsteilchen in J. [Kontrollwerte pro Nukleon: $0{,}73\\,\\text{MeV}$ und $3{,}5\\,\\text{MeV}$] (3 BE)\n\n3 Zwei Wege zum selben Ziel\n3a) Beschreiben Sie den Verlauf der Kurve in M2. Geben Sie an, was ein großer Wert für den Zusammenhalt eines Kerns bedeutet. (3 BE)\n3b) Erklären Sie mit M2, warum sowohl die Spaltung von Uran-235 als auch die Fusion von Deuterium und Tritium Energie liefert. (3 BE)\n3c) Begründen Sie mit M2, warum man durch die Fusion zweier Eisen-56-Kerne keine Energie gewinnen kann. (2 BE)\n\n4 Reaktionen in Gang setzen und steuern\n4a) Berechnen Sie die potenzielle Energie von Deuterium- und Tritiumkern, wenn sich beide gerade berühren, in MeV. Behandeln Sie die Kerne als geladene Kugeln mit dem Radius $R = r_0 \\cdot A^{1/3}$. [Kontrollwert: $0{,}41\\,\\text{MeV}$] (3 BE)\n4b) Im heißen Plasma haben die Kerne im Mittel nur etwa $0{,}02\\,\\text{MeV}$ Bewegungsenergie. Erklären Sie, welche Kräfte bei der Annäherung der Kerne wirken, und warum trotzdem Fusionen stattfinden. (3 BE)\n4c) Beschreiben Sie mit M3, wie im Reaktor eine Kettenreaktion abläuft und welche Aufgaben Moderator und Steuerstäbe haben. (3 BE)\n4d) Der Reaktor läuft mit konstanter Leistung. Nun werden die Steuerstäbe etwas weiter eingefahren. Erklären Sie, wie sich die Zahl der Spaltungen pro Sekunde ändert. (2 BE)\n\n5 Beurteilung zweier Ausstellungstexte\n5a) „Eine Spaltung liefert rund zehnmal so viel Energie wie eine Fusion. Für dieselbe Energie braucht man deshalb bei der Spaltung weniger Brennstoff.“ Beurteilen Sie diesen Text. (3 BE)\n5b) „Auch im Fusionskraftwerk werden Neutronen frei. Es kann deshalb wie ein Spaltreaktor durch eine unkontrollierte Kettenreaktion außer Kontrolle geraten.“ Beurteilen Sie diesen Text. Berücksichtigen Sie, dass das Plasma über $100$ Millionen Grad heiß sein muss, bei einer Störung sofort abkühlt und dass Tritium radioaktiv ist. (4 BE)",
+      "gegeben": "$1\\,\\text{u} = 1{,}66054 \\cdot 10^{-27}\\,\\text{kg}$, $1\\,\\text{u} \\cdot c^2 = 931{,}494\\,\\text{MeV}$, $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, $1\\,\\text{MeV} = 1{,}602 \\cdot 10^{-13}\\,\\text{J}$, $\\varepsilon_0 = 8{,}854 \\cdot 10^{-12}\\,\\frac{\\text{C}}{\\text{V}\\,\\text{m}}$, $r_0 = 1{,}3 \\cdot 10^{-15}\\,\\text{m}$. Massen in M1.",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "1a) Reaktionsgleichung (3 BE)",
+          "inhalt": "Die Ladung bleibt erhalten, deshalb ist die Summe der Kernladungszahlen auf beiden Seiten gleich: $0 + 92 = 56 + Z$, also $Z = 36$. Auch die Nukleonenzahl bleibt erhalten: $1 + 235 = 141 + 92 + x$, also $x = 3$. Es entstehen drei Neutronen. Bewertung: 1 BE für beide Erhaltungssätze, 1 BE für $Z = 36$, 1 BE für $x = 3$.",
+          "formel": "{}^{1}_{0}\\text{n} + {}^{235}_{\\;92}\\text{U} \\to {}^{141}_{\\;56}\\text{Ba} + {}^{92}_{36}\\text{Kr} + 3 \\cdot {}^{1}_{0}\\text{n}"
+        },
+        {
+          "titel": "1b) Energie der Spaltung (3 BE)",
+          "inhalt": "Man vergleicht die Masse vor und nach der Reaktion. Nachher ist sie kleiner, der Unterschied $|\\Delta m|$ wird als Energie frei. Die Bruchstücke sind noch radioaktiv. Durch ihre Zerfälle und durch andere mögliche Aufspaltungen kommt man im Mittel auf fast $200\\,\\text{MeV}$ pro Spaltung. Bewertung: 1 BE für den Ansatz $W = |\\Delta m| \\cdot c^2$ mit vorher minus nachher, 1 BE für den Massenunterschied, 1 BE für die Energie.",
+          "formel": "\\begin{aligned} m_{vor} &= 235{,}043930\\,\\text{u} + 1{,}008665\\,\\text{u} = 236{,}052595\\,\\text{u} \\\\ m_{nach} &= 140{,}914403\\,\\text{u} + 91{,}926156\\,\\text{u} \\\\ &\\quad + 3 \\cdot 1{,}008665\\,\\text{u} = 235{,}866554\\,\\text{u} \\\\ |\\Delta m| &= 0{,}186041\\,\\text{u} \\\\ W &= 0{,}186041 \\cdot 931{,}494\\,\\text{MeV} \\approx 173\\,\\text{MeV} \\end{aligned}"
+        },
+        {
+          "titel": "1c) Atommassen statt Kernmassen (2 BE)",
+          "inhalt": "Atommassen enthalten zusätzlich die Elektronen der Hülle. Links sind das 92 Elektronen, rechts $56 + 36 = 92$. Ihre Massen heben sich beim Subtrahieren heraus. Der Unterschied der Bindungsenergien in den Hüllen ist gegenüber $173\\,\\text{MeV}$ vernachlässigbar. Bei einem Beta-plus-Zerfall ginge das nicht so einfach, dort bleiben zwei Elektronenmassen übrig. Bewertung: 1 BE für die Elektronen in den Atommassen, 1 BE für die gleiche Anzahl auf beiden Seiten mit der Folgerung."
+        },
+        {
+          "titel": "2a) Gleichung und Energie der Fusion (3 BE)",
+          "inhalt": "Aus $2 + 3 = 4 + A$ folgt $A = 1$, aus $1 + 1 = 2 + Z$ folgt $Z = 0$. Das weitere Teilchen ist ein Neutron. Bewertung: 1 BE für die Gleichung mit dem Neutron, 1 BE für den Massenunterschied, 1 BE für die Energie.",
+          "formel": "\\begin{aligned} {}^{2}_{1}\\text{H} + {}^{3}_{1}\\text{H} &\\to {}^{4}_{2}\\text{He} + {}^{1}_{0}\\text{n} \\\\ |\\Delta m| &= 5{,}030151\\,\\text{u} - 5{,}011268\\,\\text{u} \\\\ &= 0{,}018883\\,\\text{u} \\\\ W &= 0{,}018883 \\cdot 931{,}494\\,\\text{MeV} \\approx 17{,}6\\,\\text{MeV} \\end{aligned}"
+        },
+        {
+          "titel": "2b) Energie pro Nukleon (3 BE), Teil 1",
+          "inhalt": "An der Spaltung sind $235 + 1 = 236$ Nukleonen beteiligt, an der Fusion $2 + 3 = 5$. Bewertung: 1 BE für beide Werte pro Nukleon.",
+          "formel": "\\begin{aligned} \\text{Spaltung: } \\frac{173\\,\\text{MeV}}{236} &\\approx 0{,}73\\,\\text{MeV} \\\\ \\text{Fusion: } \\frac{17{,}6\\,\\text{MeV}}{5} &\\approx 3{,}5\\,\\text{MeV} \\end{aligned}"
+        },
+        {
+          "titel": "2b) Energie pro Kilogramm (3 BE), Teil 2",
+          "inhalt": "Man teilt die Energie einer Reaktion in Joule durch die Masse der Ausgangsteilchen in Kilogramm. Bewertung: 1 BE für die Umrechnung in J und kg, 1 BE für beide Ergebnisse.",
+          "formel": "\\begin{aligned} \\text{Spaltung: } \\frac{173 \\cdot 10^6 \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{J}}{236{,}05 \\cdot 1{,}66054 \\cdot 10^{-27}\\,\\text{kg}} &\\approx 7{,}1 \\cdot 10^{13}\\,\\frac{\\text{J}}{\\text{kg}} \\\\ \\text{Fusion: } \\frac{17{,}6 \\cdot 10^6 \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{J}}{5{,}030 \\cdot 1{,}66054 \\cdot 10^{-27}\\,\\text{kg}} &\\approx 3{,}4 \\cdot 10^{14}\\,\\frac{\\text{J}}{\\text{kg}} \\end{aligned}"
+        },
+        {
+          "titel": "3a) Verlauf der Kurve (3 BE)",
+          "inhalt": "Bei leichten Kernen steigt die Kurve steil an, Helium-4 ragt dabei als Spitze heraus. In der Nähe von Eisen-56 liegt das Maximum mit etwa $8{,}8\\,\\text{MeV}$. Danach fällt sie langsam bis auf etwa $7{,}6\\,\\text{MeV}$ bei Uran-235. Ein großer Wert bedeutet: Man muss im Mittel viel Energie pro Nukleon zuführen, um den Kern ganz zu zerlegen. Seine Nukleonen sind also besonders fest gebunden. Bewertung: 1 BE für den steilen Anstieg, 1 BE für Maximum und langsamen Abfall, 1 BE für die Bedeutung."
+        },
+        {
+          "titel": "3b) Energie aus beiden Reaktionen (3 BE)",
+          "inhalt": "Energie wird frei, wenn die Nukleonen nachher fester gebunden sind als vorher. Bei der Spaltung liegt Uran-235 mit $7{,}59\\,\\text{MeV}$ rechts vom Maximum, die mittelschweren Kerne Barium und Krypton liegen mit $8{,}33\\,\\text{MeV}$ und $8{,}51\\,\\text{MeV}$ höher. Bei der Fusion liegen Deuterium und Tritium mit $1{,}11\\,\\text{MeV}$ und $2{,}83\\,\\text{MeV}$ links vom Maximum, Helium-4 liegt mit $7{,}07\\,\\text{MeV}$ viel höher. Beide Wege führen also zu größerer Bindungsenergie pro Nukleon. Bewertung: 1 BE für die Bedingung „nachher fester gebunden“, 1 BE für die Spaltung mit Werten, 1 BE für die Fusion mit Werten."
+        },
+        {
+          "titel": "3c) Fusion von Eisen (2 BE)",
+          "inhalt": "Eisen-56 liegt am Maximum der Kurve. Zwei Eisenkerne ergäben einen Kern mit $A = 112$, für den man in M2 nur etwa $8{,}5\\,\\text{MeV}$ pro Nukleon abliest statt $8{,}79\\,\\text{MeV}$. Die Nukleonen wären danach schwächer gebunden, deshalb müsste man insgesamt Energie zuführen. Bewertung: 1 BE für die Lage am Maximum mit dem Vergleich bei $A = 112$, 1 BE für die Folgerung, dass Energie nötig ist."
+        },
+        {
+          "titel": "4a) Potenzielle Energie bei Berührung (3 BE)",
+          "inhalt": "Der Abstand der Mittelpunkte ist die Summe der beiden Radien. Beide Kerne tragen die Ladung $+e$. Solange die Kugeln sich nicht durchdringen, darf man mit Punktladungen in ihren Mittelpunkten rechnen. Bewertung: 1 BE für den Ansatz mit zwei Ladungen $+e$, 1 BE für den Abstand, 1 BE für die Energie in MeV.",
+          "formel": "\\begin{aligned} r &= 1{,}3 \\cdot 10^{-15}\\,\\text{m} \\cdot (2^{1/3} + 3^{1/3}) \\\\ &\\approx 3{,}51 \\cdot 10^{-15}\\,\\text{m} \\\\ W_{pot} &= \\frac{e^2}{4\\pi\\varepsilon_0 \\cdot r} \\approx 6{,}57 \\cdot 10^{-14}\\,\\text{J} \\\\ &\\approx 0{,}41\\,\\text{MeV} \\end{aligned}"
+        },
+        {
+          "titel": "4b) Kräfte und Tunneleffekt (3 BE)",
+          "inhalt": "Beide Kerne sind positiv, deshalb stößt die Coulomb-Kraft sie schon bei großem Abstand ab. Die anziehende Kernkraft wirkt erst, wenn sich die Kerne fast berühren, dann überwiegt sie. Klassisch müssten die Kerne also den Coulombwall von etwa $0{,}4\\,\\text{MeV}$ überwinden, dafür reichen $0{,}02\\,\\text{MeV}$ nicht. Quantenmechanisch ist $|\\psi|^2$ auch hinter dem Wall nicht null. Mit kleiner Wahrscheinlichkeit durchtunneln die Kerne den Wall. Das gelingt vor allem denen, die deutlich mehr Energie haben als der Durchschnitt. Weil sehr viele Kerne oft aufeinandertreffen, finden trotzdem Fusionen statt. Bewertung: 1 BE für beide Kräfte mit ihrer Reichweite, 1 BE für den Vergleich mit dem Coulombwall, 1 BE für den Tunneleffekt."
+        },
+        {
+          "titel": "4c) Kettenreaktion, Moderator, Steuerstäbe (3 BE)",
+          "inhalt": "Ein Neutron spaltet einen Uran-235-Kern, dabei werden schnelle Neutronen frei. Löst mindestens eines davon wieder eine Spaltung aus, läuft die Reaktion von selbst weiter. Der Moderator bremst die schnellen Neutronen durch Stöße ab, denn langsame Neutronen spalten Uran-235 viel wahrscheinlicher. Die Steuerstäbe nehmen Neutronen auf und regeln so, wie viele für weitere Spaltungen übrig bleiben. Bewertung: 1 BE für die Kettenreaktion, 1 BE für den Moderator mit Begründung, 1 BE für die Steuerstäbe."
+        },
+        {
+          "titel": "4d) Steuerstäbe einfahren (2 BE)",
+          "inhalt": "Bei konstanter Leistung löst im Mittel genau ein Neutron jeder Spaltung eine neue Spaltung aus. Fahren die Stäbe weiter ein, nehmen sie mehr Neutronen auf. Dann folgt auf eine Spaltung im Mittel weniger als eine neue. Die Zahl der Spaltungen pro Sekunde sinkt von Generation zu Generation, die Leistung nimmt ab. Bewertung: 1 BE für die Bedingung bei konstanter Leistung, 1 BE für die Abnahme mit Begründung."
+        },
+        {
+          "titel": "5a) Text zum Brennstoff (3 BE)",
+          "inhalt": "Der erste Satz stimmt: $173\\,\\text{MeV}$ sind etwa zehnmal so viel wie $17{,}6\\,\\text{MeV}$. Die Folgerung ist aber falsch. An einer Spaltung sind 236 Nukleonen beteiligt, an einer Fusion nur 5. Für die Brennstoffmasse zählt die Energie pro Nukleon oder pro Kilogramm, und die ist bei der Fusion fast fünfmal so groß. Für dieselbe Energie braucht man bei der Fusion also nur etwa ein Fünftel der Masse. Der Text sollte korrigiert werden. Bewertung: 1 BE für die Prüfung des ersten Satzes, 1 BE für die richtige Vergleichsgröße, 1 BE für das begründete Urteil.",
+          "formel": "\\frac{3{,}5\\,\\text{MeV}}{0{,}73\\,\\text{MeV}} \\approx 4{,}8"
+        },
+        {
+          "titel": "5b) Text zur Kettenreaktion (4 BE)",
+          "inhalt": "Richtig ist, dass bei der Fusion von Deuterium und Tritium Neutronen frei werden. Sie lösen aber keine weitere Fusion aus, denn dafür müssen sich zwei geladene leichte Kerne nahekommen. Eine Kettenreaktion durch Neutronen wie im Spaltreaktor gibt es deshalb nicht. Die Fusion läuft nur bei sehr hoher Temperatur ab. Kühlt das Plasma bei einer Störung ab, haben die Kerne zu wenig Energie für den Coulombwall, und die Reaktion hört von selbst auf. Der Text ist also falsch. Ganz ohne Gefahr ist die Anlage trotzdem nicht: Tritium ist radioaktiv, und die Neutronen können Kerne in den Wänden radioaktiv machen. Bewertung: 1 BE für die richtige Teilaussage zu den Neutronen, 1 BE für das Fehlen der Kettenreaktion mit Begründung, 1 BE für das Erlöschen beim Abkühlen, 1 BE für ein abgewogenes Urteil mit verbleibendem Risiko."
+        }
+      ],
+      "ergebnis": "1a) $Z = 36$, $x = 3$; 1b) $173\\,\\text{MeV}$; 1c) 92 Elektronen auf beiden Seiten; 2a) Neutron, $17{,}6\\,\\text{MeV}$; 2b) $0{,}73\\,\\text{MeV}$ und $3{,}5\\,\\text{MeV}$ pro Nukleon, $7{,}1 \\cdot 10^{13}\\,\\text{J/kg}$ und $3{,}4 \\cdot 10^{14}\\,\\text{J/kg}$; 3a) steiler Anstieg, Maximum bei Eisen, langsamer Abfall; 3b) in beiden Fällen sind die Nukleonen nachher fester gebunden; 3c) Eisen liegt am Maximum; 4a) $0{,}41\\,\\text{MeV}$; 4b) Tunneleffekt durch den Coulombwall; 4c) Moderator bremst, Steuerstäbe nehmen Neutronen auf; 4d) Zahl der Spaltungen sinkt; 5a) Folgerung falsch, Fusion braucht nur etwa ein Fünftel der Masse; 5b) Text falsch, keine Kettenreaktion, Restrisiko durch Radioaktivität.",
+      "bild": "physik/kp-a03-spaltung-fusion.svg",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Kernphysik.pdf, S. 2 und S. 7 (Fachwissen ergänzt)"
     }
   ]
 }
