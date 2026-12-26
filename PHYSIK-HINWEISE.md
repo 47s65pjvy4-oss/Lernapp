@@ -46,7 +46,8 @@ Nach dem Lehrplan Physik für Grund- und Leistungsfach in Rheinland-Pfalz
 - S. 14: E = U_H/h, nicht U_H/d. Der untere Rand des Plättchens ist positiv.
 - S. 18 und 21: Induktionsgesetz mit Minuszeichen, ohne Minus nur als Betrag.
 - S. 19: Elektronenüberschuss bei D, Mangel bei C.
-- S. 20: Fall b ist der offene Schalter.
+- S. 20: Fall b ist der offene Schalter. Zwei Kräfte unterscheiden: Die Lorentzkraft von C nach D
+  erzeugt die Spannung, die Kraft F = I·B·d quer zum Stab bremst ihn.
 - S. 28: U = Wurzel aus R²Î² + (Î/(ωC) − ÎωL)².
 - S. 30: r = m·v/(q·B).
 
