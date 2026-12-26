@@ -1,10 +1,11 @@
-import { Flame } from 'lucide-react'
+import { Flame, Timer } from 'lucide-react'
 import { Link, useParams } from 'react-router-dom'
 import { Balken, Kopf, NichtGefunden, Seite } from '../components/ui'
-import { findeFach, kartenItems } from '../lib/content'
+import { faecher, findeFach, kartenItems } from '../lib/content'
 import { tageBis, useZiele } from '../lib/einstellungen'
 import { datumVon, proTag, serie, useLog, type Tag } from '../lib/log'
 import { useProgress, verteilung } from '../lib/progress'
+import { alsUhr, useZeiten, zeitProTag, type Zeiten } from '../lib/stoppuhr'
 import { faelligAm, jetzt, tagStart, TAG } from '../lib/wiederholung'
 import { itemId, type Thema } from '../types'
 
@@ -29,14 +30,50 @@ function stufeFarbe(n: number, ziel: number): string {
   return 'bg-s3'
 }
 
+const summeZeit = (tage: Record<string, number>) => Object.values(tage).reduce((a, ms) => a + ms, 0)
+
+/** Alle Fächer nebeneinander; ein Tipp öffnet die Statistik des Fachs. */
+function FachListe({ aktiv, zeiten }: { aktiv: string; zeiten: Zeiten }) {
+  const log = useLog()
+  const progress = useProgress()
+  return (
+    <nav aria-label="Statistik nach Fach" className="mb-10 overflow-hidden rounded-2xl border border-line bg-surface">
+      {faecher.map((f) => {
+        const ids = kartenItems(f.themen.filter((t) => !t.grundlagen)).map(itemId)
+        const v = verteilung(progress, ids)
+        const n = Object.values(proTag(log, f.id)).reduce((a, t) => a + t.n, 0)
+        return (
+          <Link
+            key={f.id}
+            to={`/${f.id}/statistik`}
+            replace
+            aria-current={f.id === aktiv ? 'page' : undefined}
+            className={`block border-b border-line px-4 py-3 transition last:border-0 ${f.id === aktiv ? 'bg-accent-soft' : 'hover:bg-accent-soft/50'}`}
+          >
+            <div className="flex items-baseline justify-between gap-3">
+              <span className={`font-medium ${f.id === aktiv ? 'text-accent-ink' : ''}`}>{f.titel}</span>
+              <span className="text-sm tabular-nums">{alsUhr(summeZeit(zeitProTag(zeiten, f.id)))}</span>
+            </div>
+            <Balken v={v} className="mt-2" />
+            <p className="mt-1.5 text-xs text-muted tabular-nums">
+              {n} {n === 1 ? 'Bewertung' : 'Bewertungen'} · {v[3]} von {ids.length} Karten sicher
+            </p>
+          </Link>
+        )
+      })}
+    </nav>
+  )
+}
+
 export default function Statistik() {
   const fach = findeFach(useParams().fach)
   const log = useLog()
   const progress = useProgress()
   const ziele = useZiele()
+  const zeiten = useZeiten()
   if (!fach) return <NichtGefunden />
 
-  const tage = proTag(log)
+  const tage = proTag(log, fach.id)
   const { aktuell, rekord } = serie(tage)
   const heute = tagStart(jetzt())
   const summe = (von: number, bis: number) => {
@@ -48,6 +85,10 @@ export default function Statistik() {
     return t
   }
   const woche = summe(heute - 6 * TAG, heute)
+  const lernzeit = zeitProTag(zeiten, fach.id)
+  const zeitHeute = lernzeit[datumVon(heute)] ?? 0
+  let zeitWoche = 0
+  for (let i = 0; i < 7; i++) zeitWoche += lernzeit[datumVon(heute + TAG / 2 - i * TAG)] ?? 0
   const gesamtBewertungen = Object.values(tage).reduce((a, t) => a + t.n, 0)
   const lerntage = Object.values(tage).filter((t) => t.n > 0).length
   const quote = woche.n > 0 ? Math.round((woche.s / woche.n) * 100) : null
@@ -95,7 +136,22 @@ export default function Statistik() {
 
   return (
     <Seite>
-      <Kopf zurueck={`/${fach.id}`} zurueckText={fach.titel} titel="Statistik" unter="Dein Lernverlauf auf einen Blick." />
+      <Kopf zurueck={`/${fach.id}`} zurueckText={fach.titel} titel="Statistik" unter="Jedes Fach mit eigener Auswertung." />
+
+      <FachListe aktiv={fach.id} zeiten={zeiten} />
+
+      <h2 className="mb-4 text-2xl font-medium tracking-tight">{fach.titel}</h2>
+
+      <section className="mb-3 rounded-2xl border border-line bg-surface p-5">
+        <h3 className="flex items-center gap-2 text-sm font-medium">
+          <Timer className="size-4 text-accent" /> Lernzeit mit Karteikarten
+        </h3>
+        <p className="mt-2 text-4xl font-semibold tracking-tight tabular-nums">{alsUhr(summeZeit(lernzeit))}</p>
+        <p className="mt-1 text-sm text-muted tabular-nums">
+          Heute {alsUhr(zeitHeute)} · Letzte 7 Tage {alsUhr(zeitWoche)}
+        </p>
+        <p className="mt-3 text-xs text-muted">Die Stoppuhr läuft nur, solange eine Karteikarte offen und die App sichtbar ist.</p>
+      </section>
 
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         <Zahl wert={aktuell} label="Tage in Folge" />
@@ -150,7 +206,9 @@ export default function Statistik() {
       <section className="mt-10">
         <h2 className="font-medium">Wie sicher bist du?</h2>
         <p className="mt-1 text-sm text-muted">
-          {sicherAnteil} % der {alleKarten.length} Karten in deinen Abi-Themen sitzen sicher.
+          {alleKarten.length === 0
+            ? 'In diesem Fach gibt es noch keine Karten.'
+            : `${sicherAnteil} % der ${alleKarten.length} Karten in deinen Abi-Themen sitzen sicher.`}
         </p>
         <Balken v={gesamt} className="mt-3" />
         {[...gruppen].map(([bereich, themen]) => {

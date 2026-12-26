@@ -16,6 +16,7 @@ import { istRueckwaerts, richtungStore } from '../lib/richtung'
 import { istFaellig, jetzt } from '../lib/wiederholung'
 import { aktuellerStand, bewerten, stufeVon } from '../lib/progress'
 import { lernReihenfolge } from '../lib/queue'
+import { useStoppuhr } from '../lib/stoppuhr'
 import { STUFEN } from '../lib/stufen'
 import { useZurueck } from '../lib/verlauf'
 import { itemId, type Fach, type LernItem } from '../types'
@@ -75,16 +76,19 @@ function Lernrunde({ fach }: { fach: Fach }) {
   const karte = item?.art === 'karte' ? item.karte : undefined
   const fertig = pos >= stapel.length
 
+  // Nur solange wirklich eine Karte zu sehen ist, nicht am Rundenende.
+  useStoppuhr(fach.id, !!karte)
+
   const waehle = useCallback(
     (s: 1 | 2 | 3) => {
       if (!karte) return
-      bewerten(karte.id, s)
+      bewerten(fach.id, karte.id, s)
       setErgebnis((e) => ({ ...e, [s]: e[s] + 1 }))
       setOffen(false)
       setGesehen(false)
       setPos((p) => p + 1)
     },
-    [karte],
+    [fach.id, karte],
   )
 
   /** Zur vorherigen oder nächsten Karte, ohne zu bewerten. */

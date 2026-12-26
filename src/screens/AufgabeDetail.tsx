@@ -40,18 +40,18 @@ export default function AufgabeDetail() {
   const Weiter = naechsteUrl ? Link : ZurueckLink
 
   useEffect(() => {
-    if (!aufgabe) return
+    if (!fach || !aufgabe) return
     function taste(e: KeyboardEvent) {
       // Bei geöffnetem Vollbild gehören die Tasten dem Bild (Escape schließt es).
       if (document.querySelector('dialog[open]')) return
-      if (e.metaKey || e.ctrlKey || e.altKey || !aufgabe) return
+      if (e.metaKey || e.ctrlKey || e.altKey || !fach || !aufgabe) return
       if (e.key === 'Escape') return geheZurueck(listeUrl)
       if ((e.key === ' ' || e.key === 'Enter') && !alleSichtbar) {
         e.preventDefault()
         setSichtbar((n) => n + 1)
       } else if (alleSichtbar && ['1', '2', '3'].includes(e.key)) {
         e.preventDefault()
-        bewerten(aufgabe.id, Number(e.key) as 1 | 2 | 3)
+        bewerten(fach.id, aufgabe.id, Number(e.key) as 1 | 2 | 3)
         setBewertet(true)
       } else if (bewertet && e.key === 'ArrowRight') {
         if (naechsteUrl) navigate(naechsteUrl)
@@ -60,7 +60,7 @@ export default function AufgabeDetail() {
     }
     window.addEventListener('keydown', taste)
     return () => window.removeEventListener('keydown', taste)
-  }, [aufgabe, alleSichtbar, bewertet, navigate, geheZurueck, listeUrl, naechsteUrl])
+  }, [fach, aufgabe, alleSichtbar, bewertet, navigate, geheZurueck, listeUrl, naechsteUrl])
 
   if (!fach || !thema || !aufgabe) return <NichtGefunden />
 
@@ -138,7 +138,7 @@ export default function AufgabeDetail() {
               <StufenKnoepfe
                 aktuell={stufeVon(progress, aufgabe.id)}
                 onWahl={(s) => {
-                  bewerten(aufgabe.id, s)
+                  bewerten(fach.id, aufgabe.id, s)
                   setBewertet(true)
                 }}
               />
