@@ -86,6 +86,100 @@
       "ergebnis": "1b) Feld zur Kathode, Kraft zur Anode; 1c) $h \\cdot f = W_A + W_{max}$; 2a) $W_{max} = e \\cdot U_G$; 2b) $h \\approx 6{,}6 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$; 2c) $W_A \\approx 4{,}5\\,\\text{eV}$, $\\lambda_G \\approx 273\\,\\text{nm}$; 3a) kein Strom bei sichtbarem Licht und sofortiger Strom bei UV-Licht widersprechen der klassischen Erwartung; 3b) $6{,}3 \\cdot 10^{12}$ Photonen pro Sekunde, Anteil $0{,}01\\,\\%$; 3c) doppelter Fotostrom bei gleichem $W_{max}$, bei $200\\,\\text{nm}$ steigt $W_{max}$ um $1{,}24\\,\\text{eV}$; 4a) $-1{,}4\\,\\text{eV}$, Formel gilt nicht; 4b) Wolfram empfohlen, Caesium und Magnesium ungeeignet; 4c) Aussage falsch.",
       "bild": "physik/qk-a01-flammenwaechter.svg",
       "quelle": "Eigene Aufgabe zu Physik_Abitur_Quantenphysik.pdf, S. 2–3 (Folgerung ergänzt)"
+    },
+    {
+      "id": "qk-abituraufgaben-a02",
+      "titel": "Elektronen am Doppelspalt (mit Feldern und Wellen)",
+      "aufgabe": "Ein Forschungslabor bereitet eine Ausstellung über ein Doppelspaltexperiment mit Elektronen vor. Die Elektronen starten nahezu in Ruhe an der Kathode K, werden zur Anode A beschleunigt und treffen danach senkrecht auf den Doppelspalt. Im Mittel wird nur ein Elektron pro Sekunde auf dem Schirm nachgewiesen.\n\nMaterialien:\nM1: Aufbau\nM2: Trefferbilder nach 25 und nach 2400 Elektronen\nM3: Entwurf für die Ausstellungstafel: „Jedes Elektron fliegt auf einer festen Bahn durch einen der beiden Spalte, wir wissen nur nicht, durch welchen. Das Streifenmuster entsteht, weil sich die vielen Elektronen unterwegs gegenseitig abstoßen.“\n\n1 Beschleunigung der Elektronen\n1a) Geben Sie die Polung von K und A und die Richtung des elektrischen Feldes an. Beschreiben Sie die Kraft auf ein Elektron und seine Bewegung zwischen K und A. Das Feld ist dort homogen. (4 BE)\n1b) Berechnen Sie die Geschwindigkeit der Elektronen hinter der Anode. [Kontrollwert: $1{,}45 \\cdot 10^7\\,\\text{m/s}$] (3 BE)\n1c) Relativistisch ist der Impuls bei gleicher Geschwindigkeit um den Faktor $\\frac{1}{\\sqrt{1 - v^2/c^2}}$ größer als $m_e \\cdot v$. Begründen Sie mit einer Abschätzung, dass hier nichtrelativistisch gerechnet werden darf. (2 BE)\n\n2 Elektronen am Doppelspalt\n2a) Berechnen Sie die De-Broglie-Wellenlänge der Elektronen. [Kontrollwert: $50\\,\\text{pm}$] (2 BE)\n2b) Leiten Sie die Formel $d = \\frac{\\lambda \\cdot a}{g}$ für den Abstand benachbarter Maxima her und berechnen Sie $d$. Begründen Sie, warum die nötigen Näherungen hier erlaubt sind. [Kontrollwert: $60\\,\\mu\\text{m}$] (4 BE)\n2c) Bestimmen Sie den Streifenabstand möglichst genau aus Bild B in M2 und vergleichen Sie ihn mit dem berechneten Wert. (2 BE)\n\n3 Störendes Magnetfeld\nZwischen Doppelspalt und Schirm bleibt trotz Abschirmung ein homogenes Magnetfeld mit $B = 0{,}10\\,\\mu\\text{T}$ übrig (Richtung siehe M1).\n3a) Geben Sie an, in welche Richtung die Elektronen abgelenkt werden, und beschreiben Sie, wie Sie die Richtung bestimmen. Geben Sie auch an, wie sich der Betrag der Geschwindigkeit im Magnetfeld verhält. (3 BE)\n3b) Berechnen Sie den Bahnradius, der sich klassisch ergibt. Begründen Sie damit, dass die Lorentzkraft auf dem Weg zum Schirm als konstant gelten darf, und berechnen Sie die Verschiebung der Treffer auf dem Schirm. [Kontrollwert: $54{,}5\\,\\mu\\text{m}$] (3 BE)\n3c) Beurteilen Sie, ob das Streifenmuster nach vielen Elektronen noch zu erkennen ist, wenn das Störfeld zeitlich konstant ist und wenn es als Wechselfeld mit $50\\,\\text{Hz}$ zwischen $+0{,}10\\,\\mu\\text{T}$ und $-0{,}10\\,\\mu\\text{T}$ schwankt. (3 BE)\n\n4 Deutung der Trefferbilder\n4a) Erklären Sie mit $|\\psi|^2$ den Unterschied zwischen Bild A und Bild B in M2. Gehen Sie darauf ein, was zufällig und was festgelegt ist. (3 BE)\n4b) Eine Messeinrichtung an den Spalten stellt nun bei jedem Elektron fest, an welchem Spalt es ist. Erklären Sie, wie sich das Trefferbild nach vielen Elektronen dadurch ändert. (2 BE)\n4c) Ein Spalt wird geschlossen, der andere ist $60\\,\\text{nm}$ breit. Schätzen Sie mit der Unbestimmtheitsrelation die Streuung $\\Delta p_x$ des Querimpulses und die zugehörige Auslenkung auf dem Schirm ab. Begründen Sie, wie sich die Verteilung der Treffer bei einem nur $20\\,\\text{nm}$ breiten Spalt ändert. [Kontrollwert: $0{,}25\\,\\text{mm}$ bei $60\\,\\text{nm}$] (3 BE)\n\n5 Beurteilung\n5a) Beurteilen Sie die beiden Aussagen in M3 mithilfe der Versuchsdaten und formulieren Sie einen fachlich richtigen Text für die Tafel. (6 BE)",
+      "gegeben": "$U = 600\\,\\text{V}$, Abstand der Spaltmitten $g = 250\\,\\text{nm}$, Spaltbreite $60\\,\\text{nm}$, Abstand zum Schirm $a = 0{,}30\\,\\text{m}$, $h = 6{,}626 \\cdot 10^{-34}\\,\\text{Js}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$, $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, $m_e = 9{,}109 \\cdot 10^{-31}\\,\\text{kg}$",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "1a) Feld, Kraft und Bewegung (4 BE)",
+          "inhalt": "K ist negativ, A ist positiv geladen. Das elektrische Feld zeigt vom Pluspol zum Minuspol, also von A nach K (nach links). Das Elektron ist negativ, die Kraft wirkt deshalb gegen die Feldrichtung, also nach rechts zur Anode. Im homogenen Feld ist die Kraft überall gleich groß, das Elektron wird gleichmäßig beschleunigt. Bewertung: 1 BE für die Polung, 1 BE für die Feldrichtung, 1 BE für die Kraftrichtung mit Begründung, 1 BE für die gleichmäßige Beschleunigung."
+        },
+        {
+          "titel": "1b) Geschwindigkeit (3 BE)",
+          "inhalt": "Das Elektron startet in Ruhe und stößt im Vakuum mit nichts zusammen. Die elektrische Energie wird deshalb vollständig zu Bewegungsenergie. Bewertung: 1 BE für den Energieansatz, 1 BE für das Umstellen, 1 BE für das Ergebnis.",
+          "formel": "e \\cdot U = \\frac{1}{2} m_e v^2 \\;\\Rightarrow\\; v = \\sqrt{\\frac{2 \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 600\\,\\text{V}}{9{,}109 \\cdot 10^{-31}\\,\\text{kg}}} \\approx 1{,}45 \\cdot 10^7\\,\\text{m/s}"
+        },
+        {
+          "titel": "1c) Nichtrelativistische Rechnung (2 BE)",
+          "inhalt": "Die Geschwindigkeit beträgt nur etwa $4{,}8\\,\\%$ der Lichtgeschwindigkeit und liegt damit unter der üblichen Grenze von $10\\,\\%$. Der Faktor ist rund $1{,}001$, der Impuls weicht also nur um etwa $0{,}1\\,\\%$ ab. Das ist weniger als die Rundung der Ergebnisse, $p = m_e \\cdot v$ darf man hier verwenden. Bewertung: 1 BE für den Vergleich mit $c$, 1 BE für den Faktor mit Folgerung.",
+          "formel": "\\frac{v}{c} \\approx 0{,}048, \\quad \\frac{1}{\\sqrt{1 - 0{,}048^2}} \\approx 1{,}001"
+        },
+        {
+          "titel": "2a) De-Broglie-Wellenlänge (2 BE)",
+          "inhalt": "Der Impuls bestimmt die Wellenlänge. Bewertung: 1 BE für den Ansatz mit dem Impuls, 1 BE für das Ergebnis.",
+          "formel": "\\lambda = \\frac{h}{m_e \\cdot v} = \\frac{6{,}626 \\cdot 10^{-34}\\,\\text{Js}}{9{,}109 \\cdot 10^{-31}\\,\\text{kg} \\cdot 1{,}45 \\cdot 10^7\\,\\text{m/s}} \\approx 5{,}0 \\cdot 10^{-11}\\,\\text{m}"
+        },
+        {
+          "titel": "2b) Streifenabstand (4 BE), Teil 1",
+          "inhalt": "Ein Maximum entsteht, wenn der Gangunterschied ein Vielfaches der Wellenlänge ist. Für den Ort $x_k$ auf dem Schirm gilt $\\tan\\alpha_k = \\frac{x_k}{a}$. Bei kleinen Winkeln ist $\\sin\\alpha_k \\approx \\tan\\alpha_k$, der Abstand benachbarter Maxima ist dann überall gleich. Bewertung: 1 BE für die Bedingung des Maximums, 1 BE für die Herleitung mit der Näherung.",
+          "formel": "g \\cdot \\sin\\alpha_k = k \\cdot \\lambda, \\quad \\frac{x_k}{a} \\approx \\frac{k \\cdot \\lambda}{g} \\;\\Rightarrow\\; d = x_{k+1} - x_k = \\frac{\\lambda \\cdot a}{g}"
+        },
+        {
+          "titel": "2b) Streifenabstand (4 BE), Teil 2",
+          "inhalt": "Der Schirmabstand ist mehr als eine Million Mal so groß wie der Spaltabstand. Wegen $a \\gg g$ sind die Richtungen von beiden Spalten zum selben Schirmpunkt fast parallel. Außerdem ist $\\sin\\alpha_1 = \\frac{\\lambda}{g} \\approx 2{,}0 \\cdot 10^{-4}$, der Winkel ist also winzig und die Kleinwinkelnäherung gilt sehr gut. Bewertung: 1 BE für die Begründung beider Näherungen, 1 BE für das Ergebnis.",
+          "formel": "d = \\frac{5{,}0 \\cdot 10^{-11}\\,\\text{m} \\cdot 0{,}30\\,\\text{m}}{250 \\cdot 10^{-9}\\,\\text{m}} \\approx 6{,}0 \\cdot 10^{-5}\\,\\text{m} = 60\\,\\mu\\text{m}"
+        },
+        {
+          "titel": "2c) Auswertung von Bild B (2 BE)",
+          "inhalt": "Man misst über mehrere Streifen, damit der Ablesefehler klein bleibt. Die Maxima zweiter Ordnung liegen bei etwa $-120\\,\\mu\\text{m}$ und $+120\\,\\mu\\text{m}$, dazwischen liegen vier Streifenabstände. Der Messwert stimmt im Rahmen der Ablesegenauigkeit mit der Rechnung überein. Bewertung: 1 BE für die Auswertung über mehrere Streifen, 1 BE für Ergebnis und Vergleich.",
+          "formel": "d \\approx \\frac{240\\,\\mu\\text{m}}{4} = 60\\,\\mu\\text{m}"
+        },
+        {
+          "titel": "3a) Richtung der Ablenkung (3 BE)",
+          "inhalt": "Für das negative Elektron nimmt man die linke Hand: Der Daumen zeigt nach rechts (Bewegung), der Zeigefinger in die Zeichenebene hinein (Magnetfeld). Der Mittelfinger zeigt dann nach unten, die Elektronen werden also nach unten abgelenkt, zu negativen $x$. Die Lorentzkraft steht immer senkrecht zur Bewegung und verrichtet keine Arbeit, der Betrag der Geschwindigkeit bleibt gleich. Bewertung: 1 BE für die Regel mit richtiger Zuordnung, 1 BE für die Richtung nach unten, 1 BE für den gleichen Betrag der Geschwindigkeit."
+        },
+        {
+          "titel": "3b) Radius und Verschiebung (3 BE), Teil 1",
+          "inhalt": "Die Lorentzkraft wirkt als Zentripetalkraft. Der Radius von über $800\\,\\text{m}$ ist riesig gegen den Weg von $0{,}30\\,\\text{m}$. Die Richtung der Bewegung und damit auch die der Kraft ändert sich deshalb kaum, man darf wie beim waagerechten Wurf mit konstanter Kraft rechnen. Bewertung: 1 BE für den Radius mit Begründung.",
+          "formel": "e v B = \\frac{m_e v^2}{r} \\;\\Rightarrow\\; r = \\frac{m_e \\cdot v}{e \\cdot B} \\approx 8{,}3 \\cdot 10^2\\,\\text{m}"
+        },
+        {
+          "titel": "3b) Radius und Verschiebung (3 BE), Teil 2",
+          "inhalt": "Die Flugzeit bis zum Schirm ist $t = \\frac{a}{v} \\approx 2{,}1 \\cdot 10^{-8}\\,\\text{s}$. In dieser Zeit wird das Elektron quer zur Strahlrichtung mit $\\frac{F_L}{m_e}$ beschleunigt. Bewertung: 1 BE für den Ansatz mit konstanter Kraft, 1 BE für das Ergebnis.",
+          "formel": "s = \\frac{1}{2} \\cdot \\frac{e v B}{m_e} \\cdot \\left(\\frac{a}{v}\\right)^2 = \\frac{e \\cdot B \\cdot a^2}{2\\,m_e \\cdot v} \\approx 5{,}45 \\cdot 10^{-5}\\,\\text{m}"
+        },
+        {
+          "titel": "3c) Konstantes Feld und Wechselfeld (3 BE)",
+          "inhalt": "Konstantes Feld: Die Verteilung wird für alle Elektronen um dieselbe Strecke nach unten verschoben. Das Muster bleibt erkennbar, es liegt nur um $54{,}5\\,\\mu\\text{m}$ tiefer. Wechselfeld: Die Flugzeit von etwa $20\\,\\text{ns}$ ist viel kleiner als die Periode von $20\\,\\text{ms}$. Jedes Elektron erfährt also ein fast konstantes Feld, aber jedes ein anderes. Die Verschiebungen liegen zwischen $-54{,}5\\,\\mu\\text{m}$ und $+54{,}5\\,\\mu\\text{m}$, das ist jeweils fast ein ganzer Streifenabstand. Helle und dunkle Stellen überlagern sich, das Muster verwischt weitgehend. Urteil: Kritisch ist vor allem das Wechselfeld. Bewertung: 1 BE für die gemeinsame Verschiebung im konstanten Feld, 1 BE für die verschiedenen Verschiebungen im Wechselfeld, 1 BE für den Vergleich mit dem Streifenabstand und das Urteil."
+        },
+        {
+          "titel": "4a) Zufall und feste Verteilung (3 BE)",
+          "inhalt": "Jedes Elektron wird als Ganzes an einer Stelle nachgewiesen. Wo der einzelne Treffer liegt, ist zufällig, deshalb kann man aus Bild A noch kein sicheres Muster ablesen. Festgelegt (determiniert) ist nur $|\\psi|^2$, also die Nachweiswahrscheinlichkeit an jeder Stelle (genauer eine Wahrscheinlichkeitsdichte): Sie folgt aus der Superposition der Zeiger zu beiden Spalten. Bei vielen Elektronen nähert sich die Häufigkeit der Treffer dieser Verteilung an. In Bild B sind deshalb Streifen zu sehen: viele Treffer, wo $|\\psi|^2$ groß ist, fast keine, wo $|\\psi|^2$ nahezu null ist. Bewertung: 1 BE für den zufälligen einzelnen Treffer, 1 BE für die festgelegte Verteilung $|\\psi|^2$, 1 BE für die Deutung von Bild B durch die große Zahl."
+        },
+        {
+          "titel": "4b) Weginformation (2 BE)",
+          "inhalt": "Die Streifen verschwinden. Es bleibt eine breite Verteilung ohne regelmäßige dunkle Stellen, die Summe der Verteilungen beider Einzelspalte. Interferenz gibt es nur, wenn die beiden Möglichkeiten nicht unterscheidbar sind. Mit der Messeinrichtung sind sie unterscheidbar, die Zeiger zu den beiden Spalten werden nicht mehr addiert. Entscheidend ist die gesamte Versuchsanordnung. Bewertung: 1 BE für das Verschwinden der Streifen, 1 BE für die Begründung mit der Unterscheidbarkeit."
+        },
+        {
+          "titel": "4c) Einzelspalt und Unbestimmtheit (3 BE), Teil 1",
+          "inhalt": "Der Ort ist beim Durchgang auf $\\Delta x \\approx 60\\,\\text{nm}$ eingeschränkt. Die Beziehung $\\Delta x \\cdot \\Delta p_x \\approx h$ gibt die Größenordnung der kleinsten möglichen Streuung an. Das Verhältnis von Querimpuls zu Impuls ist gleich dem Verhältnis von Auslenkung zu Schirmabstand. Mit $p = m_e \\cdot v \\approx 1{,}32 \\cdot 10^{-23}\\,\\text{kg}\\cdot\\text{m/s}$ folgt die Auslenkung. Bewertung: 1 BE für $\\Delta p_x$, 1 BE für die Auslenkung.",
+          "formel": "\\Delta p_x \\approx \\frac{h}{\\Delta x} \\approx 1{,}1 \\cdot 10^{-26}\\,\\text{kg}\\cdot\\text{m/s}, \\quad x \\approx a \\cdot \\frac{\\Delta p_x}{p} \\approx 2{,}5 \\cdot 10^{-4}\\,\\text{m}"
+        },
+        {
+          "titel": "4c) Einzelspalt und Unbestimmtheit (3 BE), Teil 2",
+          "inhalt": "Bei $20\\,\\text{nm}$ ist der Ort dreimal so genau festgelegt. Die Streuung des Querimpulses wird dann etwa dreimal so groß, die Treffer verteilen sich auf einen etwa dreimal so breiten Bereich (Auslenkung rund $0{,}75\\,\\text{mm}$). Das ist kein Messfehler, sondern eine Eigenschaft der Elektronen. Bewertung: 1 BE für die breitere Verteilung mit Begründung."
+        },
+        {
+          "titel": "5a) Beurteilung der Tafel (6 BE), Teil 1",
+          "inhalt": "Erste Aussage (feste Bahn): Sie ist falsch. Gäbe es für jedes Elektron eine feste Bahn durch einen Spalt, wäre die Verteilung die Summe zweier Einzelspaltverteilungen. Bild B zeigt aber regelmäßige Stellen, an denen fast nie ein Elektron ankommt. Der Weg ist also nicht bloß unbekannt, er ist nicht festgelegt. Bewertung: 1 BE für die Folge der Annahme, 1 BE für den Widerspruch zu Bild B, 1 BE für „nicht festgelegt“ statt „unbekannt“."
+        },
+        {
+          "titel": "5a) Beurteilung der Tafel (6 BE), Teil 2",
+          "inhalt": "Zweite Aussage (gegenseitige Abstoßung): Auch sie ist falsch. Ein Elektron braucht vom Doppelspalt zum Schirm etwa $2 \\cdot 10^{-8}\\,\\text{s}$, im Mittel kommt aber nur eines pro Sekunde an. Es ist also fast immer höchstens ein Elektron unterwegs, trotzdem entsteht das Muster. Die Abstoßung kann nicht die Ursache sein. Bewertung: 1 BE für den Vergleich der Zeiten, 1 BE für die Folgerung.",
+          "formel": "t = \\frac{a}{v} = \\frac{0{,}30\\,\\text{m}}{1{,}45 \\cdot 10^7\\,\\text{m/s}} \\approx 2{,}1 \\cdot 10^{-8}\\,\\text{s} \\ll 1\\,\\text{s}"
+        },
+        {
+          "titel": "5a) Beurteilung der Tafel (6 BE), Teil 3",
+          "inhalt": "Möglicher Text: „Jedes Elektron wird an einer einzigen, zufälligen Stelle nachgewiesen. Solange nicht feststellbar ist, an welchem Spalt es war, hat es keinen bestimmten Weg. Beide Möglichkeiten zusammen legen fest, wie wahrscheinlich ein Treffer an jeder Stelle ist. Erst viele einzelne Treffer machen diese Verteilung als Streifen sichtbar.“ Bewertung: 1 BE für einen richtigen Text ohne Bahn und mit Wahrscheinlichkeit."
+        }
+      ],
+      "ergebnis": "1a) K negativ, A positiv, Feld nach links, Kraft nach rechts; 1b) $v \\approx 1{,}45 \\cdot 10^7\\,\\text{m/s}$; 1c) $v \\approx 0{,}048\\,c$, Abweichung etwa $0{,}1\\,\\%$; 2a) $\\lambda \\approx 50\\,\\text{pm}$; 2b) $d \\approx 60\\,\\mu\\text{m}$; 2c) Messung passt zur Rechnung; 3a) Ablenkung nach unten, Betrag von $v$ bleibt gleich; 3b) $r \\approx 830\\,\\text{m}$, $s \\approx 54{,}5\\,\\mu\\text{m}$; 3c) konstantes Feld verschiebt das Muster, Wechselfeld verwischt es; 4a) einzelner Treffer zufällig, Verteilung $|\\psi|^2$ festgelegt; 4b) keine Streifen mehr; 4c) $\\Delta p_x \\approx 1{,}1 \\cdot 10^{-26}\\,\\text{kg}\\cdot\\text{m/s}$, etwa $0{,}25\\,\\text{mm}$, bei $20\\,\\text{nm}$ dreimal so breit; 5a) beide Aussagen falsch.",
+      "bild": "physik/qk-a02-doppelspalt.svg",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Quantenphysik.pdf, S. 3–5; Physik_Abitur_Zusammenfassung.pdf, S. 5, S. 11, S. 13 und S. 16; Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 9–11 (Bedingung ergänzt)"
     }
   ]
 }
