@@ -1,6 +1,7 @@
 {
   "id": "physik",
   "titel": "Physik",
+  "reihenfolge": 1,
   "themen": [
     "ph1-feldkonzept",
     "ph2-energie-e-feld",

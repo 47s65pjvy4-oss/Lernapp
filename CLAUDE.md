@@ -32,4 +32,5 @@ Ziel: Lernkarten und Übungsaufgaben für mein Abitur in Rheinland-Pfalz.
 ## Arbeitsweise
 
 - Immer nur ein Thema auf einmal.
+- Vor der Arbeit an einem Fach nur dessen Hinweise-Datei lesen (z. B. `ERDKUNDE-HINWEISE.md`).
 - App-Code unter `src/` nur ändern, wenn ich es ausdrücklich verlange.
