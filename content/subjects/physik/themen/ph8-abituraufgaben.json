@@ -455,6 +455,109 @@
       "ergebnis": "1b) C wird negativ; 1c) $|U_{ind}| = 0{,}30\\,\\text{V}$; 2a) $I = 3{,}0\\,\\text{A}$, $F = 0{,}30\\,\\text{N}$; 2b) nach links; 2c) beide $0{,}90\\,\\text{W}$; 3a) A offen, B geschlossen; 4b) $L = 3{,}0\\,\\text{H}$, $W_{mag} = 6{,}0\\,\\text{J}$; 5a) nur mit mechanischer Haltebremse, besser Dauermagnete.",
       "bild": "physik/ph8-a05-induktion.svg",
       "quelle": "Eigene Aufgabe zu Physik_Abitur_Zusammenfassung.pdf, S. 17–23"
+    },
+    {
+      "id": "ph8-abituraufgaben-a06",
+      "titel": "Wahlpflicht: Stromversorgung einer Berghütte",
+      "aufgabe": "Eine Berghütte wird von einem kleinen Wasserkraftwerk mit Wechselspannung versorgt. Der Generator besteht aus einer Spule, die sich gleichmäßig in einem homogenen Magnetfeld dreht. Eine lange Leitung führt zur Hütte, wo unter anderem ein Motor betrieben wird. Er verhält sich wie ein Widerstand $R$ und eine ideale Spule $L$ in Reihe.\n\nMaterialien:\nM1: Stellung der Generatorspule zum Zeitpunkt $t = 0$\nM2: Spannung und Stromstärke am Motor\nM3: Übertragung vom Generator zur Hütte\n\n1 Generator\n1a) Beschreiben Sie, wie im Generator eine Wechselspannung entsteht. (4 BE)\n1b) Begründen Sie, ob in der Stellung aus M1 die Spannung maximal oder null ist, und geben Sie die Stellung für den anderen Fall an. (3 BE)\n1c) Berechnen Sie die Scheitelspannung und die Effektivspannung des Generators. [Kontrollwert: $U_{eff} \\approx 178\\,\\text{V}$] (3 BE)\n1d) Begründen Sie, warum man hier $U_{eff} = \\frac{\\hat U}{\\sqrt{2}}$ verwenden darf und bei einer beliebigen Wechselspannung nicht. (2 BE)\n\n2 Motor\n2a) Analysieren Sie M2: Bestimmen Sie die Periodendauer, die zeitliche Verschiebung und den Phasenwinkel. Begründen Sie, dass der Motor eine Spule enthalten muss. (4 BE)\n2b) Erklären Sie, warum in einer Spule der Strom der Spannung nacheilt. (3 BE)\n2c) Berechnen Sie den induktiven Widerstand, den Scheinwiderstand und die effektive Stromstärke des Motors an $230\\,\\text{V}$. (3 BE)\n\n3 Transformator und Leitung\n3a) Trafo 1 in M3 soll die $178\\,\\text{V}$ des Generators auf $1780\\,\\text{V}$ erhöhen. Geben Sie die nötige Windungszahl der Sekundärspule an. (2 BE)\n3b) Erklären Sie, wie die Energie von der Primär- auf die Sekundärspule übertragen wird und warum das mit Gleichspannung nicht funktioniert. (4 BE)\n3c) Der Generator liefert $1{,}8\\,\\text{kW}$. Vergleichen Sie rechnerisch die Verluste in der Leitung mit und ohne Transformatoren. Betrachten Sie die Leistung als reine Wirkleistung und die Transformatoren als ideal. (3 BE)\n\n4 Beurteilung von Verbesserungen\n4a) Zum Motor soll ein Kondensator in Reihe geschaltet werden, sodass Strom und Spannung bei $50\\,\\text{Hz}$ in Phase sind. Bestimmen Sie die nötige Kapazität und die Effektivspannung am Kondensator. Beurteilen Sie, ob ein Kondensator genügt, der für höchstens $250\\,\\text{V}$ (Effektivwert) zugelassen ist. (5 BE)\n4b) Bei starker Wasserzufuhr dreht sich der Generator 20 % schneller. Beurteilen Sie ohne den Kondensator aus 4a), ob der Strom durch den Motor dadurch ebenfalls um 20 % steigt. (4 BE)",
+      "gegeben": "Generator: $n = 200$, $A = 0{,}020\\,\\text{m}^2$, $B = 0{,}20\\,\\text{T}$, $f = 50\\,\\text{Hz}$; Motor: $R = 40\\,\\Omega$, $L = 0{,}15\\,\\text{H}$; Trafo 1: $n_1 = 150$; Leitung: $R_{Ltg} = 2{,}0\\,\\Omega$",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "1a) Entstehung der Wechselspannung (4 BE)",
+          "inhalt": "Durch die Drehung ändert sich die Fläche, die senkrecht von den Feldlinien durchsetzt wird. Dadurch ändert sich der magnetische Fluss durch die Spule und es wird eine Spannung induziert. In einer halben Drehung nimmt der Fluss ab, in der nächsten nimmt er zu, deshalb wechselt die Spannung ihr Vorzeichen. Bei gleichmäßiger Drehung verläuft sie sinusförmig. BE: 1 BE für die veränderliche Fläche, 1 BE für die Induktion durch Flussänderung, 1 BE für den Vorzeichenwechsel, 1 BE für den Sinusverlauf.",
+          "formel": "\\Phi(t) = B \\cdot A \\cdot \\cos(\\omega t), \\quad U_{ind}(t) = n B A \\omega \\cdot \\sin(\\omega t)"
+        },
+        {
+          "titel": "1b) Stellung und Spannung (3 BE)",
+          "inhalt": "In M1 steht die Spulenfläche senkrecht zu den Feldlinien. Der Fluss ist maximal, ändert sich in diesem Moment aber nicht, seine Ableitung ist null. Die Spannung ist also null. Maximal ist sie eine Vierteldrehung später, wenn die Fläche parallel zu den Feldlinien steht und sich der Fluss am schnellsten ändert. BE: 1 BE für den maximalen Fluss, 1 BE für die Änderungsrate null, 1 BE für die Stellung mit maximaler Spannung."
+        },
+        {
+          "titel": "1c) Scheitel- und Effektivspannung (3 BE), Teil 1",
+          "inhalt": "Kreisfrequenz $\\omega = 2\\pi f = 314\\,\\text{s}^{-1}$. BE: 1 BE für die Kreisfrequenz, 1 BE für die Scheitelspannung.",
+          "formel": "\\hat U = n \\cdot B \\cdot A \\cdot \\omega = 200 \\cdot 0{,}20\\,\\text{T} \\cdot 0{,}020\\,\\text{m}^2 \\cdot 314\\,\\text{s}^{-1} \\approx 251\\,\\text{V}"
+        },
+        {
+          "titel": "1c) Scheitel- und Effektivspannung (3 BE), Teil 2",
+          "inhalt": "Effektivwert einer Sinusspannung. BE: 1 BE für die Effektivspannung.",
+          "formel": "U_{eff} = \\frac{\\hat U}{\\sqrt{2}} \\approx 178\\,\\text{V}"
+        },
+        {
+          "titel": "1d) Gültigkeit des Effektivwerts (2 BE)",
+          "inhalt": "Der Faktor $\\frac{1}{\\sqrt{2}}$ folgt daraus, dass bei sinusförmigem Verlauf die mittlere Leistung an einem Widerstand halb so groß ist wie die maximale. Die Spule dreht sich gleichmäßig im homogenen Feld, die Spannung ist also sinusförmig. Bei anderer Form ist das Verhältnis von mittlerer zu maximaler Leistung im Allgemeinen ein anderes. BE: 1 BE für die Bedingung Sinusform, 1 BE für die Begründung über die mittlere Leistung.",
+          "formel": "\\bar P = \\frac{\\hat U^2}{2R} = \\frac{U_{eff}^2}{R}"
+        },
+        {
+          "titel": "2a) Auswertung des Diagramms (4 BE), Teil 1",
+          "inhalt": "Periodendauer $T = 20\\,\\text{ms}$. Der Strom geht etwa 2,8 ms nach der Spannung durch null. BE: 1 BE für die Periodendauer, 1 BE für die Verschiebung, 1 BE für den Winkel.",
+          "formel": "\\varphi = \\frac{2{,}8\\,\\text{ms}}{20\\,\\text{ms}} \\cdot 360^\\circ \\approx 50^\\circ"
+        },
+        {
+          "titel": "2a) Auswertung des Diagramms (4 BE), Teil 2",
+          "inhalt": "Bei einem reinen Widerstand wären $U$ und $I$ in Phase, mit einem Kondensator würde der Strom vorauseilen. Hier hinkt er nach, das ist typisch für eine Spule. BE: 1 BE für die Begründung."
+        },
+        {
+          "titel": "2b) Nacheilen des Stroms (3 BE)",
+          "inhalt": "Ändert sich der Strom, ändert sich auch der magnetische Fluss in der Spule. Dadurch entsteht eine Selbstinduktionsspannung, die nach Lenz der Stromänderung entgegenwirkt. Der Strom kann der Spannung deshalb nicht sofort folgen, er wächst weiter, solange die Spannung an der Spule positiv ist, und erreicht sein Maximum später. BE: 1 BE für die Selbstinduktion, 1 BE für die lenzsche Regel, 1 BE für das spätere Maximum.",
+          "formel": "U_{ind} = -L \\cdot \\dot I(t)"
+        },
+        {
+          "titel": "2c) Widerstände und Stromstärke (3 BE), Teil 1",
+          "inhalt": "Induktiver Widerstand bei 50 Hz. BE: 1 BE für $X_L$.",
+          "formel": "X_L = \\omega L = 314\\,\\text{s}^{-1} \\cdot 0{,}15\\,\\text{H} \\approx 47\\,\\Omega"
+        },
+        {
+          "titel": "2c) Widerstände und Stromstärke (3 BE), Teil 2",
+          "inhalt": "Die Zeiger von $U_R$ und $U_L$ stehen senkrecht aufeinander, deshalb Pythagoras. BE: 1 BE für den Scheinwiderstand, 1 BE für die Stromstärke.",
+          "formel": "Z = \\sqrt{R^2 + X_L^2} = \\sqrt{40^2 + 47^2}\\,\\Omega \\approx 62\\,\\Omega, \\quad I_{eff} = \\frac{230\\,\\text{V}}{62\\,\\Omega} \\approx 3{,}7\\,\\text{A}"
+        },
+        {
+          "titel": "3a) Windungszahl (2 BE)",
+          "inhalt": "Die Spannungen verhalten sich wie die Windungszahlen. BE: 1 BE für den Ansatz, 1 BE für das Ergebnis.",
+          "formel": "n_2 = n_1 \\cdot \\frac{U_2}{U_1} = 150 \\cdot \\frac{1780\\,\\text{V}}{178\\,\\text{V}} = 1500"
+        },
+        {
+          "titel": "3b) Energieübertragung im Transformator (4 BE)",
+          "inhalt": "Der Wechselstrom in der Primärspule erzeugt einen ständig wechselnden magnetischen Fluss. Der geschlossene Eisenkern führt ihn durch die Sekundärspule. Dort induziert die Flussänderung eine Wechselspannung, die einen Strom antreibt. Bei Gleichspannung wäre der Fluss nach dem Einschalten konstant, ohne Flussänderung wird keine Spannung induziert. BE: 1 BE für den wechselnden Fluss, 1 BE für die Rolle des Eisenkerns, 1 BE für die Induktion, 1 BE für die Gleichspannung."
+        },
+        {
+          "titel": "3c) Leitungsverluste (3 BE), Teil 1",
+          "inhalt": "Ohne Transformatoren fließen rund 10 A. BE: 1 BE für den Verlust ohne Transformatoren.",
+          "formel": "I = \\frac{1800\\,\\text{W}}{178\\,\\text{V}} \\approx 10\\,\\text{A}, \\quad P_V = I^2 \\cdot R_{Ltg} \\approx 0{,}20\\,\\text{kW}"
+        },
+        {
+          "titel": "3c) Leitungsverluste (3 BE), Teil 2",
+          "inhalt": "Mit Transformatoren fließt nur ein Zehntel des Stroms, der Verlust sinkt auf ein Hundertstel. BE: 1 BE für den Verlust mit Transformatoren, 1 BE für den Vergleich.",
+          "formel": "I = \\frac{1800\\,\\text{W}}{1780\\,\\text{V}} \\approx 1{,}0\\,\\text{A}, \\quad P_V \\approx 2{,}0\\,\\text{W}"
+        },
+        {
+          "titel": "4a) Kompensation mit Kondensator (5 BE), Teil 1",
+          "inhalt": "In Phase sind beide, wenn sich $U_L$ und $U_C$ aufheben, also bei $X_C = X_L$. BE: 1 BE für die Bedingung, 1 BE für die Kapazität.",
+          "formel": "C = \\frac{1}{\\omega^2 L} = \\frac{1}{(314\\,\\text{s}^{-1})^2 \\cdot 0{,}15\\,\\text{H}} \\approx 6{,}8 \\cdot 10^{-5}\\,\\text{F} = 68\\,\\mu\\text{F}"
+        },
+        {
+          "titel": "4a) Kompensation mit Kondensator (5 BE), Teil 2",
+          "inhalt": "Jetzt begrenzt nur noch $R$ den Strom. BE: 1 BE für die Stromstärke, 1 BE für die Spannung am Kondensator.",
+          "formel": "I_{eff} = \\frac{230\\,\\text{V}}{40\\,\\Omega} = 5{,}75\\,\\text{A}, \\quad U_C = X_C \\cdot I_{eff} \\approx 47\\,\\Omega \\cdot 5{,}75\\,\\text{A} \\approx 271\\,\\text{V}"
+        },
+        {
+          "titel": "4a) Kompensation mit Kondensator (5 BE), Teil 3",
+          "inhalt": "Urteil: Der Kondensator genügt nicht. Seine Spannung ist größer als die 230 V der Quelle. Das ist möglich, weil die Teilspannungen von Spule und Kondensator entgegengesetzt gerichtet sind und sich nach außen aufheben. BE: 1 BE für das begründete Urteil."
+        },
+        {
+          "titel": "4b) Beurteilung einer höheren Drehzahl (4 BE), Teil 1",
+          "inhalt": "Wegen $\\hat U = n B A \\omega$ steigt die Spannung am Motor um 20 % auf 276 V. Gleichzeitig steigt die Frequenz auf 60 Hz und damit auch der induktive Widerstand um 20 % auf 56,5 Ohm. BE: 1 BE für die höhere Spannung, 1 BE für den höheren induktiven Widerstand.",
+          "formel": "Z = \\sqrt{40^2 + 56{,}5^2}\\,\\Omega \\approx 69\\,\\Omega"
+        },
+        {
+          "titel": "4b) Beurteilung einer höheren Drehzahl (4 BE), Teil 2",
+          "inhalt": "Der Strom steigt nur von 3,7 A auf 4,0 A, also um etwa 7 %. Urteil: Die Annahme ist falsch, sie gälte nur für einen rein ohmschen Verbraucher. Eine reine Spule würde den Anstieg sogar ganz ausgleichen. BE: 1 BE für die neue Stromstärke, 1 BE für das begründete Urteil.",
+          "formel": "I_{eff} = \\frac{276\\,\\text{V}}{69\\,\\Omega} \\approx 4{,}0\\,\\text{A}"
+        }
+      ],
+      "ergebnis": "1b) null; 1c) $\\hat U \\approx 251\\,\\text{V}$, $U_{eff} \\approx 178\\,\\text{V}$; 2a) $T = 20\\,\\text{ms}$, $\\varphi \\approx 50^\\circ$; 2c) $X_L \\approx 47\\,\\Omega$, $Z \\approx 62\\,\\Omega$, $I_{eff} \\approx 3{,}7\\,\\text{A}$; 3a) $n_2 = 1500$; 3c) $0{,}20\\,\\text{kW}$ und $2{,}0\\,\\text{W}$; 4a) $C \\approx 68\\,\\mu\\text{F}$, $U_C \\approx 271\\,\\text{V}$, genügt nicht; 4b) nein, nur etwa 7 %.",
+      "bild": "physik/ph8-a06-wechselstrom.svg",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Zusammenfassung.pdf, S. 22 und 24–29"
     }
   ]
 }
