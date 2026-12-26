@@ -1,0 +1,405 @@
+{
+  "id": "ph3-wechselwirkungen",
+  "titel": "Wechselwirkungen geladener Körper mit statischen Feldern",
+  "bereich": "Felder, Induktion und Wechselspannung",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ph3-wechselwirkungen-k01",
+      "frage": "Beschreibe den Weg eines Elektrons in der Braunschen Röhre von der Kathode bis zum Schirm.",
+      "antwort": "Die Spannung $U_A$ beschleunigt es von der Kathode zur positiven Anode, durch deren Loch es weiterfliegt. Zwischen den Ablenkplatten zieht es das elektrische Feld zur positiven Platte. Danach fliegt es ohne Kraft geradeaus weiter und trifft abgelenkt auf den Schirm.",
+      "bild": "physik/ph3-braunsche-roehre.svg",
+      "tags": [
+        "Braunsche Röhre",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 11"
+    },
+    {
+      "id": "ph3-wechselwirkungen-k02",
+      "frage": "Ein Elektron fliegt nach rechts in einen Kondensator, dessen obere Platte positiv ist. Welche Kraft wirkt, und warum ist die Bahn eine Parabel?",
+      "antwort": "Das Feld zeigt nach unten, auf das negative Elektron wirkt die Kraft also nach oben, überall gleich groß. Nach rechts bleibt die Geschwindigkeit konstant, nach oben wird es gleichmäßig beschleunigt. Das ist dieselbe Überlagerung wie beim waagerechten Wurf.",
+      "formel": "y = \\frac{1}{2} a t^2, \\quad x = v_x \\cdot t",
+      "bild": "physik/ph3-ablenkung-kondensator.svg",
+      "tags": [
+        "Braunsche Röhre",
+        "Kräfte",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 11"
+    },
+    {
+      "id": "ph3-wechselwirkungen-k03",
+      "frage": "Typischer Fehler: „Hinter dem Ablenkkondensator fliegt das Elektron auf der Parabel weiter.“ Was passiert wirklich?",
+      "antwort": "Es fliegt geradeaus weiter, und zwar in der Richtung, die es beim Austritt hatte. Hinter den Platten ist kein Feld mehr, also wirkt keine Kraft und die Geschwindigkeit bleibt gleich.",
+      "bild": "physik/ph3-ablenkung-kondensator.svg",
+      "tags": [
+        "Braunsche Röhre",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 11"
+    },
+    {
+      "id": "ph3-wechselwirkungen-k04",
+      "frage": "Was passiert mit der Ablenkung im Kondensator, wenn man die Beschleunigungsspannung $U_A$ erhöht, und warum?",
+      "antwort": "Sie wird kleiner. Die Elektronen sind schneller und halten sich kürzer zwischen den Platten auf, die gleiche Kraft wirkt also weniger lange. Es gilt $v_x^2 \\sim U_A$ und damit $y \\sim \\frac{1}{U_A}$.",
+      "formel": "y = \\frac{1}{2} \\cdot \\frac{e \\cdot U_y \\cdot l^2}{m \\cdot d \\cdot v_x^2}",
+      "tags": [
+        "Braunsche Röhre",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 11"
+    },
+    {
+      "id": "ph3-wechselwirkungen-k05",
+      "frage": "Wann darfst du die Ablenkung mit $y = \\frac{1}{2} \\cdot \\frac{e \\cdot U_y \\cdot l^2}{m \\cdot d \\cdot v_x^2}$ berechnen?",
+      "antwort": "Das Feld zwischen den Platten muss homogen sein und das Elektron parallel zu den Platten eintreten. Die Gewichtskraft wird vernachlässigt, weil sie winzig gegen die elektrische Kraft ist. $y$ ist nur die Ablenkung am Ende der Platten, nicht der Ausschlag auf dem Schirm.",
+      "tags": [
+        "Braunsche Röhre",
+        "Formelwahl"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 11 (Bedingung ergänzt)"
+    },
+    {
+      "id": "ph3-wechselwirkungen-k06",
+      "frage": "Ein negativ geladenes Öltröpfchen schwebt in einem Kondensator. Welche Kräfte wirken, und welche Platte ist positiv?",
+      "antwort": "Nach unten wirkt die Gewichtskraft, nach oben die gleich große elektrische Kraft. Die obere Platte muss positiv sein, denn sie zieht das negative Tröpfchen nach oben. Weil sich die Kräfte aufheben, bleibt das Tröpfchen in Ruhe.",
+      "formel": "q \\cdot \\frac{U}{d} = m \\cdot g",
+      "bild": "physik/ph3-millikan.svg",
+      "tags": [
+        "Millikan",
+        "Kräfte"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 12"
+    },
+    {
+      "id": "ph3-wechselwirkungen-k07",
+      "frage": "Ein schwebendes Öltröpfchen sinkt, nachdem der Kondensator entladen wurde. Warum wird es nach kurzer Zeit nicht mehr schneller?",
+      "antwort": "Ohne Feld fehlt die Kraft nach oben und die Gewichtskraft beschleunigt es nach unten. Mit der Geschwindigkeit wächst aber die Reibungskraft der Luft, die nach oben wirkt. Sobald sie so groß ist wie die Gewichtskraft, sinkt das Tröpfchen gleichmäßig.",
+      "formel": "6\\pi\\eta r v = m \\cdot g",
+      "bild": "physik/ph3-millikan.svg",
+      "tags": [
+        "Millikan",
+        "Kräfte",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 12"
+    },
+    {
+      "id": "ph3-wechselwirkungen-k08",
+      "frage": "Ein negatives Öltröpfchen schwebt (obere Platte positiv). Was passiert, wenn man die Spannung erhöht, und was, wenn man sie umpolt?",
+      "antwort": "Bei höherer Spannung ist die elektrische Kraft größer als die Gewichtskraft, das Tröpfchen steigt. Beim Umpolen zeigt die elektrische Kraft nach unten wie die Gewichtskraft, es sinkt dann schneller als im freien Sinken ohne Feld.",
+      "tags": [
+        "Millikan",
+        "Was-wäre-wenn",
+        "Kräfte"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 12"
+    },
+    {
+      "id": "ph3-wechselwirkungen-k09",
+      "frage": "Warum braucht man beim Millikan-Versuch neben dem Schweben noch die Messung des sinkenden Tröpfchens?",
+      "antwort": "Aus dem Schweben folgt die Ladung nur, wenn man die Masse kennt. Das Tröpfchen ist zu klein zum Wiegen, deshalb bestimmt man die Gewichtskraft aus der Sinkgeschwindigkeit. Je schneller es sinkt, desto größer und schwerer ist es.",
+      "formel": "m \\cdot g = 9\\pi \\sqrt{\\frac{2 \\eta^3 v^3}{g \\cdot \\rho}}",
+      "tags": [
+        "Millikan",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 12"
+    },
+    {
+      "id": "ph3-wechselwirkungen-k10",
+      "frage": "Wann darfst du die Ladung eines Öltröpfchens mit $q = \\frac{m \\cdot g \\cdot d}{U}$ berechnen?",
+      "antwort": "Nur wenn es schwebt, denn die Formel setzt das Gleichgewicht $F_{el} = G$ voraus. Das Feld muss homogen sein, sonst gilt $E = \\frac{U}{d}$ nicht. Der Auftrieb in Luft wird vernachlässigt, weil Luft viel leichter als Öl ist.",
+      "formel": "q = \\frac{m \\cdot g \\cdot d}{U}",
+      "tags": [
+        "Millikan",
+        "Formelwahl"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 12 (Bedingung ergänzt)"
+    },
+    {
+      "id": "ph3-wechselwirkungen-k11",
+      "frage": "Wie kommt man von der Kraft auf einen stromdurchflossenen Leiter zur Kraft auf ein einzelnes Elektron?",
+      "antwort": "Der Strom besteht aus vielen Elektronen, die mit der Driftgeschwindigkeit $v$ durch den Leiter wandern. Je schneller sie sind, desto größer ist der Strom, es gilt $I = N \\cdot e \\cdot \\frac{v}{s}$. Teilt man die Kraft auf den Leiter durch die Zahl $N$ der Elektronen, bleibt die Kraft auf eines übrig.",
+      "formel": "F = I \\cdot s \\cdot B = N \\cdot e \\cdot v \\cdot B \\;\\Rightarrow\\; F_L = e \\cdot v \\cdot B",
+      "tags": [
+        "Lorentzkraft",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 13"
+    },
+    {
+      "id": "ph3-wechselwirkungen-k12",
+      "frage": "Wann darfst du die Lorentzkraft mit $F_L = e \\cdot v \\cdot B$ berechnen und wann nicht?",
+      "antwort": "Nur wenn sich das Teilchen senkrecht zu den Feldlinien bewegt. Fliegt es schräg, zählt nur der senkrechte Anteil $v_s$ der Geschwindigkeit. Bei Teilchen mit anderer Ladung steht statt $e$ der Betrag ihrer Ladung.",
+      "formel": "F_L = e \\cdot v_s \\cdot B",
+      "tags": [
+        "Lorentzkraft",
+        "Formelwahl"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 13 (Bedingung ergänzt)"
+    },
+    {
+      "id": "ph3-wechselwirkungen-k13",
+      "frage": "Warum wird ein Elektron im Magnetfeld nicht schneller, obwohl ständig eine Kraft auf es wirkt?",
+      "antwort": "Die Lorentzkraft steht immer senkrecht zur Bewegungsrichtung. Eine Kraft senkrecht zum Weg verrichtet keine Arbeit, die Bewegungsenergie bleibt also gleich. Es ändert sich nur die Richtung der Geschwindigkeit.",
+      "tags": [
+        "Lorentzkraft",
+        "Vorgang",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 13 und S. 16"
+    },
+    {
+      "id": "ph3-wechselwirkungen-k14",
+      "frage": "Durch ein Metallplättchen bewegen sich Elektronen von rechts nach links, $\\vec{B}$ zeigt in die Zeichenebene hinein. Wie entsteht die Hallspannung und welcher Rand wird negativ?",
+      "antwort": "Die Lorentzkraft lenkt die Elektronen nach oben ab (linke Hand). Der obere Rand wird negativ, unten fehlen Elektronen, dort ist er positiv. Zwischen den getrennten Ladungen liegt dann die Hallspannung.",
+      "bild": "physik/ph3-hall-effekt.svg",
+      "tags": [
+        "Hall-Effekt",
+        "Vorgang",
+        "Kräfte"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 14"
+    },
+    {
+      "id": "ph3-wechselwirkungen-k15",
+      "frage": "Elektronen sammeln sich im Hall-Plättchen am oberen Rand. Warum wächst die Hallspannung nicht immer weiter?",
+      "antwort": "Die getrennten Ladungen erzeugen ein elektrisches Feld, das die Elektronen nach unten zurückzieht. Es wächst mit jeder weiteren Ladung, bis die elektrische Kraft genauso groß ist wie die Lorentzkraft. Dann fliegen die übrigen Elektronen geradeaus und die Spannung bleibt konstant.",
+      "formel": "e \\cdot \\frac{U_H}{h} = e \\cdot v \\cdot B",
+      "bild": "physik/ph3-hall-effekt.svg",
+      "tags": [
+        "Hall-Effekt",
+        "Vorgang",
+        "Kräfte"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 14"
+    },
+    {
+      "id": "ph3-wechselwirkungen-k16",
+      "frage": "Was ändert sich an der Hallspannung, wenn bei gleicher Stromrichtung positive statt negativer Ladungsträger den Strom bilden?",
+      "antwort": "Sie wechselt ihr Vorzeichen. Positive Ladungsträger bewegen sich bei gleicher Stromrichtung entgegengesetzt zu Elektronen. Weil Ladung und Geschwindigkeit beide das Vorzeichen wechseln, werden sie zum selben Rand abgelenkt, der jetzt aber positiv statt negativ wird.",
+      "tags": [
+        "Hall-Effekt",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 15"
+    },
+    {
+      "id": "ph3-wechselwirkungen-k17",
+      "frage": "Warum liefern dünne Plättchen und Materialien mit wenigen freien Elektronen eine besonders große Hallspannung?",
+      "antwort": "Bei gleicher Stromstärke müssen sich wenige Elektronen in einem kleinen Querschnitt schneller bewegen. Schnellere Elektronen erfahren eine größere Lorentzkraft. Bis zum Gleichgewicht muss sich deshalb eine größere Spannung aufbauen.",
+      "formel": "U_H = \\frac{1}{n \\cdot e} \\cdot \\frac{B \\cdot I}{d}",
+      "tags": [
+        "Hall-Effekt",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 15"
+    },
+    {
+      "id": "ph3-wechselwirkungen-k18",
+      "frage": "Eine Hall-Sonde zeigt ihren größten Wert, wenn ihr Plättchen senkrecht zum Magnetfeld steht. Was passiert beim Drehen, und warum?",
+      "antwort": "Die Anzeige wird kleiner und ist null, wenn die Feldlinien parallel zum Plättchen verlaufen. Für die gemessene Spannung zählt nur der Teil von $\\vec{B}$, der senkrecht durch das Plättchen geht.",
+      "tags": [
+        "Hall-Effekt",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 15 (Bedingung ergänzt)"
+    },
+    {
+      "id": "ph3-wechselwirkungen-k19",
+      "frage": "Wann darfst du die Flussdichte einer Spule mit $B = \\mu_0 \\cdot n \\cdot \\frac{I}{l}$ berechnen?",
+      "antwort": "Nur im Inneren einer langen, schlanken Spule, also mit einer Länge deutlich größer als dem Durchmesser. Dort ist das Feld homogen, an den Enden und außen ist es schwächer. Die Spule darf keinen Eisenkern haben, sonst kommt der Faktor $\\mu_r$ dazu.",
+      "formel": "B = \\mu_0 \\cdot n \\cdot \\frac{I}{l}",
+      "tags": [
+        "Spule",
+        "Formelwahl"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 15 (Bedingung ergänzt)"
+    },
+    {
+      "id": "ph3-wechselwirkungen-k20",
+      "frage": "Ein Elektron fliegt am oberen Punkt seiner Bahn nach rechts, $\\vec{B}$ zeigt in die Zeichenebene hinein. Warum entsteht ein Kreis und in welcher Richtung wird er durchlaufen?",
+      "antwort": "Die Lorentzkraft zeigt dort nach unten, also zum Mittelpunkt (linke Hand). Sie bleibt immer gleich groß und senkrecht zur Bewegung und wirkt deshalb als Zentripetalkraft. Das Elektron läuft im Uhrzeigersinn.",
+      "formel": "e \\cdot v \\cdot B = \\frac{m v^2}{r}",
+      "bild": "physik/ph3-kreisbahn.svg",
+      "tags": [
+        "Kreisbahn",
+        "Vorgang",
+        "Kräfte"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 16"
+    },
+    {
+      "id": "ph3-wechselwirkungen-k21",
+      "frage": "Wie ändert sich der Bahnradius eines Elektrons im Magnetfeld, wenn man die Geschwindigkeit verdoppelt, und wie, wenn man $B$ verdoppelt?",
+      "antwort": "Bei doppelter Geschwindigkeit verdoppelt er sich, denn das schnellere Elektron lässt sich schwerer umlenken. Bei doppelter Flussdichte halbiert er sich, weil die Lorentzkraft doppelt so groß ist und die Bahn stärker krümmt.",
+      "formel": "r = \\frac{m \\cdot v}{e \\cdot B}",
+      "tags": [
+        "Kreisbahn",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 16"
+    },
+    {
+      "id": "ph3-wechselwirkungen-k22",
+      "frage": "Ein Elektron und ein Proton fliegen gleich schnell nach rechts in dasselbe Magnetfeld, das in die Zeichenebene hinein zeigt. Vergleiche ihre Bahnen.",
+      "antwort": "Das Elektron wird nach unten abgelenkt und läuft im Uhrzeigersinn, das Proton nach oben und gegen den Uhrzeigersinn. Die Kräfte sind gleich groß, weil die Ladungsbeträge gleich sind. Wegen seiner viel größeren Masse hat das Proton den viel größeren Radius.",
+      "formel": "r = \\frac{m \\cdot v}{e \\cdot B}",
+      "bild": "physik/ph3-kreisbahn.svg",
+      "tags": [
+        "Kreisbahn",
+        "Was-wäre-wenn",
+        "Kräfte"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 4 und S. 16"
+    },
+    {
+      "id": "ph3-wechselwirkungen-k23",
+      "frage": "Unter welchen Voraussetzungen gilt $r = \\frac{m \\cdot v}{e \\cdot B}$?",
+      "antwort": "Das Elektron muss senkrecht zu den Feldlinien fliegen und das Magnetfeld auf der ganzen Bahn gleich stark sein. Außer der Lorentzkraft darf keine nennenswerte Kraft wirken, sonst ist sie nicht allein die Zentripetalkraft. Die Geschwindigkeit muss klein gegen die Lichtgeschwindigkeit sein.",
+      "tags": [
+        "Kreisbahn",
+        "Formelwahl"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 16 (Bedingung ergänzt)"
+    },
+    {
+      "id": "ph3-wechselwirkungen-k24",
+      "frage": "Ein Elektron wird schräg zu den Feldlinien in ein homogenes Magnetfeld geschossen. Warum entsteht eine Schraubenbahn?",
+      "antwort": "Der Geschwindigkeitsanteil senkrecht zu $\\vec{B}$ führt durch die Lorentzkraft zu einer Kreisbewegung. Auf den Anteil parallel zu $\\vec{B}$ wirkt keine Kraft, er bleibt konstant. Beide Bewegungen zusammen ziehen den Kreis zur Schraube auseinander.",
+      "formel": "h = v_p \\cdot T, \\quad T = \\frac{2\\pi r}{v_s}",
+      "bild": "physik/ph3-schraubenbahn.svg",
+      "tags": [
+        "Kreisbahn",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 16"
+    },
+    {
+      "id": "ph3-wechselwirkungen-k25",
+      "frage": "Zur Bestimmung von $\\frac{e}{m}$ misst man Bahnradius und Flussdichte. Warum braucht man zusätzlich die Beschleunigungsspannung?",
+      "antwort": "In $\\frac{e}{m} = \\frac{v}{r \\cdot B}$ steckt noch die Geschwindigkeit, und die kann man nicht direkt messen. In der Elektronenkanone wird aber die Energie $e \\cdot U$ vollständig zu Bewegungsenergie. So lässt sich $v$ durch $U$ ersetzen.",
+      "formel": "\\frac{e}{m} = \\frac{2U}{r^2 B^2}",
+      "tags": [
+        "Kreisbahn",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 16"
+    }
+  ],
+  "aufgaben": [],
+  "versuche": [
+    {
+      "id": "ph3-wechselwirkungen-v01",
+      "titel": "Braunsche Röhre",
+      "ziel": "Untersuchen, wovon die Ablenkung eines Elektronenstrahls im Kondensator abhängt.",
+      "aufbau": [
+        "luftleere Röhre mit Kathode und durchbohrter Anode (Elektronenkanone)",
+        "Beschleunigungsspannung $U_A$",
+        "Ablenkkondensatoren für die vertikale und die horizontale Richtung, vertikal mit der Spannung $U_y$",
+        "Leuchtschirm"
+      ],
+      "ablauf": [
+        "Die Spannung $U_A$ beschleunigt die Elektronen zur Anode. Ihre elektrische Energie wird zu Bewegungsenergie, $v_x^2 \\sim U_A$.",
+        "Die Elektronen treten parallel zu den Platten in den Kondensator ein.",
+        "Das Feld $E_y = \\frac{U_y}{d}$ beschleunigt sie zur positiven Platte, in $x$-Richtung bleibt die Geschwindigkeit gleich. Es entsteht eine Parabelbahn.",
+        "Hinter den Platten fliegen sie geradeaus bis zum Schirm.",
+        "Man ändert nacheinander $U_y$ und $U_A$ und beobachtet den Leuchtpunkt."
+      ],
+      "beobachtung": "Der Leuchtpunkt wandert weiter aus, wenn man $U_y$ erhöht, und weniger weit, wenn man $U_A$ erhöht.",
+      "ergebnis": "Es gilt $y \\sim U_y$ und $y \\sim \\frac{1}{U_A}$. $y$ ist dabei die Ablenkung innerhalb des Kondensators.",
+      "formel": "y = \\frac{1}{2} \\cdot \\frac{e \\cdot U_y \\cdot l^2}{m \\cdot d \\cdot v_x^2}",
+      "bild": "physik/ph3-braunsche-roehre.svg",
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 11"
+    },
+    {
+      "id": "ph3-wechselwirkungen-v02",
+      "titel": "Millikan-Versuch",
+      "ziel": "Die Ladung kleiner Öltröpfchen und daraus die Elementarladung bestimmen.",
+      "aufbau": [
+        "waagerecht liegender Plattenkondensator mit Plattenabstand $d$, obere Platte positiv",
+        "regelbare Spannung $U$",
+        "negativ geladene Öltröpfchen, durch ein Mikroskop beobachtet"
+      ],
+      "ablauf": [
+        "Man bringt geladene Öltröpfchen zwischen die Platten und wählt eines aus.",
+        "Die Spannung wird so eingestellt, dass das Tröpfchen schwebt. Dann heben sich elektrische Kraft (nach oben) und Gewichtskraft (nach unten) auf: $q \\cdot \\frac{U}{d} = m \\cdot g$.",
+        "Der Kondensator wird entladen. Das Tröpfchen sinkt, bis die Reibungskraft so groß ist wie die Gewichtskraft, danach ist seine Geschwindigkeit konstant. Die Reibungskraft $6\\pi\\eta r v$ gilt für kleine, langsam sinkende Kugeln.",
+        "Man misst diese Sinkgeschwindigkeit $v$ und berechnet daraus die Gewichtskraft.",
+        "Aus Gewichtskraft, Plattenabstand und Schwebespannung erhält man die Ladung $q$.",
+        "Die Messung wird mit vielen Tröpfchen wiederholt."
+      ],
+      "beobachtung": "Alle gemessenen Ladungen sind ganzzahlige Vielfache eines kleinsten Werts.",
+      "ergebnis": "Ladung kommt nur in Portionen vor, $q = n \\cdot e$. Der kleinste Wert ist die Elementarladung $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, das Elektron trägt die Ladung $-e$.",
+      "formel": "q = \\frac{m \\cdot g \\cdot d}{U}",
+      "bild": "physik/ph3-millikan.svg",
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 12 (Bedingung ergänzt)"
+    },
+    {
+      "id": "ph3-wechselwirkungen-v03",
+      "titel": "Hall-Effekt",
+      "ziel": "Zeigen, dass an einem stromdurchflossenen Plättchen im Magnetfeld quer zum Strom eine Spannung entsteht.",
+      "aufbau": [
+        "leitendes Plättchen der Höhe $h$ und Dicke $d$",
+        "Stromquelle, die Elektronen bewegen sich in der Skizze von rechts nach links",
+        "Magnetfeld senkrecht zum Plättchen, in die Zeichenebene hinein",
+        "Spannungsmesser zwischen oberem und unterem Rand"
+      ],
+      "ablauf": [
+        "Ein Strom $I$ fließt durch das Plättchen.",
+        "Das Magnetfeld wird eingeschaltet. Die Lorentzkraft lenkt die Elektronen nach oben ab.",
+        "Oben entsteht ein Elektronenüberschuss, unten bleibt positive Ladung zurück.",
+        "Die getrennten Ladungen erzeugen ein elektrisches Feld von unten nach oben, das die Elektronen nach unten zurückzieht.",
+        "Sobald elektrische Kraft und Lorentzkraft gleich groß sind, fließen die Elektronen wieder geradeaus und die Spannung bleibt konstant."
+      ],
+      "beobachtung": "Zwischen oberem und unterem Rand misst man die Hallspannung $U_H$. Sie ist proportional zu $I$ und $B$ und umgekehrt proportional zur Dicke $d$.",
+      "ergebnis": "Bei bekannter Hall-Konstante $R_H = \\frac{1}{n \\cdot e}$ lässt sich aus $U_H$ die Flussdichte bestimmen. So arbeitet eine Hall-Sonde.",
+      "formel": "U_H = v \\cdot B \\cdot h = R_H \\cdot \\frac{B \\cdot I}{d}",
+      "bild": "physik/ph3-hall-effekt.svg",
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 14–15"
+    },
+    {
+      "id": "ph3-wechselwirkungen-v04",
+      "titel": "Magnetfeld einer schlanken Spule",
+      "ziel": "Mit einer Hall-Sonde untersuchen, wovon die Flussdichte in einer Spule abhängt.",
+      "aufbau": [
+        "schlanke, lange Spule mit Windungszahl $n$ und Länge $l$",
+        "Stromquelle",
+        "Hall-Sonde"
+      ],
+      "ablauf": [
+        "Die Hall-Sonde wird ins Innere der Spule gebracht, ihr Plättchen senkrecht zu den Feldlinien. Nur dann zeigt sie den größten Wert.",
+        "Man verändert die Stromstärke $I$ und misst $B$.",
+        "Man verändert bei gleichem $I$ und gleicher Länge die Windungszahl $n$.",
+        "Man verändert bei gleichem $I$ und gleicher Windungszahl die Länge $l$."
+      ],
+      "beobachtung": "$B \\sim I$, $B \\sim n$ und $B \\sim \\frac{1}{l}$.",
+      "ergebnis": "Im Inneren hängt die Flussdichte nur von der Stromstärke und davon ab, wie dicht die Windungen liegen.",
+      "formel": "B = \\mu_0 \\cdot n \\cdot \\frac{I}{l}",
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 15"
+    },
+    {
+      "id": "ph3-wechselwirkungen-v05",
+      "titel": "Elektronen auf der Kreisbahn: spezifische Ladung",
+      "ziel": "Aus einer Kreisbahn im Magnetfeld die spezifische Ladung und die Masse des Elektrons bestimmen.",
+      "aufbau": [
+        "Elektronenkanone mit Beschleunigungsspannung $U$",
+        "homogenes Magnetfeld $B$ senkrecht zur Flugrichtung"
+      ],
+      "ablauf": [
+        "Die Elektronen werden mit $U$ auf die Geschwindigkeit $v_s$ beschleunigt: $\\frac{1}{2} m v_s^2 = e \\cdot U$.",
+        "Sie treten senkrecht zu den Feldlinien ins Magnetfeld ein.",
+        "Die Lorentzkraft steht immer senkrecht zur Bewegung und zwingt sie als Zentripetalkraft auf einen Kreis.",
+        "Man misst Bahnradius $r$, Spannung $U$ und Flussdichte $B$.",
+        "Man ersetzt $v_s$ durch die Spannung und berechnet $\\frac{e}{m}$."
+      ],
+      "beobachtung": "Die Elektronen laufen auf einer Kreisbahn. Der Radius wächst mit der Spannung und schrumpft mit der Flussdichte.",
+      "ergebnis": "Es ergibt sich $\\frac{e}{m} = 1{,}76 \\cdot 10^{11}\\,\\frac{\\text{C}}{\\text{kg}}$. Mit $e$ aus dem Millikan-Versuch folgt $m_e = 9{,}11 \\cdot 10^{-31}\\,\\text{kg}$.",
+      "formel": "\\frac{e}{m} = \\frac{2U}{r^2 B^2}",
+      "bild": "physik/ph3-kreisbahn.svg",
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 16"
+    }
+  ]
+}

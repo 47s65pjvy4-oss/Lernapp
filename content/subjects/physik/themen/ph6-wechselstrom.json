@@ -1,0 +1,304 @@
+{
+  "id": "ph6-wechselstrom",
+  "titel": "Wechselstromkreise",
+  "bereich": "Felder, Induktion und Wechselspannung",
+  "baustein": "wahlpflicht",
+  "karten": [
+    {
+      "id": "ph6-wechselstrom-k01",
+      "frage": "Eine Leiterschleife dreht sich gleichmäßig in einem homogenen Magnetfeld. Warum entsteht eine Wechselspannung?",
+      "antwort": "Beim Drehen ändert sich ständig die Fläche, die senkrecht von den Feldlinien durchsetzt wird, und damit der Fluss. Eine halbe Umdrehung lang nimmt er ab, dann nimmt er wieder zu. Deshalb wechselt die induzierte Spannung ihr Vorzeichen, ihr Verlauf ist sinusförmig.",
+      "formel": "\\Phi(t) = B A \\cos(\\omega t) \\;\\Rightarrow\\; U_{ind}(t) = n B A \\omega \\sin(\\omega t)",
+      "bild": "physik/ph6-generator.svg",
+      "tags": [
+        "Wechselspannung",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 24"
+    },
+    {
+      "id": "ph6-wechselstrom-k02",
+      "frage": "Typischer Fehler: „Die Spannung an der rotierenden Schleife ist am größten, wenn am meisten Fluss hindurchgeht.“ In welcher Stellung ist sie wirklich maximal?",
+      "antwort": "Wenn die Schleifenfläche parallel zu den Feldlinien steht. Dort ist der Fluss zwar null, er ändert sich aber am schnellsten. Steht die Fläche senkrecht zu den Feldlinien, ist der Fluss maximal und ändert sich gerade nicht, die Spannung ist null.",
+      "bild": "physik/ph6-generator.svg",
+      "tags": [
+        "Wechselspannung",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 24"
+    },
+    {
+      "id": "ph6-wechselstrom-k03",
+      "frage": "Eine Leiterschleife rotiert im Magnetfeld. Was ändert sich an der Wechselspannung, wenn man die Drehzahl verdoppelt?",
+      "antwort": "Zwei Dinge: Die Frequenz verdoppelt sich, und auch die Scheitelspannung verdoppelt sich. Bei schnellerer Drehung ändert sich derselbe Fluss in der halben Zeit.",
+      "formel": "\\hat U = n \\cdot B \\cdot A \\cdot \\omega",
+      "tags": [
+        "Wechselspannung",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 24"
+    },
+    {
+      "id": "ph6-wechselstrom-k04",
+      "frage": "Wann darfst du die Spannung einer rotierenden Spule mit $U(t) = \\hat U \\cdot \\sin(\\omega t)$ beschreiben?",
+      "antwort": "Das Magnetfeld muss homogen und zeitlich konstant sein und die Spule sich gleichmäßig drehen. Die Zeit wird ab der Stellung gezählt, in der die Fläche senkrecht zu den Feldlinien steht. $\\omega t$ ist ein Winkel im Bogenmaß.",
+      "formel": "\\omega = \\frac{2\\pi}{T}",
+      "tags": [
+        "Wechselspannung",
+        "Formelwahl"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 24 (Bedingung ergänzt)"
+    },
+    {
+      "id": "ph6-wechselstrom-k05",
+      "frage": "Eine Wechselspannung hat den Effektivwert 230 V. Was sagt dieser Wert aus?",
+      "antwort": "Eine Gleichspannung von 230 V würde im selben ohmschen Widerstand im zeitlichen Mittel dieselbe Leistung abgeben. Der Scheitelwert ist größer, weil die Wechselspannung zwischendurch auch kleiner und null ist.",
+      "formel": "\\bar P = \\frac{U_{eff}^2}{R}",
+      "tags": [
+        "Wechselspannung",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 25"
+    },
+    {
+      "id": "ph6-wechselstrom-k06",
+      "frage": "Wann gilt $U_{eff} = \\frac{\\hat U}{\\sqrt{2}}$ und wann nicht?",
+      "antwort": "Es gilt für sinusförmige Spannungen, weil deren mittlere Leistung am Widerstand genau halb so groß ist wie die maximale. Bei anderen Verläufen gilt es im Allgemeinen nicht. Eine Rechteckspannung, die nur zwischen $+\\hat U$ und $-\\hat U$ umspringt, hat zum Beispiel $U_{eff} = \\hat U$.",
+      "formel": "U_{eff} = \\frac{\\hat U}{\\sqrt{2}}",
+      "tags": [
+        "Wechselspannung",
+        "Formelwahl"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 25 (Bedingung ergänzt)"
+    },
+    {
+      "id": "ph6-wechselstrom-k07",
+      "frage": "An einem ohmschen Widerstand liegt Wechselspannung. Warum gibt er in beiden Halbperioden Leistung ab, obwohl der Strom die Richtung wechselt?",
+      "antwort": "Spannung und Strom sind am Widerstand in Phase, sie wechseln ihr Vorzeichen also gleichzeitig. Ihr Produkt, die Leistung, ist deshalb nie negativ.",
+      "formel": "P(t) = U(t) \\cdot I(t) = \\frac{U(t)^2}{R} \\ge 0",
+      "tags": [
+        "Wechselspannung",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 25"
+    },
+    {
+      "id": "ph6-wechselstrom-k08",
+      "frage": "Eine Lampe leuchtet in Reihe mit einem Kondensator an Wechselspannung, obwohl zwischen den Platten ein Isolator ist. Warum?",
+      "antwort": "Die Platten werden ständig aufgeladen, entladen und umgekehrt wieder aufgeladen. In den Zuleitungen fließt deshalb dauernd Ladung hin und her, auch durch die Lampe. Durch den Isolator selbst fließen keine Elektronen.",
+      "tags": [
+        "Kondensator",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 26"
+    },
+    {
+      "id": "ph6-wechselstrom-k09",
+      "frage": "Warum erreicht der Strom am Kondensator sein Maximum eine Viertelperiode vor der Spannung?",
+      "antwort": "Die Spannung kann erst steigen, wenn Ladung auf die Platten geflossen ist. Bei $U = 0$ ändert sich die Ladung am schnellsten, dort ist der Strom am größten. Ist die Spannung maximal, sind die Platten voll und es fließt gerade kein Strom.",
+      "formel": "I(t) = \\dot Q(t) = \\omega C \\hat U \\cdot \\cos(\\omega t)",
+      "bild": "physik/ph6-kondensator.svg",
+      "tags": [
+        "Kondensator",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 26"
+    },
+    {
+      "id": "ph6-wechselstrom-k10",
+      "frage": "Eine Lampe liegt in Reihe mit einem Kondensator an Wechselspannung. Was passiert mit ihrer Helligkeit, wenn man die Frequenz erhöht?",
+      "antwort": "Sie wird heller. Bei höherer Frequenz muss dieselbe Ladung in kürzerer Zeit auf die Platten und wieder herunter, der Strom ist also größer. Der kapazitive Widerstand sinkt.",
+      "formel": "X_C = \\frac{1}{\\omega C}",
+      "tags": [
+        "Kondensator",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 26"
+    },
+    {
+      "id": "ph6-wechselstrom-k11",
+      "frage": "Warum hinkt der Strom in einer idealen Spule (ohmscher Widerstand null) der Wechselspannung um eine Viertelperiode hinterher?",
+      "antwort": "Die Selbstinduktion gleicht die angelegte Spannung aus, die Spannung legt deshalb nur fest, wie schnell sich der Strom ändert. Solange sie positiv ist, wächst der Strom weiter. Er ist erst maximal, wenn die Spannung auf null gesunken ist.",
+      "formel": "\\dot I(t) = \\frac{U(t)}{L} \\;\\Rightarrow\\; I(t) = -\\frac{\\hat U}{\\omega L} \\cos(\\omega t)",
+      "bild": "physik/ph6-spule.svg",
+      "tags": [
+        "Spule",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 27"
+    },
+    {
+      "id": "ph6-wechselstrom-k12",
+      "frage": "Eine Lampe liegt in Reihe mit einer Spule an Wechselspannung. Was passiert mit ihrer Helligkeit, wenn man die Frequenz erhöht?",
+      "antwort": "Sie wird dunkler. Der Strom müsste sich schneller ändern, dadurch wird die Gegenspannung der Selbstinduktion größer. Der induktive Widerstand steigt.",
+      "formel": "X_L = \\omega L",
+      "tags": [
+        "Spule",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 27"
+    },
+    {
+      "id": "ph6-wechselstrom-k13",
+      "frage": "Zwei gleiche Lampen: eine in Reihe mit einem Kondensator, eine in Reihe mit einer Spule. Was passiert, wenn man sie an Gleichspannung statt an Wechselspannung anschließt?",
+      "antwort": "Die Lampe am Kondensator leuchtet höchstens kurz beim Aufladen, dann fließt kein Strom mehr. Die Lampe an der Spule leuchtet nach kurzer Verzögerung heller als bei Wechselspannung, denn bei konstantem Strom gibt es keine Selbstinduktion.",
+      "tags": [
+        "Kondensator",
+        "Spule",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 22 und S. 26–27"
+    },
+    {
+      "id": "ph6-wechselstrom-k14",
+      "frage": "Typischer Fehler: $R$, $L$ und $C$ liegen in Reihe. Warum darf man die Scheitelwerte $\\hat U_R$, $\\hat U_L$ und $\\hat U_C$ nicht einfach addieren?",
+      "antwort": "Durch alle fließt derselbe Strom, aber die Teilspannungen erreichen ihre Maxima zu verschiedenen Zeiten. $U_L$ eilt dem Strom voraus, $U_C$ hinkt ihm nach. Deshalb addiert man die Zeiger wie Vektoren.",
+      "formel": "\\hat U = \\sqrt{\\hat U_R^2 + (\\hat U_L - \\hat U_C)^2}",
+      "bild": "physik/ph6-zeigerdiagramm.svg",
+      "tags": [
+        "Reihenschaltung",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 28"
+    },
+    {
+      "id": "ph6-wechselstrom-k15",
+      "frage": "Warum schwächen sich in einer Reihenschaltung die Spannungen an Spule und Kondensator gegenseitig?",
+      "antwort": "Durch beide fließt derselbe Strom. $U_L$ ist ihm um eine Viertelperiode voraus, $U_C$ um eine Viertelperiode hinterher. Zusammen sind sie eine halbe Periode verschoben, ihre Zeiger zeigen in entgegengesetzte Richtungen.",
+      "bild": "physik/ph6-zeigerdiagramm.svg",
+      "tags": [
+        "Reihenschaltung",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 28"
+    },
+    {
+      "id": "ph6-wechselstrom-k16",
+      "frage": "Was passiert in einer Reihenschaltung aus $R$, $L$ und $C$ bei der Resonanzfrequenz?",
+      "antwort": "Dort sind induktiver und kapazitiver Widerstand gleich groß, $U_L$ und $U_C$ heben sich in jedem Moment auf. Nur der ohmsche Widerstand begrenzt noch den Strom. Dieser ist deshalb maximal und in Phase mit der Spannung.",
+      "formel": "\\omega_0 L = \\frac{1}{\\omega_0 C} \\;\\Rightarrow\\; Z = R",
+      "bild": "physik/ph6-resonanz.svg",
+      "tags": [
+        "Reihenschaltung",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 28"
+    },
+    {
+      "id": "ph6-wechselstrom-k17",
+      "frage": "Eine $RLC$-Reihenschaltung läuft in Resonanz. Was ändert sich, wenn man die Frequenz stark senkt oder stark erhöht?",
+      "antwort": "In beiden Fällen steigt der Scheinwiderstand und der Strom sinkt. Bei niedriger Frequenz überwiegt der kapazitive Widerstand, der Strom eilt der Spannung voraus. Bei hoher Frequenz überwiegt der induktive Widerstand, der Strom hinkt nach.",
+      "formel": "Z = \\sqrt{R^2 + \\left(\\omega L - \\frac{1}{\\omega C}\\right)^2}",
+      "bild": "physik/ph6-resonanz.svg",
+      "tags": [
+        "Reihenschaltung",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 28"
+    },
+    {
+      "id": "ph6-wechselstrom-k18",
+      "frage": "Wie gelangt beim Transformator Energie von der Primär- zur Sekundärspule, obwohl beide gegeneinander isoliert sind?",
+      "antwort": "Der Wechselstrom in der Primärspule erzeugt einen ständig wechselnden magnetischen Fluss. Der geschlossene Eisenkern führt ihn durch die Sekundärspule. Dort induziert die Flussänderung eine Wechselspannung, die einen Strom antreiben kann.",
+      "formel": "\\frac{U_2}{U_1} = \\frac{n_2}{n_1}",
+      "bild": "physik/ph6-transformator.svg",
+      "tags": [
+        "Transformator",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 29"
+    },
+    {
+      "id": "ph6-wechselstrom-k19",
+      "frage": "Was zeigt ein Spannungsmesser an der Sekundärspule, wenn man die Primärspule eines Transformators an eine konstante Gleichspannung anschließt?",
+      "antwort": "Nur beim Ein- und Ausschalten kurz eine Spannung, sonst null. Konstanter Strom erzeugt einen konstanten Fluss, und ohne Flussänderung wird nichts induziert.",
+      "tags": [
+        "Transformator",
+        "Was-wäre-wenn",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 17 und S. 29"
+    },
+    {
+      "id": "ph6-wechselstrom-k20",
+      "frage": "Wann gelten beim Transformator $\\frac{U_2}{U_1} = \\frac{n_2}{n_1}$ und $\\frac{I_1}{I_2} = \\frac{n_2}{n_1}$?",
+      "antwort": "Beide gelten für den idealen Transformator an Wechselspannung: Der ganze Fluss durchsetzt beide Spulen und es gibt keine Wärmeverluste. Die Gleichung für die Ströme gilt zudem nur bei starker Belastung. Im Leerlauf ist $I_2 = 0$, trotzdem fließt primär ein kleiner Strom, der das Feld aufbaut.",
+      "formel": "U_1 \\cdot I_1 = U_2 \\cdot I_2",
+      "tags": [
+        "Transformator",
+        "Formelwahl"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 29 (Bedingung ergänzt)"
+    }
+  ],
+  "aufgaben": [],
+  "versuche": [
+    {
+      "id": "ph6-wechselstrom-v01",
+      "titel": "Rotierende Leiterschleife im Magnetfeld",
+      "ziel": "Zeigen, wie eine sinusförmige Wechselspannung erzeugt wird.",
+      "aufbau": [
+        "homogenes, konstantes Magnetfeld",
+        "drehbare Leiterschleife oder Spule mit $n$ Windungen",
+        "Oszilloskop"
+      ],
+      "ablauf": [
+        "Die Schleife steht zuerst senkrecht zu den Feldlinien. Der Fluss ist maximal, ändert sich aber gerade nicht, also ist $U = 0$.",
+        "Nach einer Vierteldrehung liegt die Fläche parallel zu den Feldlinien. Der Fluss ist null und ändert sich am schnellsten, $|U|$ ist maximal.",
+        "Danach durchsetzen die Feldlinien die Schleife von der anderen Seite, der Fluss wird negativ. Nach einer halben Drehung ist $U$ wieder null.",
+        "In der zweiten Hälfte der Drehung läuft alles mit umgekehrtem Vorzeichen ab.",
+        "Das Oszilloskop zeichnet $U(t)$ auf."
+      ],
+      "beobachtung": "Es entsteht eine sinusförmige Wechselspannung.",
+      "ergebnis": "Aus $\\Phi(t) = B A \\cos(\\omega t)$ folgt durch Ableiten $U_{ind}(t) = \\hat U \\sin(\\omega t)$ mit $\\hat U = n B A \\omega$.",
+      "formel": "U_{ind}(t) = n \\cdot B \\cdot A \\cdot \\omega \\cdot \\sin(\\omega t)",
+      "bild": "physik/ph6-generator.svg",
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 24"
+    },
+    {
+      "id": "ph6-wechselstrom-v02",
+      "titel": "Kondensator im Wechselstromkreis",
+      "ziel": "Untersuchen, warum ein Kondensator Wechselstrom „durchlässt“ und wie Strom und Spannung verschoben sind.",
+      "aufbau": [
+        "Wechselspannungsquelle mit einstellbarer Frequenz",
+        "Kondensator und Lampe in Reihe",
+        "Messgeräte für $U(t)$ und $I(t)$"
+      ],
+      "ablauf": [
+        "Die Spannung steigt, Ladung fließt auf die Platten, $I > 0$.",
+        "Im Spannungsmaximum ist der Kondensator voll geladen, der Strom ist null.",
+        "Die Spannung sinkt, der Kondensator entlädt sich, $I < 0$.",
+        "Bei $U = 0$ ändert sich die Ladung am schnellsten, der Betrag des Stroms ist maximal.",
+        "Man erhöht die Frequenz bei gleicher Spannung."
+      ],
+      "beobachtung": "Die Lampe leuchtet. Der Strom erreicht sein Maximum eine Viertelperiode vor der Spannung. Bei höherer Frequenz wird die Lampe heller.",
+      "ergebnis": "Der Kondensator wird ständig umgeladen. Sein Widerstand $X_C$ sinkt mit steigender Frequenz.",
+      "formel": "X_C = \\frac{U_{eff}}{I_{eff}} = \\frac{1}{\\omega C}",
+      "bild": "physik/ph6-kondensator.svg",
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 26"
+    },
+    {
+      "id": "ph6-wechselstrom-v03",
+      "titel": "Transformator unbelastet und belastet",
+      "ziel": "Untersuchen, wie Spannungen und Ströme beim Transformator zusammenhängen.",
+      "aufbau": [
+        "geschlossener Eisenkern",
+        "Primärspule mit $n_1$ Windungen an Wechselspannung $U_1$",
+        "Sekundärspule mit $n_2$ Windungen, elektrisch getrennt",
+        "Verbraucher auf der Sekundärseite"
+      ],
+      "ablauf": [
+        "Unbelastet: Sekundärseitig fließt kein Strom, $I_2 = 0$. In der Primärspule fließt nur ein schwacher Strom.",
+        "Sein wechselndes Magnetfeld induziert in der Primärspule eine Spannung, die der angelegten Spannung das Gleichgewicht hält.",
+        "Derselbe wechselnde Fluss durchsetzt die Sekundärspule. Pro Windung wird dieselbe Spannung induziert, also ist $U_2$ proportional zu $n_2$.",
+        "Belastet: Man schließt einen Verbraucher an, jetzt fließt $I_2$ und es wird Leistung entnommen.",
+        "Man beobachtet den Primärstrom."
+      ],
+      "beobachtung": "Die Spannungen verhalten sich wie die Windungszahlen. Sobald sekundär Strom fließt, steigt auch der Primärstrom.",
+      "ergebnis": "Die Primärseite nimmt so viel Leistung auf, wie die Sekundärseite abgibt (ohne Verluste). Wer die Spannung hochsetzt, setzt also die Stromstärke herunter.",
+      "formel": "U_2 = \\frac{n_2}{n_1} U_1, \\quad I_1 = \\frac{n_2}{n_1} I_2",
+      "bild": "physik/ph6-transformator.svg",
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 29"
+    }
+  ]
+}

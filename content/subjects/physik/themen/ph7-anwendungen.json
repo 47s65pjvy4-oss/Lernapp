@@ -1,0 +1,136 @@
+{
+  "id": "ph7-anwendungen",
+  "titel": "Anwendungsbeispiele",
+  "bereich": "Felder, Induktion und Wechselspannung",
+  "baustein": "wahlpflicht",
+  "karten": [
+    {
+      "id": "ph7-anwendungen-k01",
+      "frage": "Ein positives Ion fliegt nach rechts durch einen Wien-Filter. Das elektrische Feld zeigt nach unten, $\\vec{B}$ in die Zeichenebene hinein. Welche Kräfte wirken, und wann kommt es durch die Blende?",
+      "antwort": "Die elektrische Kraft zeigt nach unten, die Lorentzkraft nach oben (rechte Hand). Nur wenn beide gleich groß sind, fliegt das Ion geradeaus und trifft die Öffnung. Das ist bei genau einer Geschwindigkeit der Fall.",
+      "formel": "q \\cdot E = q \\cdot v \\cdot B \\;\\Rightarrow\\; v = \\frac{E}{B}",
+      "bild": "physik/ph7-wien-filter.svg",
+      "tags": [
+        "Wien-Filter",
+        "Kräfte"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 30"
+    },
+    {
+      "id": "ph7-anwendungen-k02",
+      "frage": "Im Wien-Filter wirkt auf ein positives Ion $F_{el}$ nach unten und $F_L$ nach oben. Wohin wird es abgelenkt, wenn es zu langsam oder zu schnell ist?",
+      "antwort": "Ist es zu langsam, ist die Lorentzkraft kleiner als die elektrische Kraft und es wird nach unten abgelenkt. Ist es zu schnell, überwiegt die Lorentzkraft und es fliegt nach oben. Die elektrische Kraft hängt nämlich nicht von der Geschwindigkeit ab, die Lorentzkraft schon.",
+      "bild": "physik/ph7-wien-filter.svg",
+      "tags": [
+        "Wien-Filter",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 30"
+    },
+    {
+      "id": "ph7-anwendungen-k03",
+      "frage": "Durch einen Wien-Filter fliegen statt positiver Ionen negative Ionen mit doppelter Ladung und gleicher Geschwindigkeit. Müssen die Felder neu eingestellt werden?",
+      "antwort": "Nein, sie kommen weiterhin durch. Beide Kräfte kehren ihre Richtung um und verdoppeln sich, sie bleiben also im Gleichgewicht. Die Durchlassgeschwindigkeit $\\frac{E}{B}$ hängt weder von Ladung noch Masse ab.",
+      "formel": "v = \\frac{E}{B}",
+      "tags": [
+        "Wien-Filter",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 30"
+    },
+    {
+      "id": "ph7-anwendungen-k04",
+      "frage": "Warum schickt man Ionen erst durch einen Wien-Filter, bevor man im Massenspektrometer aus dem Bahnradius ihre Masse bestimmt?",
+      "antwort": "Der Radius im Magnetfeld hängt von Masse, Geschwindigkeit und Ladung ab. Hinter dem Filter sind alle Ionen gleich schnell. Bei gleicher Ladung liegt ein größerer Radius dann nur noch an der größeren Masse.",
+      "formel": "r = \\frac{m \\cdot v}{q \\cdot B}",
+      "bild": "physik/ph7-massenspektrometer.svg",
+      "tags": [
+        "Massenspektrometer",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 30 (Bedingung ergänzt)"
+    },
+    {
+      "id": "ph7-anwendungen-k05",
+      "frage": "Im Zyklotron werden Ionen immer schneller. Welches Feld macht sie schneller, und warum reicht eine Wechselspannung mit fester Frequenz?",
+      "antwort": "Nur das elektrische Feld im Spalt beschleunigt sie, das Magnetfeld lenkt sie in den Dosen bloß ab. Schnellere Ionen laufen auf größeren Kreisen und brauchen für jede halbe Runde gleich lange. Das gilt, solange sie viel langsamer als das Licht sind.",
+      "formel": "f = \\frac{1}{2\\pi} \\cdot \\frac{q \\cdot B}{m}",
+      "bild": "physik/ph7-zyklotron.svg",
+      "tags": [
+        "Zyklotron",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 30 (Bedingung ergänzt)"
+    }
+  ],
+  "aufgaben": [],
+  "versuche": [
+    {
+      "id": "ph7-anwendungen-v01",
+      "titel": "Wien-Filter",
+      "ziel": "Aus einem Ionenstrahl nur Teilchen mit einer bestimmten Geschwindigkeit herausfiltern.",
+      "aufbau": [
+        "Quelle für positive Ionen",
+        "Plattenkondensator, obere Platte positiv, $\\vec{E}$ zeigt nach unten",
+        "Magnetfeld im Kondensator, zeigt in die Zeichenebene hinein",
+        "Blende mit Spalt auf der Flugachse"
+      ],
+      "ablauf": [
+        "Ionen mit verschiedenen Geschwindigkeiten fliegen nach rechts in den Filter, senkrecht zu beiden Feldern.",
+        "Die elektrische Kraft zieht sie nach unten, sie ist für alle gleich geladenen Ionen gleich groß.",
+        "Die Lorentzkraft wirkt nach oben und wächst mit der Geschwindigkeit.",
+        "Zu langsame Ionen werden nach unten, zu schnelle nach oben abgelenkt. Beide treffen auf die Blende.",
+        "Bei $v = \\frac{E}{B}$ sind beide Kräfte gleich groß, diese Ionen fliegen geradeaus durch den Spalt."
+      ],
+      "ergebnis": "Durch den Spalt kommen nur Ionen mit der Geschwindigkeit $v = \\frac{E}{B}$, unabhängig von Ladung und Masse.",
+      "formel": "v = \\frac{E}{B}",
+      "bild": "physik/ph7-wien-filter.svg",
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 30"
+    },
+    {
+      "id": "ph7-anwendungen-v02",
+      "titel": "Massenspektrometer",
+      "ziel": "Ionen nach ihrer Masse trennen.",
+      "aufbau": [
+        "Wien-Filter mit Spalt",
+        "homogenes Magnetfeld hinter dem Spalt, zeigt in die Zeichenebene hinein",
+        "Detektor neben dem Spalt"
+      ],
+      "ablauf": [
+        "Hinter dem Wien-Filter haben alle Ionen dieselbe Geschwindigkeit nach rechts.",
+        "Im Magnetfeld wirkt auf die positiven Ionen eine Lorentzkraft nach oben, immer senkrecht zur Bewegung.",
+        "Die Lorentzkraft wirkt als Zentripetalkraft, die Ionen durchlaufen einen Halbkreis gegen den Uhrzeigersinn.",
+        "Bei gleicher Ladung haben schwerere Ionen den größeren Radius und treffen weiter vom Spalt entfernt auf.",
+        "Aus dem gemessenen Radius berechnet man die Masse."
+      ],
+      "ergebnis": "Bei gleicher Geschwindigkeit und Ladung ist der Radius proportional zur Masse. Vom Spalt zum Auftreffpunkt misst man den Durchmesser $2r$.",
+      "formel": "q v B = \\frac{m v^2}{r} \\;\\Rightarrow\\; r = \\frac{m \\cdot v}{q \\cdot B}",
+      "bild": "physik/ph7-massenspektrometer.svg",
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 30"
+    },
+    {
+      "id": "ph7-anwendungen-v03",
+      "titel": "Zyklotron",
+      "ziel": "Ionen auf kleinem Raum mit derselben Spannung viele Male beschleunigen.",
+      "aufbau": [
+        "Vakuumkammer mit Ionenquelle in der Mitte",
+        "zwei halbkreisförmige, hohle Dosen als Elektroden mit einem Spalt dazwischen",
+        "homogenes Magnetfeld senkrecht zu den Dosen",
+        "Wechselspannung $U$ zwischen den Dosen"
+      ],
+      "ablauf": [
+        "Ein Ion startet in der Mitte und wird im Spalt durch das elektrische Feld beschleunigt.",
+        "In der Dose ist kein elektrisches Feld. Die Lorentzkraft führt das Ion auf einen Halbkreis, seine Energie bleibt dabei gleich.",
+        "Während das Ion in der Dose ist, wird die Spannung umgepolt.",
+        "Beim Austritt zeigt die elektrische Kraft im Spalt deshalb wieder in Flugrichtung, das Ion wird erneut schneller.",
+        "Der nächste Halbkreis hat einen größeren Radius, dauert aber genauso lange.",
+        "Am Rand der Dosen verlässt das Ion das Zyklotron."
+      ],
+      "beobachtung": "Das Ion läuft auf immer größeren Halbkreisen, einer Spirale.",
+      "ergebnis": "Aus $\\frac{v}{r} = \\frac{q B}{m} = \\frac{2\\pi}{T}$ folgt eine Umlauffrequenz, die nicht von Geschwindigkeit und Radius abhängt. Deshalb genügt eine feste Frequenz, solange die Ionen viel langsamer als das Licht sind.",
+      "formel": "f = \\frac{1}{2\\pi} \\cdot \\frac{q \\cdot B}{m}",
+      "bild": "physik/ph7-zyklotron.svg",
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 30 (Bedingung ergänzt)"
+    }
+  ]
+}

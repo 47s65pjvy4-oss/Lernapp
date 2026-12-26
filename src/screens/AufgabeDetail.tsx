@@ -1,9 +1,9 @@
 import { useEffect, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
+import { BildGross } from '../components/BildGross'
 import { Formel, Text } from '../components/Mathe'
 import { WebLinks } from '../components/Versuch'
 import {
-  Bild,
   Kopf,
   knopfPrimaer,
   knopfSekundaer,
@@ -38,6 +38,8 @@ export default function AufgabeDetail() {
   useEffect(() => {
     if (!aufgabe) return
     function taste(e: KeyboardEvent) {
+      // Bei geöffnetem Vollbild gehören die Tasten dem Bild (Escape schließt es).
+      if (document.querySelector('dialog[open]')) return
       if (e.metaKey || e.ctrlKey || e.altKey || !aufgabe) return
       if (e.key === 'Escape') return navigate(listeUrl)
       if ((e.key === ' ' || e.key === 'Enter') && !alleSichtbar) {
@@ -71,10 +73,10 @@ export default function AufgabeDetail() {
         {['', 'leicht', 'mittel', 'schwer'][aufgabe.schwierigkeit]}
       </div>
 
-      <p className="leading-relaxed">
+      <p className="leading-relaxed whitespace-pre-line">
         <Text>{aufgabe.aufgabe}</Text>
       </p>
-      <Bild pfad={aufgabe.bild} />
+      <BildGross pfad={aufgabe.bild} />
 
       {aufgabe.gegeben && (
         <div className="mt-5 rounded-xl bg-accent-soft px-4 py-3 text-sm leading-relaxed">

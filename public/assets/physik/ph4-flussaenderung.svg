@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 280" width="440" height="280" font-family="Arial, Helvetica, sans-serif" font-size="17">
+<rect width="440" height="280" fill="#fff"/>
+<line x1="60.0" y1="120.0" x2="391.0" y2="120.0" stroke="#222" stroke-width="1.8"/>
+<polygon points="400.0,120.0 391.0,115.5 391.0,124.5" fill="#222"/>
+<line x1="60.0" y1="120.0" x2="60.0" y2="29.0" stroke="#222" stroke-width="1.8"/>
+<polygon points="60.0,20.0 55.5,29.0 64.5,29.0" fill="#222"/>
+<text x="400.0" y="141.0" fill="#222" text-anchor="end" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">t</text>
+<text x="68.0" y="24.0" fill="#222" text-anchor="start" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">B</text>
+<path d="M60.0 100.0 L130.0 100.0 L230.0 45.0 L310.0 45.0 L350.0 100.0 L380.0 100.0" fill="none" stroke="#1b7f3b" stroke-width="2.5"/>
+<line x1="60.0" y1="215.0" x2="391.0" y2="215.0" stroke="#222" stroke-width="1.8"/>
+<polygon points="400.0,215.0 391.0,210.5 391.0,219.5" fill="#222"/>
+<line x1="60.0" y1="215.0" x2="60.0" y2="154.0" stroke="#222" stroke-width="1.8"/>
+<polygon points="60.0,145.0 55.5,154.0 64.5,154.0" fill="#222"/>
+<text x="400.0" y="236.0" fill="#222" text-anchor="end" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">t</text>
+<text x="68.0" y="149.0" fill="#222" text-anchor="start" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">|U<tspan dy="0.28em" font-size="72%">ind</tspan><tspan dy="-0.2em">​</tspan>|</text>
+<path d="M60.0 215.0 L130.0 215.0 L130.0 193.0 L230.0 193.0 L230.0 215.0 L310.0 215.0 L310.0 160.0 L350.0 160.0 L350.0 215.0 L380.0 215.0" fill="none" stroke="#c62828" stroke-width="2.5"/>
+<line x1="130.0" y1="30.0" x2="130.0" y2="215.0" stroke="#777" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="230.0" y1="30.0" x2="230.0" y2="215.0" stroke="#777" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="310.0" y1="30.0" x2="310.0" y2="215.0" stroke="#777" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="350.0" y1="30.0" x2="350.0" y2="215.0" stroke="#777" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="180.0" y="252.0" fill="#222" text-anchor="middle" font-size="14" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">steigt langsam</text>
+<text x="180.0" y="268.0" fill="#222" text-anchor="middle" font-size="14" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">U klein</text>
+<text x="330.0" y="252.0" fill="#222" text-anchor="middle" font-size="14" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">fällt schnell</text>
+<text x="330.0" y="268.0" fill="#222" text-anchor="middle" font-size="14" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">U groß</text>
+</svg>

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 520" width="660" height="520" font-family="Arial, Helvetica, sans-serif" font-size="18">
+<rect width="660" height="520" fill="#fff"/>
+<text x="10.0" y="24.0" fill="#222" text-anchor="start" font-size="19" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">M1  Generator bei t = 0</text>
+<line x1="20.0" y1="55.0" x2="221.0" y2="55.0" stroke="#1b7f3b" stroke-width="1.6"/>
+<polygon points="230.0,55.0 221.0,50.5 221.0,59.5" fill="#1b7f3b"/>
+<line x1="20.0" y1="85.0" x2="221.0" y2="85.0" stroke="#1b7f3b" stroke-width="1.6"/>
+<polygon points="230.0,85.0 221.0,80.5 221.0,89.5" fill="#1b7f3b"/>
+<line x1="20.0" y1="115.0" x2="221.0" y2="115.0" stroke="#1b7f3b" stroke-width="1.6"/>
+<polygon points="230.0,115.0 221.0,110.5 221.0,119.5" fill="#1b7f3b"/>
+<line x1="20.0" y1="145.0" x2="221.0" y2="145.0" stroke="#1b7f3b" stroke-width="1.6"/>
+<polygon points="230.0,145.0 221.0,140.5 221.0,149.5" fill="#1b7f3b"/>
+<line x1="20.0" y1="175.0" x2="221.0" y2="175.0" stroke="#1b7f3b" stroke-width="1.6"/>
+<polygon points="230.0,175.0 221.0,170.5 221.0,179.5" fill="#1b7f3b"/>
+<line x1="125.0" y1="62.0" x2="125.0" y2="168.0" stroke="#c25e00" stroke-width="7"/>
+<circle cx="125" cy="115" r="5" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="240.0" y="60.0" fill="#1b7f3b" text-anchor="start" font-size="18" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">B</text>
+<path d="M165 60 A68 68 0 0 1 192 105" fill="none" stroke="#777" stroke-width="2"/>
+<text x="203.0" y="82.0" fill="#777" text-anchor="start" font-size="18" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">ω</text>
+<text x="125.0" y="205.0" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Spule von der Seite gesehen</text>
+<text x="300.0" y="24.0" fill="#222" text-anchor="start" font-size="19" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">M2  Spannung und Strom am Motor</text>
+<line x1="330.0" y1="120.0" x2="637.0" y2="120.0" stroke="#222" stroke-width="1.6"/>
+<polygon points="645.0,120.0 637.0,116.0 637.0,124.0" fill="#222"/>
+<line x1="330.0" y1="210.0" x2="330.0" y2="46.0" stroke="#222" stroke-width="1.6"/>
+<polygon points="330.0,38.0 326.0,46.0 334.0,46.0" fill="#222"/>
+<text x="645.0" y="142.0" fill="#222" text-anchor="end" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">t in ms</text>
+<path d="M330.0 120.0 L331.8 116.0 L333.6 112.0 L335.4 108.1 L337.2 104.2 L339.1 100.3 L340.9 96.5 L342.7 92.8 L344.5 89.2 L346.3 85.7 L348.1 82.3 L349.9 79.0 L351.8 75.8 L353.6 72.8 L355.4 69.9 L357.2 67.2 L359.0 64.7 L360.8 62.3 L362.6 60.2 L364.4 58.2 L366.2 56.4 L368.1 54.9 L369.9 53.5 L371.7 52.4 L373.5 51.5 L375.3 50.8 L377.1 50.3 L378.9 50.0 L380.8 50.0 L382.6 50.2 L384.4 50.7 L386.2 51.3 L388.0 52.2 L389.8 53.3 L391.6 54.6 L393.4 56.1 L395.2 57.9 L397.1 59.8 L398.9 62.0 L400.7 64.3 L402.5 66.8 L404.3 69.4 L406.1 72.3 L407.9 75.3 L409.8 78.4 L411.6 81.7 L413.4 85.1 L415.2 88.6 L417.0 92.2 L418.8 95.9 L420.6 99.7 L422.4 103.5 L424.2 107.4 L426.1 111.4 L427.9 115.3 L429.7 119.3 L431.5 123.3 L433.3 127.3 L435.1 131.2 L436.9 135.1 L438.8 139.0 L440.6 142.8 L442.4 146.5 L444.2 150.2 L446.0 153.7 L447.8 157.2 L449.6 160.5 L451.4 163.7 L453.2 166.7 L455.1 169.6 L456.9 172.3 L458.7 174.9 L460.5 177.3 L462.3 179.5 L464.1 181.5 L465.9 183.3 L467.8 184.9 L469.6 186.3 L471.4 187.4 L473.2 188.4 L475.0 189.1 L476.8 189.6 L478.6 189.9 L480.4 190.0 L482.2 189.8 L484.1 189.4 L485.9 188.8 L487.7 188.0 L489.5 186.9 L491.3 185.6 L493.1 184.1 L494.9 182.4 L496.8 180.5 L498.6 178.4 L500.4 176.1 L502.2 173.7 L504.0 171.0 L505.8 168.2 L507.6 165.3 L509.4 162.1 L511.2 158.9 L513.1 155.5 L514.9 152.0 L516.7 148.4 L518.5 144.7 L520.3 141.0 L522.1 137.1 L523.9 133.3 L525.8 129.3 L527.6 125.4 L529.4 121.4 L531.2 117.4 L533.0 113.4 L534.8 109.5 L536.6 105.5 L538.4 101.7 L540.2 97.8 L542.1 94.1 L543.9 90.4 L545.7 86.9 L547.5 83.4 L549.3 80.1 L551.1 76.9 L552.9 73.8 L554.8 70.9 L556.6 68.1 L558.4 65.5 L560.2 63.1 L562.0 60.9 L563.8 58.9 L565.6 57.0 L567.4 55.4 L569.2 54.0 L571.1 52.7 L572.9 51.7 L574.7 51.0 L576.5 50.4 L578.3 50.1 L580.1 50.0 L581.9 50.1 L583.8 50.5 L585.6 51.1 L587.4 51.9 L589.2 52.9 L591.0 54.1 L592.8 55.6 L594.6 57.3 L596.4 59.1 L598.2 61.2 L600.1 63.4 L601.9 65.9 L603.7 68.5 L605.5 71.3 L607.3 74.2 L609.1 77.3 L610.9 80.5 L612.8 83.9 L614.6 87.4 L616.4 90.9 L618.2 94.6 L620.0 98.4" fill="none" stroke="#1557b0" stroke-width="2.5"/>
+<path d="M330.0 156.6 L331.8 154.8 L333.6 152.8 L335.4 150.8 L337.2 148.6 L339.1 146.4 L340.9 144.1 L342.7 141.7 L344.5 139.2 L346.3 136.7 L348.1 134.1 L349.9 131.4 L351.8 128.8 L353.6 126.1 L355.4 123.3 L357.2 120.6 L359.0 117.9 L360.8 115.2 L362.6 112.4 L364.4 109.8 L366.2 107.1 L368.1 104.5 L369.9 101.9 L371.7 99.4 L373.5 97.0 L375.3 94.6 L377.1 92.4 L378.9 90.2 L380.8 88.1 L382.6 86.1 L384.4 84.2 L386.2 82.5 L388.0 80.8 L389.8 79.3 L391.6 77.9 L393.4 76.7 L395.2 75.6 L397.1 74.6 L398.9 73.8 L400.7 73.1 L402.5 72.6 L404.3 72.3 L406.1 72.1 L407.9 72.0 L409.8 72.1 L411.6 72.4 L413.4 72.8 L415.2 73.4 L417.0 74.1 L418.8 75.0 L420.6 76.0 L422.4 77.1 L424.2 78.4 L426.1 79.9 L427.9 81.4 L429.7 83.1 L431.5 84.9 L433.3 86.8 L435.1 88.9 L436.9 91.0 L438.8 93.2 L440.6 95.5 L442.4 97.9 L444.2 100.4 L446.0 102.9 L447.8 105.5 L449.6 108.1 L451.4 110.8 L453.2 113.5 L455.1 116.2 L456.9 118.9 L458.7 121.6 L460.5 124.4 L462.3 127.1 L464.1 129.8 L465.9 132.4 L467.8 135.1 L469.6 137.6 L471.4 140.1 L473.2 142.6 L475.0 145.0 L476.8 147.3 L478.6 149.5 L480.4 151.6 L482.2 153.6 L484.1 155.5 L485.9 157.3 L487.7 158.9 L489.5 160.5 L491.3 161.9 L493.1 163.1 L494.9 164.3 L496.8 165.2 L498.6 166.1 L500.4 166.8 L502.2 167.3 L504.0 167.7 L505.8 167.9 L507.6 168.0 L509.4 167.9 L511.2 167.7 L513.1 167.3 L514.9 166.7 L516.7 166.1 L518.5 165.2 L520.3 164.2 L522.1 163.1 L523.9 161.8 L525.8 160.4 L527.6 158.9 L529.4 157.2 L531.2 155.4 L533.0 153.5 L534.8 151.5 L536.6 149.4 L538.4 147.2 L540.2 144.9 L542.1 142.5 L543.9 140.1 L545.7 137.5 L547.5 135.0 L549.3 132.3 L551.1 129.7 L552.9 127.0 L554.8 124.3 L556.6 121.6 L558.4 118.8 L560.2 116.1 L562.0 113.4 L563.8 110.7 L565.6 108.0 L567.4 105.4 L569.2 102.8 L571.1 100.3 L572.9 97.8 L574.7 95.4 L576.5 93.1 L578.3 90.9 L580.1 88.8 L581.9 86.8 L583.8 84.8 L585.6 83.0 L587.4 81.4 L589.2 79.8 L591.0 78.4 L592.8 77.1 L594.6 75.9 L596.4 74.9 L598.2 74.1 L600.1 73.3 L601.9 72.8 L603.7 72.4 L605.5 72.1 L607.3 72.0 L609.1 72.1 L610.9 72.3 L612.8 72.6 L614.6 73.1 L616.4 73.8 L618.2 74.6 L620.0 75.6" fill="none" stroke="#c62828" stroke-width="2.5" stroke-dasharray="8 4"/>
+<line x1="380.0" y1="116.0" x2="380.0" y2="124.0" stroke="#222" stroke-width="1.5"/>
+<text x="380.0" y="138.0" fill="#222" text-anchor="middle" font-size="13" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">5</text>
+<line x1="430.0" y1="116.0" x2="430.0" y2="124.0" stroke="#222" stroke-width="1.5"/>
+<text x="430.0" y="138.0" fill="#222" text-anchor="middle" font-size="13" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">10</text>
+<line x1="480.0" y1="116.0" x2="480.0" y2="124.0" stroke="#222" stroke-width="1.5"/>
+<text x="480.0" y="138.0" fill="#222" text-anchor="middle" font-size="13" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">15</text>
+<line x1="530.0" y1="116.0" x2="530.0" y2="124.0" stroke="#222" stroke-width="1.5"/>
+<text x="530.0" y="138.0" fill="#222" text-anchor="middle" font-size="13" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">20</text>
+<line x1="580.0" y1="116.0" x2="580.0" y2="124.0" stroke="#222" stroke-width="1.5"/>
+<text x="580.0" y="138.0" fill="#222" text-anchor="middle" font-size="13" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">25</text>
+<text x="392.0" y="54.0" fill="#1557b0" text-anchor="start" font-size="18" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">U</text>
+<text x="433.0" y="72.0" fill="#c62828" text-anchor="start" font-size="18" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">I</text>
+<text x="480.0" y="215.0" fill="#222" text-anchor="middle" font-size="14" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">(U und I in verschiedenen Maßstäben)</text>
+<text x="10.0" y="265.0" fill="#222" text-anchor="start" font-size="19" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">M3  Übertragung zur Berghütte</text>
+<circle cx="55" cy="365" r="26" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="55.0" y="373.0" fill="#222" text-anchor="middle" font-size="18" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">G ~</text>
+<text x="55.0" y="415.0" fill="#222" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">178 V</text>
+<rect x="140" y="315" width="60" height="100" fill="#ddd" stroke="#222" stroke-width="2" rx="0"/>
+<rect x="157" y="332" width="26" height="66" fill="#fff" stroke="#222" stroke-width="2" rx="0"/>
+<line x1="135.0" y1="337.0" x2="161.0" y2="337.0" stroke="#c25e00" stroke-width="3.5"/>
+<line x1="135.0" y1="355.7" x2="161.0" y2="355.7" stroke="#c25e00" stroke-width="3.5"/>
+<line x1="135.0" y1="374.3" x2="161.0" y2="374.3" stroke="#c25e00" stroke-width="3.5"/>
+<line x1="135.0" y1="393.0" x2="161.0" y2="393.0" stroke="#c25e00" stroke-width="3.5"/>
+<line x1="179.0" y1="337.0" x2="205.0" y2="337.0" stroke="#1557b0" stroke-width="3.5"/>
+<line x1="179.0" y1="344.0" x2="205.0" y2="344.0" stroke="#1557b0" stroke-width="3.5"/>
+<line x1="179.0" y1="351.0" x2="205.0" y2="351.0" stroke="#1557b0" stroke-width="3.5"/>
+<line x1="179.0" y1="358.0" x2="205.0" y2="358.0" stroke="#1557b0" stroke-width="3.5"/>
+<line x1="179.0" y1="365.0" x2="205.0" y2="365.0" stroke="#1557b0" stroke-width="3.5"/>
+<line x1="179.0" y1="372.0" x2="205.0" y2="372.0" stroke="#1557b0" stroke-width="3.5"/>
+<line x1="179.0" y1="379.0" x2="205.0" y2="379.0" stroke="#1557b0" stroke-width="3.5"/>
+<line x1="179.0" y1="386.0" x2="205.0" y2="386.0" stroke="#1557b0" stroke-width="3.5"/>
+<line x1="179.0" y1="393.0" x2="205.0" y2="393.0" stroke="#1557b0" stroke-width="3.5"/>
+<rect x="450" y="315" width="60" height="100" fill="#ddd" stroke="#222" stroke-width="2" rx="0"/>
+<rect x="467" y="332" width="26" height="66" fill="#fff" stroke="#222" stroke-width="2" rx="0"/>
+<line x1="445.0" y1="337.0" x2="471.0" y2="337.0" stroke="#c25e00" stroke-width="3.5"/>
+<line x1="445.0" y1="344.0" x2="471.0" y2="344.0" stroke="#c25e00" stroke-width="3.5"/>
+<line x1="445.0" y1="351.0" x2="471.0" y2="351.0" stroke="#c25e00" stroke-width="3.5"/>
+<line x1="445.0" y1="358.0" x2="471.0" y2="358.0" stroke="#c25e00" stroke-width="3.5"/>
+<line x1="445.0" y1="365.0" x2="471.0" y2="365.0" stroke="#c25e00" stroke-width="3.5"/>
+<line x1="445.0" y1="372.0" x2="471.0" y2="372.0" stroke="#c25e00" stroke-width="3.5"/>
+<line x1="445.0" y1="379.0" x2="471.0" y2="379.0" stroke="#c25e00" stroke-width="3.5"/>
+<line x1="445.0" y1="386.0" x2="471.0" y2="386.0" stroke="#c25e00" stroke-width="3.5"/>
+<line x1="445.0" y1="393.0" x2="471.0" y2="393.0" stroke="#c25e00" stroke-width="3.5"/>
+<line x1="489.0" y1="337.0" x2="515.0" y2="337.0" stroke="#1557b0" stroke-width="3.5"/>
+<line x1="489.0" y1="351.0" x2="515.0" y2="351.0" stroke="#1557b0" stroke-width="3.5"/>
+<line x1="489.0" y1="365.0" x2="515.0" y2="365.0" stroke="#1557b0" stroke-width="3.5"/>
+<line x1="489.0" y1="379.0" x2="515.0" y2="379.0" stroke="#1557b0" stroke-width="3.5"/>
+<line x1="489.0" y1="393.0" x2="515.0" y2="393.0" stroke="#1557b0" stroke-width="3.5"/>
+<path d="M55 339 V325 H120 V337 H135" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M55 391 V400 H120 V393 H135" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M205 337 H290" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="290" y="328" width="70" height="18" fill="#fff" stroke="#222" stroke-width="2" rx="0"/>
+<path d="M360 337 H445" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M205 393 H445" fill="none" stroke="#222" stroke-width="2"/>
+<text x="325.0" y="318.0" fill="#222" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Leitung 2,0 Ω</text>
+<path d="M515 337 H590 V345" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M515 393 H590 V385" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="562" y="345" width="56" height="40" fill="#fff" stroke="#222" stroke-width="2" rx="0"/>
+<text x="590.0" y="371.0" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Hütte</text>
+<text x="590.0" y="418.0" fill="#222" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">230 V</text>
+<text x="170.0" y="440.0" fill="#222" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Trafo 1</text>
+<text x="170.0" y="462.0" fill="#222" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">n<tspan dy="0.28em" font-size="72%">1</tspan><tspan dy="-0.2em">​</tspan> = 150</text>
+<text x="480.0" y="440.0" fill="#222" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Trafo 2</text>
+<text x="325.0" y="418.0" fill="#222" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">1780 V</text>
+<text x="330.0" y="500.0" fill="#222" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Generator: n = 200, A = 0,020 m², B = 0,20 T, f = 50 Hz</text>
+</svg>

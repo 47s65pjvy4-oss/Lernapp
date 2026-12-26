@@ -1,0 +1,166 @@
+{
+  "id": "ph5-energie-b-feld",
+  "titel": "Energie in magnetischen Feldern (Analogie Kondensator)",
+  "bereich": "Felder, Induktion und Wechselspannung",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ph5-energie-b-feld-k01",
+      "frage": "Eine Lampe mit Spule und eine Lampe mit Widerstand liegen parallel an einer Quelle. Warum leuchtet beim Einschalten die Lampe hinter der Spule erst später hell?",
+      "antwort": "Der ansteigende Strom baut in der Spule ein Magnetfeld auf, der Fluss durch sie wächst. Das induziert in ihr selbst eine Spannung, die dem Anstieg entgegenwirkt. Der Strom erreicht deshalb erst verzögert seinen vollen Wert.",
+      "formel": "U_{ind} = -L \\cdot \\dot I(t)",
+      "bild": "physik/ph5-einschalten.svg",
+      "tags": [
+        "Selbstinduktion",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 22"
+    },
+    {
+      "id": "ph5-energie-b-feld-k02",
+      "frage": "Eine Spule und ein Widerstandszweig liegen parallel an einer Quelle, dann wird der Schalter geöffnet. Warum fließt noch kurz ein Strom, und in welche Richtung?",
+      "antwort": "Der sinkende Strom lässt das Magnetfeld der Spule zusammenbrechen. Die Selbstinduktionsspannung wirkt der Abnahme entgegen und treibt den Strom in der Spule in der alten Richtung weiter. Er schließt sich über den Parallelzweig, dort fließt er also umgekehrt wie vorher.",
+      "bild": "physik/ph5-ausschalten.svg",
+      "tags": [
+        "Selbstinduktion",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 22"
+    },
+    {
+      "id": "ph5-energie-b-feld-k03",
+      "frage": "Durch eine Spule mit vernachlässigbarem Widerstand fließt seit Langem ein konstanter Gleichstrom. Welche Rolle spielt die Selbstinduktion jetzt?",
+      "antwort": "Keine, die Spule verhält sich wie ein gewöhnlicher Draht. Eine Selbstinduktionsspannung entsteht nur, solange sich der Strom ändert, und hier ist $\\dot I = 0$. Das Magnetfeld und seine Energie sind aber noch da.",
+      "formel": "U_{ind} = -L \\cdot \\dot I(t)",
+      "tags": [
+        "Selbstinduktion",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 22"
+    },
+    {
+      "id": "ph5-energie-b-feld-k04",
+      "frage": "Wann darfst du die Induktivität mit $L = \\mu_0 \\mu_r n^2 \\frac{A}{l}$ berechnen?",
+      "antwort": "Nur bei einer langen, schlanken Spule, denn die Formel setzt ein homogenes Feld im ganzen Inneren voraus. Außerdem muss $\\mu_r$ konstant bleiben. Bei einem Eisenkern gilt das nur, solange er nicht in die Sättigung kommt.",
+      "formel": "L = \\mu_0 \\cdot \\mu_r \\cdot n^2 \\cdot \\frac{A}{l}",
+      "tags": [
+        "Selbstinduktion",
+        "Formelwahl"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 22 (Bedingung ergänzt)"
+    },
+    {
+      "id": "ph5-energie-b-feld-k05",
+      "frage": "Du verdoppelst die Windungszahl einer Spule bei gleicher Länge und Querschnittsfläche. Warum vervierfacht sich die Induktivität?",
+      "antwort": "Doppelt so viele Windungen erzeugen bei gleichem Strom ein doppelt so starkes Feld. Dieses Feld durchsetzt außerdem doppelt so viele Windungen, in denen jeweils Spannung induziert wird. Beide Effekte zusammen ergeben den Faktor vier.",
+      "formel": "L \\sim n^2",
+      "tags": [
+        "Selbstinduktion",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 22"
+    },
+    {
+      "id": "ph5-energie-b-feld-k06",
+      "frage": "Was ändert sich am Einschaltvorgang, wenn man einen Eisenkern in die Spule steckt?",
+      "antwort": "Der Strom steigt langsamer an. Der Eisenkern verstärkt das Magnetfeld, die Induktivität ist also größer. Bei gleicher Stromänderung entsteht dadurch eine größere Gegenspannung.",
+      "tags": [
+        "Selbstinduktion",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 22"
+    },
+    {
+      "id": "ph5-energie-b-feld-k07",
+      "frage": "Nach dem Abschalten der Quelle leuchtet eine Lampe neben der Spule noch kurz weiter. Woher kommt die Energie?",
+      "antwort": "Aus dem Magnetfeld der Spule. Beim Einschalten wurde Energie der Quelle in dieses Feld gesteckt. Beim Abschalten baut es sich ab und gibt die Energie über den Induktionsstrom an die Lampe ab.",
+      "formel": "W_{mag} = \\frac{1}{2} L I^2, \\quad \\rho_{mag} = \\frac{B^2}{2\\mu_0\\mu_r}",
+      "bild": "physik/ph5-ausschalten.svg",
+      "tags": [
+        "Energie",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 22–23"
+    },
+    {
+      "id": "ph5-energie-b-feld-k08",
+      "frage": "Wie ändert sich die Energie im Magnetfeld einer Spule, wenn man die Stromstärke verdoppelt?",
+      "antwort": "Sie vervierfacht sich, denn sie ist proportional zu $I^2$. Beim Aufbau des Felds wächst nämlich mit dem Strom auch die Arbeit, die man für jede weitere Erhöhung gegen die Selbstinduktion aufbringen muss.",
+      "formel": "W_{mag} = \\frac{1}{2} L I^2",
+      "tags": [
+        "Energie",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 23"
+    },
+    {
+      "id": "ph5-energie-b-feld-k09",
+      "frage": "Vergleiche Kondensator und Spule als Energiespeicher: Worin steckt die Energie, und welche Größe kann sich jeweils nicht sprunghaft ändern?",
+      "antwort": "Beim Kondensator steckt sie im elektrischen Feld, seine Spannung kann nicht springen, weil dafür erst Ladung fließen muss. Bei der Spule steckt sie im Magnetfeld, ihre Stromstärke kann nicht springen, weil die Selbstinduktion jede Änderung verzögert.",
+      "formel": "W_{el} = \\frac{1}{2} C U^2 \\quad\\leftrightarrow\\quad W_{mag} = \\frac{1}{2} L I^2",
+      "tags": [
+        "Energie",
+        "Analogie"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 10 und S. 22–23"
+    },
+    {
+      "id": "ph5-energie-b-feld-k10",
+      "frage": "Warum kann beim Öffnen eines Stromkreises mit einer Spule kurzzeitig eine Spannung entstehen, die viel größer ist als die der Quelle?",
+      "antwort": "Ohne Parallelzweig muss der Strom in sehr kurzer Zeit auf null fallen, seine Änderungsrate ist also riesig. Die Selbstinduktionsspannung ist proportional zu dieser Änderungsrate und nicht zur Quellenspannung.",
+      "formel": "U_{ind} = -L \\cdot \\dot I(t)",
+      "tags": [
+        "Selbstinduktion",
+        "Was-wäre-wenn",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 22"
+    }
+  ],
+  "aufgaben": [],
+  "versuche": [
+    {
+      "id": "ph5-energie-b-feld-v01",
+      "titel": "Selbstinduktion beim Einschalten",
+      "ziel": "Zeigen, dass eine Spule den Anstieg ihres eigenen Stroms verzögert.",
+      "aufbau": [
+        "Gleichspannungsquelle $U_1$ und Schalter S",
+        "Zweig 1: Spule und Lampe $x_1$",
+        "Zweig 2: Widerstand $R$ und gleiche Lampe $x_2$, parallel zu Zweig 1"
+      ],
+      "ablauf": [
+        "Der Schalter wird geschlossen, an beiden Zweigen liegt sofort $U_1$.",
+        "Im Zweig mit dem Widerstand fließt sofort der volle Strom, $x_2$ leuchtet.",
+        "In der Spule baut der steigende Strom ein Magnetfeld auf, der Fluss durch die Spule wächst.",
+        "Die Flussänderung induziert in der Spule eine Spannung, die ihrer Ursache, dem Stromanstieg, entgegenwirkt.",
+        "Je mehr sich der Strom dem Endwert nähert, desto langsamer ändert er sich und desto kleiner wird die Gegenspannung. Schließlich leuchtet auch $x_1$ voll."
+      ],
+      "beobachtung": "$x_1$ leuchtet später auf als $x_2$.",
+      "ergebnis": "Die Spule verzögert den Stromanstieg durch Selbstinduktion. Die Verzögerung ist umso stärker, je größer die Induktivität ist.",
+      "formel": "U_{ind} = -L \\cdot \\dot I(t)",
+      "bild": "physik/ph5-einschalten.svg",
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 22"
+    },
+    {
+      "id": "ph5-energie-b-feld-v02",
+      "titel": "Selbstinduktion beim Ausschalten",
+      "ziel": "Zeigen, dass die Spule nach dem Abschalten den Strom weitertreibt.",
+      "aufbau": [
+        "Schaltung wie beim Einschaltversuch",
+        "Oszilloskop zur Aufnahme der Stromstärke"
+      ],
+      "ablauf": [
+        "Zuerst fließt ein konstanter Strom durch die Spule, ihr Magnetfeld ist aufgebaut.",
+        "Der Schalter wird geöffnet, die Quelle ist abgetrennt.",
+        "Der Strom beginnt zu sinken, dadurch nimmt der Fluss in der Spule ab.",
+        "Die Selbstinduktionsspannung wirkt der Abnahme entgegen. Sie treibt die Elektronen in ihrer ursprünglichen Richtung weiter durch die Spule.",
+        "Der Stromkreis schließt sich über den Parallelzweig. Die Energie des Magnetfelds wird dort und in den Lampen abgegeben."
+      ],
+      "beobachtung": "Die Stromstärke fällt nicht sofort auf null, sondern erst steil und dann immer flacher.",
+      "ergebnis": "Das Magnetfeld hat Energie gespeichert. Aus der Fläche unter der Leistungskurve $P(t)$ erhält man $W_{mag} = \\frac{1}{2} L I(0)^2$.",
+      "formel": "W_{mag} = \\frac{1}{2} L I(0)^2",
+      "bild": "physik/ph5-ausschalten.svg",
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 22–23"
+    }
+  ]
+}

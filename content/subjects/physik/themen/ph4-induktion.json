@@ -1,0 +1,327 @@
+{
+  "id": "ph4-induktion",
+  "titel": "Veränderliche elektromagnetische Felder",
+  "bereich": "Felder, Induktion und Wechselspannung",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ph4-induktion-k01",
+      "frage": "Typischer Fehler: „In einer ruhenden Leiterschleife in einem sehr starken, konstanten Magnetfeld entsteht eine große Induktionsspannung.“ Was ist falsch?",
+      "antwort": "Es entsteht gar keine Spannung. Entscheidend ist nicht, wie groß der magnetische Fluss ist, sondern wie schnell er sich ändert. Bei konstantem Feld und ruhender Schleife ändert er sich nicht.",
+      "formel": "|U_{ind}| = n \\cdot \\left|\\frac{\\Delta\\Phi}{\\Delta t}\\right|",
+      "tags": [
+        "Induktion",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 17"
+    },
+    {
+      "id": "ph4-induktion-k02",
+      "frage": "Wann darfst du den magnetischen Fluss mit $\\Phi = B \\cdot A$ berechnen, und was gilt sonst?",
+      "antwort": "Nur wenn das Feld auf der ganzen Fläche gleich stark ist und die Feldlinien senkrecht durch sie gehen. Steht die Fläche schräg, zählt nur ihre Projektion $A_s$ senkrecht zu den Feldlinien. $\\varphi$ ist dabei der Winkel zwischen den Feldlinien und der Senkrechten auf der Fläche.",
+      "formel": "\\Phi = B \\cdot A_s = B \\cdot A \\cdot \\cos\\varphi",
+      "tags": [
+        "Magnetischer Fluss",
+        "Formelwahl"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 17 (Bedingung ergänzt)"
+    },
+    {
+      "id": "ph4-induktion-k03",
+      "frage": "In einer Spule wird der Strom gleichmäßig erhöht, in ihr liegt eine zweite Spule mit einem Spannungsmesser. Was zeigt er währenddessen und danach?",
+      "antwort": "Mit dem Strom wächst die Flussdichte gleichmäßig und damit auch der Fluss durch die zweite Spule. Weil die Änderungsrate konstant ist, zeigt er eine konstante Spannung. Bleibt der Strom danach auf hohem Wert stehen, ist die Spannung null.",
+      "formel": "|U_{ind}| = n \\cdot A_s \\cdot \\left|\\frac{\\Delta B}{\\Delta t}\\right|",
+      "bild": "physik/ph4-flussaenderung.svg",
+      "tags": [
+        "Induktion",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 17"
+    },
+    {
+      "id": "ph4-induktion-k04",
+      "frage": "Die Flussdichte in einer Spule ändert sich um denselben Betrag, aber in der halben Zeit. Was passiert mit der Induktionsspannung?",
+      "antwort": "Sie verdoppelt sich, denn die Änderungsrate des Flusses ist doppelt so groß. Dafür liegt sie auch nur halb so lange an.",
+      "bild": "physik/ph4-flussaenderung.svg",
+      "tags": [
+        "Induktion",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 17–18"
+    },
+    {
+      "id": "ph4-induktion-k05",
+      "frage": "Eine Leiterschleife wird mit konstanter Geschwindigkeit ganz durch ein begrenztes homogenes Magnetfeld geschoben. Wann entsteht eine Spannung?",
+      "antwort": "Nur beim Eintritt und beim Austritt, denn nur dann ändert sich die vom Feld durchsetzte Fläche. Beim Austritt ist sie umgekehrt gepolt, weil der Fluss ab- statt zunimmt. Ist die Schleife ganz im Feld, bleibt der Fluss gleich und die Spannung ist null.",
+      "formel": "|U_{ind}| = n \\cdot B \\cdot \\left|\\frac{\\Delta A_s}{\\Delta t}\\right|",
+      "bild": "physik/ph4-schleife.svg",
+      "tags": [
+        "Induktion",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 18"
+    },
+    {
+      "id": "ph4-induktion-k06",
+      "frage": "$\\vec{B}$ zeigt in die Zeichenebene hinein. Eine geschlossene Leiterschleife tritt von links in das Feld ein. Welche Kraft wirkt auf ihre vordere (rechte) Kante?",
+      "antwort": "Die mitbewegten Elektronen der Kante werden nach unten getrieben, es fließt ein Strom. Auf diese nach unten strömenden Elektronen wirkt eine Lorentzkraft nach links. Die Schleife wird also gebremst, so wie es die lenzsche Regel verlangt.",
+      "bild": "physik/ph4-schleife.svg",
+      "tags": [
+        "Lenzsche Regel",
+        "Kräfte"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 18 und S. 20"
+    },
+    {
+      "id": "ph4-induktion-k07",
+      "frage": "Ein Leiterstab liegt senkrecht zwischen zwei Schienen (C oben, D unten) und rollt nach rechts. $\\vec{B}$ zeigt in die Zeichenebene hinein. Welches Ende wird negativ?",
+      "antwort": "Das untere Ende D. Die Elektronen im Stab bewegen sich mit nach rechts, die Lorentzkraft treibt sie deshalb nach unten (linke Hand). Bei D entsteht Elektronenüberschuss, bei C Mangel.",
+      "bild": "physik/ph4-leiterstab.svg",
+      "tags": [
+        "Leiterstab",
+        "Kräfte",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 19–20"
+    },
+    {
+      "id": "ph4-induktion-k08",
+      "frage": "In einem bewegten Leiterstab ohne angeschlossenen Stromkreis trennt die Lorentzkraft Ladungen. Warum hört das bald auf?",
+      "antwort": "Die getrennten Ladungen erzeugen im Stab ein elektrisches Feld, das die Elektronen zurückzieht. Sobald diese elektrische Kraft so groß ist wie die Lorentzkraft, wandern keine weiteren Elektronen mehr. Das ist dasselbe Gleichgewicht wie beim Hall-Effekt.",
+      "formel": "e \\cdot \\frac{U_{ind}}{d} = e \\cdot v \\cdot B \\;\\Rightarrow\\; U_{ind} = B \\cdot d \\cdot v",
+      "tags": [
+        "Leiterstab",
+        "Kräfte",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 19–20"
+    },
+    {
+      "id": "ph4-induktion-k09",
+      "frage": "Wann darfst du die Spannung an einem bewegten Leiter mit $U_{ind} = B \\cdot d \\cdot v$ berechnen?",
+      "antwort": "Wenn der Stab, seine Geschwindigkeit und die Feldlinien paarweise senkrecht aufeinander stehen und das Feld homogen und zeitlich konstant ist. $d$ ist nur das Stück des Stabs, das im Feld liegt und zum Stromkreis gehört. Bewegt sich der Stab parallel zu den Feldlinien, ist die Spannung null.",
+      "formel": "|U_{ind}| = B \\cdot d \\cdot v",
+      "tags": [
+        "Leiterstab",
+        "Formelwahl"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 19 (Bedingung ergänzt)"
+    },
+    {
+      "id": "ph4-induktion-k10",
+      "frage": "Ein Leiterstab bewegt sich im Magnetfeld, sein unteres Ende ist negativ. Was ändert sich, wenn man nur die Bewegungsrichtung umkehrt, und was, wenn man zusätzlich $\\vec{B}$ umpolt?",
+      "antwort": "Kehrt man nur die Bewegung um, dreht sich die Lorentzkraft um und das obere Ende wird negativ. Polt man auch das Feld um, dreht sie sich noch einmal um, unten ist wieder negativ. Der Betrag der Spannung bleibt in allen Fällen gleich.",
+      "tags": [
+        "Leiterstab",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 19"
+    },
+    {
+      "id": "ph4-induktion-k11",
+      "frage": "Ein Leiterstab rollt nach rechts durch ein Feld, das in die Zeichenebene hinein zeigt. Er ist über Schienen mit einem Gerät verbunden. Warum wird er langsamer, wenn man ihn nicht anschiebt?",
+      "antwort": "Im geschlossenen Kreis fließen Elektronen im Stab nach unten. Auf diesen Strom wirkt im Magnetfeld eine Kraft nach links, also gegen die Bewegung. Sie bremst den Stab.",
+      "formel": "F = B \\cdot I \\cdot d",
+      "bild": "physik/ph4-lenz-leiterstab.svg",
+      "tags": [
+        "Leiterstab",
+        "Lenzsche Regel",
+        "Kräfte"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 20"
+    },
+    {
+      "id": "ph4-induktion-k12",
+      "frage": "Ein Leiterstab soll mit konstanter Geschwindigkeit durch ein Magnetfeld rollen und dabei ein Gerät versorgen. Woher kommt die elektrische Energie?",
+      "antwort": "Von dem, der den Stab schiebt. Er muss ständig mit einer Kraft gegen die bremsende magnetische Kraft arbeiten. Ohne Reibung ist diese mechanische Arbeit genau so groß wie die Energie, die an das Gerät abgegeben wird.",
+      "formel": "F \\cdot v \\cdot \\Delta t = I \\cdot B \\cdot d \\cdot v \\cdot \\Delta t = U_{ind} \\cdot I \\cdot \\Delta t",
+      "tags": [
+        "Leiterstab",
+        "Lenzsche Regel",
+        "Energie"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 20"
+    },
+    {
+      "id": "ph4-induktion-k13",
+      "frage": "Ein Leiterstab rollt reibungsfrei durch ein homogenes Magnetfeld. Was ändert sich, wenn man den Schalter im Stromkreis öffnet?",
+      "antwort": "Er rollt mit konstanter Geschwindigkeit weiter und wird nicht mehr gebremst. Die Spannung liegt zwar noch an, aber ohne geschlossenen Kreis fließt kein Strom. Ohne Strom gibt es keine bremsende Kraft und es wird keine Energie abgegeben.",
+      "tags": [
+        "Leiterstab",
+        "Lenzsche Regel",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 20"
+    },
+    {
+      "id": "ph4-induktion-k14",
+      "frage": "Warum muss der Induktionsstrom im Leiterstab so gerichtet sein, dass er die Bewegung bremst und nicht beschleunigt?",
+      "antwort": "Bei umgekehrter Richtung würde die Kraft den Stab schneller machen. Dadurch stiegen Spannung und Strom, und er würde noch stärker beschleunigt. Man bekäme Energie aus dem Nichts, das widerspricht der Energieerhaltung.",
+      "tags": [
+        "Lenzsche Regel",
+        "Energie",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 20"
+    },
+    {
+      "id": "ph4-induktion-k15",
+      "frage": "Typischer Fehler: Beim Leiterstab im geschlossenen Stromkreis werden zwei magnetische Kräfte verwechselt. Welche sind das?",
+      "antwort": "Weil sich der Stab bewegt, wirkt auf die Elektronen eine Kraft längs des Stabs, sie erzeugt Spannung und Strom. Weil dieser Strom fließt, wirkt eine zweite Kraft quer zum Stab, sie bremst ihn. Die erste gibt es auch bei offenem Schalter dauerhaft, die zweite nicht.",
+      "bild": "physik/ph4-lenz-leiterstab.svg",
+      "tags": [
+        "Leiterstab",
+        "typischer Fehler",
+        "Kräfte"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 20"
+    },
+    {
+      "id": "ph4-induktion-k16",
+      "frage": "In eine Spule, durch die ein konstanter Strom fließt, schiebt man einen Eisenkern. Warum sinkt die Stromstärke für kurze Zeit?",
+      "antwort": "Der Eisenkern erhöht den magnetischen Fluss durch die Spule. Die Änderung induziert eine Spannung, die dem Anwachsen entgegenwirkt, also der angelegten Spannung entgegen gerichtet ist. Ruht der Kern, ändert sich nichts mehr und der alte Strom fließt wieder.",
+      "formel": "I(t) = \\frac{U_1 - n \\cdot \\dot\\Phi(t)}{R}",
+      "bild": "physik/ph4-eisenkern.svg",
+      "tags": [
+        "Lenzsche Regel",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 21"
+    },
+    {
+      "id": "ph4-induktion-k17",
+      "frage": "Was passiert mit der Stromstärke, wenn man den Eisenkern wieder aus der stromdurchflossenen Spule herauszieht?",
+      "antwort": "Sie steigt kurzzeitig über den normalen Wert. Der Fluss nimmt jetzt ab, $\\dot\\Phi$ ist negativ und $U_{ind} = -n \\cdot \\dot\\Phi$ damit positiv. Die Induktionsspannung hilft der angelegten Spannung und wirkt so dem Absinken des Flusses entgegen.",
+      "formel": "U_{ind} = -n \\cdot \\dot\\Phi(t)",
+      "bild": "physik/ph4-eisenkern.svg",
+      "tags": [
+        "Lenzsche Regel",
+        "Was-wäre-wenn",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 21"
+    },
+    {
+      "id": "ph4-induktion-k18",
+      "frage": "Typischer Fehler: „Nach der lenzschen Regel ist der Induktionsstrom immer dem ursprünglichen Strom entgegengesetzt.“ Was ist richtig?",
+      "antwort": "Er wirkt nicht dem Strom oder dem Feld entgegen, sondern der Änderung des Flusses. Wächst der Fluss, schwächt er ihn, nimmt der Fluss ab, stützt er ihn. Beim Abnehmen fließt er also in dieselbe Richtung wie der ursprüngliche Strom.",
+      "tags": [
+        "Lenzsche Regel",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 20–21"
+    },
+    {
+      "id": "ph4-induktion-k19",
+      "frage": "Ladungen können durch Induktion auf zwei Arten angetrieben werden. Was treibt sie an, wenn sich ein Leiter im konstanten Feld bewegt, und was, wenn sich nur das Feld ändert?",
+      "antwort": "Im bewegten Leiter ist es die Lorentzkraft, denn die Ladungen bewegen sich mit ihm durch das Feld. Ändert sich die Flussdichte bei ruhendem Leiter, entstehen geschlossene elektrische Wirbelfelder, deren elektrische Kraft auch auf ruhende Ladungen wirkt.",
+      "tags": [
+        "Induktion",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 17 und S. 19"
+    },
+    {
+      "id": "ph4-induktion-k20",
+      "frage": "Wann genügt $\\left|U_{ind}\\right| = n \\cdot \\frac{\\Delta\\Phi}{\\Delta t}$ und wann brauchst du die Ableitung $\\dot\\Phi(t)$?",
+      "antwort": "Der Differenzenquotient liefert den genauen Wert nur, wenn sich der Fluss gleichmäßig ändert, sonst nur den Mittelwert über $\\Delta t$. Für den Momentanwert braucht man die Ableitung. Ändern sich $B$ und $A_s$ gleichzeitig, gilt die Produktregel.",
+      "formel": "U_{ind}(t) = -n \\cdot \\left(\\dot B \\cdot A_s + B \\cdot \\dot A_s\\right)",
+      "tags": [
+        "Induktion",
+        "Formelwahl"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 18–19 (Bedingung ergänzt)"
+    }
+  ],
+  "aufgaben": [],
+  "versuche": [
+    {
+      "id": "ph4-induktion-v01",
+      "titel": "Induktion durch ein veränderliches Magnetfeld",
+      "ziel": "Untersuchen, wie die Induktionsspannung von der Änderung der Flussdichte abhängt.",
+      "aufbau": [
+        "felderzeugende Spule an einer regelbaren Stromquelle",
+        "zweite Spule mit $n$ Windungen und Fläche $A_s$ im Inneren der ersten",
+        "Spannungsmesser an der zweiten Spule"
+      ],
+      "ablauf": [
+        "Die Erregerstromstärke wird gleichmäßig erhöht. Dadurch steigt die Flussdichte proportional zur Zeit, $\\frac{\\Delta B}{\\Delta t}$ ist konstant.",
+        "Weil die Fläche gleich bleibt, ist auch $\\frac{\\Delta\\Phi}{\\Delta t}$ konstant. Man liest die Induktionsspannung ab.",
+        "Man wiederholt den Versuch mit schnellerem Anstieg, also kleinerem $\\Delta t$.",
+        "Man wiederholt ihn mit anderer Windungszahl $n$.",
+        "Zum Schluss hält man den Strom konstant."
+      ],
+      "beobachtung": "Beim gleichmäßigen Anstieg ist die Spannung konstant. Sie ist umso größer, je schneller sich die Flussdichte ändert und je mehr Windungen die Spule hat. Bei konstantem Strom ist sie null.",
+      "ergebnis": "Der Betrag der Spannung ist proportional zu $n$ und zur Änderungsrate des Flusses.",
+      "formel": "|U_{ind}| = n \\cdot \\frac{\\Delta B}{\\Delta t} \\cdot A_s",
+      "bild": "physik/ph4-flussaenderung.svg",
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 17"
+    },
+    {
+      "id": "ph4-induktion-v02",
+      "titel": "Leiterschleife wird in ein Magnetfeld geschoben",
+      "ziel": "Zeigen, dass auch eine Änderung der durchsetzten Fläche eine Spannung induziert.",
+      "aufbau": [
+        "homogenes, zeitlich konstantes Magnetfeld mit begrenzter Ausdehnung",
+        "Leiterschleife senkrecht zu den Feldlinien",
+        "Spannungsmesser"
+      ],
+      "ablauf": [
+        "Die Schleife taucht mit einer Kante in das Feld ein. Die durchsetzte Fläche und der Fluss sind noch klein.",
+        "Man schiebt sie weiter, Fläche und Fluss wachsen. Währenddessen wird eine Spannung angezeigt.",
+        "Man wiederholt den Vorgang schneller, die gleiche Flussänderung geschieht in kürzerer Zeit."
+      ],
+      "beobachtung": "Je schneller die Schleife eintaucht, desto größer ist die Spannung.",
+      "ergebnis": "Bei konstantem $B$ ist die Spannung proportional zur Änderungsrate der durchsetzten Fläche.",
+      "formel": "|U_{ind}| = n \\cdot B \\cdot \\frac{\\Delta A_s}{\\Delta t}",
+      "bild": "physik/ph4-schleife.svg",
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 18"
+    },
+    {
+      "id": "ph4-induktion-v03",
+      "titel": "Leiterstab auf Schienen",
+      "ziel": "Ursache der Induktionsspannung und die lenzsche Regel an einem bewegten Stab erklären.",
+      "aufbau": [
+        "zwei parallele Schienen im Abstand $d$",
+        "beweglicher Leiterstab CD, der reibungsfrei rollt",
+        "homogenes Magnetfeld senkrecht zur Schienenebene, in der Skizze in die Zeichenebene hinein",
+        "Gerät G und Schalter S zwischen den Schienen"
+      ],
+      "ablauf": [
+        "Der Stab wird nach rechts in Bewegung gesetzt.",
+        "Auf die mitbewegten Elektronen wirkt die Lorentzkraft von C nach D. D wird negativ, C positiv.",
+        "Schalter offen: Die Elektronen fließen nur kurz, bis die elektrische Kraft der getrennten Ladungen die Lorentzkraft ausgleicht. Danach ist $I = 0$ und der Stab rollt mit konstanter Geschwindigkeit weiter.",
+        "Schalter geschlossen: Es fließt dauernd ein Strom durch Stab und Gerät.",
+        "Auf den stromdurchflossenen Stab wirkt nun die Kraft $F = B \\cdot I \\cdot d$ nach links, gegen die Bewegung.",
+        "Um die Geschwindigkeit zu halten, muss man den Stab mit gleich großer Kraft schieben."
+      ],
+      "beobachtung": "Bei geschlossenem Schalter arbeitet das Gerät und der Stab wird gebremst, bei offenem Schalter nicht.",
+      "ergebnis": "Die mechanische Arbeit wird vollständig in elektrische Energie umgewandelt. Der Induktionsstrom wirkt seiner Ursache entgegen (lenzsche Regel), sonst hätte man ein Perpetuum mobile.",
+      "formel": "|U_{ind}| = B \\cdot d \\cdot v",
+      "bild": "physik/ph4-lenz-leiterstab.svg",
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 19–20"
+    },
+    {
+      "id": "ph4-induktion-v04",
+      "titel": "Eisenkern in einer stromdurchflossenen Spule",
+      "ziel": "Zeigen, wie eine Induktionsspannung mit einer schon anliegenden Spannung zusammenwirkt.",
+      "aufbau": [
+        "Spule mit Widerstand $R$ an der Gleichspannung $U_1$",
+        "Strommesser",
+        "Eisenkern"
+      ],
+      "ablauf": [
+        "Vor dem Versuch fließt der konstante Strom $I = \\frac{U_1}{R}$.",
+        "Der Eisenkern wird in die Spule geschoben. Dadurch steigt der magnetische Fluss.",
+        "Die Flussänderung induziert eine Spannung, die $U_1$ entgegenwirkt. Der Strom sinkt.",
+        "Der Kern ruht in der Spule. Der Fluss ändert sich nicht mehr, der Strom hat wieder den alten Wert.",
+        "Der Kern wird herausgezogen. Der Fluss sinkt, die induzierte Spannung unterstützt $U_1$, der Strom steigt kurz."
+      ],
+      "beobachtung": "Beim Hineinschieben sinkt die Stromstärke kurzzeitig, beim Herausziehen steigt sie kurzzeitig.",
+      "ergebnis": "Die Induktionsspannung wirkt immer der Flussänderung entgegen. Das Minuszeichen im Induktionsgesetz drückt genau das aus.",
+      "formel": "I(t) = \\frac{U_1 - n \\cdot \\dot\\Phi(t)}{R}",
+      "bild": "physik/ph4-eisenkern.svg",
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 21"
+    }
+  ]
+}
