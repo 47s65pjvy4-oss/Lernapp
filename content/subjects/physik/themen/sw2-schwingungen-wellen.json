@@ -1,0 +1,142 @@
+{
+  "id": "sw2-schwingungen-wellen",
+  "titel": "Schwingungen und Wellen",
+  "bereich": "Schwingungen und Wellen",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "sw2-schwingungen-wellen-k01",
+      "frage": "Eine Wasserwelle läuft an einem schwimmenden Korken vorbei. Warum treibt sie ihn nicht mit sich fort?",
+      "antwort": "Eine Welle transportiert Energie, aber keine Materie. Jedes Teilchen schwingt nur um seine Ruhelage und regt das nächste zeitlich verzögert zur gleichen Bewegung an. Der Korken bewegt sich deshalb im Wesentlichen auf und ab.",
+      "tags": [
+        "Welle",
+        "Energie"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 5"
+    },
+    {
+      "id": "sw2-schwingungen-wellen-k02",
+      "frage": "Typischer Fehler: „Nur Querwellen sind fortschreitende Wellen.“ Worin unterscheiden sich Quer- und Längswellen wirklich?",
+      "antwort": "In der Schwingungsrichtung der Teilchen: bei der Querwelle quer zur Ausbreitung, bei der Längswelle entlang der Ausbreitung. Fortschreiten können beide, zum Beispiel ist Schall in Luft eine fortschreitende Längswelle.",
+      "bild": "physik/sw2-wellenarten.svg",
+      "tags": [
+        "Welle",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 5–6"
+    },
+    {
+      "id": "sw2-schwingungen-wellen-k03",
+      "frage": "Ortsdiagramm und Zeitdiagramm einer Welle sehen beide wie eine Sinuskurve aus. Was zeigt welches?",
+      "antwort": "Das Ortsdiagramm ist ein Foto: alle Teilchen zu einem Zeitpunkt, der Abstand zweier Berge ist die Wellenlänge $\\lambda$. Das Zeitdiagramm verfolgt ein einziges Teilchen, der Abstand zweier Maxima ist die Periodendauer $T$. Deshalb immer zuerst die Achse prüfen.",
+      "bild": "physik/sw2-diagramme.svg",
+      "tags": [
+        "Welle",
+        "Diagramme",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 5"
+    },
+    {
+      "id": "sw2-schwingungen-wellen-k04",
+      "frage": "Eine Querwelle läuft nach rechts. Ein Teilchen P liegt etwas rechts von einem Wellenberg. In welche Richtung bewegt es sich gerade?",
+      "antwort": "Nach oben. Der Berg läuft nach rechts und kommt gleich bei P an, also muss P steigen. P macht verzögert das nach, was das linke Nachbarteilchen vorher gemacht hat.",
+      "bild": "physik/sw2-momentbild.svg",
+      "tags": [
+        "Welle",
+        "Diagramme",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 5"
+    },
+    {
+      "id": "sw2-schwingungen-wellen-k05",
+      "frage": "Du verdoppelst die Frequenz des Erregers, das Medium bleibt gleich. Was passiert mit der Wellenlänge?",
+      "antwort": "Sie halbiert sich. Die Ausbreitungsgeschwindigkeit ist hier durch das Medium festgelegt und bleibt gleich. In der halben Periodendauer kommt die Welle nur halb so weit.",
+      "formel": "c = \\lambda \\cdot f",
+      "tags": [
+        "Welle",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 5 (Bedingung ergänzt)"
+    },
+    {
+      "id": "sw2-schwingungen-wellen-k06",
+      "frage": "Zwei gleiche Wellen starten gleichphasig und laufen in dieselbe Richtung, eine ist um $\\frac{\\lambda}{2}$ zurück. Was entsteht?",
+      "antwort": "Der Gangunterschied $\\frac{\\lambda}{2}$ entspricht der Phasendifferenz $\\pi$: Berg trifft auf Tal. Die Wellen schwächen sich überall, die Interferenz ist destruktiv. Ganz ausgelöscht wird nur, wenn beide Amplituden gleich groß sind.",
+      "formel": "\\Delta\\varphi = 2\\pi \\cdot \\frac{\\delta}{\\lambda}",
+      "bild": "physik/sw2-gangunterschied.svg",
+      "tags": [
+        "Interferenz",
+        "Phase"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 5 (Bedingung ergänzt)"
+    },
+    {
+      "id": "sw2-schwingungen-wellen-k07",
+      "frage": "Warum bildet sich auf einer beidseitig eingespannten Saite nur bei bestimmten Frequenzen eine stehende Welle?",
+      "antwort": "An beiden festen Enden muss ein Knoten liegen, und Knoten haben den Abstand $\\frac{\\lambda}{2}$. Also muss ein ganzzahliges Vielfaches von $\\frac{\\lambda}{2}$ genau auf die Länge $l$ passen. Zu diesen Wellenlängen gehören die Eigenfrequenzen.",
+      "formel": "l = k \\cdot \\frac{\\lambda_k}{2} \\;\\Rightarrow\\; f_k = k \\cdot \\frac{c}{2l}",
+      "bild": "physik/sw2-saite.svg",
+      "tags": [
+        "Stehende Welle",
+        "Eigenfrequenz"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 6"
+    },
+    {
+      "id": "sw2-schwingungen-wellen-k08",
+      "frage": "Eine Saite wird mit einer ihrer Eigenfrequenzen angeregt. Warum wächst die Amplitude stark an, aber nicht unbegrenzt?",
+      "antwort": "Der Erreger führt in jeder Periode im richtigen Takt Energie zu, deshalb wächst die Amplitude (Resonanz). Mit der Amplitude steigen auch die Verluste durch Reibung und Abstrahlung. Sind Zufuhr und Verluste gleich groß, bleibt sie konstant.",
+      "tags": [
+        "Resonanz",
+        "Energie",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 6 (Bedingung ergänzt)"
+    },
+    {
+      "id": "sw2-schwingungen-wellen-k09",
+      "frage": "Eine Schallwelle läuft mit Überdruck zum offenen Ende eines Rohrs. Warum wird sie dort reflektiert, obwohl keine Wand da ist?",
+      "antwort": "Am offenen Ende dehnt sich die verdichtete Luft plötzlich nach außen aus. Dabei strömt mehr Luft hinaus, als zum Druckausgleich nötig ist, und im Rohr entsteht Unterdruck. Dieser läuft als reflektierte Welle in das Rohr zurück.",
+      "tags": [
+        "Luftsäule",
+        "Reflexion",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 6"
+    },
+    {
+      "id": "sw2-schwingungen-wellen-k10",
+      "frage": "Typischer Fehler: „Am offenen Rohrende ist ein Druckbauch, weil sich die Luft dort stark bewegt.“ Was liegt am offenen und was am geschlossenen Ende?",
+      "antwort": "Am offenen Ende gleicht sich der Druck mit der Außenluft aus: Druckknoten, aber Schnellebauch. Am geschlossenen Ende kann sich die Luft nicht bewegen und staut sich: Schnelleknoten und Druckbauch.",
+      "bild": "physik/sw2-luftsaeule.svg",
+      "tags": [
+        "Luftsäule",
+        "Stehende Welle",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 6"
+    },
+    {
+      "id": "sw2-schwingungen-wellen-k11",
+      "frage": "Licht lässt sich polarisieren, Schall in Luft nicht. Was folgt daraus?",
+      "antwort": "Licht ist eine Querwelle, Schall in Luft eine Längswelle. Quer zur Ausbreitung gibt es viele mögliche Schwingungsrichtungen, ein Filter kann eine davon auswählen. Bei einer Längswelle liegt die Schwingungsrichtung schon fest, es gibt nichts auszuwählen.",
+      "tags": [
+        "Polarisation",
+        "Welle"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 5 und S. 13"
+    },
+    {
+      "id": "sw2-schwingungen-wellen-k12",
+      "frage": "Linear polarisiertes Licht schwingt senkrecht. Was lässt ein Polarisationsfilter mit waagerechter Durchlassrichtung hindurch?",
+      "antwort": "Nichts, dahinter ist es dunkel. Linear polarisiert heißt, dass $\\vec{E}$ in einer festen Richtung quer zur Ausbreitung schwingt. Ein senkrechter Vektor hat keinen waagerechten Anteil, den der Filter durchlassen könnte.",
+      "tags": [
+        "Polarisation"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 13"
+    }
+  ],
+  "aufgaben": []
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 350" width="440" height="350" font-family="Arial, Helvetica, sans-serif" font-size="17">
+<rect width="440" height="350" fill="#fff"/>
+<text x="10.0" y="23.0" fill="#222" text-anchor="start" font-size="17" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Ortsdiagramm: viele Teilchen, ein Zeitpunkt</text>
+<line x1="40.0" y1="85.0" x2="411.0" y2="85.0" stroke="#222" stroke-width="1.8"/>
+<polygon points="420.0,85.0 411.0,89.5 411.0,80.5" fill="#222"/>
+<line x1="40.0" y1="130.0" x2="40.0" y2="49.0" stroke="#222" stroke-width="1.8"/>
+<polygon points="40.0,40.0 44.5,49.0 35.5,49.0" fill="#222"/>
+<text x="28.0" y="53.0" fill="#222" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">s</text>
+<text x="420.0" y="109.0" fill="#222" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">x</text>
+<path d="M40.0 85.0 L43.0 80.7 L46.0 76.5 L49.0 72.5 L52.0 68.6 L55.0 65.0 L58.0 61.7 L61.0 58.8 L64.0 56.3 L67.0 54.2 L70.0 52.7 L73.0 51.6 L76.0 51.1 L79.0 51.1 L82.0 51.6 L85.0 52.7 L88.0 54.2 L91.0 56.3 L94.0 58.8 L97.0 61.7 L100.0 65.0 L103.0 68.6 L106.0 72.5 L109.0 76.5 L112.0 80.7 L115.0 85.0 L118.0 89.3 L121.0 93.5 L124.0 97.5 L127.0 101.4 L130.0 105.0 L133.0 108.3 L136.0 111.2 L139.0 113.7 L142.0 115.8 L145.0 117.3 L148.0 118.4 L151.0 118.9 L154.0 118.9 L157.0 118.4 L160.0 117.3 L163.0 115.8 L166.0 113.7 L169.0 111.2 L172.0 108.3 L175.0 105.0 L178.0 101.4 L181.0 97.5 L184.0 93.5 L187.0 89.3 L190.0 85.0 L193.0 80.7 L196.0 76.5 L199.0 72.5 L202.0 68.6 L205.0 65.0 L208.0 61.7 L211.0 58.8 L214.0 56.3 L217.0 54.2 L220.0 52.7 L223.0 51.6 L226.0 51.1 L229.0 51.1 L232.0 51.6 L235.0 52.7 L238.0 54.2 L241.0 56.3 L244.0 58.8 L247.0 61.7 L250.0 65.0 L253.0 68.6 L256.0 72.5 L259.0 76.5 L262.0 80.7 L265.0 85.0 L268.0 89.3 L271.0 93.5 L274.0 97.5 L277.0 101.4 L280.0 105.0 L283.0 108.3 L286.0 111.2 L289.0 113.7 L292.0 115.8 L295.0 117.3 L298.0 118.4 L301.0 118.9 L304.0 118.9 L307.0 118.4 L310.0 117.3 L313.0 115.8 L316.0 113.7 L319.0 111.2 L322.0 108.3 L325.0 105.0 L328.0 101.4 L331.0 97.5 L334.0 93.5 L337.0 89.3 L340.0 85.0 L343.0 80.7 L346.0 76.5 L349.0 72.5 L352.0 68.6 L355.0 65.0 L358.0 61.7 L361.0 58.8 L364.0 56.3 L367.0 54.2 L370.0 52.7 L373.0 51.6 L376.0 51.1 L379.0 51.1 L382.0 51.6 L385.0 52.7 L388.0 54.2 L391.0 56.3 L394.0 58.8 L397.0 61.7 L400.0 65.0" fill="none" stroke="#1557b0" stroke-width="3"/>
+<line x1="152.5" y1="137.0" x2="85.5" y2="137.0" stroke="#1557b0" stroke-width="2"/>
+<polygon points="77.5,137.0 85.5,133.0 85.5,141.0" fill="#1557b0"/>
+<line x1="152.5" y1="137.0" x2="219.5" y2="137.0" stroke="#1557b0" stroke-width="2"/>
+<polygon points="227.5,137.0 219.5,141.0 219.5,133.0" fill="#1557b0"/>
+<line x1="77.5" y1="51.0" x2="77.5" y2="143.0" stroke="#777" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="227.5" y1="51.0" x2="227.5" y2="143.0" stroke="#777" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="152.0" y="157.0" fill="#1557b0" text-anchor="middle" font-size="19" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">λ</text>
+<text x="10.0" y="198.0" fill="#222" text-anchor="start" font-size="17" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Zeitdiagramm: ein Teilchen, viele Zeitpunkte</text>
+<line x1="40.0" y1="260.0" x2="411.0" y2="260.0" stroke="#222" stroke-width="1.8"/>
+<polygon points="420.0,260.0 411.0,264.5 411.0,255.5" fill="#222"/>
+<line x1="40.0" y1="305.0" x2="40.0" y2="224.0" stroke="#222" stroke-width="1.8"/>
+<polygon points="40.0,215.0 44.5,224.0 35.5,224.0" fill="#222"/>
+<text x="28.0" y="228.0" fill="#222" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">s</text>
+<text x="420.0" y="284.0" fill="#222" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">t</text>
+<path d="M40.0 260.0 L43.0 255.7 L46.0 251.5 L49.0 247.5 L52.0 243.6 L55.0 240.0 L58.0 236.7 L61.0 233.8 L64.0 231.3 L67.0 229.2 L70.0 227.7 L73.0 226.6 L76.0 226.1 L79.0 226.1 L82.0 226.6 L85.0 227.7 L88.0 229.2 L91.0 231.3 L94.0 233.8 L97.0 236.7 L100.0 240.0 L103.0 243.6 L106.0 247.5 L109.0 251.5 L112.0 255.7 L115.0 260.0 L118.0 264.3 L121.0 268.5 L124.0 272.5 L127.0 276.4 L130.0 280.0 L133.0 283.3 L136.0 286.2 L139.0 288.7 L142.0 290.8 L145.0 292.3 L148.0 293.4 L151.0 293.9 L154.0 293.9 L157.0 293.4 L160.0 292.3 L163.0 290.8 L166.0 288.7 L169.0 286.2 L172.0 283.3 L175.0 280.0 L178.0 276.4 L181.0 272.5 L184.0 268.5 L187.0 264.3 L190.0 260.0 L193.0 255.7 L196.0 251.5 L199.0 247.5 L202.0 243.6 L205.0 240.0 L208.0 236.7 L211.0 233.8 L214.0 231.3 L217.0 229.2 L220.0 227.7 L223.0 226.6 L226.0 226.1 L229.0 226.1 L232.0 226.6 L235.0 227.7 L238.0 229.2 L241.0 231.3 L244.0 233.8 L247.0 236.7 L250.0 240.0 L253.0 243.6 L256.0 247.5 L259.0 251.5 L262.0 255.7 L265.0 260.0 L268.0 264.3 L271.0 268.5 L274.0 272.5 L277.0 276.4 L280.0 280.0 L283.0 283.3 L286.0 286.2 L289.0 288.7 L292.0 290.8 L295.0 292.3 L298.0 293.4 L301.0 293.9 L304.0 293.9 L307.0 293.4 L310.0 292.3 L313.0 290.8 L316.0 288.7 L319.0 286.2 L322.0 283.3 L325.0 280.0 L328.0 276.4 L331.0 272.5 L334.0 268.5 L337.0 264.3 L340.0 260.0 L343.0 255.7 L346.0 251.5 L349.0 247.5 L352.0 243.6 L355.0 240.0 L358.0 236.7 L361.0 233.8 L364.0 231.3 L367.0 229.2 L370.0 227.7 L373.0 226.6 L376.0 226.1 L379.0 226.1 L382.0 226.6 L385.0 227.7 L388.0 229.2 L391.0 231.3 L394.0 233.8 L397.0 236.7 L400.0 240.0" fill="none" stroke="#c62828" stroke-width="3"/>
+<line x1="152.5" y1="312.0" x2="85.5" y2="312.0" stroke="#c62828" stroke-width="2"/>
+<polygon points="77.5,312.0 85.5,308.0 85.5,316.0" fill="#c62828"/>
+<line x1="152.5" y1="312.0" x2="219.5" y2="312.0" stroke="#c62828" stroke-width="2"/>
+<polygon points="227.5,312.0 219.5,316.0 219.5,308.0" fill="#c62828"/>
+<line x1="77.5" y1="226.0" x2="77.5" y2="318.0" stroke="#777" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="227.5" y1="226.0" x2="227.5" y2="318.0" stroke="#777" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="152.0" y="332.0" fill="#c62828" text-anchor="middle" font-size="19" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">T</text>
+</svg>
