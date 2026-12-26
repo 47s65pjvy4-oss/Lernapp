@@ -69,7 +69,7 @@
         },
         {
           "titel": "5a) Beurteilung der höheren Spannung (5 BE), Teil 2",
-          "inhalt": "Die Formel liefert eine Geschwindigkeit von etwa 28 % der Lichtgeschwindigkeit. Das liegt deutlich über 10 %, die nichtrelativistische Rechnung ist dann nur noch eine grobe Näherung. Urteil: Der Strahl wird energiereicher, der Ausschlag aber viel kleiner, und für genaue Werte reichen die Formeln nicht mehr. Ohne Anpassung von $U_y$ ist der Vorschlag ungeeignet. Bewertung: 1 BE für die Geschwindigkeit, 1 BE für die Grenze der Formel, 1 BE für ein begründetes Urteil.",
+          "inhalt": "Die klassische Formel liefert etwa 28 % der Lichtgeschwindigkeit. Das liegt über der üblichen Grenze von 10 %, die klassische Rechnung gibt die Geschwindigkeit hier um etwa 3 % zu groß an. Urteil: Für eine Abschätzung darf man mit den bisherigen Formeln weiterrechnen, für genaue Werte muss man relativistisch rechnen. Der Strahl wird energiereicher, der Ausschlag aber viel kleiner. Ohne Anpassung von $U_y$ ist der Vorschlag deshalb ungeeignet. Bewertung: 1 BE für die Geschwindigkeit, 1 BE für die Grenze der Formel, 1 BE für ein begründetes Urteil.",
           "formel": "v = \\sqrt{\\frac{2 e \\cdot 20\\,000\\,\\text{V}}{m}} \\approx 8{,}4 \\cdot 10^{7}\\,\\frac{\\text{m}}{\\text{s}} \\approx 0{,}28\\,c"
         },
         {
@@ -82,7 +82,7 @@
           "formel": "B = \\frac{E}{v} = \\frac{1{,}0 \\cdot 10^{4}\\,\\frac{\\text{V}}{\\text{m}}}{2{,}65 \\cdot 10^{7}\\,\\frac{\\text{m}}{\\text{s}}} \\approx 3{,}8 \\cdot 10^{-4}\\,\\text{T} = 0{,}38\\,\\text{mT}"
         }
       ],
-      "ergebnis": "1b) $v \\approx 2{,}65 \\cdot 10^{7}\\,\\frac{\\text{m}}{\\text{s}}$; 2a) Feld nach unten, Kraft nach oben; 2c) $y = 2{,}0\\,\\text{mm}$; 3a) $Y \\sim U_y$, $1{,}1\\,\\text{cm}$; 4a) nach oben; 5a) Ausschlag auf ein Zehntel, $v \\approx 0{,}28\\,c$; 5b) $B \\approx 0{,}38\\,\\text{mT}$, in die Zeichenebene hinein.",
+      "ergebnis": "1b) $v \\approx 2{,}65 \\cdot 10^{7}\\,\\frac{\\text{m}}{\\text{s}}$; 2a) Feld nach unten, Kraft nach oben; 2c) $y = 2{,}0\\,\\text{mm}$; 3a) $Y \\sim U_y$, $1{,}1\\,\\text{cm}$; 4a) nach oben; 5a) Ausschlag auf ein Zehntel, klassisch $v \\approx 0{,}28\\,c$ (etwa 3 % zu groß); 5b) $B \\approx 0{,}38\\,\\text{mT}$, in die Zeichenebene hinein.",
       "bild": "physik/ph8-a01-elektronenstrahl.svg",
       "quelle": "Eigene Aufgabe zu Physik_Abitur_Zusammenfassung.pdf, S. 4–5, 11, 13 und 16"
     },
@@ -336,7 +336,7 @@
         },
         {
           "titel": "3c) Wahl des Materials (3 BE)",
-          "inhalt": "Bei gleicher Stromstärke bewegen sich die Elektronen umso langsamer, je mehr es davon gibt. Langsame Elektronen erfahren nur eine kleine Lorentzkraft, dann genügt schon eine winzige Hallspannung für das Gleichgewicht. In Kupfer ist die Elektronendichte fast $10^{8}$-mal so groß, die Hallspannung läge bei nur etwa $2{,}5 \\cdot 10^{-11}\\,\\text{V}$ und wäre praktisch nicht messbar. Bewertung: 1 BE für die kleinere Geschwindigkeit, 1 BE für die kleinere Lorentzkraft, 1 BE für die Folge für die Messung.",
+          "inhalt": "Bei gleicher Stromstärke bewegen sich die Elektronen umso langsamer, je mehr es davon gibt. Langsame Elektronen erfahren nur eine kleine Lorentzkraft, dann genügt schon eine winzige Hallspannung für das Gleichgewicht. In Kupfer ist die Elektronendichte rund $6 \\cdot 10^{7}$-mal so groß, die Hallspannung läge bei nur etwa $2{,}5 \\cdot 10^{-11}\\,\\text{V}$ und wäre praktisch nicht messbar. Bewertung: 1 BE für die kleinere Geschwindigkeit, 1 BE für die kleinere Lorentzkraft, 1 BE für die Folge für die Messung.",
           "formel": "U_H \\sim \\frac{1}{n_e}"
         },
         {
