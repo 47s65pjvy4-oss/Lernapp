@@ -180,6 +180,104 @@
       "ergebnis": "1a) K negativ, A positiv, Feld nach links, Kraft nach rechts; 1b) $v \\approx 1{,}45 \\cdot 10^7\\,\\text{m/s}$; 1c) $v \\approx 0{,}048\\,c$, Abweichung etwa $0{,}1\\,\\%$; 2a) $\\lambda \\approx 50\\,\\text{pm}$; 2b) $d \\approx 60\\,\\mu\\text{m}$; 2c) Messung passt zur Rechnung; 3a) Ablenkung nach unten, Betrag von $v$ bleibt gleich; 3b) $r \\approx 830\\,\\text{m}$, $s \\approx 54{,}5\\,\\mu\\text{m}$; 3c) konstantes Feld verschiebt das Muster, Wechselfeld verwischt es; 4a) einzelner Treffer zufällig, Verteilung $|\\psi|^2$ festgelegt; 4b) keine Streifen mehr; 4c) $\\Delta p_x \\approx 1{,}1 \\cdot 10^{-26}\\,\\text{kg}\\cdot\\text{m/s}$, etwa $0{,}25\\,\\text{mm}$, bei $20\\,\\text{nm}$ dreimal so breit; 5a) beide Aussagen falsch.",
       "bild": "physik/qk-a02-doppelspalt.svg",
       "quelle": "Eigene Aufgabe zu Physik_Abitur_Quantenphysik.pdf, S. 3–5; Physik_Abitur_Zusammenfassung.pdf, S. 5, S. 11, S. 13 und S. 16; Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 9–11 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk-abituraufgaben-a03",
+      "titel": "Licht aus einem Gasnebel",
+      "aufgabe": "Ein Forschungsteam untersucht einen Nebel aus Wasserstoffgas. Ein heißer Stern beleuchtet ihn mit sichtbarem Licht und viel UV-Strahlung. Teleskop 1 nimmt das Licht auf, das der Nebel zur Seite aussendet. Teleskop 2 beobachtet den Stern durch eine zweite, kalte Wolke aus atomarem Wasserstoff.\n\nMaterialien:\nM1: Anordnung der Beobachtung\nM2: Spektrum des Nebels im sichtbaren Bereich\nM3: $|\\psi(r)|^2$ und $4\\pi r^2 \\cdot |\\psi(r)|^2$ für das Wasserstoffatom im Grundzustand\n\n1 Das Licht des Nebels\n1a) Beschreiben Sie, wie eine helle Linie im Spektrum des Nebels entsteht, und erklären Sie, warum man einzelne Linien und kein durchgehendes Farbband sieht. (3 BE)\n1b) Berechnen Sie die Energien $W_1$ bis $W_4$ des Wasserstoffatoms und skizzieren Sie das Niveauschema mit der Linie $W = 0$. (4 BE)\n1c) Ordnen Sie den Linien A und B aus M2 rechnerisch je einen Quantensprung zu. Alle vier Linien gehören zur selben Serie. Erklären Sie, was das für die Quantensprünge bedeutet. (4 BE)\n\n2 Licht des Sterns trifft auf Wasserstoff\n2a) Der Stern sendet auch UV-Strahlung mit $\\lambda = 70\\,\\text{nm}$ aus. Zeigen Sie, dass ein solches Photon ein Wasserstoffatom im Grundzustand ionisieren kann, und bestimmen Sie die kinetische Energie des frei gewordenen Elektrons. (3 BE)\n2b) Erklären Sie, warum Wasserstoff im Grundzustand unterhalb von etwa $91\\,\\text{nm}$ nicht nur einzelne Wellenlängen, sondern alle Wellenlängen absorbieren kann. (2 BE)\n2c) In der kalten Wolke sind alle Atome im Grundzustand. Begründen Sie, warum diese Atome weder blaues Licht mit $460\\,\\text{nm}$ noch Licht der Linie A absorbieren. Untersuchen Sie, was sich ändert, wenn viele Atome im Niveau $n = 2$ sind. (4 BE)\n\n3 Das Elektron im Grundzustand\n3a) Beschreiben Sie die beiden Kurven in M3. Geben Sie jeweils an, wo das Maximum liegt. (3 BE)\n3b) Erklären Sie, warum die beiden Maxima an verschiedenen Stellen liegen. (2 BE)\n3c) In einem alten Buch steht: „Das Elektron kreist im Abstand $0{,}053\\,\\text{nm}$ um den Kern.“ Beurteilen Sie die Aussage mit M3 und der Unbestimmtheitsrelation. (4 BE)\n\n4 Ein einfaches Modell: der Potenzialtopf\n4a) Leiten Sie die Energien $W_n = \\frac{n^2 \\cdot h^2}{8 \\cdot m_e \\cdot L^2}$ für ein Elektron im linearen Potenzialtopf der Breite $L$ her. Nennen Sie die Voraussetzungen. (4 BE)\n4b) Der Sprung von $n = 2$ nach $n = 1$ soll im Topf dieselbe Energie haben wie im Wasserstoffatom, also $10{,}2\\,\\text{eV}$. Berechnen Sie die nötige Breite $L$. [Kontrollwert: $0{,}33\\,\\text{nm}$] (2 BE)\n4c) Vergleichen Sie für diesen Topf und das Wasserstoffatom die Abstände benachbarter Niveaus bis $n = 4$. Beurteilen Sie, ob das Topfmodell das Spektrum des Nebels beschreibt, und begründen Sie, warum die Formel aus 4a für das Wasserstoffatom nicht gilt. (5 BE)",
+      "gegeben": "$h = 6{,}626 \\cdot 10^{-34}\\,\\text{Js}$, $c = 2{,}998 \\cdot 10^8\\,\\frac{\\text{m}}{\\text{s}}$, $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, $m_e = 9{,}109 \\cdot 10^{-31}\\,\\text{kg}$, Ionisierungsenergie von Wasserstoff im Grundzustand $13{,}6\\,\\text{eV}$",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "1a) Entstehung der Linien (3 BE)",
+          "inhalt": "Die Strahlung des Sterns regt Atome im Nebel an oder ionisiert sie. Bei einem Quantensprung auf ein tieferes Niveau gibt das Atom die Energiedifferenz als ein Photon ab. Gebundene Elektronen haben nur bestimmte Energien, also gibt es nur bestimmte Differenzen $\\Delta W$. Zu jeder Differenz gehört genau eine Wellenlänge, deshalb sieht man einzelne Linien. Bewertung: 1 BE für die Anregung und den Sprung nach unten, 1 BE für das Photon mit der Energiedifferenz, 1 BE für die Folgerung aus den festen Niveaus.",
+          "formel": "\\lambda = \\frac{h \\cdot c}{\\Delta W}"
+        },
+        {
+          "titel": "1b) Energien und Niveauschema (4 BE), Teil 1",
+          "inhalt": "Die Energien sind negativ, weil das Elektron gebunden ist. Bewertung: 1 BE für den Ansatz, 1 BE für die vier Werte.",
+          "formel": "W_n = -\\frac{13{,}6\\,\\text{eV}}{n^2}: \\quad W_1 = -13{,}6\\,\\text{eV}, \\; W_2 = -3{,}40\\,\\text{eV}, \\; W_3 \\approx -1{,}51\\,\\text{eV}, \\; W_4 = -0{,}85\\,\\text{eV}"
+        },
+        {
+          "titel": "1b) Energien und Niveauschema (4 BE), Teil 2",
+          "inhalt": "Die Energieachse zeigt nach oben, ganz oben liegt gestrichelt $W = 0$ (Elektron frei). Mit $1\\,\\text{cm}$ für $2\\,\\text{eV}$ liegen die waagerechten Linien $6{,}8\\,\\text{cm}$ ($n = 1$), $1{,}7\\,\\text{cm}$ ($n = 2$), $0{,}8\\,\\text{cm}$ ($n = 3$) und $0{,}4\\,\\text{cm}$ ($n = 4$) unter der Nulllinie. Bewertung: 1 BE für Achse, Nulllinie und beschriftete Niveaus, 1 BE für die nach oben kleiner werdenden Abstände."
+        },
+        {
+          "titel": "1c) Zuordnung der Linien (4 BE), Teil 1",
+          "inhalt": "Aus den Wellenlängen folgen die Photonenenergien. Sie werden mit den Differenzen der Niveaus aus 1b verglichen. Bewertung: 1 BE für beide Photonenenergien.",
+          "formel": "W_A = \\frac{h \\cdot c}{656\\,\\text{nm}} \\approx 1{,}89\\,\\text{eV}, \\quad W_B = \\frac{h \\cdot c}{486\\,\\text{nm}} \\approx 2{,}55\\,\\text{eV}"
+        },
+        {
+          "titel": "1c) Zuordnung der Linien (4 BE), Teil 2",
+          "inhalt": "Linie A gehört zum Sprung von $n = 3$ nach $n = 2$, Linie B zum Sprung von $n = 4$ nach $n = 2$. Eine Serie ist durch ihr Zielniveau festgelegt. Alle vier Linien enden also auf $n = 2$ und gehören zur Balmer-Serie, nur das Startniveau ist verschieden. Bewertung: 1 BE für Linie A, 1 BE für Linie B, 1 BE für das gemeinsame Zielniveau.",
+          "formel": "W_3 - W_2 \\approx 1{,}89\\,\\text{eV}, \\quad W_4 - W_2 = 2{,}55\\,\\text{eV}"
+        },
+        {
+          "titel": "2a) Ionisierung (3 BE)",
+          "inhalt": "Zum Ionisieren aus dem Grundzustand sind $13{,}6\\,\\text{eV}$ nötig. Das Photon hat mehr Energie, also kann es das Atom ionisieren. Den Rest erhält das Elektron als kinetische Energie, der winzige Anteil des Kerns ist vernachlässigt. Bewertung: 1 BE für die Photonenenergie, 1 BE für den Vergleich mit der Ionisierungsenergie, 1 BE für die kinetische Energie.",
+          "formel": "W_{Ph} = \\frac{h \\cdot c}{70\\,\\text{nm}} \\approx 17{,}7\\,\\text{eV}, \\quad W_{kin} = 17{,}7\\,\\text{eV} - 13{,}6\\,\\text{eV} = 4{,}1\\,\\text{eV}"
+        },
+        {
+          "titel": "2b) Grenzkontinuum (2 BE)",
+          "inhalt": "Bei etwa $91\\,\\text{nm}$ hat das Photon genau $13{,}6\\,\\text{eV}$, bei kleinerer Wellenlänge mehr. Das Elektron ist nach der Absorption frei ($W > 0$). Für ein freies Elektron gibt es keine Randbedingungen und damit keine festen Niveaus, jede Energie ist möglich. Bewertung: 1 BE für das freie Elektron ab $13{,}6\\,\\text{eV}$, 1 BE für die fehlende Quantisierung.",
+          "formel": "\\lambda = \\frac{h \\cdot c}{13{,}6\\,\\text{eV}} \\approx 91{,}2\\,\\text{nm}"
+        },
+        {
+          "titel": "2c) Absorption in der kalten Wolke (4 BE), Teil 1",
+          "inhalt": "Aus dem Grundzustand braucht schon der kleinste Sprung (nach $n = 2$) $10{,}2\\,\\text{eV}$. Die Photonen haben nur $2{,}70\\,\\text{eV}$ ($460\\,\\text{nm}$) und $1{,}89\\,\\text{eV}$ (Linie A). Ein Atom absorbiert ein Photon nur ganz, und nur, wenn die Energie zu einem Sprung passt. Mehrere kleine Photonen kann es hier nicht ansammeln. Bewertung: 1 BE für den Vergleich mit $10{,}2\\,\\text{eV}$, 1 BE für die Absorption ganz oder gar nicht.",
+          "formel": "W_2 - W_1 = -3{,}4\\,\\text{eV} - (-13{,}6\\,\\text{eV}) = 10{,}2\\,\\text{eV}"
+        },
+        {
+          "titel": "2c) Absorption in der kalten Wolke (4 BE), Teil 2",
+          "inhalt": "Aus $n = 2$ passt Linie A genau zum Sprung nach $n = 3$. Dieses Licht wird jetzt absorbiert, bei $656\\,\\text{nm}$ erscheint eine dunkle Linie. Das blaue Licht mit $2{,}70\\,\\text{eV}$ wird weiter nicht absorbiert, denn es liegt zwischen den Sprüngen nach $n = 4$ und $n = 5$. Zum Ionisieren aus $n = 2$ reicht es auch nicht, dafür sind $3{,}4\\,\\text{eV}$ nötig. Bewertung: 1 BE für Linie A, 1 BE für das blaue Licht mit Begründung.",
+          "formel": "W_4 - W_2 = 2{,}55\\,\\text{eV} \\;<\\; 2{,}70\\,\\text{eV} \\;<\\; W_5 - W_2 \\approx 2{,}86\\,\\text{eV}"
+        },
+        {
+          "titel": "3a) Kurven in M3 (3 BE)",
+          "inhalt": "$|\\psi|^2$ hat sein Maximum direkt am Kern bei $r = 0$ und fällt nach außen immer weiter ab. $4\\pi r^2 \\cdot |\\psi|^2$ beginnt bei $r = 0$ mit null, steigt bis zum Maximum bei etwa $0{,}05\\,\\text{nm}$ und fällt danach langsam ab. Bei $0{,}20\\,\\text{nm}$ hat sie nur noch etwa $5\\,\\%$ ihres Maximums. Bewertung: 1 BE für $|\\psi|^2$ mit Maximum, 1 BE für den Verlauf der zweiten Kurve, 1 BE für ihr Maximum."
+        },
+        {
+          "titel": "3b) Verschiedene Maxima (2 BE)",
+          "inhalt": "$|\\psi|^2$ ist die Nachweiswahrscheinlichkeit pro Volumen an einem Ort. Für den Abstand $r$ zählt die ganze dünne Kugelschale mit der Fläche $4\\pi r^2$. Nahe am Kern ist diese Schale winzig, weiter außen wird sie größer, aber $|\\psi|^2$ kleiner. Das Produkt ist deshalb erst in einem gewissen Abstand am größten. Bewertung: 1 BE für die Bedeutung der beiden Größen, 1 BE für das Zusammenspiel von wachsender Fläche und fallendem $|\\psi|^2$."
+        },
+        {
+          "titel": "3c) Aussage zur Kreisbahn (4 BE), Teil 1",
+          "inhalt": "Richtig ist nur die Zahl: $0{,}053\\,\\text{nm}$ ist der wahrscheinlichste Abstand. Das Elektron kann aber auch in anderen Abständen nachgewiesen werden. Bei $0{,}02\\,\\text{nm}$ hat die Kurve noch etwa $50\\,\\%$ und bei $0{,}10\\,\\text{nm}$ etwa $60\\,\\%$ ihres Maximums. Bewertung: 1 BE für den wahrscheinlichsten Abstand, 1 BE für die breite Verteilung mit abgelesenen Werten."
+        },
+        {
+          "titel": "3c) Aussage zur Kreisbahn (4 BE), Teil 2",
+          "inhalt": "Auf einer Bahn hätte das Elektron zu jeder Zeit einen genauen Ort und einen genauen Impuls. Nach der Unbestimmtheitsrelation sind beide nicht gleichzeitig beliebig genau festgelegt. Urteil: Die Aussage ist falsch. Das Elektron hat keine Bahn, man kann nur die Nachweiswahrscheinlichkeit angeben, und diese Verteilung ist kugelförmig. Bewertung: 1 BE für die Unbestimmtheitsrelation, 1 BE für das begründete Urteil.",
+          "formel": "\\Delta x \\cdot \\Delta p \\approx h \\quad \\text{(Größenordnung der Untergrenze)}"
+        },
+        {
+          "titel": "4a) Energien im Topf (4 BE), Teil 1",
+          "inhalt": "Voraussetzungen: Die Wände sind unendlich hoch, im Topf ist $W_{pot} = 0$ und das Elektron ist nichtrelativistisch. Außerhalb ist das Elektron nie nachweisbar, also hat die stehende $\\psi$-Welle an beiden Wänden Knoten. In den Topf passen deshalb nur ganze Vielfache der halben Wellenlänge. Bewertung: 1 BE für die Voraussetzungen, 1 BE für die Knoten und die Wellenlängen.",
+          "formel": "L = n \\cdot \\frac{\\lambda_n}{2} \\;\\Rightarrow\\; \\lambda_n = \\frac{2L}{n}, \\quad n = 1, 2, 3, \\dots"
+        },
+        {
+          "titel": "4a) Energien im Topf (4 BE), Teil 2",
+          "inhalt": "Mit der De-Broglie-Beziehung folgt der Impuls und daraus die Energie, die hier nur kinetische Energie ist. Bewertung: 1 BE für den Impuls, 1 BE für die Energie.",
+          "formel": "p_n = \\frac{h}{\\lambda_n} = \\frac{n \\cdot h}{2L} \\;\\Rightarrow\\; W_n = \\frac{p_n^2}{2 m_e} = \\frac{n^2 \\cdot h^2}{8 \\cdot m_e \\cdot L^2}"
+        },
+        {
+          "titel": "4b) Breite des Topfs (2 BE)",
+          "inhalt": "Die Energie des Sprungs ist $W_2 - W_1 = 4 W_1 - W_1 = 3 W_1$. Die Breite passt zur Größe eines Atoms. Bewertung: 1 BE für den Ansatz und das Umstellen, 1 BE für das Ergebnis.",
+          "formel": "L = \\sqrt{\\frac{3 h^2}{8 m_e \\cdot \\Delta W}} = \\sqrt{\\frac{3 \\cdot (6{,}626 \\cdot 10^{-34}\\,\\text{Js})^2}{8 \\cdot 9{,}109 \\cdot 10^{-31}\\,\\text{kg} \\cdot 10{,}2 \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{J}}} \\approx 3{,}3 \\cdot 10^{-10}\\,\\text{m}"
+        },
+        {
+          "titel": "4c) Topf und Wasserstoffatom (5 BE), Teil 1",
+          "inhalt": "Im Topf ist $W_1 = \\frac{10{,}2\\,\\text{eV}}{3} = 3{,}4\\,\\text{eV}$. Die Abstände sind $3 W_1$, $5 W_1$ und $7 W_1$, sie wachsen nach oben. Beim Wasserstoffatom werden sie nach oben immer kleiner. Bewertung: 1 BE für die Abstände im Topf, 1 BE für die Abstände im Wasserstoffatom mit Vergleich.",
+          "formel": "\\begin{array}{l|ccc} & 1 \\leftrightarrow 2 & 2 \\leftrightarrow 3 & 3 \\leftrightarrow 4 \\\\ \\hline \\text{Topf} & 10{,}2\\,\\text{eV} & 17{,}0\\,\\text{eV} & 23{,}8\\,\\text{eV} \\\\ \\text{Wasserstoff} & 10{,}2\\,\\text{eV} & 1{,}89\\,\\text{eV} & 0{,}66\\,\\text{eV} \\end{array}"
+        },
+        {
+          "titel": "4c) Topf und Wasserstoffatom (5 BE), Teil 2",
+          "inhalt": "Der Sprung von $n = 3$ nach $n = 2$ hätte im Topf $17{,}0\\,\\text{eV}$, also etwa $73\\,\\text{nm}$. Das ist UV-Strahlung und nicht die rote Linie A. Die Formel aus 4a gilt nicht, weil ihre Voraussetzungen fehlen: Im Atom gibt es keine hohen Wände und $W_{pot}$ ist nicht überall null, sondern hat durch die Anziehung des Kerns die Form eines Trichters. Urteil: Das Topfmodell erklärt, warum es überhaupt feste Niveaus und Linien gibt. Die Lage der Linien und eine Seriengrenze mit Ionisierung beschreibt es nicht. Bewertung: 1 BE für den Widerspruch zum gemessenen Spektrum, 1 BE für die fehlenden Voraussetzungen, 1 BE für das Urteil mit Leistung und Grenze des Modells.",
+          "formel": "\\lambda = \\frac{h \\cdot c}{17{,}0\\,\\text{eV}} \\approx 73\\,\\text{nm}"
+        }
+      ],
+      "ergebnis": "1a) Quantensprünge zwischen festen Niveaus; 1b) $-13{,}6\\,\\text{eV}$, $-3{,}40\\,\\text{eV}$, $-1{,}51\\,\\text{eV}$, $-0{,}85\\,\\text{eV}$; 1c) A: $3 \\to 2$, B: $4 \\to 2$, alle Linien enden auf $n = 2$; 2a) $17{,}7\\,\\text{eV} > 13{,}6\\,\\text{eV}$, $W_{kin} \\approx 4{,}1\\,\\text{eV}$; 2b) freies Elektron, jede Energie möglich; 2c) kleinster Sprung $10{,}2\\,\\text{eV}$, aus $n = 2$ wird nur Linie A absorbiert; 3a) Maxima bei $r = 0$ und etwa $0{,}05\\,\\text{nm}$; 3b) Fläche $4\\pi r^2$ wächst, $|\\psi|^2$ fällt; 3c) Aussage falsch, keine Bahn; 4a) Knoten an den Wänden, $\\lambda_n = \\frac{2L}{n}$; 4b) $L \\approx 0{,}33\\,\\text{nm}$; 4c) Abstände wachsen im Topf und schrumpfen im Atom, das Topfmodell erklärt nur die Quantisierung.",
+      "bild": "physik/qk-a03-gasnebel.svg",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Quantenphysik.pdf, S. 4 und S. 6–8 (Bedingung ergänzt)"
     }
   ]
 }
