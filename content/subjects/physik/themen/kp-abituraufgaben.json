@@ -98,6 +98,100 @@
       "ergebnis": "1a) ${}^{238}_{94}\\text{Pu} \\to {}^{234}_{92}\\text{U} + {}^{4}_{2}\\text{He}$; 1b) Kernkraft anziehend und kurzreichweitig, Coulomb-Kraft abstoßend und weitreichend; 1c) Ionisation und Stöße im Brennstoff; 2a) auf beiden Seiten 94 Elektronen; 2b) $W \\approx 5{,}59\\,\\text{MeV}$; 2c) $W_\\alpha \\approx 5{,}50\\,\\text{MeV}$ (etwa $98\\,\\%$); 3a) Wall etwa $26\\,\\text{MeV}$ hoch, von etwa $10$ bis $47 \\cdot 10^{-15}\\,\\text{m}$; 3b) Tunneleffekt; 3c) Aussage falsch, Energie bleibt erhalten; 4a) $6{,}3 \\cdot 10^{11}\\,\\text{Bq}$, $0{,}57\\,\\text{W}$; 4b) $148\\,\\text{W}$, nach 14 Jahren $132\\,\\text{W}$; 4c) Zufall beim einzelnen Kern, Gesetz für sehr viele Kerne; 5a) nur Plutonium-238 geeignet; 5b) Folgerung falsch, eingeatmeter Staub ist gefährlich.",
       "bild": "physik/kp-a01-raumsonde.svg",
       "quelle": "Eigene Aufgabe zu Physik_Abitur_Kernphysik.pdf, S. 2, S. 3, S. 6 und S. 8 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "kp-abituraufgaben-a02",
+      "titel": "Unbekannte Strahlenquelle (mit elektrischen und magnetischen Feldern)",
+      "aufgabe": "Bei einer Kontrolle in einem Labor wird eine kleine offene Strahlenquelle ohne Beschriftung gefunden. Eine erste Messung zeigt: Sie sendet Alpha-, Beta-minus- und Gammastrahlung aus. Vermutlich ist sie eine Mischung aus Plutonium-238 (Alphastrahler) und Caesium-137 (Betastrahler mit Gammastrahlung). Ein Prüfteam untersucht sie mit Feldern und mit Blei.\n\nMaterialien:\nM1: Bahnen 1, 2 und 3 der drei Strahlungsarten in einem Magnetfeld, das in die Zeichenebene hinein zeigt\nM2: Geschwindigkeitsfilter für Alphateilchen aus gekreuzten Feldern (Wien-Filter). Das Magnetfeld ist eingezeichnet, das elektrische Feld nicht.\nM3: Zählrate $k$ der Gammastrahlung hinter Bleischichten der Dicke $d$. Alpha- und Betastrahlung werden vorher durch $3\\,\\text{mm}$ Aluminium abgefangen.\n\n1 Strahlungsarten im Magnetfeld\n1a) Geben Sie für Alpha-, Beta-minus- und Gammastrahlung an, woraus sie besteht und welche Ladung ihre Teilchen oder Quanten haben. (3 BE)\n1b) Geben Sie die Zerfallsgleichung von Plutonium-238 und die von Caesium-137 mit Massenzahlen und Kernladungszahlen an. Beschreiben Sie, wie beim Zerfall von Caesium-137 die Gammastrahlung entsteht. (3 BE)\n1c) Ordnen Sie die Bahnen 1, 2 und 3 in M1 den Strahlungsarten zu. Begründen Sie die Zuordnung mit Kraftrichtung und Stärke der Ablenkung. (4 BE)\n1d) Statt des Magnetfelds wird ein elektrisches Feld eingeschaltet, das in der Zeichenebene nach oben zeigt. Geben Sie an, wohin die drei Strahlungsarten nun abgelenkt werden. Begründen Sie, warum sich dabei der Betrag der Geschwindigkeit geladener Teilchen ändert, im Magnetfeld aber nicht. (2 BE)\n1e) Begründen Sie, warum der Versuch M1 im Vakuum stattfindet. (1 BE)\n\n2 Alphateilchen im Geschwindigkeitsfilter\nDie häufigsten Alphateilchen von Plutonium-238 haben die Energie $5{,}50\\,\\text{MeV}$. Rechnen Sie in Teil 2 nichtrelativistisch.\n2a) Berechnen Sie die Geschwindigkeit dieser Alphateilchen. [Kontrollwert: $1{,}63 \\cdot 10^7\\,\\text{m/s}$] (2 BE)\n2b) Die Alphateilchen sollen den Filter in M2 geradlinig durchqueren. Bestimmen Sie die Richtung des elektrischen Feldes und die Polung der Platten. Begründen Sie über die Kräfte. (3 BE)\n2c) Im Filter ist $B_1 = 0{,}050\\,\\text{T}$. Berechnen Sie die Spannung, die zwischen den Platten nötig ist. (2 BE)\n2d) Hinter dem Spalt gelangen die Alphateilchen in ein zweites Magnetfeld mit $B_2 = 0{,}50\\,\\text{T}$, das senkrecht zu ihrer Bewegung steht. Berechnen Sie den Bahnradius. (2 BE)\n\n3 Betateilchen\nBeim häufigsten Zerfall von Caesium-137 haben die Betateilchen höchstens die Energie $W_{max} = 0{,}514\\,\\text{MeV}$.\n3a) Berechnen Sie, welche Geschwindigkeit sich für diese Betateilchen nichtrelativistisch ergibt. Beurteilen Sie damit, bei welcher der beiden Teilchenarten (Alphateilchen aus Teil 2, Betateilchen) nichtrelativistisch gerechnet werden darf. (3 BE)\n3b) Beim selben Zerfall wird immer gleich viel Energie frei. Trotzdem haben die Betateilchen ein kontinuierliches Energiespektrum. Erklären Sie das und vergleichen Sie mit den Alphateilchen. (3 BE)\n\n4 Gammastrahlung und Blei\n4a) Bestimmen Sie mit M3 die Halbwertsdicke von Blei und daraus den Absorptionskoeffizienten $\\mu$. [Kontrollwert: $d_{1/2} \\approx 5{,}5\\,\\text{mm}$] (3 BE)\n4b) Die Zählrate soll auf $1\\,\\%$ sinken. Berechnen Sie die nötige Dicke der Bleischicht. (2 BE)\n4c) Geben Sie zwei Bedingungen für das Absorptionsgesetz an. Begründen Sie, warum hinter einer dicken Bleiwand vor einem breiten Strahlenbündel mehr Strahlung ankommen kann, als das Gesetz vorhersagt. (2 BE)\n\n5 Beurteilung\n5a) Im Entwurf des Prüfberichts steht: „Für eine Person in $1\\,\\text{m}$ Abstand (dazwischen nur Luft) ist die Alphastrahlung die größte Gefahr, denn ihre Teilchen haben die höchste Energie. Zur Aufbewahrung genügt ein Behälter mit $40\\,\\text{mm}$ Bleiwand, denn das ist mehr als die Reichweite der Gammastrahlung.“ Beurteilen Sie beide Aussagen und geben Sie eine begründete Empfehlung für den Umgang mit der Quelle. (5 BE)",
+      "gegeben": "$m_\\alpha = 6{,}645 \\cdot 10^{-27}\\,\\text{kg}$ (Kernmasse), $m_e = 9{,}109 \\cdot 10^{-31}\\,\\text{kg}$, $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, Plattenabstand im Filter $s = 10\\,\\text{mm}$. Kernladungszahlen: Pu 94, U 92, Cs 55, Ba 56. Gammaenergie bei Caesium-137: $0{,}662\\,\\text{MeV}$. Üblicher Richtwert: Unterhalb von etwa $0{,}1\\,c$ darf man nichtrelativistisch rechnen. Die sehr schwache Gammastrahlung von Plutonium-238 wird vernachlässigt.",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "1a) Teilchen und Ladung (3 BE)",
+          "inhalt": "Alphastrahlung besteht aus Heliumkernen, also aus je zwei Protonen und zwei Neutronen. Ihre Ladung ist $+2e$. Beta-minus-Strahlung besteht aus schnellen Elektronen mit der Ladung $-e$. Gammastrahlung besteht aus energiereichen Photonen (Gammaquanten), sie sind ungeladen. Bewertung: je 1 BE pro Strahlungsart mit Bestandteil und Ladung."
+        },
+        {
+          "titel": "1b) Zerfallsgleichungen (3 BE)",
+          "inhalt": "Beim Alphazerfall sinkt die Massenzahl um 4 und die Kernladungszahl um 2. Beim Beta-minus-Zerfall wird im Kern ein Neutron zu einem Proton, deshalb steigt die Kernladungszahl um 1 und die Massenzahl bleibt gleich. Der Bariumkern bleibt dabei meist angeregt zurück (Stern in der Gleichung). Er geht in seinen Grundzustand über und sendet die Energiedifferenz als Gammaquant mit $0{,}662\\,\\text{MeV}$ aus. Bewertung: je 1 BE pro Gleichung, 1 BE für die Entstehung der Gammastrahlung.",
+          "formel": "\\begin{aligned} {}^{238}_{94}\\text{Pu} &\\to {}^{234}_{92}\\text{U} + {}^{4}_{2}\\text{He} \\\\ {}^{137}_{55}\\text{Cs} &\\to {}^{137}_{56}\\text{Ba}^{*} + {}^{\\;0}_{-1}\\text{e} + \\bar{\\nu}_e \\\\ {}^{137}_{56}\\text{Ba}^{*} &\\to {}^{137}_{56}\\text{Ba} + \\gamma \\end{aligned}"
+        },
+        {
+          "titel": "1c) Zuordnung der Bahnen (4 BE), Teil 1",
+          "inhalt": "Bahn 2 gehört zur Gammastrahlung: Auf ungeladene Photonen wirkt keine Lorentzkraft, sie fliegen geradeaus. Bahn 1 gehört zur Alphastrahlung. Für positive Ladungen nimmt man die rechte Hand: Der Daumen zeigt nach rechts (Bewegung), der Zeigefinger in die Zeichenebene hinein (Magnetfeld), der Mittelfinger zeigt dann nach oben (Kraft). Bewertung: 1 BE für Bahn 2 mit Begründung, 1 BE für Bahn 1 mit Kraftrichtung.",
+          "formel": "\\vec{F}_L = q \\cdot (\\vec{v} \\times \\vec{B})"
+        },
+        {
+          "titel": "1c) Zuordnung der Bahnen (4 BE), Teil 2",
+          "inhalt": "Bahn 3 gehört zur Beta-minus-Strahlung: Die Elektronen sind negativ, die Kraft zeigt für sie in die Gegenrichtung, also nach unten. Bahn 3 ist viel stärker gekrümmt als Bahn 1. Der Bahnradius ist $r = \\frac{p}{|q| \\cdot B}$ mit dem Impuls $p$. Die Masse des Elektrons ist mehrere Tausend Mal kleiner als die des Alphateilchens, deshalb ist auch sein Impuls viel kleiner. Das überwiegt bei Weitem, dass das Alphateilchen die doppelte Ladung hat. Bewertung: 1 BE für Bahn 3 mit Kraftrichtung, 1 BE für die Begründung der stärkeren Krümmung."
+        },
+        {
+          "titel": "1d) Ablenkung im elektrischen Feld (2 BE)",
+          "inhalt": "Auf positive Ladungen wirkt die elektrische Kraft in Feldrichtung, auf negative entgegen. Die Alphateilchen werden also nach oben abgelenkt, die Elektronen nach unten, die Gammaquanten gar nicht. Sobald sich ein Teilchen auch in Kraftrichtung bewegt, verrichtet das elektrische Feld Arbeit und das Teilchen wird schneller. Die Lorentzkraft steht dagegen immer senkrecht zur Bewegung. Sie verrichtet keine Arbeit und ändert nur die Richtung, der Betrag der Geschwindigkeit bleibt gleich. Bewertung: 1 BE für die drei Richtungen, 1 BE für den Vergleich der Kräfte mit der Arbeit."
+        },
+        {
+          "titel": "1e) Vakuum (1 BE)",
+          "inhalt": "Alphateilchen kommen in Luft weniger als $10\\,\\text{cm}$ weit, weil sie ihre Energie durch Ionisation der Luft schnell abgeben. In Luft würden sie langsamer und kämen nicht durch das Feld. Bewertung: 1 BE für die geringe Reichweite mit Begründung."
+        },
+        {
+          "titel": "2a) Geschwindigkeit der Alphateilchen (2 BE)",
+          "inhalt": "Die Energie ist reine Bewegungsenergie: $5{,}50\\,\\text{MeV} = 8{,}81 \\cdot 10^{-13}\\,\\text{J}$. Bewertung: 1 BE für den Ansatz mit Umrechnung in Joule, 1 BE für das Ergebnis.",
+          "formel": "v = \\sqrt{\\frac{2 \\cdot W}{m_\\alpha}} = \\sqrt{\\frac{2 \\cdot 8{,}81 \\cdot 10^{-13}\\,\\text{J}}{6{,}645 \\cdot 10^{-27}\\,\\text{kg}}} \\approx 1{,}63 \\cdot 10^7\\,\\text{m/s}"
+        },
+        {
+          "titel": "2b) Elektrisches Feld im Filter (3 BE)",
+          "inhalt": "Die Lorentzkraft auf die positiven Alphateilchen zeigt nach oben (rechte Hand wie in 1c). Geradeaus fliegen sie nur, wenn die elektrische Kraft gleich groß ist und nach unten zeigt. Bei positiver Ladung zeigt das elektrische Feld in Richtung der Kraft, also nach unten. Feldlinien laufen von plus nach minus, deshalb ist die obere Platte positiv und die untere negativ. Bewertung: 1 BE für die Lorentzkraft nach oben, 1 BE für das Kräftegleichgewicht, 1 BE für Feldrichtung und Polung.",
+          "formel": "F_{el} = F_L"
+        },
+        {
+          "titel": "2c) Spannung am Filter (2 BE)",
+          "inhalt": "Aus dem Kräftegleichgewicht folgt die Feldstärke, die Ladung kürzt sich heraus. Zwischen den Platten ist das Feld homogen, deshalb gilt $U = E \\cdot s$. Bewertung: 1 BE für die Feldstärke aus dem Gleichgewicht, 1 BE für die Spannung.",
+          "formel": "\\begin{aligned} q \\cdot E &= q \\cdot v \\cdot B_1 \\;\\Rightarrow\\; E = 1{,}63 \\cdot 10^7\\,\\tfrac{\\text{m}}{\\text{s}} \\cdot 0{,}050\\,\\text{T} \\approx 8{,}14 \\cdot 10^5\\,\\tfrac{\\text{V}}{\\text{m}} \\\\ U &= E \\cdot s = 8{,}14 \\cdot 10^5\\,\\tfrac{\\text{V}}{\\text{m}} \\cdot 0{,}010\\,\\text{m} \\approx 8{,}1\\,\\text{kV} \\end{aligned}"
+        },
+        {
+          "titel": "2d) Bahnradius (2 BE)",
+          "inhalt": "Die Lorentzkraft ist die Zentripetalkraft. Die Ladung des Alphateilchens ist $2e$. Bewertung: 1 BE für den Ansatz mit der Ladung $2e$, 1 BE für das Ergebnis.",
+          "formel": "2e \\cdot v \\cdot B_2 = \\frac{m_\\alpha \\cdot v^2}{r} \\;\\Rightarrow\\; r = \\frac{6{,}645 \\cdot 10^{-27}\\,\\text{kg} \\cdot 1{,}63 \\cdot 10^7\\,\\text{m/s}}{2 \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 0{,}50\\,\\text{T}} \\approx 0{,}68\\,\\text{m}"
+        },
+        {
+          "titel": "3a) Grenzen der klassischen Rechnung (3 BE)",
+          "inhalt": "Für die Betateilchen ergibt sich klassisch das $1{,}4$-Fache der Lichtgeschwindigkeit. Das ist unmöglich, bei ihnen muss man also relativistisch rechnen (richtig wären etwa $0{,}87\\,c$). Die Alphateilchen haben nur etwa $0{,}054\\,c$. Das liegt unter dem Richtwert $0{,}1\\,c$, die nichtrelativistische Rechnung in Teil 2 war also erlaubt. Der Grund ist die viel größere Masse des Alphateilchens. Bewertung: 1 BE für den klassischen Wert, 1 BE für das Urteil zu den Betateilchen, 1 BE für das Urteil zu den Alphateilchen mit Vergleich zu $c$.",
+          "formel": "v_{\\text{klassisch}} = \\sqrt{\\frac{2 \\cdot 0{,}514 \\cdot 10^6 \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{J}}{9{,}109 \\cdot 10^{-31}\\,\\text{kg}}} \\approx 4{,}25 \\cdot 10^8\\,\\text{m/s} \\approx 1{,}4\\,c"
+        },
+        {
+          "titel": "3b) Kontinuierliches Betaspektrum (3 BE)",
+          "inhalt": "Beim Betazerfall entstehen ein Elektron und ein Antineutrino. Die frei werdende Energie verteilt sich bei jedem Zerfall anders auf die beiden. Das Elektron kann deshalb jeden Wert zwischen null und $W_{max}$ haben. $W_{max}$ erreicht es nur, wenn das Antineutrino fast keine Energie bekommt. Beim Alphazerfall entstehen nur zwei Teilchen: Alphateilchen und Tochterkern. Energie- und Impulserhaltung legen dann die Aufteilung eindeutig fest, das Alphateilchen hat eine scharfe Energie. Bewertung: 1 BE für das Antineutrino als drittes Teilchen, 1 BE für die wechselnde Aufteilung mit $W_{max}$ als Grenzwert, 1 BE für den Vergleich mit dem Alphazerfall."
+        },
+        {
+          "titel": "4a) Halbwertsdicke und Absorptionskoeffizient (3 BE)",
+          "inhalt": "Ohne Blei ist die Zählrate $800\\,\\text{s}^{-1}$. Auf die Hälfte, also $400\\,\\text{s}^{-1}$, sinkt sie bei etwa $5{,}5\\,\\text{mm}$. Probe: Bei der doppelten Dicke $11\\,\\text{mm}$ liest man etwa $200\\,\\text{s}^{-1}$ ab, also ein Viertel. Je nach Ablesung sind kleine Abweichungen möglich. Aus $\\frac{1}{2} = e^{-\\mu \\cdot d_{1/2}}$ folgt $\\mu$. Bewertung: 1 BE für das Ablesen bei halber Zählrate, 1 BE für den Zusammenhang $\\mu \\cdot d_{1/2} = \\ln 2$, 1 BE für das Ergebnis.",
+          "formel": "\\mu = \\frac{\\ln 2}{d_{1/2}} = \\frac{0{,}693}{5{,}5\\,\\text{mm}} \\approx 0{,}126\\,\\text{mm}^{-1}"
+        },
+        {
+          "titel": "4b) Nötige Bleidicke (2 BE)",
+          "inhalt": "Gesucht ist die Dicke, bei der noch ein Hundertstel der Zählrate übrig ist. Das Ergebnis passt zur Abschätzung: Nach sieben Halbwertsdicken ($38{,}5\\,\\text{mm}$) ist noch $\\frac{1}{128}$ übrig, also etwas weniger als $1\\,\\%$. Bewertung: 1 BE für den Ansatz, 1 BE für das Ergebnis.",
+          "formel": "0{,}01 = e^{-\\mu \\cdot d} \\;\\Rightarrow\\; d = \\frac{\\ln 100}{\\mu} = \\frac{4{,}605}{0{,}126\\,\\text{mm}^{-1}} \\approx 37\\,\\text{mm}"
+        },
+        {
+          "titel": "4c) Bedingungen des Absorptionsgesetzes (2 BE)",
+          "inhalt": "Das Gesetz gilt für ein schmales Strahlenbündel und für Gammastrahlung mit einheitlicher Energie (außerdem für ein einheitliches Material). Beim Compton-Effekt verschwindet das Gammaquant nicht, es fliegt mit weniger Energie in eine andere Richtung weiter. Bei einem schmalen Bündel verfehlt es dann meist den Detektor. Bei einem breiten Bündel gelangen auch gestreute Quanten von der Seite in den Detektor, deshalb misst man mehr als berechnet. Bewertung: 1 BE für zwei Bedingungen, 1 BE für die Begründung mit gestreuten Quanten."
+        },
+        {
+          "titel": "5a) Beurteilung des Prüfberichts (5 BE), Teil 1",
+          "inhalt": "Aussage 1 ist falsch. Die Alphateilchen haben zwar mit $5{,}50\\,\\text{MeV}$ die höchste Energie, geben sie aber auf kurzer Strecke ab. In Luft kommen sie weniger als $10\\,\\text{cm}$ weit und erreichen die Person in $1\\,\\text{m}$ Abstand nicht. Dort kommen vor allem Gammastrahlung und ein Teil der Betastrahlung an, denn Betastrahlung reicht in Luft bis zu einigen Metern. Die Gammastrahlung dringt tief in den Körper ein. Bewertung: 1 BE für die geringe Reichweite der Alphastrahlung mit Urteil, 1 BE für die Strahlung, die tatsächlich ankommt."
+        },
+        {
+          "titel": "5a) Beurteilung des Prüfberichts (5 BE), Teil 2",
+          "inhalt": "Aussage 2 ist falsch begründet. Gammastrahlung hat keine feste Reichweite, jede Halbwertsdicke halbiert nur den Rest. Hinter $40\\,\\text{mm}$ Blei bleiben etwa $0{,}6\\,\\%$ übrig, bei dem Aufbau aus M3 also rund $5$ Impulse pro Sekunde. Der Behälter schwächt die Strahlung stark, völlig abgeschirmt ist sie nie. Bewertung: 1 BE für die fehlende Reichweite, 1 BE für den Restanteil.",
+          "formel": "\\left(\\frac{1}{2}\\right)^{\\frac{40}{5{,}5}} \\approx 0{,}0065, \\qquad 800\\,\\text{s}^{-1} \\cdot 0{,}0065 \\approx 5\\,\\text{s}^{-1}"
+        },
+        {
+          "titel": "5a) Beurteilung des Prüfberichts (5 BE), Teil 3",
+          "inhalt": "Empfehlung: Die Quelle kommt in den Bleibehälter, zusätzlich hält man Abstand und bleibt nur kurz in der Nähe. Die Quelle ist offen, deshalb darf nichts davon in den Körper gelangen, zum Beispiel über die Hände oder die Atemluft. Im Körper wäre gerade die Alphastrahlung gefährlich, weil sie ihre ganze Energie auf kurzer Strecke im Gewebe abgibt. Bewertung: 1 BE für eine Empfehlung, die Abschirmung und Schutz vor Aufnahme in den Körper begründet."
+        }
+      ],
+      "ergebnis": "1b) ${}^{234}_{92}\\text{U}$ und ${}^{137}_{56}\\text{Ba}$ als Tochterkerne; 1c) Bahn 1 Alpha, Bahn 2 Gamma, Bahn 3 Beta-minus; 1d) Alpha nach oben, Beta-minus nach unten, Gamma geradeaus, nur das elektrische Feld verrichtet Arbeit; 1e) Alphateilchen kommen in Luft keine $10\\,\\text{cm}$ weit; 2a) $v \\approx 1{,}63 \\cdot 10^7\\,\\text{m/s}$; 2b) $\\vec{E}$ nach unten, obere Platte positiv; 2c) $U \\approx 8{,}1\\,\\text{kV}$; 2d) $r \\approx 0{,}68\\,\\text{m}$; 3a) klassisch $1{,}4\\,c$, also für Beta unzulässig, für Alpha ($0{,}054\\,c$) erlaubt; 3b) Energie verteilt sich auf Elektron und Antineutrino; 4a) $d_{1/2} \\approx 5{,}5\\,\\text{mm}$, $\\mu \\approx 0{,}126\\,\\text{mm}^{-1}$; 4b) $d \\approx 37\\,\\text{mm}$; 4c) schmales Bündel, einheitliche Energie; 5a) beide Aussagen falsch begründet, hinter $40\\,\\text{mm}$ Blei bleiben etwa $0{,}6\\,\\%$.",
+      "bild": "physik/kp-a02-strahlenquelle.svg",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Kernphysik.pdf, S. 3–5; Physik_Abitur_Zusammenfassung.pdf, S. 5, S. 13, S. 16 und S. 30 (Fachwissen ergänzt)"
     }
   ]
 }
