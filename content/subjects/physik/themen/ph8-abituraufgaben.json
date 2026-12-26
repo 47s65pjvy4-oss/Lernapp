@@ -171,6 +171,105 @@
       "ergebnis": "1a) $F_{el}$ nach unten, $F_L$ nach oben; 1b) $v = 2{,}0 \\cdot 10^{5}\\,\\frac{\\text{m}}{\\text{s}}$; 1c) Ablenkung nach unten; 2a) gegen den Uhrzeigersinn; 2b) $r \\approx 5{,}0\\,\\text{cm}$; 2c) $m \\approx 13\\,u$; 3b) $f \\approx 1{,}1\\,\\text{MHz}$; 4a) nicht unterscheidbar; 4b) Behauptung falsch, $W_{kin} \\approx 550\\,\\text{keV}$.",
       "bild": "physik/ph8-a02-ionen.svg",
       "quelle": "Eigene Aufgabe zu Physik_Abitur_Zusammenfassung.pdf, S. 4, 13, 16 und 30"
+    },
+    {
+      "id": "ph8-abituraufgaben-a03",
+      "titel": "Messzelle für geladene Öltröpfchen",
+      "aufgabe": "Eine Firma entwickelt eine Messzelle, mit der sich die Ladung winziger Öltröpfchen aus der Raumluft bestimmen lässt. Sie besteht aus einem waagerecht liegenden Plattenkondensator mit runden Platten. Die untere Platte ist geerdet, dort ist das Potenzial null. Ein ausgewähltes Tröpfchen schwebt bei der Spannung $U = 230\\,\\text{V}$.\n\nMaterialien:\nM1: Aufbau der Messzelle\nM2: Mit der Messzelle bestimmte Ladungsbeträge\n\n1 Feld und Potenzial\n1a) Skizzieren Sie die Feldlinien und drei Äquipotenziallinien zwischen den Platten und beschreiben Sie ihren Verlauf. (4 BE)\n1b) Berechnen Sie die Feldstärke, die Kapazität und die Ladung des Kondensators. (4 BE)\n1c) Begründen Sie, dass $E = \\frac{U}{d}$ in der Mitte der Messzelle gilt, am Rand der Platten aber nicht. (3 BE)\n1d) Bestimmen Sie das Potenzial im Punkt P. Erklären Sie, wie sich die elektrische Energie eines negativen Tröpfchens ändert, wenn es von P zur oberen Platte gelangt. (3 BE)\n\n2 Schwebendes und sinkendes Tröpfchen\n2a) Geben Sie die Kräfte auf das schwebende Tröpfchen mit ihren Richtungen an und begründen Sie, welches Vorzeichen seine Ladung hat. (4 BE)\n2b) Die Spannung wird abgeschaltet und der Kondensator entladen. Erklären Sie die Bewegung des Tröpfchens vom Abschalten bis zur konstanten Sinkgeschwindigkeit. (4 BE)\n2c) Das Tröpfchen ist eine Kugel mit dem Radius $0{,}80\\,\\mu\\text{m}$. Berechnen Sie seine Ladung und geben Sie an, wie viele Elementarladungen das sind. Begründen Sie, warum der Auftrieb in Luft vernachlässigt werden darf. (5 BE)\n\n3 Auswertung der Messreihe\n3a) Analysieren Sie die Messwerte in M2. Bestimmen Sie daraus einen Wert für die Elementarladung und begründen Sie Ihr Vorgehen. (4 BE)\n\n4 Kondensator ohne Quelle\n4a) Während ein Tröpfchen schwebt, wird der geladene Kondensator von der Quelle getrennt und der Plattenabstand langsam auf $9{,}0\\,\\text{mm}$ vergrößert. Analysieren Sie, ob das Tröpfchen weiter schwebt. Vergleichen Sie mit dem Fall, dass der Kondensator an der Quelle bleibt. (5 BE)\n4b) Ein Mitarbeiter meint: „Die Ladung bleibt beim Auseinanderziehen gleich, also bleibt auch die gespeicherte Energie gleich.“ Beurteilen Sie diese Aussage für den getrennten Kondensator, auch mit einer Rechnung. (4 BE)",
+      "gegeben": "$A = 0{,}020\\,\\text{m}^2$, $d = 6{,}0\\,\\text{mm}$, $U = 230\\,\\text{V}$, $\\varepsilon_0 = 8{,}85 \\cdot 10^{-12}\\,\\frac{\\text{F}}{\\text{m}}$, $\\rho_{\\text{Öl}} = 875\\,\\frac{\\text{kg}}{\\text{m}^3}$, $\\rho_{Luft} = 1{,}2\\,\\frac{\\text{kg}}{\\text{m}^3}$, $g = 9{,}81\\,\\frac{\\text{m}}{\\text{s}^2}$, $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "1a) Feldlinien und Äquipotenziallinien (4 BE)",
+          "inhalt": "Skizze: Zwischen den Platten verlaufen gerade, parallele Feldlinien mit gleichem Abstand von oben nach unten, also von plus nach minus. Die Äquipotenziallinien sind waagerechte Geraden, sie stehen senkrecht auf den Feldlinien. Liegen sie bei gleichen Spannungsschritten, haben sie gleiche Abstände, denn das Potenzial steigt gleichmäßig von 0 V unten auf 230 V oben. BE: 1 BE für parallele Feldlinien mit gleichem Abstand, 1 BE für die Richtung nach unten, 1 BE für waagerechte Äquipotenziallinien, 1 BE für die Beschreibung."
+        },
+        {
+          "titel": "1b) Feldstärke, Kapazität, Ladung (4 BE), Teil 1",
+          "inhalt": "Zuerst die Feldstärke im homogenen Feld. BE: 1 BE für die Feldstärke.",
+          "formel": "E = \\frac{U}{d} = \\frac{230\\,\\text{V}}{6{,}0 \\cdot 10^{-3}\\,\\text{m}} \\approx 3{,}8 \\cdot 10^{4}\\,\\frac{\\text{V}}{\\text{m}}"
+        },
+        {
+          "titel": "1b) Feldstärke, Kapazität, Ladung (4 BE), Teil 2",
+          "inhalt": "Für Luft ist $\\varepsilon_r \\approx 1$. BE: 1 BE für den Ansatz, 1 BE für die Kapazität.",
+          "formel": "C = \\varepsilon_0 \\cdot \\frac{A}{d} = 8{,}85 \\cdot 10^{-12}\\,\\frac{\\text{F}}{\\text{m}} \\cdot \\frac{0{,}020\\,\\text{m}^2}{6{,}0 \\cdot 10^{-3}\\,\\text{m}} \\approx 3{,}0 \\cdot 10^{-11}\\,\\text{F} = 30\\,\\text{pF}"
+        },
+        {
+          "titel": "1b) Feldstärke, Kapazität, Ladung (4 BE), Teil 3",
+          "inhalt": "Ladung aus Kapazität und Spannung. BE: 1 BE für die Ladung.",
+          "formel": "Q = C \\cdot U \\approx 6{,}8 \\cdot 10^{-9}\\,\\text{C} = 6{,}8\\,\\text{nC}"
+        },
+        {
+          "titel": "1c) Gültigkeit der Formel (3 BE)",
+          "inhalt": "Die Formel setzt ein homogenes Feld voraus, denn nur dann ist die Kraft auf dem ganzen Weg $d$ gleich und die Arbeit $W = F \\cdot d$. Die Platten haben einen Durchmesser von etwa 16 cm, ihr Abstand ist mit 6 mm viel kleiner, in der Mitte ist das Feld also homogen. Am Rand wölben sich die Feldlinien nach außen, die Feldstärke ändert sich von Ort zu Ort und die Formel gilt nicht. BE: 1 BE für die Voraussetzung, 1 BE für den Größenvergleich, 1 BE für das Randfeld.",
+          "formel": "2 \\cdot \\sqrt{\\frac{A}{\\pi}} = 2 \\cdot \\sqrt{\\frac{0{,}020\\,\\text{m}^2}{\\pi}} \\approx 0{,}16\\,\\text{m}"
+        },
+        {
+          "titel": "1d) Potenzial und Energie (3 BE), Teil 1",
+          "inhalt": "Das Potenzial wächst im homogenen Feld proportional zur Höhe über der geerdeten Platte. BE: 1 BE für das Potenzial.",
+          "formel": "\\varphi_P = E \\cdot 4{,}0\\,\\text{mm} = 230\\,\\text{V} \\cdot \\frac{4{,}0}{6{,}0} \\approx 153\\,\\text{V}"
+        },
+        {
+          "titel": "1d) Potenzial und Energie (3 BE), Teil 2",
+          "inhalt": "Auf das negative Tröpfchen wirkt die elektrische Kraft nach oben, also in Bewegungsrichtung. Seine elektrische Energie nimmt deshalb ab, obwohl das Potenzial steigt. Bei negativer Ladung sind Potenzial und Energie gegenläufig. BE: 1 BE für die Abnahme, 1 BE für die Begründung.",
+          "formel": "\\Delta W = q \\cdot \\Delta\\varphi < 0 \\quad\\text{für } q < 0,\\ \\Delta\\varphi > 0"
+        },
+        {
+          "titel": "2a) Kräfte im Schwebezustand (4 BE)",
+          "inhalt": "Die Gewichtskraft zeigt nach unten. Die elektrische Kraft muss nach oben zeigen und gleich groß sein, denn das Tröpfchen bleibt in Ruhe. Das Feld zeigt nach unten, die Kraft ist also entgegen der Feldrichtung gerichtet. Deshalb ist das Tröpfchen negativ geladen. BE: 1 BE für die Gewichtskraft, 1 BE für die elektrische Kraft nach oben, 1 BE für das Gleichgewicht, 1 BE für das Vorzeichen mit Begründung.",
+          "formel": "F_{el} = G"
+        },
+        {
+          "titel": "2b) Bewegung nach dem Abschalten (4 BE)",
+          "inhalt": "Nach dem Abschalten fehlt die elektrische Kraft, die Gewichtskraft beschleunigt das Tröpfchen nach unten. Sobald es sich bewegt, wirkt die Reibungskraft der Luft nach oben. Sie wächst mit der Geschwindigkeit, die resultierende Kraft und damit die Beschleunigung werden also immer kleiner. Wenn die Reibungskraft so groß ist wie die Gewichtskraft, ist die resultierende Kraft null und das Tröpfchen sinkt mit konstanter Geschwindigkeit. BE: 1 BE für den Wegfall der elektrischen Kraft, 1 BE für die Richtung der Reibung, 1 BE für ihr Anwachsen, 1 BE für das neue Gleichgewicht.",
+          "formel": "6\\pi \\cdot \\eta \\cdot r \\cdot v = m \\cdot g"
+        },
+        {
+          "titel": "2c) Ladung des Tröpfchens (5 BE), Teil 1",
+          "inhalt": "Masse aus Volumen und Dichte. BE: 1 BE für die Masse.",
+          "formel": "m = \\frac{4}{3}\\pi r^3 \\cdot \\rho = \\frac{4}{3}\\pi \\cdot (0{,}80 \\cdot 10^{-6}\\,\\text{m})^3 \\cdot 875\\,\\frac{\\text{kg}}{\\text{m}^3} \\approx 1{,}88 \\cdot 10^{-15}\\,\\text{kg}"
+        },
+        {
+          "titel": "2c) Ladung des Tröpfchens (5 BE), Teil 2",
+          "inhalt": "Schwebezustand: $q \\cdot \\frac{U}{d} = m \\cdot g$. Das Tröpfchen trägt drei überschüssige Elektronen, seine Ladung ist $q = -3e$. BE: 1 BE für den Ansatz, 1 BE für die Ladung, 1 BE für die Anzahl.",
+          "formel": "|q| = \\frac{m \\cdot g \\cdot d}{U} = \\frac{1{,}88 \\cdot 10^{-15}\\,\\text{kg} \\cdot 9{,}81\\,\\frac{\\text{m}}{\\text{s}^2} \\cdot 6{,}0 \\cdot 10^{-3}\\,\\text{m}}{230\\,\\text{V}} \\approx 4{,}8 \\cdot 10^{-19}\\,\\text{C} \\approx 3e"
+        },
+        {
+          "titel": "2c) Ladung des Tröpfchens (5 BE), Teil 3",
+          "inhalt": "Der Auftrieb verhält sich zur Gewichtskraft wie die Dichte der Luft zur Dichte des Öls. Das sind nur etwa 0,14 %. BE: 1 BE für den Dichtevergleich.",
+          "formel": "\\frac{\\rho_{Luft}}{\\rho_{\\text{Öl}}} = \\frac{1{,}2}{875} \\approx 0{,}0014"
+        },
+        {
+          "titel": "3a) Elementarladung aus Messwerten (4 BE), Teil 1",
+          "inhalt": "Die Werte häufen sich bei etwa 3,2; 4,8; 6,4 und 8,0 (in $10^{-19}\\,\\text{C}$). Benachbarte Werte unterscheiden sich um rund $1{,}6 \\cdot 10^{-19}\\,\\text{C}$. Alle Ladungen lassen sich als ganzzahlige Vielfache davon schreiben: 2, 3, 4, 3, 5 und 2. BE: 1 BE für die Häufung, 1 BE für die Differenzen, 1 BE für die Vielfachen."
+        },
+        {
+          "titel": "3a) Elementarladung aus Messwerten (4 BE), Teil 2",
+          "inhalt": "Einen genaueren Wert erhält man, wenn man die Summe aller Ladungen durch die Summe der Vielfachen teilt. Der kleinste gemessene Wert ist hier nicht die Elementarladung, sondern das Doppelte. BE: 1 BE für den Wert.",
+          "formel": "e \\approx \\frac{30{,}45 \\cdot 10^{-19}\\,\\text{C}}{19} \\approx 1{,}60 \\cdot 10^{-19}\\,\\text{C}"
+        },
+        {
+          "titel": "4a) Schweben bei verändertem Abstand (5 BE), Teil 1",
+          "inhalt": "Von der Quelle getrennt kann die Ladung $Q$ nicht abfließen. Damit bleibt die Flächenladungsdichte gleich und wegen $\\sigma = \\varepsilon_0 \\cdot E$ auch die Feldstärke. Die elektrische Kraft auf das Tröpfchen ändert sich nicht, es schwebt weiter. BE: 1 BE für die konstante Ladung, 1 BE für die konstante Feldstärke, 1 BE für die Folgerung.",
+          "formel": "E = \\frac{Q}{\\varepsilon_0 \\cdot A} = \\text{konstant}"
+        },
+        {
+          "titel": "4a) Schweben bei verändertem Abstand (5 BE), Teil 2",
+          "inhalt": "Bleibt die Quelle angeschlossen, ist die Spannung konstant. Die Feldstärke sinkt auf zwei Drittel, die elektrische Kraft ist dann kleiner als die Gewichtskraft und das Tröpfchen sinkt. BE: 1 BE für die kleinere Feldstärke, 1 BE für die Folgerung.",
+          "formel": "E_{neu} = \\frac{U}{d_{neu}} = \\frac{230\\,\\text{V}}{9{,}0\\,\\text{mm}} \\approx 2{,}6 \\cdot 10^{4}\\,\\frac{\\text{V}}{\\text{m}} = \\frac{2}{3}\\,E"
+        },
+        {
+          "titel": "4b) Beurteilung der Energie (4 BE), Teil 1",
+          "inhalt": "Vorher ist die Energie $W_1 = \\frac{1}{2} Q U$. Nachher ist die Ladung gleich, wegen $U = E \\cdot d$ ist die Spannung aber auf das 1,5-Fache gestiegen, also auf 345 V. BE: 1 BE für die neue Spannung, 1 BE für die Energien.",
+          "formel": "W_1 = \\frac{1}{2} Q U \\approx 7{,}8 \\cdot 10^{-7}\\,\\text{J}, \\quad W_2 = 1{,}5 \\cdot W_1 \\approx 1{,}2 \\cdot 10^{-6}\\,\\text{J}"
+        },
+        {
+          "titel": "4b) Beurteilung der Energie (4 BE), Teil 2",
+          "inhalt": "Urteil: Die Aussage ist falsch, die Energie wächst um 50 %. Die Platten ziehen sich an, beim Auseinanderziehen verrichtet man Arbeit gegen diese Kraft. Diese Arbeit steckt im vergrößerten Feldraum. BE: 1 BE für das Urteil, 1 BE für die Herkunft der Energie."
+        }
+      ],
+      "ergebnis": "1b) $E \\approx 3{,}8 \\cdot 10^{4}\\,\\frac{\\text{V}}{\\text{m}}$, $C \\approx 30\\,\\text{pF}$, $Q \\approx 6{,}8\\,\\text{nC}$; 1d) $\\varphi_P \\approx 153\\,\\text{V}$; 2a) negativ; 2c) $|q| \\approx 4{,}8 \\cdot 10^{-19}\\,\\text{C} \\approx 3e$; 3a) $e \\approx 1{,}60 \\cdot 10^{-19}\\,\\text{C}$; 4a) schwebt weiter, mit Quelle sinkt es; 4b) falsch, die Energie steigt auf das 1,5-Fache.",
+      "bild": "physik/ph8-a03-kondensator.svg",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Zusammenfassung.pdf, S. 2, 5–6, 8, 10 und 12"
     }
   ]
 }
