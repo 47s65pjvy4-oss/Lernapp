@@ -1,0 +1,96 @@
+{
+  "id": "sw-abituraufgaben",
+  "titel": "Aufgaben im Abiturstil: Schwingungen und Wellen",
+  "bereich": "Schwingungen und Wellen",
+  "baustein": "pflicht",
+  "karten": [],
+  "aufgaben": [
+    {
+      "id": "sw-abituraufgaben-a01",
+      "titel": "Massenbestimmung in der Raumstation",
+      "aufgabe": "In einer Raumstation kann man sich nicht auf eine Waage stellen, denn dort herrscht Schwerelosigkeit. Die Besatzung setzt sich deshalb in einen Messsitz, der zwischen zwei gespannten Federn reibungsfrei hin und her schwingt. Aus der Periodendauer wird die Masse bestimmt. Der leere Sitz hat die Masse $25\\,\\text{kg}$.\n\nMaterialien:\nM1: Messsitz in der Ruhelage\nM2: Elongation des Sitzes mit einem Besatzungsmitglied\nM3: Messreihe mit bekannten Massen\n\n1 Kräfte und Bewegung\n1a) Geben Sie die Bedingung für eine harmonische Schwingung an. Begründen Sie mit den Kräften beider Federn, dass sie hier erfüllt ist, solange beide Federn gespannt bleiben. (4 BE)\n1b) Geben Sie Amplitude, Periodendauer und Frequenz aus M2 an. (3 BE)\n1c) Beschreiben Sie für die Zeitpunkte $t = \\frac{T}{4}$ und $t = \\frac{T}{2}$, wo sich der Sitz befindet und in welche Richtung Geschwindigkeit und Gesamtkraft zeigen. (5 BE)\n\n2 Auswertung der Schwingung\n2a) Leiten Sie aus dem linearen Kraftgesetz mithilfe einer Differentialgleichung die Formel $T = 2\\pi\\sqrt{\\frac{m}{D}}$ her. (5 BE)\n2b) Berechnen Sie die Masse des Besatzungsmitglieds. [Kontrollwert: gesamte schwingende Masse $98\\,\\text{kg}$] (4 BE)\n2c) Berechnen Sie die maximale Geschwindigkeit und die maximale Gesamtkraft auf den Sitz. (4 BE)\n2d) Berechnen Sie die Energie der Schwingung und beschreiben Sie, wie sie sich zwischen Umkehrpunkt und Ruhelage umwandelt. (3 BE)\n2e) Analysieren Sie M3: Prüfen Sie rechnerisch, ob $T^2$ proportional zu $m$ ist. (3 BE)\n\n3 Beurteilung von Vorschlägen\n3a) Beurteilen Sie, ob man die Masse statt mit dem Messsitz auch mit einem Fadenpendel bestimmen könnte, erst in der Raumstation und dann auf der Erde. (5 BE)\n3b) Jemand schlägt vor, den Sitz $0{,}40\\,\\text{m}$ statt $0{,}20\\,\\text{m}$ auszulenken, „damit die Periodendauer größer und die Messung genauer wird“. Beurteilen Sie den Vorschlag. (4 BE)",
+      "gegeben": "$D_1 = D_2 = 310\\,\\frac{\\text{N}}{\\text{m}}$, Dehnung jeder Feder in der Ruhelage $0{,}30\\,\\text{m}$, Masse des leeren Sitzes $25\\,\\text{kg}$",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "1a) Harmonische Schwingung (4 BE)",
+          "inhalt": "Bedingung: Die Rückstellkraft ist proportional zur Elongation und ihr entgegengerichtet. In der Ruhelage ziehen beide Federn gleich stark. Wird der Sitz um $s$ nach rechts bewegt, zieht die linke Feder um $D_1 \\cdot s$ stärker nach links und die rechte um $D_2 \\cdot s$ schwächer nach rechts. Beide Änderungen wirken nach links, die Gesamtkraft ist proportional zu $s$. Bewertung: 1 BE für die Proportionalität, 1 BE für die Richtung, 1 BE für die Kraftänderung beider Federn, 1 BE für die Summe.",
+          "formel": "F = -(D_1 + D_2) \\cdot s = -D \\cdot s"
+        },
+        {
+          "titel": "1b) Werte aus dem Diagramm (3 BE)",
+          "inhalt": "Amplitude $\\hat s = 0{,}20\\,\\text{m}$, Periodendauer $T = 2{,}5\\,\\text{s}$ (eine volle Schwingung). Bewertung: 1 BE für die Amplitude, 1 BE für die Periodendauer, 1 BE für die Frequenz.",
+          "formel": "f = \\frac{1}{T} = \\frac{1}{2{,}5\\,\\text{s}} = 0{,}40\\,\\text{Hz}"
+        },
+        {
+          "titel": "1c) Ort, Geschwindigkeit und Kraft (5 BE), Teil 1",
+          "inhalt": "$t = \\frac{T}{4}$: Der Sitz ist am rechten Umkehrpunkt ($s = +0{,}20\\,\\text{m}$). Die Geschwindigkeit ist null, die Gesamtkraft ist maximal und zeigt nach links zur Ruhelage. Bewertung: 1 BE für den Ort, 1 BE für die Geschwindigkeit null, 1 BE für die Kraft nach links."
+        },
+        {
+          "titel": "1c) Ort, Geschwindigkeit und Kraft (5 BE), Teil 2",
+          "inhalt": "$t = \\frac{T}{2}$: Der Sitz geht durch die Ruhelage ($s = 0$). Er bewegt sich nach links, dort ist er am schnellsten. Die Gesamtkraft ist null, weil beide Federn gleich stark ziehen. Bewertung: 1 BE für Ort und Geschwindigkeit nach links, 1 BE für die Kraft null."
+        },
+        {
+          "titel": "2a) Herleitung der Periodendauer (5 BE), Teil 1",
+          "inhalt": "Nach Newton ist $F = m \\cdot a = m \\cdot \\ddot s$. Mit dem linearen Kraftgesetz entsteht eine Differentialgleichung. Bewertung: 1 BE für die Grundgleichung, 1 BE für die Differentialgleichung.",
+          "formel": "m \\cdot \\ddot s(t) = -D \\cdot s(t)"
+        },
+        {
+          "titel": "2a) Herleitung der Periodendauer (5 BE), Teil 2",
+          "inhalt": "Ansatz $s(t) = \\hat s \\cdot \\sin(\\omega t)$, zweimal abgeleitet und eingesetzt. Die Gleichung ist zu jeder Zeit erfüllt, wenn $m\\omega^2 = D$ ist. Bewertung: 1 BE für Ansatz und Ableitung, 1 BE für die Bedingung für $\\omega$, 1 BE für die Periodendauer.",
+          "formel": "-m\\,\\omega^2\\,\\hat s \\sin(\\omega t) = -D\\,\\hat s \\sin(\\omega t) \\;\\Rightarrow\\; \\omega = \\sqrt{\\frac{D}{m}} \\;\\Rightarrow\\; T = \\frac{2\\pi}{\\omega} = 2\\pi\\sqrt{\\frac{m}{D}}"
+        },
+        {
+          "titel": "2b) Masse (4 BE), Teil 1",
+          "inhalt": "Beide Federn wirken zusammen, also $D = 310\\,\\frac{\\text{N}}{\\text{m}} + 310\\,\\frac{\\text{N}}{\\text{m}} = 620\\,\\frac{\\text{N}}{\\text{m}}$. Bewertung: 1 BE für die gesamte Federkonstante, 1 BE für das Umstellen, 1 BE für die gesamte Masse.",
+          "formel": "m = \\frac{D \\cdot T^2}{4\\pi^2} = \\frac{620\\,\\frac{\\text{N}}{\\text{m}} \\cdot (2{,}5\\,\\text{s})^2}{4\\pi^2} \\approx 98\\,\\text{kg}"
+        },
+        {
+          "titel": "2b) Masse (4 BE), Teil 2",
+          "inhalt": "Der Sitz schwingt mit, seine Masse wird abgezogen. Bewertung: 1 BE für die Masse des Besatzungsmitglieds.",
+          "formel": "98\\,\\text{kg} - 25\\,\\text{kg} = 73\\,\\text{kg}"
+        },
+        {
+          "titel": "2c) Maximale Geschwindigkeit und Kraft (4 BE), Teil 1",
+          "inhalt": "Die Geschwindigkeit ist in der Ruhelage maximal. Bewertung: 1 BE für die Kreisfrequenz, 1 BE für die Geschwindigkeit.",
+          "formel": "\\omega = \\frac{2\\pi}{2{,}5\\,\\text{s}} \\approx 2{,}51\\,\\text{s}^{-1}, \\quad v_{max} = \\hat s \\cdot \\omega \\approx 0{,}50\\,\\frac{\\text{m}}{\\text{s}}"
+        },
+        {
+          "titel": "2c) Maximale Geschwindigkeit und Kraft (4 BE), Teil 2",
+          "inhalt": "Die Kraft ist an den Umkehrpunkten maximal. Bewertung: 1 BE für den Ansatz am Umkehrpunkt, 1 BE für den Betrag.",
+          "formel": "F_{max} = D \\cdot \\hat s = 620\\,\\frac{\\text{N}}{\\text{m}} \\cdot 0{,}20\\,\\text{m} = 124\\,\\text{N}"
+        },
+        {
+          "titel": "2d) Energie (3 BE)",
+          "inhalt": "Berechnet ist die Energie der Schwingung, also ohne die Spannenergie, die schon in der Ruhelage in den Federn steckt. Am Umkehrpunkt ist sie vollständig Spannenergie. Auf dem Weg zur Ruhelage wird sie in Bewegungsenergie umgewandelt, die Summe bleibt ohne Reibung konstant. Bewertung: 1 BE für den Wert, 1 BE für die Umwandlung, 1 BE für die konstante Summe.",
+          "formel": "W = \\frac{1}{2} D \\hat s^2 = \\frac{1}{2} \\cdot 620\\,\\frac{\\text{N}}{\\text{m}} \\cdot (0{,}20\\,\\text{m})^2 = 12{,}4\\,\\text{J}"
+        },
+        {
+          "titel": "2e) Auswertung der Messreihe (3 BE)",
+          "inhalt": "Der Quotient $\\frac{T^2}{m}$ ist für alle Messwerte fast gleich: $0{,}0635$, $0{,}0635$, $0{,}0634$ und $0{,}0639\\,\\frac{\\text{s}^2}{\\text{kg}}$. Also ist $T^2$ im Rahmen der Messgenauigkeit proportional zu $m$. Der Wert passt zur Theorie. Bewertung: 1 BE für die Quotienten, 1 BE für die Folgerung, 1 BE für den Vergleich mit der Theorie.",
+          "formel": "\\frac{T^2}{m} = \\frac{4\\pi^2}{D} = \\frac{4\\pi^2}{620\\,\\frac{\\text{N}}{\\text{m}}} \\approx 0{,}0637\\,\\frac{\\text{s}^2}{\\text{kg}}"
+        },
+        {
+          "titel": "3a) Fadenpendel statt Messsitz (5 BE), Teil 1",
+          "inhalt": "Raumstation: Beim Fadenpendel ist die Rückstellkraft ein Teil der Gewichtskraft. In der Schwerelosigkeit fehlt sie im Bezugssystem der Station, das Pendel kehrt nicht zur Ruhelage zurück und schwingt nicht. Die Federkraft hängt dagegen nicht von der Schwerkraft ab. Bewertung: 1 BE für die Ursache der Rückstellkraft, 1 BE für das Ausbleiben der Schwingung."
+        },
+        {
+          "titel": "3a) Fadenpendel statt Messsitz (5 BE), Teil 2",
+          "inhalt": "Erde: Das Pendel schwingt dort bei kleiner Auslenkung harmonisch. Rückstellkraft und Trägheit sind aber beide proportional zur Masse, sie kürzt sich heraus. Die Periodendauer verrät nichts über die Masse. Urteil: Das Fadenpendel ist an beiden Orten ungeeignet. Bewertung: 1 BE für das Kürzen der Masse, 1 BE für die Folge, 1 BE für das Urteil.",
+          "formel": "T = 2\\pi\\sqrt{\\frac{m \\cdot l}{m \\cdot g}} = 2\\pi\\sqrt{\\frac{l}{g}}"
+        },
+        {
+          "titel": "3b) Größere Auslenkung (4 BE), Teil 1",
+          "inhalt": "Solange das lineare Kraftgesetz gilt, hängt $T$ nicht von der Amplitude ab. Der Weg ist länger, aber die Kraft ist im gleichen Maß größer. Die Begründung des Vorschlags ist also falsch. Bewertung: 1 BE für die Unabhängigkeit von der Amplitude, 1 BE für die Begründung."
+        },
+        {
+          "titel": "3b) Größere Auslenkung (4 BE), Teil 2",
+          "inhalt": "Bei mehr als $0{,}30\\,\\text{m}$ Auslenkung ist eine Feder nicht mehr gespannt. Dann gilt $F = -(D_1 + D_2) \\cdot s$ nicht mehr, die Schwingung ist nicht harmonisch und die Formel für $T$ liefert eine falsche Masse. Urteil: Der Vorschlag ist abzulehnen. Genauer wird es, wenn man bei kleiner Auslenkung die Zeit für viele Perioden misst und teilt. Bewertung: 1 BE für die verletzte Voraussetzung, 1 BE für das Urteil mit besserem Vorschlag."
+        }
+      ],
+      "ergebnis": "1b) $\\hat s = 0{,}20\\,\\text{m}$, $T = 2{,}5\\,\\text{s}$, $f = 0{,}40\\,\\text{Hz}$; 2b) $73\\,\\text{kg}$; 2c) $v_{max} \\approx 0{,}50\\,\\frac{\\text{m}}{\\text{s}}$, $F_{max} = 124\\,\\text{N}$; 2d) $12{,}4\\,\\text{J}$; 2e) $T^2 \\sim m$; 3a) an beiden Orten ungeeignet; 3b) abzulehnen.",
+      "bild": "physik/sw-a01-raumstation.svg",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 2–3"
+    }
+  ]
+}
