@@ -341,6 +341,8 @@ Bei reinen Voraussetzungen bleibt es bei „(Bedingung ergänzt)“, bei direkte
 - S. 4: Relativistisch rechnen muss man ab etwa 0,1 c, beim Elektron ab rund 3 keV. Ein freies Proton
   zerfällt nicht, Beta-plus-Zerfall gibt es nur im Kern und bei genug Energie. Die Schritte „links, hoch“ und
   „rechts, runter“ gelten für die Nuklidkarte mit N nach rechts und Z nach oben.
+- S. 4: Das Betaspektrum ist nur schematisch gezeichnet. Bei Beta-minus-Strahlern beginnt die Kurve nahe W = 0
+  oft schon hoch, zum Beispiel bei Iod-131 (`kp-abituraufgaben-a04`).
 - S. 5: k(d) = k₀ · e^(−μ · d), nicht −μ · d₁/₂. Es gilt μ · d₁/₂ = ln 2, nicht μ · d = d₁/₂.
 - S. 5: Das Absorptionsgesetz gilt für ein schmales Bündel mit einheitlicher Energie. Paarbildung braucht
   mindestens 1,02 MeV und einen Kern in der Nähe.
