@@ -1,0 +1,298 @@
+{
+  "id": "qk1-quantenobjekte",
+  "titel": "Quantenobjekte",
+  "bereich": "Quantenphysik",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "qk1-quantenobjekte-k01",
+      "frage": "UV-Licht trifft auf eine geladene Zinkplatte. Warum entlädt sie sich nur, wenn sie negativ geladen ist?",
+      "antwort": "Das UV-Licht löst Elektronen aus dem Metall. Eine negative Platte stößt sie ab, sie entkommen und nehmen Ladung mit. Eine positive Platte zieht sie sofort wieder an, deshalb bleibt ihre Ladung erhalten.",
+      "bild": "physik/qk1-hallwachs.svg",
+      "tags": [
+        "Fotoeffekt",
+        "Vorgang",
+        "Kräfte"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 2 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk1-quantenobjekte-k02",
+      "frage": "Beim Fotoeffekt verdoppelst du die Intensität des Lichts, die Frequenz bleibt gleich. Warum widerspricht die Energie der Elektronen der klassischen Erwartung?",
+      "antwort": "Klassisch überträgt eine stärkere Welle mehr Energie, die Elektronen müssten also schneller werden. In Wirklichkeit bleibt ihre maximale Energie gleich, es werden nur mehr Elektronen frei. Mehr Intensität bedeutet mehr Photonen, aber jedes hat weiter die Energie $h \\cdot f$.",
+      "formel": "W = h \\cdot f",
+      "tags": [
+        "Fotoeffekt",
+        "klassische Erwartung",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 2 (klassische Erwartung ergänzt)"
+    },
+    {
+      "id": "qk1-quantenobjekte-k03",
+      "frage": "Ein Photon überträgt $h \\cdot f$ auf ein Elektron im Metall. Warum hat das Elektron draußen weniger Energie als $h \\cdot f$?",
+      "antwort": "Ein Teil der Energie ist nötig, um das Elektron aus dem Metall zu lösen. Dieser Teil ist mindestens die Austrittsenergie (Ablöseenergie) $W_A$. Höchstens der Rest bleibt als Bewegungsenergie, deshalb heißt sie $W_{max}$.",
+      "formel": "W_{max} = h \\cdot f - W_A",
+      "tags": [
+        "Fotoeffekt",
+        "Energiebilanz"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 2"
+    },
+    {
+      "id": "qk1-quantenobjekte-k04",
+      "frage": "Licht unterhalb der Grenzfrequenz löst keine Elektronen aus einem Metall. Warum hilft auch sehr helles Licht nicht?",
+      "antwort": "Ein Elektron nimmt die Energie eines einzelnen Photons auf. Unterhalb der Grenzfrequenz ist $h \\cdot f$ kleiner als die Austrittsenergie $W_A$. Helleres Licht liefert nur mehr Photonen, von denen jedes einzelne zu wenig Energie hat.",
+      "formel": "h \\cdot f_G = W_A",
+      "bild": "physik/qk1-gerade.svg",
+      "tags": [
+        "Fotoeffekt",
+        "Grenzfrequenz",
+        "Formelwahl"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 2 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk1-quantenobjekte-k05",
+      "frage": "Du trägst gemessene Werte von $W_{max}$ über der Frequenz $f$ auf und erhältst eine Gerade. Wie bestimmst du daraus $h$ und $W_A$?",
+      "antwort": "Die Gleichung $W_{max} = h \\cdot f - W_A$ ist eine Geradengleichung. Die Steigung ist deshalb $h$, sie ist bei jedem Metall gleich. Verlängert man die Gerade bis $f = 0$, liest man auf der senkrechten Achse $-W_A$ ab.",
+      "formel": "h = \\frac{\\Delta W_{max}}{\\Delta f}",
+      "bild": "physik/qk1-gerade.svg",
+      "tags": [
+        "Fotoeffekt",
+        "Auswertung",
+        "Planck-Konstante"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 2 (Folgerung ergänzt)"
+    },
+    {
+      "id": "qk1-quantenobjekte-k06",
+      "frage": "Typischer Fehler: „Ein Photon ist unteilbar, also kann ihm nichts passieren.“ Was ist richtig?",
+      "antwort": "Unteilbar heißt, dass ein Photon seine Energie $h \\cdot f$ nicht in Teilen an mehrere Empfänger abgibt. Es kann aber absorbiert werden. Beim Fotoeffekt gibt es seine ganze Energie an ein Elektron ab und existiert danach nicht mehr.",
+      "tags": [
+        "Photon",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 2 und S. 3 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk1-quantenobjekte-k07",
+      "frage": "Von der Quelle zum Ziel gibt es zwei gleichberechtigte Wege. Warum kann man an manchen Stellen kein Photon nachweisen, obwohl beide Wege offen sind?",
+      "antwort": "Jeder Weg bekommt einen Zeiger $\\psi$, der sich auf der Strecke $\\lambda$ einmal dreht. Am Ziel addiert man beide Zeiger wie Vektoren. Ist der Wegunterschied $\\frac{\\lambda}{2}$, zeigen gleich lange Zeiger entgegengesetzt und die Summe ist null.",
+      "formel": "\\psi_{res} = \\psi_1 + \\psi_2",
+      "bild": "physik/qk1-zeiger.svg",
+      "tags": [
+        "Zeigermodell",
+        "Superposition"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 3"
+    },
+    {
+      "id": "qk1-quantenobjekte-k08",
+      "frage": "Typischer Fehler: „$|\\psi|^2$ an einem Punkt ist die Wahrscheinlichkeit, das Quantenobjekt genau dort nachzuweisen.“ Was ist richtig?",
+      "antwort": "$|\\psi|^2$ ist eine Wahrscheinlichkeitsdichte und gehört zum Quadrat der Zeigerlänge. Eine Nachweiswahrscheinlichkeit (Antreffwahrscheinlichkeit) gibt es erst für einen Bereich, denn ein einzelner Punkt hat keine Ausdehnung. Für einen kleinen Bereich multipliziert man die Dichte mit seiner Größe.",
+      "formel": "P \\approx |\\psi|^2 \\cdot \\Delta x",
+      "tags": [
+        "Nachweiswahrscheinlichkeit",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 3 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk1-quantenobjekte-k09",
+      "frage": "Man wiederholt einen Interferenzversuch mit einzelnen Photonen sehr oft. Was ist dabei vorherbestimmt, und was ist Zufall?",
+      "antwort": "Vorherbestimmt (determiniert) ist die Verteilung der Treffer, denn $\\psi$ und $|\\psi|^2$ sind durch die Anordnung genau festgelegt. Zufällig ist, wo ein einzelnes Photon nachgewiesen wird. Für den einzelnen Treffer gibt es nur eine Wahrscheinlichkeit.",
+      "tags": [
+        "Nachweiswahrscheinlichkeit",
+        "Determinismus"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 3 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk1-quantenobjekte-k10",
+      "frage": "Typischer Fehler: „Bei Interferenz nimmt das Photon einen bestimmten Weg, wir kennen ihn nur nicht.“ Was ist richtig?",
+      "antwort": "Der Weg ist nicht festgelegt, das ist mehr als fehlendes Wissen. Zur Interferenz tragen die Zeiger aller möglichen Wege bei. Hätte das Photon einen bestimmten Weg, gäbe es nur einen Zeiger und keine Interferenz.",
+      "tags": [
+        "Welcher-Weg",
+        "Unbestimmtheit",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 3 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk1-quantenobjekte-k11",
+      "frage": "Beim Knallertest verändert ein Hindernis das Ergebnis, obwohl das nachgewiesene Photon es nicht berührt hat. Wie ist das möglich?",
+      "antwort": "Das Hindernis versperrt einen der möglichen Wege, dessen Zeiger fehlt am Ziel. Dadurch ändert sich $|\\psi|^2$ und damit die Nachweiswahrscheinlichkeit. Das Ergebnis hängt also von der ganzen Anordnung ab, das nennt man Nichtlokalität.",
+      "tags": [
+        "Knallertest",
+        "Nichtlokalität"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 3 (Deutung ergänzt)"
+    },
+    {
+      "id": "qk1-quantenobjekte-k12",
+      "frage": "Elektronen zeigen Beugung und Interferenz. Was passiert mit dem Muster, wenn die Elektronen schneller werden?",
+      "antwort": "Das Muster rückt enger zusammen. Schnellere Elektronen haben einen größeren Impuls und damit eine kleinere De-Broglie-Wellenlänge. Bei kleinerer Wellenlänge reicht schon ein kleinerer Winkel, bis der Wegunterschied $\\lambda$ erreicht ist.",
+      "formel": "\\lambda = \\frac{h}{p} \\quad (p = m \\cdot v \\text{ nur für } v \\ll c)",
+      "tags": [
+        "De-Broglie-Wellenlänge",
+        "Elektronenbeugung",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 3 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk1-quantenobjekte-k13",
+      "frage": "Quantenobjekte gehen durch einen Einzelspalt. Warum wird das Beugungsbild nach der Unbestimmtheitsrelation breiter, wenn du den Spalt verengst?",
+      "antwort": "Im engeren Spalt ist der Ort quer zur Ausbreitung genauer festgelegt, $\\Delta x$ ist kleiner. Dann streuen die Querimpulse stärker, und die Treffer verteilen sich breiter. Das ist kein Messfehler: Ort und Impuls sind nicht gleichzeitig beliebig genau festgelegt.",
+      "formel": "\\Delta x \\cdot \\Delta p_x \\approx h \\quad (\\text{Größenordnung der Untergrenze})",
+      "bild": "physik/qk1-einzelspalt.svg",
+      "tags": [
+        "Unbestimmtheit",
+        "Einzelspalt"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 4 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk1-quantenobjekte-k14",
+      "frage": "Ein Elektron ist auf einen Bereich der Länge $L \\approx 3 \\cdot 10^{-10}\\,\\text{m}$ (Atom) eingeschränkt. Was passiert mit seiner Lokalisationsenergie, wenn der Bereich halb so lang wird?",
+      "antwort": "Sie wird viermal so groß und steigt von etwa $4\\,\\text{eV}$ auf etwa $17\\,\\text{eV}$. Ein kleinerer Ortsbereich bedeutet stärker streuende Impulse, also mehr Bewegungsenergie. Diese wächst mit dem Quadrat des Impulses.",
+      "formel": "W_L \\approx \\frac{h^2}{8 \\cdot m \\cdot L^2} \\quad (v \\ll c)",
+      "tags": [
+        "Lokalisationsenergie",
+        "Unbestimmtheit",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 4 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk1-quantenobjekte-k15",
+      "frage": "Warum können Protonen und Neutronen im Atomkern gebunden sein, Elektronen aber nicht?",
+      "antwort": "Bei $L = 10^{-14}\\,\\text{m}$ haben Protonen und Neutronen wegen ihrer großen Masse nur etwa $2\\,\\text{MeV}$ Lokalisationsenergie. Das leichte Elektron hätte dort etwa $60\\,\\text{MeV}$, damit wäre es nicht gebunden. Diesen Wert muss man relativistisch rechnen, $\\frac{h^2}{8 m L^2}$ gilt dafür nicht.",
+      "tags": [
+        "Lokalisationsenergie",
+        "Atomkern",
+        "Vergleich",
+        "Formelwahl"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 4 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk1-quantenobjekte-k16",
+      "frage": "Ein Quantenzustand existiert nur sehr kurz. Was bedeutet das für seine Energie?",
+      "antwort": "Seine Energie ist nur unscharf festgelegt: Je kleiner die Lebensdauer $\\Delta t$, desto größer die Energieunbestimmtheit $\\Delta W$. Ein stationärer Zustand besteht dagegen beliebig lange. Bei ihm geht $\\Delta W$ gegen null, seine Energie ist scharf.",
+      "formel": "\\Delta t \\cdot \\Delta W \\approx h \\quad (\\text{Größenordnung der Untergrenze})",
+      "tags": [
+        "Unbestimmtheit",
+        "Lebensdauer"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 4 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk1-quantenobjekte-k17",
+      "frage": "Einzelne Photonen durchlaufen ein Mach-Zehnder-Interferometer, in dem der zweite Strahlteiler ST2 fehlt. Warum gibt es keine Interferenz?",
+      "antwort": "Ohne ST2 führt zu jedem Detektor nur ein Weg, es gibt dort also keinen zweiten Zeiger zum Addieren. Bei einem 50:50-Strahlteiler ST1 sprechen D1 und D2 deshalb je mit 50 % an. Erst ST2 führt beide Wege zu jedem Detektor.",
+      "bild": "physik/qk1-delayed-choice.svg",
+      "tags": [
+        "Delayed-Choice",
+        "Interferometer",
+        "Welcher-Weg"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 5 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk1-quantenobjekte-k18",
+      "frage": "Typischer Fehler: „Setzt man ST2 erst ein, wenn das Photon ST1 schon passiert hat, ändert man seine Vergangenheit.“ Was zeigt der Delayed-Choice-Versuch wirklich?",
+      "antwort": "Das Photon hat sich an ST1 nicht für einen Weg entschieden, also muss auch nichts nachträglich geändert werden. Entscheidend ist die gesamte Anordnung bis zum Nachweis. Mit ST2 gibt es Interferenz, auch wenn man ihn erst spät einsetzt.",
+      "bild": "physik/qk1-delayed-choice.svg",
+      "tags": [
+        "Delayed-Choice",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 5 (Bedingung ergänzt)"
+    }
+  ],
+  "aufgaben": [],
+  "versuche": [
+    {
+      "id": "qk1-quantenobjekte-v01",
+      "titel": "Hallwachs-Versuch",
+      "ziel": "Zeigen, dass Licht Elektronen aus einem Metall lösen kann.",
+      "aufbau": [
+        "Zinkplatte, negativ geladen",
+        "Lampe mit UV-Licht",
+        "zum Vergleich: dieselbe Platte, positiv geladen"
+      ],
+      "ablauf": [
+        "Man lädt die Zinkplatte negativ auf und bestrahlt sie mit UV-Licht.",
+        "Das Licht löst Elektronen aus dem Zink. Die negative Platte stößt sie ab.",
+        "Man wiederholt den Versuch mit positiv geladener Platte. Gelöste Elektronen werden jetzt zurückgezogen."
+      ],
+      "beobachtung": "Die negativ geladene Platte entlädt sich, die positiv geladene nicht.",
+      "ergebnis": "Licht löst Elektronen aus dem Metall, das ist der Fotoeffekt. Hallwachs hat ihn damit entdeckt. Die Erklärung liefern erst die Photonen mit der Energie $h \\cdot f$.",
+      "bild": "physik/qk1-hallwachs.svg",
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 2 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk1-quantenobjekte-v02",
+      "titel": "Knallertest",
+      "ziel": "Zeigen, dass ein Hindernis das Ergebnis verändert, obwohl das nachgewiesene Photon es nicht berührt hat.",
+      "aufbau": [
+        "Anordnung, in der einzelne Photonen auf mehreren möglichen Wegen zum Ziel kommen können",
+        "Hindernis, das man in einen dieser Wege stellen kann"
+      ],
+      "ablauf": [
+        "Ohne Hindernis sind alle Wege möglich. Ihre Zeiger addieren sich am Ziel, es gibt Interferenz.",
+        "Man stellt das Hindernis in einen Weg. Der Zeiger dieses Wegs fehlt jetzt am Ziel.",
+        "Man betrachtet nur Photonen, die am Ziel nachgewiesen werden. Sie haben das Hindernis nicht berührt."
+      ],
+      "beobachtung": "Mit Hindernis ist das Ergebnis am Ziel anders als ohne.",
+      "ergebnis": "Das Ergebnis hängt von der ganzen Anordnung ab, auch von Stellen, an denen das Photon nachweislich nicht war. Das nennt man Nichtlokalität.",
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 3 (Deutung ergänzt)"
+    },
+    {
+      "id": "qk1-quantenobjekte-v03",
+      "titel": "Unbestimmtheit am Einzelspalt",
+      "ziel": "Veranschaulichen, dass Ort und Impuls nicht gleichzeitig beliebig genau festgelegt sind.",
+      "aufbau": [
+        "Quelle für Quantenobjekte mit einheitlicher Wellenlänge",
+        "Einzelspalt mit veränderbarer Breite $\\Delta x$",
+        "Schirm in großem Abstand"
+      ],
+      "ablauf": [
+        "Viele Quantenobjekte treffen auf den breiten Spalt. Ihr Ort beim Durchgang ist nur auf $\\Delta x$ genau festgelegt.",
+        "Man beobachtet die Verteilung der Treffer auf dem Schirm.",
+        "Man verengt den Spalt. Der Ort beim Durchgang ist jetzt genauer festgelegt.",
+        "Man vergleicht die Breite der beiden Beugungsbilder."
+      ],
+      "beobachtung": "Beim engen Spalt ist das Beugungsbild breiter.",
+      "ergebnis": "Je kleiner $\\Delta x$, desto stärker streuen die Querimpulse. Die Beziehung gibt die Größenordnung der Untergrenze an, sie ist keine genaue Gleichung.",
+      "formel": "\\Delta x \\cdot \\Delta p_x \\approx h",
+      "bild": "physik/qk1-einzelspalt.svg",
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 4 (Bedingung ergänzt)"
+    },
+    {
+      "id": "qk1-quantenobjekte-v04",
+      "titel": "Delayed-Choice am Mach-Zehnder-Interferometer",
+      "ziel": "Prüfen, ob es eine Rolle spielt, wann man die Anordnung festlegt (Idee von Wheeler, 1978).",
+      "aufbau": [
+        "Quelle für einzelne Photonen",
+        "50:50-Strahlteiler ST1",
+        "zwei Spiegel, beide Wege gleich lang",
+        "50:50-Strahlteiler ST2, der sich nachträglich einsetzen lässt",
+        "zwei Detektoren D1 und D2"
+      ],
+      "ablauf": [
+        "Ein Photon passiert ST1. ST2 ist noch nicht eingesetzt.",
+        "Erst jetzt entscheidet man, ob ST2 eingesetzt wird.",
+        "Ohne ST2 führt zu jedem Detektor nur ein Weg.",
+        "Mit ST2 führen beide Wege zu jedem Detektor, ihre Zeiger addieren sich.",
+        "Man wiederholt den Versuch oft und zählt, wie oft D1 und D2 ansprechen."
+      ],
+      "beobachtung": "Ohne ST2 sprechen D1 und D2 je mit 50 % an. Mit ST2 spricht bei gleich langen Wegen nur D1 an.",
+      "ergebnis": "Entscheidend ist nicht, was das Photon vor der Änderung getan hat, sondern die gesamte Anordnung. Mit ST2 bestimmt der Wegunterschied samt Phasensprüngen, welcher Detektor anspricht. Eine Wirkung in die Vergangenheit zeigt der Versuch nicht.",
+      "bild": "physik/qk1-delayed-choice.svg",
+      "quelle": "Physik_Abitur_Quantenphysik.pdf, S. 5 (Bedingung ergänzt)"
+    }
+  ]
+}
