@@ -1,0 +1,103 @@
+{
+  "id": "kp-abituraufgaben",
+  "titel": "Aufgaben im Abiturstil: Kernphysik",
+  "bereich": "Kernphysik",
+  "baustein": "pflicht",
+  "karten": [],
+  "aufgaben": [
+    {
+      "id": "kp-abituraufgaben-a01",
+      "titel": "Radionuklidbatterie einer Raumsonde",
+      "aufgabe": "Eine Raumsonde fliegt so weit von der Sonne weg, dass Solarzellen nicht mehr genug Leistung liefern. Ihre elektrische Energie kommt deshalb aus einer Radionuklidbatterie (M1). Plutonium-238 zerfällt und heizt den Brennstoff auf. Thermoelemente wandeln einen Teil des Wärmestroms zu den kalten Kühlrippen in elektrische Energie um.\n\nMaterialien:\nM1: Aufbau der Radionuklidbatterie\nM2: Potenzielle Energie eines Alphateilchens in Abhängigkeit vom Abstand $r$ zum Restkern (vereinfacht), dazu die Energie, die beim Zerfall von Plutonium-238 für Alphateilchen und Rückstoß des Restkerns zusammen verfügbar ist\nM3: Daten von drei Alphastrahlern\n\n1 Kern und Zerfall\n1a) Plutonium-238 ($Z = 94$) ist ein Alphastrahler. Geben Sie die Zerfallsgleichung an und beschreiben Sie, wie sich Massenzahl, Kernladungszahl und Neutronenzahl des Kerns ändern. (3 BE)\n1b) Beschreiben Sie die beiden Kräfte, die im Plutoniumkern zwischen den Protonen wirken, nach Richtung und Reichweite. Erklären Sie damit, warum sehr große Kerne instabil sind. (3 BE)\n1c) Beschreiben Sie die Vorgänge, durch die aus der Energie der Alphateilchen Wärme im Brennstoff wird. (2 BE)\n\n2 Energiebilanz\n2a) Die Tabellenwerte im Feld „Gegeben“ sind Atommassen, beim Zerfall ändert sich aber der Kern. Begründen Sie, warum man hier trotzdem mit den Atommassen rechnen darf. (2 BE)\n2b) Berechnen Sie die Energie $W$, die bei einem Zerfall frei wird. [Kontrollwert: $5{,}59\\,\\text{MeV}$] (3 BE)\n2c) Der Plutoniumkern ruht vor dem Zerfall. Leiten Sie mit der Impulserhaltung her, welcher Anteil von $W$ auf das Alphateilchen entfällt, und berechnen Sie seine Bewegungsenergie. Rechnen Sie nichtrelativistisch. (3 BE)\n\n3 Weg aus dem Kern\n3a) Beschreiben Sie den Verlauf der potenziellen Energie in M2. Bestimmen Sie die Höhe des Walls und den Bereich von $r$, in dem die potenzielle Energie größer ist als die verfügbare Energie. (3 BE)\n3b) Erklären Sie, warum das Alphateilchen den Kern nach klassischer Vorstellung nicht verlassen kann und warum es ihn trotzdem verlässt. (3 BE)\n3c) Jemand behauptet: „Beim Tunneln verliert das Alphateilchen Energie, denn der Wall bremst es ab.“ Beurteilen Sie die Aussage. (2 BE)\n\n4 Leistung der Batterie\n4a) Berechnen Sie für $1{,}0\\,\\text{g}$ Plutonium-238 die Aktivität und die Wärmeleistung. [Kontrollwerte: $6{,}3 \\cdot 10^{11}\\,\\text{Bq}$, $0{,}57\\,\\text{W}$] (4 BE)\n4b) Die Batterie enthält $4{,}0\\,\\text{kg}$ Plutonium-238. $6{,}5\\,\\%$ der Wärmeleistung werden in elektrische Leistung umgewandelt. Berechnen Sie die elektrische Leistung beim Start und nach $14$ Jahren bei gleichem Wirkungsgrad. (2 BE)\n4c) Eine Technikerin sagt: „Von zwei Plutoniumkernen ist nach $87{,}7$ Jahren genau einer zerfallen.“ Begründen Sie, warum das nicht stimmt und warum das Zerfallsgesetz für die Batterie trotzdem sehr genau gilt. (2 BE)\n\n5 Beurteilung\nDie Sonde ist $14$ Jahre unterwegs und braucht bis zum Schluss mindestens $120\\,\\text{W}$ elektrische Leistung.\n5a) Beurteilen Sie mit M3, welches der drei Nuklide sich als Brennstoff eignet. Stützen Sie Ihre Entscheidung auf Rechnungen oder Abschätzungen. (5 BE)\n5b) In einem Bericht steht: „Alphastrahlung reicht in fester Materie nicht einmal $0{,}1\\,\\text{mm}$ weit. Also ist die Batterie für Menschen ungefährlich, auch wenn die Metallhülle zerbricht.“ Beurteilen Sie die Aussage. (3 BE)",
+      "gegeben": "Atommassen: $m(\\text{Pu-238}) = 238{,}049560\\,\\text{u}$, $m(\\text{U-234}) = 234{,}040952\\,\\text{u}$, $m(\\text{He-4}) = 4{,}002603\\,\\text{u}$. $1\\,\\text{u} = 1{,}66054 \\cdot 10^{-27}\\,\\text{kg} = 931{,}494\\,\\text{MeV}/c^2$, $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$, $1\\,\\text{a} = 3{,}156 \\cdot 10^{7}\\,\\text{s}$. Der Tochterkern Uran-234 zerfällt mit einer Halbwertszeit von etwa $245\\,000$ Jahren, seine Zerfälle sind vernachlässigbar.",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "1a) Zerfallsgleichung (3 BE)",
+          "inhalt": "Der Kern sendet ein Alphateilchen aus, also zwei Protonen und zwei Neutronen. Die Massenzahl sinkt um 4 auf $234$, die Kernladungszahl um 2 auf $92$ (Uran). Die Neutronenzahl sinkt um 2 von $144$ auf $142$. Probe: $238 = 234 + 4$ und $94 = 92 + 2$. Bewertung: 1 BE für das Alphateilchen als Heliumkern in der Gleichung, 1 BE für den Tochterkern, 1 BE für die Änderung von $A$, $Z$ und $N$.",
+          "formel": "{}^{238}_{94}\\text{Pu} \\to {}^{234}_{92}\\text{U} + {}^{4}_{2}\\text{He}"
+        },
+        {
+          "titel": "1b) Kräfte im Kern (3 BE)",
+          "inhalt": "Die Kernkraft zieht die Nukleonen zueinander hin, wirkt aber nur zwischen unmittelbaren Nachbarn. Die Coulomb-Kraft stößt die Protonen voneinander ab und reicht weit, sie wirkt also zwischen allen Protonen im Kern. In einem großen Kern hat ein Proton nicht mehr anziehende Nachbarn als in einem mittelgroßen, es wird aber von viel mehr Protonen abgestoßen. Die Abstoßung wächst also stärker als die Anziehung, der Kern ist nicht mehr stabil. Bewertung: 1 BE für die Kernkraft mit Richtung und Reichweite, 1 BE für die Coulomb-Kraft mit Richtung und Reichweite, 1 BE für die Folgerung bei großen Kernen."
+        },
+        {
+          "titel": "1c) Von der Bewegungsenergie zur Wärme (2 BE)",
+          "inhalt": "Die Alphateilchen verlassen den Kern mit großer Bewegungsenergie. Im festen Brennstoff stoßen sie mit Atomen zusammen, ionisieren sie oder regen sie an und geben so ihre Energie auf sehr kurzer Strecke ab. Am Ende schwingen die Atome des Brennstoffs stärker, er wird heiß. Bewertung: 1 BE für die Energieabgabe durch Ionisation und Stöße, 1 BE für die kurze Strecke und die Umwandlung in Wärme."
+        },
+        {
+          "titel": "2a) Atommassen statt Kernmassen (2 BE)",
+          "inhalt": "Eine Atommasse enthält außer dem Kern auch die Elektronen der Hülle. Links sind das $94$ Elektronen, rechts $92$ beim Uran und $2$ beim Helium, zusammen ebenfalls $94$. In der Differenz fallen ihre Massen weg. Die Bindungsenergien der Elektronen sind viel kleiner als einige $\\text{MeV}$ und spielen keine Rolle. Bewertung: 1 BE für die Zahl der Elektronen auf beiden Seiten, 1 BE für das Wegfallen in der Differenz.",
+          "formel": "94\\,m_e = 92\\,m_e + 2\\,m_e"
+        },
+        {
+          "titel": "2b) Freigesetzte Energie (3 BE)",
+          "inhalt": "Die Produkte haben zusammen weniger Masse als das Plutoniumatom. Diese Massendifferenz wird als Energie frei. Bewertung: 1 BE für den Ansatz mit der Massendifferenz, 1 BE für $\\Delta m$, 1 BE für die Energie.",
+          "formel": "\\begin{aligned} |\\Delta m| &= 238{,}049560\\,\\text{u} - 234{,}040952\\,\\text{u} - 4{,}002603\\,\\text{u} \\\\ &= 0{,}006005\\,\\text{u} \\\\ W &= |\\Delta m| \\cdot c^2 = 0{,}006005 \\cdot 931{,}494\\,\\text{MeV} \\\\ &\\approx 5{,}59\\,\\text{MeV} \\end{aligned}"
+        },
+        {
+          "titel": "2c) Anteil des Alphateilchens (3 BE), Teil 1",
+          "inhalt": "Vor dem Zerfall ist der Gesamtimpuls null. Danach fliegen Alphateilchen und Urankern in entgegengesetzte Richtungen, und ihre Impulse haben denselben Betrag $p$. Bei gleichem Impuls hat der leichtere Körper die größere Bewegungsenergie. Bewertung: 1 BE für die gleich großen, entgegengesetzten Impulse.",
+          "formel": "W_\\alpha = \\frac{p^2}{2 m_\\alpha}, \\quad W_U = \\frac{p^2}{2 m_U} \\;\\Rightarrow\\; \\frac{W_U}{W_\\alpha} = \\frac{m_\\alpha}{m_U}"
+        },
+        {
+          "titel": "2c) Anteil des Alphateilchens (3 BE), Teil 2",
+          "inhalt": "Beide Energien ergeben zusammen $W$. Das Alphateilchen bekommt etwa $98\\,\\%$, der Urankern nur etwa $0{,}09\\,\\text{MeV}$. Bewertung: 1 BE für die Herleitung des Anteils, 1 BE für die Bewegungsenergie.",
+          "formel": "\\begin{aligned} W &= W_\\alpha \\cdot \\left(1 + \\frac{m_\\alpha}{m_U}\\right) \\\\ W_\\alpha &= W \\cdot \\frac{m_U}{m_U + m_\\alpha} = 5{,}59\\,\\text{MeV} \\cdot \\frac{234{,}04}{238{,}04} \\\\ &\\approx 5{,}50\\,\\text{MeV} \\end{aligned}"
+        },
+        {
+          "titel": "3a) Diagramm M2 (3 BE)",
+          "inhalt": "Im Kern liegt die potenzielle Energie tief unter null, das ist der Potenzialtopf durch die Kernkraft. Am Kernrand bei etwa $10 \\cdot 10^{-15}\\,\\text{m}$ steigt sie steil auf etwa $26\\,\\text{MeV}$ an. Weiter außen wirkt nur noch die Coulomb-Kraft, die potenzielle Energie sinkt mit wachsendem $r$ und nähert sich null. Größer als $5{,}6\\,\\text{MeV}$ ist sie von etwa $10 \\cdot 10^{-15}\\,\\text{m}$ bis etwa $47 \\cdot 10^{-15}\\,\\text{m}$. Bewertung: 1 BE für die Beschreibung von Topf und Abfall, 1 BE für die Höhe des Walls, 1 BE für den Bereich."
+        },
+        {
+          "titel": "3b) Klassisch und quantenphysikalisch (3 BE)",
+          "inhalt": "Klassisch müsste das Alphateilchen über den Wall und bräuchte dafür etwa $26\\,\\text{MeV}$. Verfügbar sind aber nur $5{,}6\\,\\text{MeV}$. Es dürfte sich im Wall gar nicht aufhalten, weil seine Bewegungsenergie dort negativ wäre. Als Quantenobjekt wird es durch eine $\\psi$-Funktion beschrieben. $|\\psi|^2$ fällt im Wall stark ab, ist an seinem äußeren Rand aber nicht null. Mit einer kleinen Wahrscheinlichkeit ist das Alphateilchen deshalb außerhalb des Walls anzutreffen (Tunneleffekt), dort stößt der Kern es ab. Bewertung: 1 BE für den klassischen Energievergleich, 1 BE für das Verhalten von $|\\psi|^2$, 1 BE für die kleine Wahrscheinlichkeit außerhalb."
+        },
+        {
+          "titel": "3c) Behauptung zum Tunneln (2 BE)",
+          "inhalt": "Die Aussage ist falsch. Beim Tunneln bleibt die Gesamtenergie erhalten, in M2 verläuft die Linie bei $5{,}6\\,\\text{MeV}$ innen und außen auf gleicher Höhe. Der Wall bestimmt nur, wie wahrscheinlich das Tunneln ist: Je höher und breiter er ist, desto seltener gelingt es. Außerhalb wird die potenzielle Energie dann vollständig in Bewegungsenergie umgewandelt, der größte Teil davon beim Alphateilchen. Bewertung: 1 BE für die Energieerhaltung, 1 BE für das Urteil mit der richtigen Rolle des Walls."
+        },
+        {
+          "titel": "4a) Aktivität und Wärmeleistung (4 BE), Teil 1",
+          "inhalt": "Zuerst bestimmt man die Zahl der Kerne aus der Masse und die Zerfallskonstante aus der Halbwertszeit. Bewertung: 1 BE für die Zahl der Kerne, 1 BE für die Zerfallskonstante.",
+          "formel": "\\begin{aligned} N &= \\frac{1{,}0 \\cdot 10^{-3}\\,\\text{kg}}{238{,}05 \\cdot 1{,}66054 \\cdot 10^{-27}\\,\\text{kg}} \\approx 2{,}53 \\cdot 10^{21} \\\\ \\lambda &= \\frac{\\ln 2}{T_{1/2}} = \\frac{\\ln 2}{87{,}7 \\cdot 3{,}156 \\cdot 10^7\\,\\text{s}} \\approx 2{,}50 \\cdot 10^{-10}\\,\\frac{1}{\\text{s}} \\end{aligned}"
+        },
+        {
+          "titel": "4a) Aktivität und Wärmeleistung (4 BE), Teil 2",
+          "inhalt": "Jeder Zerfall liefert $5{,}59\\,\\text{MeV}$. Alphateilchen und Rückstoßkern bleiben im Brennstoff, deshalb wird die ganze Energie zu Wärme. Bewertung: 1 BE für die Aktivität, 1 BE für die Wärmeleistung.",
+          "formel": "\\begin{aligned} A(0) &= \\lambda \\cdot N \\approx 6{,}3 \\cdot 10^{11}\\,\\text{Bq} \\\\ P &= A(0) \\cdot W = 6{,}34 \\cdot 10^{11}\\,\\frac{1}{\\text{s}} \\cdot 5{,}59 \\cdot 10^6 \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{J} \\\\ &\\approx 0{,}57\\,\\text{W} \\end{aligned}"
+        },
+        {
+          "titel": "4b) Elektrische Leistung (2 BE)",
+          "inhalt": "Die Leistung ist proportional zur Aktivität und nimmt deshalb genauso exponentiell ab. Nach $14$ Jahren sind noch etwa $90\\,\\%$ übrig. Bewertung: 1 BE für die Leistung beim Start, 1 BE für die Leistung nach 14 Jahren.",
+          "formel": "\\begin{aligned} P_{el}(0) &= 0{,}065 \\cdot 4000 \\cdot 0{,}568\\,\\text{W} \\approx 148\\,\\text{W} \\\\ P_{el}(14\\,\\text{a}) &= 148\\,\\text{W} \\cdot \\left(\\tfrac{1}{2}\\right)^{14/87{,}7} \\approx 132\\,\\text{W} \\end{aligned}"
+        },
+        {
+          "titel": "4c) Zufall und Gesetz (2 BE)",
+          "inhalt": "Wann ein einzelner Kern zerfällt, ist Zufall. Jeder Kern zerfällt in $87{,}7$ Jahren mit der Wahrscheinlichkeit $50\\,\\%$, von zwei Kernen können danach also keiner, einer oder beide zerfallen sein. Das Zerfallsgesetz macht nur eine Aussage über den Mittelwert. In $4{,}0\\,\\text{kg}$ sind etwa $10^{25}$ Kerne, bei so vielen sind die zufälligen Abweichungen vom Mittelwert verschwindend klein. Außerdem wird kein Plutonium nachgeliefert. Bewertung: 1 BE für den Zufall beim einzelnen Kern, 1 BE für die große Teilchenzahl."
+        },
+        {
+          "titel": "5a) Wahl des Nuklids (5 BE), Teil 1",
+          "inhalt": "Polonium-210 liefert am Anfang sehr viel Wärme, $140\\,\\text{W}$ je Gramm. $14$ Jahre sind aber etwa $37$ Halbwertszeiten. Danach ist praktisch nichts mehr übrig, Polonium ist ungeeignet. Bewertung: 1 BE für den Vergleich von Halbwertszeit und Flugdauer, 1 BE für die Folgerung.",
+          "formel": "\\frac{14 \\cdot 365\\,\\text{d}}{138\\,\\text{d}} \\approx 37, \\quad \\left(\\tfrac{1}{2}\\right)^{37} \\approx 7 \\cdot 10^{-12}"
+        },
+        {
+          "titel": "5a) Wahl des Nuklids (5 BE), Teil 2",
+          "inhalt": "Plutonium-239 hat eine sehr lange Halbwertszeit, seine Leistung bleibt fast gleich. Weil pro Sekunde nur wenige Kerne zerfallen, ist sie aber winzig. Für $120\\,\\text{W}$ elektrische Leistung braucht man etwa $1850\\,\\text{W}$ Wärmeleistung, also fast eine Tonne Brennstoff. Das ist für eine Sonde viel zu schwer. Bewertung: 1 BE für die Abschätzung der Masse oder den Zusammenhang von langer Halbwertszeit und kleiner Aktivität mit Folgerung.",
+          "formel": "m = \\frac{120\\,\\text{W}}{0{,}065 \\cdot 0{,}0019\\,\\text{W/g}} \\approx 9{,}7 \\cdot 10^5\\,\\text{g} \\approx 970\\,\\text{kg}"
+        },
+        {
+          "titel": "5a) Wahl des Nuklids (5 BE), Teil 3",
+          "inhalt": "Plutonium-238 liegt dazwischen: Die Halbwertszeit ist deutlich länger als der Flug, und $4{,}0\\,\\text{kg}$ genügen. Nach $14$ Jahren sind noch $132\\,\\text{W}$ verfügbar, das ist mehr als die nötigen $120\\,\\text{W}$. Geeignet ist also nur Plutonium-238. Wird der Wirkungsgrad der Thermoelemente mit der Zeit schlechter, schrumpft die Reserve von etwa $10\\,\\%$ allerdings. Bewertung: 1 BE für den Vergleich mit den geforderten $120\\,\\text{W}$, 1 BE für das begründete Gesamturteil."
+        },
+        {
+          "titel": "5b) Bericht zur Sicherheit (3 BE)",
+          "inhalt": "Der erste Satz stimmt. Solange die Hülle dicht ist, bleibt die Alphastrahlung im Brennstoff und in der Hülle stecken und erreicht niemanden. Die Folgerung ist aber falsch: Zerbricht die Hülle, kann feiner Brennstoffstaub in die Luft gelangen und eingeatmet werden. Dann sitzt der Strahler im Körper. Dort ist die kurze Reichweite gerade gefährlich, weil die ganze Energie auf wenige Zellen übertragen wird und Alphastrahlung sehr dicht ionisiert. Die Hülle muss deshalb auch einen Absturz überstehen. Bewertung: 1 BE für die Abschirmung bei dichter Hülle, 1 BE für die Aufnahme in den Körper, 1 BE für die dichte Ionisation mit Urteil."
+        }
+      ],
+      "ergebnis": "1a) ${}^{238}_{94}\\text{Pu} \\to {}^{234}_{92}\\text{U} + {}^{4}_{2}\\text{He}$; 1b) Kernkraft anziehend und kurzreichweitig, Coulomb-Kraft abstoßend und weitreichend; 1c) Ionisation und Stöße im Brennstoff; 2a) auf beiden Seiten 94 Elektronen; 2b) $W \\approx 5{,}59\\,\\text{MeV}$; 2c) $W_\\alpha \\approx 5{,}50\\,\\text{MeV}$ (etwa $98\\,\\%$); 3a) Wall etwa $26\\,\\text{MeV}$ hoch, von etwa $10$ bis $47 \\cdot 10^{-15}\\,\\text{m}$; 3b) Tunneleffekt; 3c) Aussage falsch, Energie bleibt erhalten; 4a) $6{,}3 \\cdot 10^{11}\\,\\text{Bq}$, $0{,}57\\,\\text{W}$; 4b) $148\\,\\text{W}$, nach 14 Jahren $132\\,\\text{W}$; 4c) Zufall beim einzelnen Kern, Gesetz für sehr viele Kerne; 5a) nur Plutonium-238 geeignet; 5b) Folgerung falsch, eingeatmeter Staub ist gefährlich.",
+      "bild": "physik/kp-a01-raumsonde.svg",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Kernphysik.pdf, S. 2, S. 3, S. 6 und S. 8 (Fachwissen ergänzt)"
+    }
+  ]
+}

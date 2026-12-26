@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 806" width="460" height="806" font-family="Arial, Helvetica, sans-serif"><rect width="460" height="806" fill="#fff"/>
+<text x="10.0" y="24.0" text-anchor="start" font-size="17" fill="#222" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">M1  Radionuklidbatterie (Schnitt, vereinfacht)</text>
+<rect x="130" y="60" width="170" height="110" fill="#90a4ae" stroke="#222" stroke-width="2" rx="8"/>
+<rect x="142" y="72" width="146" height="86" fill="#ffcc80" stroke="#b26a00" stroke-width="1.5" rx="4"/>
+<text x="215.0" y="111.0" text-anchor="middle" font-size="15" fill="#222" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Plutonium-238-</text>
+<text x="215.0" y="130.0" text-anchor="middle" font-size="15" fill="#222" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">dioxid</text>
+<rect x="300" y="68" width="28" height="12" fill="#c5e1a5" stroke="#558b2f" stroke-width="1.5" rx="0"/>
+<rect x="300" y="96" width="28" height="12" fill="#c5e1a5" stroke="#558b2f" stroke-width="1.5" rx="0"/>
+<rect x="300" y="124" width="28" height="12" fill="#c5e1a5" stroke="#558b2f" stroke-width="1.5" rx="0"/>
+<rect x="300" y="150" width="28" height="12" fill="#c5e1a5" stroke="#558b2f" stroke-width="1.5" rx="0"/>
+<rect x="102" y="68" width="28" height="12" fill="#c5e1a5" stroke="#558b2f" stroke-width="1.5" rx="0"/>
+<rect x="102" y="96" width="28" height="12" fill="#c5e1a5" stroke="#558b2f" stroke-width="1.5" rx="0"/>
+<rect x="102" y="124" width="28" height="12" fill="#c5e1a5" stroke="#558b2f" stroke-width="1.5" rx="0"/>
+<rect x="102" y="150" width="28" height="12" fill="#c5e1a5" stroke="#558b2f" stroke-width="1.5" rx="0"/>
+<rect x="328" y="54" width="10" height="122" fill="#cfd8dc" stroke="#222" stroke-width="2" rx="0"/>
+<rect x="92" y="54" width="10" height="122" fill="#cfd8dc" stroke="#222" stroke-width="2" rx="0"/>
+<line x1="338.0" y1="62.0" x2="364.0" y2="62.0" stroke="#607d8b" stroke-width="4"/>
+<line x1="92.0" y1="62.0" x2="66.0" y2="62.0" stroke="#607d8b" stroke-width="4"/>
+<line x1="338.0" y1="88.0" x2="364.0" y2="88.0" stroke="#607d8b" stroke-width="4"/>
+<line x1="92.0" y1="88.0" x2="66.0" y2="88.0" stroke="#607d8b" stroke-width="4"/>
+<line x1="338.0" y1="114.0" x2="364.0" y2="114.0" stroke="#607d8b" stroke-width="4"/>
+<line x1="92.0" y1="114.0" x2="66.0" y2="114.0" stroke="#607d8b" stroke-width="4"/>
+<line x1="338.0" y1="140.0" x2="364.0" y2="140.0" stroke="#607d8b" stroke-width="4"/>
+<line x1="92.0" y1="140.0" x2="66.0" y2="140.0" stroke="#607d8b" stroke-width="4"/>
+<line x1="338.0" y1="166.0" x2="364.0" y2="166.0" stroke="#607d8b" stroke-width="4"/>
+<line x1="92.0" y1="166.0" x2="66.0" y2="166.0" stroke="#607d8b" stroke-width="4"/>
+<text x="215.0" y="50.0" text-anchor="middle" font-size="15" fill="#222" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Metallhülle</text>
+<text x="395.0" y="94.0" text-anchor="start" font-size="15" fill="#222" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Kühl-</text>
+<text x="395.0" y="112.0" text-anchor="start" font-size="15" fill="#222" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">rippen</text>
+<line x1="391.0" y1="100.0" x2="368.0" y2="100.0" stroke="#222" stroke-width="1.5"/>
+<line x1="314.0" y1="163.0" x2="314.0" y2="184.0" stroke="#222" stroke-width="1.5"/>
+<text x="290.0" y="199.0" text-anchor="start" font-size="15" fill="#222" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Thermoelemente</text>
+<text x="10.0" y="94.0" text-anchor="start" font-size="15" fill="#222" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Kühl-</text>
+<text x="10.0" y="112.0" text-anchor="start" font-size="15" fill="#222" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">rippen</text>
+<line x1="109.0" y1="162.0" x2="109.0" y2="226.0" stroke="#c62828" stroke-width="2"/>
+<line x1="109.0" y1="226.0" x2="150.0" y2="226.0" stroke="#c62828" stroke-width="2"/>
+<line x1="121.0" y1="162.0" x2="121.0" y2="210.0" stroke="#1565c0" stroke-width="2"/>
+<line x1="121.0" y1="210.0" x2="150.0" y2="210.0" stroke="#1565c0" stroke-width="2"/>
+<text x="156.0" y="222.0" text-anchor="start" font-size="15" fill="#222" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">elektrische Energie</text>
+<text x="156.0" y="240.0" text-anchor="start" font-size="15" fill="#222" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">für die Sonde</text>
+<text x="10.0" y="274.0" text-anchor="start" font-size="17" fill="#222" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">M2  Energie eines Alphateilchens im Feld</text>
+<text x="10.0" y="294.0" text-anchor="start" font-size="15" fill="#222" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">des Restkerns (r: Abstand der Mittelpunkte)</text>
+<line x1="62.0" y1="330.0" x2="62.0" y2="558.0" stroke="#ddd" stroke-width="1"/>
+<line x1="88.0" y1="330.0" x2="88.0" y2="558.0" stroke="#ddd" stroke-width="1"/>
+<line x1="114.0" y1="330.0" x2="114.0" y2="558.0" stroke="#ddd" stroke-width="1"/>
+<line x1="140.0" y1="330.0" x2="140.0" y2="558.0" stroke="#ddd" stroke-width="1"/>
+<line x1="166.0" y1="330.0" x2="166.0" y2="558.0" stroke="#ddd" stroke-width="1"/>
+<line x1="192.0" y1="330.0" x2="192.0" y2="558.0" stroke="#ddd" stroke-width="1"/>
+<line x1="218.0" y1="330.0" x2="218.0" y2="558.0" stroke="#ddd" stroke-width="1"/>
+<line x1="244.0" y1="330.0" x2="244.0" y2="558.0" stroke="#ddd" stroke-width="1"/>
+<line x1="270.0" y1="330.0" x2="270.0" y2="558.0" stroke="#ddd" stroke-width="1"/>
+<line x1="296.0" y1="330.0" x2="296.0" y2="558.0" stroke="#ddd" stroke-width="1"/>
+<line x1="322.0" y1="330.0" x2="322.0" y2="558.0" stroke="#ddd" stroke-width="1"/>
+<line x1="348.0" y1="330.0" x2="348.0" y2="558.0" stroke="#ddd" stroke-width="1"/>
+<line x1="374.0" y1="330.0" x2="374.0" y2="558.0" stroke="#ddd" stroke-width="1"/>
+<line x1="400.0" y1="330.0" x2="400.0" y2="558.0" stroke="#ddd" stroke-width="1"/>
+<line x1="426.0" y1="330.0" x2="426.0" y2="558.0" stroke="#ddd" stroke-width="1"/>
+<line x1="62.0" y1="558.0" x2="426.0" y2="558.0" stroke="#ccc" stroke-width="1"/>
+<line x1="62.0" y1="546.0" x2="426.0" y2="546.0" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="62.0" y1="534.0" x2="426.0" y2="534.0" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="62.0" y1="522.0" x2="426.0" y2="522.0" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="62.0" y1="510.0" x2="426.0" y2="510.0" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="62.0" y1="498.0" x2="426.0" y2="498.0" stroke="#ccc" stroke-width="1"/>
+<line x1="62.0" y1="486.0" x2="426.0" y2="486.0" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="62.0" y1="474.0" x2="426.0" y2="474.0" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="62.0" y1="462.0" x2="426.0" y2="462.0" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="62.0" y1="450.0" x2="426.0" y2="450.0" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="62.0" y1="438.0" x2="426.0" y2="438.0" stroke="#ccc" stroke-width="1"/>
+<line x1="62.0" y1="426.0" x2="426.0" y2="426.0" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="62.0" y1="414.0" x2="426.0" y2="414.0" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="62.0" y1="402.0" x2="426.0" y2="402.0" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="62.0" y1="390.0" x2="426.0" y2="390.0" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="62.0" y1="378.0" x2="426.0" y2="378.0" stroke="#ccc" stroke-width="1"/>
+<line x1="62.0" y1="366.0" x2="426.0" y2="366.0" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="62.0" y1="354.0" x2="426.0" y2="354.0" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="62.0" y1="342.0" x2="426.0" y2="342.0" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="62.0" y1="330.0" x2="426.0" y2="330.0" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="62.0" y1="558.0" x2="62.0" y2="312.0" stroke="#222" stroke-width="2"/>
+<polygon points="62,300 57,312 67,312" fill="#222"/>
+<line x1="62.0" y1="498.0" x2="431.2" y2="498.0" stroke="#222" stroke-width="2"/>
+<polygon points="441.6,498 431.2,493 431.2,503" fill="#222"/>
+<text x="54.0" y="563.0" text-anchor="end" font-size="15" fill="#222" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">−10</text>
+<line x1="58.0" y1="558.0" x2="66.0" y2="558.0" stroke="#222" stroke-width="2"/>
+<text x="54.0" y="503.0" text-anchor="end" font-size="15" fill="#222" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">0</text>
+<line x1="58.0" y1="498.0" x2="66.0" y2="498.0" stroke="#222" stroke-width="2"/>
+<text x="54.0" y="443.0" text-anchor="end" font-size="15" fill="#222" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">10</text>
+<line x1="58.0" y1="438.0" x2="66.0" y2="438.0" stroke="#222" stroke-width="2"/>
+<text x="54.0" y="383.0" text-anchor="end" font-size="15" fill="#222" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">20</text>
+<line x1="58.0" y1="378.0" x2="66.0" y2="378.0" stroke="#222" stroke-width="2"/>
+<line x1="114.0" y1="494.0" x2="114.0" y2="502.0" stroke="#222" stroke-width="2"/>
+<text x="126.0" y="518.0" text-anchor="middle" font-size="15" fill="#222" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">10</text>
+<line x1="166.0" y1="494.0" x2="166.0" y2="502.0" stroke="#222" stroke-width="2"/>
+<text x="166.0" y="518.0" text-anchor="middle" font-size="15" fill="#222" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">20</text>
+<line x1="218.0" y1="494.0" x2="218.0" y2="502.0" stroke="#222" stroke-width="2"/>
+<text x="218.0" y="518.0" text-anchor="middle" font-size="15" fill="#222" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">30</text>
+<line x1="270.0" y1="494.0" x2="270.0" y2="502.0" stroke="#222" stroke-width="2"/>
+<text x="270.0" y="518.0" text-anchor="middle" font-size="15" fill="#222" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">40</text>
+<line x1="322.0" y1="494.0" x2="322.0" y2="502.0" stroke="#222" stroke-width="2"/>
+<text x="322.0" y="518.0" text-anchor="middle" font-size="15" fill="#222" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">50</text>
+<line x1="374.0" y1="494.0" x2="374.0" y2="502.0" stroke="#222" stroke-width="2"/>
+<text x="374.0" y="518.0" text-anchor="middle" font-size="15" fill="#222" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">60</text>
+<line x1="426.0" y1="494.0" x2="426.0" y2="502.0" stroke="#222" stroke-width="2"/>
+<text x="426.0" y="518.0" text-anchor="middle" font-size="15" fill="#222" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">70</text>
+<text x="72.0" y="315.0" text-anchor="start" font-size="15" fill="#222" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">W in MeV</text>
+<text x="426.0" y="540.0" text-anchor="end" font-size="15" fill="#222" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">r in 10⁻¹⁵ m</text>
+<polyline points="62.0,552 114.0,552 114.0,339.0 116.6,346.6 119.2,353.5 121.8,359.8 124.4,365.5 127.0,370.8 129.6,375.7 132.2,380.3 134.8,384.5 137.4,388.4 140.0,392.0 142.6,395.4 145.2,398.7 147.8,401.7 150.4,404.5 153.0,407.2 155.6,409.7 158.2,412.1 160.8,414.3 163.4,416.5 166.0,418.5 168.6,420.5 171.2,422.3 173.8,424.1 176.4,425.7 179.0,427.4 181.6,428.9 184.2,430.4 186.8,431.8 189.4,433.1 192.0,434.4 194.6,435.7 197.2,436.9 199.8,438.0 202.4,439.1 205.0,440.2 207.6,441.2 210.2,442.2 212.8,443.2 215.4,444.1 218.0,445.0 220.6,445.9 223.2,446.7 225.8,447.5 228.4,448.3 231.0,449.1 233.6,449.8 236.2,450.5 238.8,451.2 241.4,451.9 244.0,452.6 246.6,453.2 249.2,453.8 251.8,454.4 254.4,455.0 257.0,455.6 259.6,456.2 262.2,456.7 264.8,457.2 267.4,457.8 270.0,458.3 272.6,458.8 275.2,459.2 277.8,459.7 280.4,460.2 283.0,460.6 285.6,461.0 288.2,461.5 290.8,461.9 293.4,462.3 296.0,462.7 298.6,463.1 301.2,463.4 303.8,463.8 306.4,464.2 309.0,464.5 311.6,464.9 314.2,465.2 316.8,465.6 319.4,465.9 322.0,466.2 324.6,466.5 327.2,466.8 329.8,467.1 332.4,467.4 335.0,467.7 337.6,468.0 340.2,468.3 342.8,468.6 345.4,468.8 348.0,469.1 350.6,469.4 353.2,469.6 355.8,469.9 358.4,470.1 361.0,470.4 363.6,470.6 366.2,470.8 368.8,471.1 371.4,471.3 374.0,471.5 376.6,471.7 379.2,471.9 381.8,472.2 384.4,472.4 387.0,472.6 389.6,472.8 392.2,473.0 394.8,473.2 397.4,473.4 400.0,473.5 402.6,473.7 405.2,473.9 407.8,474.1 410.4,474.3 413.0,474.5 415.6,474.6 418.2,474.8 420.8,475.0 423.4,475.1 426.0,475.3" fill="none" stroke="#222" stroke-width="3"/>
+<line x1="62.0" y1="464.4" x2="426.0" y2="464.4" stroke="#c62828" stroke-width="2.4" stroke-dasharray="8 5"/>
+<text x="426.0" y="442.4" text-anchor="end" font-size="15" fill="#c62828" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">verfügbare Energie</text>
+<text x="426.0" y="458.4" text-anchor="end" font-size="15" fill="#c62828" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">beim Zerfall: 5,6 MeV</text>
+<text x="166.0" y="390.0" text-anchor="start" font-size="15" fill="#222" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">potenzielle Energie</text>
+<text x="10.0" y="596.0" text-anchor="start" font-size="17" fill="#222" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">M3  Drei Alphastrahler im Vergleich</text>
+<rect x="10" y="610" width="100" height="46" fill="#eee" stroke="#222" stroke-width="1.3" rx="0"/>
+<text x="60.0" y="638" text-anchor="middle" font-size="15" fill="#222">Nuklid</text>
+<rect x="110" y="610" width="110" height="46" fill="#eee" stroke="#222" stroke-width="1.3" rx="0"/>
+<text x="165.0" y="630" text-anchor="middle" font-size="15" fill="#222">Halb-</text>
+<text x="165.0" y="648" text-anchor="middle" font-size="15" fill="#222">wertszeit</text>
+<rect x="220" y="610" width="105" height="46" fill="#eee" stroke="#222" stroke-width="1.3" rx="0"/>
+<text x="272.5" y="630" text-anchor="middle" font-size="15" fill="#222">Energie je</text>
+<text x="272.5" y="648" text-anchor="middle" font-size="15" fill="#222">Zerfall</text>
+<rect x="325" y="610" width="125" height="46" fill="#eee" stroke="#222" stroke-width="1.3" rx="0"/>
+<text x="387.5" y="630" text-anchor="middle" font-size="15" fill="#222">Wärme je g</text>
+<text x="387.5" y="648" text-anchor="middle" font-size="15" fill="#222">und Sekunde</text>
+<rect x="10" y="656" width="100" height="46" fill="#fff" stroke="#222" stroke-width="1.3" rx="0"/>
+<text x="60.0" y="676" text-anchor="middle" font-size="15" fill="#222">Polonium-</text>
+<text x="60.0" y="694" text-anchor="middle" font-size="15" fill="#222">210</text>
+<rect x="110" y="656" width="110" height="46" fill="#fff" stroke="#222" stroke-width="1.3" rx="0"/>
+<text x="165.0" y="684" text-anchor="middle" font-size="15" fill="#222">138 d</text>
+<rect x="220" y="656" width="105" height="46" fill="#fff" stroke="#222" stroke-width="1.3" rx="0"/>
+<text x="272.5" y="684" text-anchor="middle" font-size="15" fill="#222">5,4 MeV</text>
+<rect x="325" y="656" width="125" height="46" fill="#fff" stroke="#222" stroke-width="1.3" rx="0"/>
+<text x="387.5" y="684" text-anchor="middle" font-size="15" fill="#222">140 J</text>
+<rect x="10" y="702" width="100" height="46" fill="#fff" stroke="#222" stroke-width="1.3" rx="0"/>
+<text x="60.0" y="722" text-anchor="middle" font-size="15" fill="#222">Plutonium-</text>
+<text x="60.0" y="740" text-anchor="middle" font-size="15" fill="#222">238</text>
+<rect x="110" y="702" width="110" height="46" fill="#fff" stroke="#222" stroke-width="1.3" rx="0"/>
+<text x="165.0" y="730" text-anchor="middle" font-size="15" fill="#222">87,7 a</text>
+<rect x="220" y="702" width="105" height="46" fill="#fff" stroke="#222" stroke-width="1.3" rx="0"/>
+<text x="272.5" y="730" text-anchor="middle" font-size="15" fill="#222">5,59 MeV</text>
+<rect x="325" y="702" width="125" height="46" fill="#fff" stroke="#222" stroke-width="1.3" rx="0"/>
+<text x="387.5" y="730" text-anchor="middle" font-size="15" fill="#222">siehe 4a</text>
+<rect x="10" y="748" width="100" height="46" fill="#fff" stroke="#222" stroke-width="1.3" rx="0"/>
+<text x="60.0" y="768" text-anchor="middle" font-size="15" fill="#222">Plutonium-</text>
+<text x="60.0" y="786" text-anchor="middle" font-size="15" fill="#222">239</text>
+<rect x="110" y="748" width="110" height="46" fill="#fff" stroke="#222" stroke-width="1.3" rx="0"/>
+<text x="165.0" y="776" text-anchor="middle" font-size="15" fill="#222">24 100 a</text>
+<rect x="220" y="748" width="105" height="46" fill="#fff" stroke="#222" stroke-width="1.3" rx="0"/>
+<text x="272.5" y="776" text-anchor="middle" font-size="15" fill="#222">5,2 MeV</text>
+<rect x="325" y="748" width="125" height="46" fill="#fff" stroke="#222" stroke-width="1.3" rx="0"/>
+<text x="387.5" y="776" text-anchor="middle" font-size="15" fill="#222">0,0019 J</text>
+</svg>
