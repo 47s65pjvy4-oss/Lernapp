@@ -1,0 +1,165 @@
+{
+  "id": "sw4-licht",
+  "titel": "Licht als Wellenphänomen",
+  "bereich": "Schwingungen und Wellen",
+  "baustein": "wahlpflicht",
+  "karten": [
+    {
+      "id": "sw4-licht-k01",
+      "frage": "Licht fällt senkrecht auf eine dünne Seifenhaut in Luft. Welche beiden Wellen interferieren, und was bestimmt ihre Phasendifferenz?",
+      "antwort": "Es interferieren die an der Vorderseite und die an der Rückseite reflektierte Welle. Ihre Phasendifferenz entsteht durch den zusätzlichen Weg $2d$, durch die kürzere Wellenlänge in der Schicht und durch den Phasensprung an der Vorderseite.",
+      "bild": "physik/sw4-schicht.svg",
+      "tags": [
+        "Dünne Schichten",
+        "Phase"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 13 (Bedingung ergänzt)"
+    },
+    {
+      "id": "sw4-licht-k02",
+      "frage": "Eine Seifenhaut in Luft ist viel dünner als die Wellenlänge. Warum erscheint sie im reflektierten Licht dunkel?",
+      "antwort": "Der zusätzliche Weg $2d$ ist fast null. An der Vorderseite gibt es aber einen Phasensprung von $\\pi$ (Reflexion am dichteren Medium), an der Rückseite keinen. Beide Wellen sind deshalb gegenphasig und löschen sich aus.",
+      "bild": "physik/sw4-schicht.svg",
+      "tags": [
+        "Dünne Schichten",
+        "Phase"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 13 (Bedingung ergänzt)"
+    },
+    {
+      "id": "sw4-licht-k03",
+      "frage": "Typischer Fehler: „In einer Schicht der Dicke $d$ entspricht der Weg $2d$ genau $\\frac{2d}{\\lambda}$ Wellenlängen.“ Was wurde vergessen?",
+      "antwort": "In der Schicht ist das Licht langsamer, bei gleicher Frequenz ist die Wellenlänge also kleiner. Auf den Weg $2d$ passen deshalb $n$-mal so viele Wellenlängen wie in Luft. Man rechnet mit $\\frac{\\lambda}{n}$.",
+      "formel": "\\frac{2d}{\\lambda / n} = \\frac{2 n d}{\\lambda}",
+      "tags": [
+        "Dünne Schichten",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 13"
+    },
+    {
+      "id": "sw4-licht-k04",
+      "frage": "Linear polarisiertes Licht trifft auf einen Filter, dessen Durchlassrichtung um 60° gedreht ist. Warum kommt nur ein Viertel der Intensität durch?",
+      "antwort": "Der Filter lässt nur den Anteil von $\\vec{E}$ in Durchlassrichtung durch, das ist $E \\cdot \\cos 60°$, also die Hälfte. Die Intensität ist proportional zu $E^2$ und sinkt deshalb auf ein Viertel. Typischer Fehler ist, das Quadrat zu vergessen.",
+      "formel": "I(\\alpha) = I_0 \\cdot \\cos^2\\alpha",
+      "bild": "physik/sw4-malus.svg",
+      "tags": [
+        "Polarisation",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 13"
+    },
+    {
+      "id": "sw4-licht-k05",
+      "frage": "Licht fällt im Brewster-Winkel auf eine Glasplatte. Was ist am reflektierten Licht besonders?",
+      "antwort": "Es ist linear polarisiert: Sein $\\vec{E}$-Vektor steht senkrecht zur Einfallsebene. Der Anteil, der in der Einfallsebene schwingt, wird unter diesem Winkel nicht reflektiert. Reflektierter und gebrochener Strahl stehen dabei senkrecht aufeinander.",
+      "formel": "\\tan\\alpha = n",
+      "bild": "physik/sw4-brewster.svg",
+      "tags": [
+        "Polarisation",
+        "Brewster"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 13"
+    },
+    {
+      "id": "sw4-licht-k06",
+      "frage": "Röntgenstrahlung entsteht, wenn schnelle Elektronen auf ein Hindernis treffen. Warum lenkt ein Magnetfeld die Elektronen ab, die Röntgenstrahlung aber nicht?",
+      "antwort": "Elektronen sind geladen, auf sie wirkt im Magnetfeld die Lorentzkraft. Röntgenstrahlung ist eine Wellenstrahlung ohne Ladung, auf sie wirkt weder im elektrischen noch im magnetischen Feld eine Kraft. Sie läuft geradeaus weiter.",
+      "tags": [
+        "Röntgenstrahlung",
+        "Kräfte"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 14"
+    },
+    {
+      "id": "sw4-licht-k07",
+      "frage": "Warum durchdringt Röntgenstrahlung manche Stoffe besser als andere?",
+      "antwort": "Sie wird vor allem durch Wechselwirkung mit den Elektronen des Stoffs geschwächt. Je kleiner die Elektronendichte, desto weniger wird aufgenommen und desto mehr kommt hindurch. Weil sie dabei Atome ionisiert, kann sie Gewebe schädigen.",
+      "tags": [
+        "Röntgenstrahlung"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 14"
+    },
+    {
+      "id": "sw4-licht-k08",
+      "frage": "Röntgenstrahlung einer Wellenlänge trifft auf einen Kristall. Warum beobachtet man Reflexion nur bei bestimmten Winkeln?",
+      "antwort": "Die Strahlung wird an vielen parallelen Netzebenen reflektiert. Der Strahl von der tieferen Ebene hat den Umweg $2d \\cdot \\sin\\varphi$. Nur wenn dieser ein ganzzahliges Vielfaches von $\\lambda$ ist, verstärken sich alle Teilwellen.",
+      "formel": "2 d \\cdot \\sin\\varphi = k \\cdot \\lambda",
+      "bild": "physik/sw4-bragg.svg",
+      "tags": [
+        "Bragg-Reflexion",
+        "Interferenz",
+        "Wahlpflicht: Wechselwirkung von Quantenobjekten"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 14"
+    },
+    {
+      "id": "sw4-licht-k09",
+      "frage": "Typischer Fehler: In die Bragg-Gleichung wird der falsche Winkel eingesetzt. Welcher ist richtig, wenn im Diagramm $2\\varphi$ steht?",
+      "antwort": "Der Glanzwinkel $\\varphi$ zwischen Strahl und Netzebene, nicht der Winkel zum Lot wie bei der Brechung. Das Zählrohr steht unter dem doppelten Winkel zum einfallenden Strahl. Einen Wert auf der Achse $2\\varphi$ muss man also halbieren.",
+      "bild": "physik/sw4-bragg.svg",
+      "tags": [
+        "Bragg-Reflexion",
+        "typischer Fehler",
+        "Wahlpflicht: Wechselwirkung von Quantenobjekten"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 14 (Bedingung ergänzt)"
+    },
+    {
+      "id": "sw4-licht-k10",
+      "frage": "Aus welchen zwei Teilen besteht das Spektrum einer Röntgenröhre, und welcher verrät das Anodenmaterial?",
+      "antwort": "Aus dem kontinuierlichen Bremsspektrum und den scharfen Linien des charakteristischen Spektrums, die darüber liegen. Nur die Lage der Linien ist für das Anodenmaterial kennzeichnend. Das Bremsspektrum bildet den breiten Untergrund.",
+      "bild": "physik/sw4-spektrum.svg",
+      "tags": [
+        "Röntgenstrahlung",
+        "Spektrum",
+        "Pflicht: Quantenmechanische Atomvorstellung I"
+      ],
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 14"
+    }
+  ],
+  "aufgaben": [],
+  "versuche": [
+    {
+      "id": "sw4-licht-v01",
+      "titel": "Polarisator und Analysator",
+      "ziel": "Zeigen, dass Licht eine Querwelle ist, und die Intensität hinter dem Analysator untersuchen.",
+      "aufbau": [
+        "linear polarisiertes Licht (hinter einem ersten Filter, dem Polarisator)",
+        "drehbarer zweiter Filter, der Analysator",
+        "Schirm oder Lichtmesser"
+      ],
+      "ablauf": [
+        "Beide Durchlassrichtungen stehen parallel, $\\alpha = 0°$. Das Licht geht durch.",
+        "Man dreht den Analysator. Nur der Anteil $E \\cdot \\cos\\alpha$ in seiner Durchlassrichtung kommt hindurch.",
+        "Bei $\\alpha = 90°$ gibt es keinen Anteil in Durchlassrichtung mehr."
+      ],
+      "beobachtung": "Beim Drehen wird es immer dunkler, bei 90° ist es dunkel.",
+      "ergebnis": "Licht lässt sich polarisieren, also ist es eine Querwelle. $I_0$ ist die Intensität des polarisierten Lichts vor dem Analysator.",
+      "formel": "I(\\alpha) = I_0 \\cdot \\cos^2\\alpha",
+      "bild": "physik/sw4-malus.svg",
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 13"
+    },
+    {
+      "id": "sw4-licht-v02",
+      "titel": "Röntgenspektrum mit der Bragg-Reflexion",
+      "ziel": "Bestimmen, welche Wellenlängen eine Röntgenröhre aussendet.",
+      "aufbau": [
+        "Röntgenröhre",
+        "drehbarer Kristall mit bekanntem Netzebenenabstand $d$",
+        "Zählrohr, das sich mitdreht"
+      ],
+      "ablauf": [
+        "Die Röntgenstrahlung trifft unter dem Winkel $\\varphi$ zur Netzebene auf den Kristall.",
+        "Das Zählrohr steht unter dem Winkel $2\\varphi$ zum einfallenden Strahl und misst die Zählrate.",
+        "Man dreht den Kristall schrittweise und das Zählrohr um den doppelten Winkel.",
+        "Zu jedem Winkel $\\varphi$ berechnet man mit der Bragg-Gleichung die Wellenlänge."
+      ],
+      "beobachtung": "Über einem breiten Untergrund liegen scharfe Linien. Sie wiederholen sich bei größeren Winkeln in der zweiten Ordnung.",
+      "ergebnis": "Der Untergrund ist das Bremsspektrum, die Linien bilden das charakteristische Spektrum des Anodenmaterials.",
+      "formel": "\\lambda = \\frac{2 d \\cdot \\sin\\varphi}{k}",
+      "bild": "physik/sw4-bragg.svg",
+      "quelle": "Physik_Abitur_Schwingungen_und_Wellen.pdf, S. 14"
+    }
+  ]
+}
