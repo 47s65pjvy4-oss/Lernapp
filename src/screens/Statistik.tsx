@@ -144,13 +144,13 @@ export default function Statistik() {
 
       <section className="mb-3 rounded-2xl border border-line bg-surface p-5">
         <h3 className="flex items-center gap-2 text-sm font-medium">
-          <Timer className="size-4 text-accent" /> Lernzeit mit Karteikarten
+          <Timer className="size-4 text-accent" /> Lernzeit mit Karten und Aufgaben
         </h3>
         <p className="mt-2 text-4xl font-semibold tracking-tight tabular-nums">{alsUhr(summeZeit(lernzeit))}</p>
         <p className="mt-1 text-sm text-muted tabular-nums">
           Heute {alsUhr(zeitHeute)} · Letzte 7 Tage {alsUhr(zeitWoche)}
         </p>
-        <p className="mt-3 text-xs text-muted">Die Stoppuhr läuft nur, solange eine Karteikarte offen und die App sichtbar ist.</p>
+        <p className="mt-3 text-xs text-muted">Die Stoppuhr läuft nur, solange eine Karteikarte oder Übungsaufgabe offen und die App sichtbar ist.</p>
       </section>
 
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">

@@ -17,6 +17,7 @@ import { findeFach, findeThema } from '../lib/content'
 import { MarkeKnopf, NotizFeld } from '../components/Notiz'
 import { ZurueckLink } from '../components/ZurueckLink'
 import { bewerten, stufeVon, useProgress } from '../lib/progress'
+import { useStoppuhr } from '../lib/stoppuhr'
 import { useZurueck } from '../lib/verlauf'
 
 export default function AufgabeDetail() {
@@ -28,6 +29,7 @@ export default function AufgabeDetail() {
   const thema = findeThema(fach, params.thema)
   const index = thema?.aufgaben.findIndex((a) => a.id === params.aufgabe) ?? -1
   const aufgabe = thema?.aufgaben[index]
+  useStoppuhr(fach?.id ?? '', !!aufgabe)
 
   /** Wie viele Lösungsschritte aufgeklappt sind. */
   const [sichtbar, setSichtbar] = useState(0)

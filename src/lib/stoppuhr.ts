@@ -2,7 +2,8 @@ import { useEffect } from 'react'
 import { datumVon, GERAET } from './log'
 import { erstelleStore } from './store'
 
-/** Stoppuhr für die Statistik: wie lange Karteikarten offen waren, in ms.
+/** Stoppuhr für die Statistik: wie lange Karteikarten oder
+ *  Übungsaufgaben offen waren, in ms.
  *  Ein Eintrag pro Tag, Gerät und Fach (Schlüssel „Datum|Gerät|Fach“). Jedes
  *  Gerät schreibt nur seine eigenen Einträge, deshalb wachsen sie nur und der
  *  Abgleich kann den größeren Wert nehmen. */
