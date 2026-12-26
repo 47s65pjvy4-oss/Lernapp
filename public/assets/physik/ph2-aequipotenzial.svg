@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 270" width="440" height="270" font-family="Arial, Helvetica, sans-serif" font-size="17">
+<rect width="440" height="270" fill="#fff"/>
+<text x="100.0" y="24.0" fill="#222" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">homogenes Feld</text>
+<text x="320.0" y="24.0" fill="#222" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Punktladung</text>
+<line x1="20.0" y1="45.0" x2="20.0" y2="215.0" stroke="#c62828" stroke-width="5"/>
+<line x1="180.0" y1="45.0" x2="180.0" y2="215.0" stroke="#1557b0" stroke-width="5"/>
+<line x1="23.0" y1="65.0" x2="167.0" y2="65.0" stroke="#1557b0" stroke-width="1.6"/>
+<polygon points="176.0,65.0 167.0,60.5 167.0,69.5" fill="#1557b0"/>
+<line x1="23.0" y1="130.0" x2="167.0" y2="130.0" stroke="#1557b0" stroke-width="1.6"/>
+<polygon points="176.0,130.0 167.0,125.5 167.0,134.5" fill="#1557b0"/>
+<line x1="23.0" y1="195.0" x2="167.0" y2="195.0" stroke="#1557b0" stroke-width="1.6"/>
+<polygon points="176.0,195.0 167.0,190.5 167.0,199.5" fill="#1557b0"/>
+<line x1="60.0" y1="45.0" x2="60.0" y2="215.0" stroke="#7b2fa0" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="100.0" y1="45.0" x2="100.0" y2="215.0" stroke="#7b2fa0" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="140.0" y1="45.0" x2="140.0" y2="215.0" stroke="#7b2fa0" stroke-width="2" stroke-dasharray="7 5"/>
+<circle cx="100" cy="162" r="10" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<line x1="95.0" y1="162.0" x2="105.0" y2="162.0" stroke="#c62828" stroke-width="2.5"/>
+<line x1="100.0" y1="157.0" x2="100.0" y2="167.0" stroke="#c62828" stroke-width="2.5"/>
+<line x1="100.0" y1="151.0" x2="100.0" y2="113.0" stroke="#222" stroke-width="3"/>
+<polygon points="100.0,102.0 94.5,113.0 105.5,113.0" fill="#222"/>
+<text x="120.0" y="112.0" fill="#222" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Weg</text>
+<line x1="111.0" y1="162.0" x2="139.0" y2="162.0" stroke="#c62828" stroke-width="3"/>
+<polygon points="150.0,162.0 139.0,156.5 139.0,167.5" fill="#c62828"/>
+<text x="162.0" y="168.0" fill="#c62828" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">F</text>
+<circle cx="320" cy="140" r="40" fill="none" stroke="#7b2fa0" stroke-width="2" stroke-dasharray="7 5"/>
+<circle cx="320" cy="140" r="70" fill="none" stroke="#7b2fa0" stroke-width="2" stroke-dasharray="7 5"/>
+<circle cx="320" cy="140" r="98" fill="none" stroke="#7b2fa0" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="333.0" y1="140.0" x2="421.0" y2="140.0" stroke="#1557b0" stroke-width="1.6"/>
+<polygon points="430.0,140.0 421.0,135.5 421.0,144.5" fill="#1557b0"/>
+<line x1="329.2" y1="149.2" x2="391.4" y2="211.4" stroke="#1557b0" stroke-width="1.6"/>
+<polygon points="397.8,217.8 394.6,208.2 388.2,214.6" fill="#1557b0"/>
+<line x1="320.0" y1="153.0" x2="320.0" y2="241.0" stroke="#1557b0" stroke-width="1.6"/>
+<polygon points="320.0,250.0 324.5,241.0 315.5,241.0" fill="#1557b0"/>
+<line x1="310.8" y1="149.2" x2="248.6" y2="211.4" stroke="#1557b0" stroke-width="1.6"/>
+<polygon points="242.2,217.8 251.8,214.6 245.4,208.2" fill="#1557b0"/>
+<line x1="307.0" y1="140.0" x2="219.0" y2="140.0" stroke="#1557b0" stroke-width="1.6"/>
+<polygon points="210.0,140.0 219.0,144.5 219.0,135.5" fill="#1557b0"/>
+<line x1="310.8" y1="130.8" x2="248.6" y2="68.6" stroke="#1557b0" stroke-width="1.6"/>
+<polygon points="242.2,62.2 245.4,71.8 251.8,65.4" fill="#1557b0"/>
+<line x1="320.0" y1="127.0" x2="320.0" y2="39.0" stroke="#1557b0" stroke-width="1.6"/>
+<polygon points="320.0,30.0 315.5,39.0 324.5,39.0" fill="#1557b0"/>
+<line x1="329.2" y1="130.8" x2="391.4" y2="68.6" stroke="#1557b0" stroke-width="1.6"/>
+<polygon points="397.8,62.2 388.2,65.4 394.6,71.8" fill="#1557b0"/>
+<circle cx="320" cy="140" r="12" fill="#fff" stroke="#c62828" stroke-width="2.5"/>
+<line x1="314.0" y1="140.0" x2="326.0" y2="140.0" stroke="#c62828" stroke-width="2.5"/>
+<line x1="320.0" y1="134.0" x2="320.0" y2="146.0" stroke="#c62828" stroke-width="2.5"/>
+<text x="20.0" y="250.0" fill="#7b2fa0" text-anchor="start" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">gestrichelt: gleiches Potenzial</text>
+</svg>

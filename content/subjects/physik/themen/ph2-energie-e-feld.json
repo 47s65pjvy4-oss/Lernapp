@@ -1,0 +1,337 @@
+{
+  "id": "ph2-energie-e-feld",
+  "titel": "Energie in elektrischen Feldern (Analogie Spule)",
+  "bereich": "Felder, Induktion und Wechselspannung",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ph2-energie-e-feld-k01",
+      "frage": "Wie entsteht zwischen zwei Körpern eine elektrische Spannung?",
+      "antwort": "Man trennt entgegengesetzte Ladungen voneinander. Weil sie sich anziehen, muss man dafür Energie zuführen. Diese Energie steht danach zum Abruf bereit, und die Spannung gibt an, wie viel davon auf jede Ladungseinheit entfällt.",
+      "formel": "U = \\frac{W}{q}",
+      "tags": [
+        "Spannung",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 5"
+    },
+    {
+      "id": "ph2-energie-e-feld-k02",
+      "frage": "Die obere Platte eines Kondensators ist positiv, die untere negativ. Eine positive Ladung wird direkt unter der oberen Platte losgelassen (Gewichtskraft vernachlässigt). Was passiert?",
+      "antwort": "Das Feld zeigt nach unten, also wirkt auf die positive Ladung eine Kraft nach unten. Sie ist überall gleich groß, deshalb wird die Ladung gleichmäßig beschleunigt. Dabei wandelt sich elektrische Energie in Bewegungsenergie um.",
+      "formel": "W = F \\cdot s = q \\cdot E \\cdot d",
+      "bild": "physik/ph2-ladung-platten.svg",
+      "tags": [
+        "Spannung",
+        "Vorgang",
+        "Kräfte"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 5"
+    },
+    {
+      "id": "ph2-energie-e-feld-k03",
+      "frage": "Die obere Platte eines Kondensators ist positiv, die untere negativ. Wo muss ein ruhendes Elektron starten, damit das Feld es durch die ganze Spannung beschleunigt, und warum?",
+      "antwort": "An der unteren, negativen Platte. Das Feld zeigt nach unten, die Kraft auf das negative Elektron deshalb nach oben zur positiven Platte. An der oberen Platte würde es einfach festgehalten.",
+      "bild": "physik/ph2-ladung-platten.svg",
+      "tags": [
+        "Spannung",
+        "Kräfte"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 5"
+    },
+    {
+      "id": "ph2-energie-e-feld-k04",
+      "frage": "Wann darfst du die Feldstärke mit $E = \\frac{U}{d}$ berechnen und wann nicht?",
+      "antwort": "Nur im homogenen Feld, also zwischen parallelen Platten, deren Abstand klein gegenüber ihrer Ausdehnung ist. Dort ist die Kraft überall gleich, sonst dürfte man $W = F \\cdot d$ gar nicht ansetzen. Im Feld einer Punktladung ändert sich $E$ mit dem Abstand, dort gilt die Formel nicht.",
+      "formel": "E = \\frac{U}{d}",
+      "tags": [
+        "Spannung",
+        "Formelwahl"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 5 (Bedingung ergänzt)"
+    },
+    {
+      "id": "ph2-energie-e-feld-k05",
+      "frage": "Welche Voraussetzungen gelten für $v = \\sqrt{\\frac{2qU}{m}}$ als Endgeschwindigkeit eines Teilchens?",
+      "antwort": "Das Teilchen startet aus der Ruhe und nur das elektrische Feld verrichtet Arbeit, es gibt also keine Stöße mit Luft. Dann wird die ganze Energie $q \\cdot U$ zu Bewegungsenergie. Die Geschwindigkeit muss außerdem unter etwa 10 % der Lichtgeschwindigkeit bleiben, sonst rechnet man relativistisch.",
+      "formel": "\\frac{1}{2} m v^2 = q \\cdot U",
+      "tags": [
+        "Spannung",
+        "Formelwahl"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 5 (Bedingung ergänzt)"
+    },
+    {
+      "id": "ph2-energie-e-feld-k06",
+      "frage": "Ein Elektron wird aus der Ruhe durch die Spannung $U$ beschleunigt. Wie ändert sich die Endgeschwindigkeit, wenn man die Spannung vervierfacht?",
+      "antwort": "Sie verdoppelt sich nur. Die Bewegungsenergie wächst zwar auf das Vierfache, sie hängt aber vom Quadrat der Geschwindigkeit ab.",
+      "formel": "v = \\sqrt{\\frac{2qU}{m}}",
+      "tags": [
+        "Spannung",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 5"
+    },
+    {
+      "id": "ph2-energie-e-feld-k07",
+      "frage": "Typischer Fehler: „Bei doppeltem Plattenabstand und gleicher Spannung wird ein Elektron auf dem Weg durch den Kondensator schneller, weil der Weg länger ist.“ Was stimmt daran nicht?",
+      "antwort": "Bei gleicher Spannung halbiert sich die Feldstärke und damit auch die Kraft. Halbe Kraft mal doppelter Weg ergibt dieselbe Energie, die Endgeschwindigkeit bleibt also gleich. Nur die Spannung zählt.",
+      "formel": "W = q \\cdot U",
+      "tags": [
+        "Spannung",
+        "typischer Fehler",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 5"
+    },
+    {
+      "id": "ph2-energie-e-feld-k08",
+      "frage": "Wann darfst du die Kapazität mit $C = \\varepsilon_0 \\varepsilon_r \\frac{A}{d}$ berechnen?",
+      "antwort": "Nur bei einem Plattenkondensator, dessen Plattenabstand klein gegenüber den Platten ist, denn die Formel setzt ein homogenes Feld voraus. Der Isolator muss den ganzen Raum zwischen den Platten füllen. Für eine einzelne geladene Kugel gilt stattdessen $C = 4\\pi\\varepsilon_0\\varepsilon_r \\cdot r$.",
+      "formel": "C = \\varepsilon_0 \\cdot \\varepsilon_r \\cdot \\frac{A}{d}",
+      "tags": [
+        "Kondensator",
+        "Formelwahl"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 8 (Bedingung ergänzt)"
+    },
+    {
+      "id": "ph2-energie-e-feld-k09",
+      "frage": "Worin unterscheiden sich Potenzial und Spannung?",
+      "antwort": "Das Potenzial gehört zu einem einzelnen Punkt und wird gegen ein gewähltes Bezugsniveau angegeben. Die Spannung besteht zwischen zwei Punkten und ist die Differenz ihrer Potenziale. Wählt man ein anderes Bezugsniveau, ändern sich alle Potenziale, die Spannung aber nicht.",
+      "formel": "U = \\varphi_1 - \\varphi_2",
+      "tags": [
+        "Potenzial"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 6"
+    },
+    {
+      "id": "ph2-energie-e-feld-k10",
+      "frage": "Eine Ladung bewegt sich vom höheren zum niedrigeren Potenzial. Was passiert mit ihrer elektrischen Energie, wenn sie positiv ist, und was, wenn sie negativ ist?",
+      "antwort": "Bei positiver Ladung nimmt die elektrische Energie ab, denn die Feldkraft zieht sie in diese Richtung. Bei negativer Ladung nimmt sie zu, weil man gegen die Feldkraft arbeiten muss.",
+      "formel": "\\Delta W = q \\cdot \\Delta\\varphi",
+      "tags": [
+        "Potenzial",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 6"
+    },
+    {
+      "id": "ph2-energie-e-feld-k11",
+      "frage": "Warum kostet es keine Energie, eine Ladung entlang einer Äquipotenzialfläche zu verschieben?",
+      "antwort": "Alle Punkte der Fläche haben dasselbe Potenzial, zwischen ihnen besteht keine Spannung. Die Feldlinien stehen senkrecht auf der Fläche, also steht auch die Kraft senkrecht zum Weg. Eine Kraft senkrecht zum Weg verrichtet keine Arbeit.",
+      "bild": "physik/ph2-aequipotenzial.svg",
+      "tags": [
+        "Potenzial",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 6"
+    },
+    {
+      "id": "ph2-energie-e-feld-k12",
+      "frage": "Warum kann man die Energie einer Ladung, die sich von einer Punktladung entfernt, nicht mit $W = F \\cdot s$ berechnen?",
+      "antwort": "Die Kraft wird mit wachsendem Abstand kleiner, $W = F \\cdot s$ gilt aber nur bei konstanter Kraft. Deshalb zerlegt man den Weg in sehr kleine Stücke, auf denen die Kraft fast gleich bleibt. Das Aufsummieren aller Stücke ist das Integral.",
+      "formel": "\\varphi(R) = \\int_R^\\infty E(r)\\,\\mathrm{d}r = \\frac{1}{4\\pi\\varepsilon_0} \\cdot \\frac{Q}{R}",
+      "tags": [
+        "Potenzial",
+        "Formelwahl"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 6"
+    },
+    {
+      "id": "ph2-energie-e-feld-k13",
+      "frage": "Wann darfst du das Potenzial mit $\\varphi(r) = \\frac{1}{4\\pi\\varepsilon_0} \\cdot \\frac{Q}{r}$ berechnen?",
+      "antwort": "Für eine Punktladung und außerhalb einer gleichmäßig geladenen Kugel, mit $r$ ab dem Mittelpunkt. Das Nullniveau muss im Unendlichen liegen, denn nur dann fällt der zweite Term der Differenz weg.",
+      "tags": [
+        "Potenzial",
+        "Formelwahl"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 6 (Bedingung ergänzt)"
+    },
+    {
+      "id": "ph2-energie-e-feld-k14",
+      "frage": "Du verdoppelst den Abstand zu einer Punktladung. Vergleiche, wie sich Feldstärke und Potenzial ändern.",
+      "antwort": "Die Feldstärke sinkt auf ein Viertel, das Potenzial nur auf die Hälfte. Die Feldstärke hängt nämlich von $\\frac{1}{r^2}$ ab, das Potenzial von $\\frac{1}{r}$.",
+      "formel": "E \\sim \\frac{1}{r^2} \\qquad \\varphi \\sim \\frac{1}{r}",
+      "tags": [
+        "Potenzial",
+        "Was-wäre-wenn",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 3 und S. 6"
+    },
+    {
+      "id": "ph2-energie-e-feld-k15",
+      "frage": "Typischer Fehler: „Wegen $C = \\frac{Q}{U}$ sinkt die Kapazität, wenn man die Spannung erhöht.“ Was ist falsch?",
+      "antwort": "Mit der Spannung wächst die Ladung im gleichen Maß, der Quotient bleibt konstant. Die Kapazität hängt nur vom Bau des Kondensators ab, also von Plattenfläche, Abstand und Isolator.",
+      "formel": "C = \\frac{Q}{U} = \\varepsilon_0 \\cdot \\frac{A}{d}",
+      "tags": [
+        "Kondensator",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 8"
+    },
+    {
+      "id": "ph2-energie-e-feld-k16",
+      "frage": "Ein Kondensator bleibt an der Spannungsquelle, während man den Plattenabstand verdoppelt. Was passiert mit Spannung, Feldstärke und Ladung?",
+      "antwort": "Die Quelle hält die Spannung konstant. Auf doppeltem Abstand halbiert sich dadurch die Feldstärke, und mit ihr die Ladung auf den Platten. Die überschüssige Ladung fließt in die Quelle zurück.",
+      "formel": "E = \\frac{U}{d}, \\quad Q = C \\cdot U",
+      "tags": [
+        "Kondensator",
+        "Was-wäre-wenn",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 8"
+    },
+    {
+      "id": "ph2-energie-e-feld-k17",
+      "frage": "Ein geladener Kondensator ist von der Quelle getrennt. Du ziehst die Platten auf den doppelten Abstand auseinander. Was passiert mit Ladung, Feldstärke und Spannung?",
+      "antwort": "Die Ladung kann nicht abfließen und bleibt gleich. Damit bleiben auch Flächenladungsdichte und Feldstärke gleich. Weil dasselbe Feld nun über die doppelte Strecke wirkt, verdoppelt sich die Spannung.",
+      "formel": "U = E \\cdot d",
+      "bild": "physik/ph2-platten-auseinander.svg",
+      "tags": [
+        "Kondensator",
+        "Was-wäre-wenn",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 10"
+    },
+    {
+      "id": "ph2-energie-e-feld-k18",
+      "frage": "Zieht man die Platten eines geladenen, von der Quelle getrennten Kondensators auseinander, steigt die gespeicherte Energie. Woher kommt sie?",
+      "antwort": "Die entgegengesetzt geladenen Platten ziehen sich an. Wer sie auseinanderzieht, verrichtet Arbeit gegen diese Kraft. Diese Arbeit steckt danach im zusätzlichen felderfüllten Raum.",
+      "bild": "physik/ph2-platten-auseinander.svg",
+      "tags": [
+        "Kondensator",
+        "Vorgang",
+        "Kräfte"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 10"
+    },
+    {
+      "id": "ph2-energie-e-feld-k19",
+      "frage": "Ein Kondensator liegt an einer Quelle mit konstanter Spannung. Was passiert, wenn man einen Isolator zwischen die Platten schiebt?",
+      "antwort": "Spannung und Feldstärke bleiben gleich, weil Quelle und Abstand gleich bleiben. Der Isolator erhöht aber die Kapazität um den Faktor $\\varepsilon_r$. Deshalb fließt zusätzliche Ladung auf die Platten, die Flächenladungsdichte steigt.",
+      "formel": "\\frac{Q}{A} = \\varepsilon_0 \\cdot \\varepsilon_r \\cdot E",
+      "tags": [
+        "Kondensator",
+        "Was-wäre-wenn",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 8"
+    },
+    {
+      "id": "ph2-energie-e-feld-k20",
+      "frage": "Drei Kondensatoren sind parallel geschaltet. Warum addieren sich ihre Kapazitäten?",
+      "antwort": "Alle liegen an derselben Spannung und jeder nimmt seine eigene Ladung auf. Die Gesamtladung ist die Summe der Einzelladungen, also steigt die Ladung pro Spannung. Das wirkt wie eine größere Plattenfläche.",
+      "formel": "C = C_1 + C_2 + C_3",
+      "tags": [
+        "Kondensator",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 8"
+    },
+    {
+      "id": "ph2-energie-e-feld-k21",
+      "frage": "Drei Kondensatoren sind in Reihe geschaltet und werden aufgeladen. Warum trägt jeder dieselbe Ladung, auch wenn die Kapazitäten verschieden sind?",
+      "antwort": "Die Quelle verschiebt Elektronen von der äußeren Platte des ersten zur äußeren Platte des letzten Kondensators. Die verbundenen inneren Platten sind isoliert und bleiben zusammen neutral, dort trennen sich die Ladungen nur durch Influenz. Deshalb sitzt auf jedem Kondensator $+Q$ und $-Q$.",
+      "formel": "U = \\frac{Q}{C_1} + \\frac{Q}{C_2} + \\frac{Q}{C_3}",
+      "bild": "physik/ph2-reihenschaltung.svg",
+      "tags": [
+        "Kondensator",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 8"
+    },
+    {
+      "id": "ph2-energie-e-feld-k22",
+      "frage": "Typischer Fehler: Kondensatoren und Widerstände werden bei Reihen- und Parallelschaltung verwechselt. Worin unterscheiden sie sich?",
+      "antwort": "Bei Kondensatoren addieren sich die Werte in der Parallelschaltung, bei Widerständen in der Reihenschaltung. Mehr Kondensatoren nebeneinander speichern mehr Ladung, mehr Widerstände hintereinander behindern den Strom stärker. In der jeweils anderen Schaltung addieren sich die Kehrwerte.",
+      "tags": [
+        "Kondensator",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 8"
+    },
+    {
+      "id": "ph2-energie-e-feld-k23",
+      "frage": "Ein geladener Kondensator entlädt sich über einen Widerstand. Warum fällt die Spannung erst schnell und dann immer langsamer?",
+      "antwort": "Am Anfang ist die Spannung groß und treibt einen großen Strom, die Ladung nimmt also schnell ab. Mit der Ladung sinkt auch die Spannung, dadurch wird der Strom kleiner. Die Entladung bremst sich so selbst und nähert sich der Null nur an.",
+      "formel": "U = \\frac{Q}{C}",
+      "bild": "physik/ph2-entladung.svg",
+      "tags": [
+        "Kondensator",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 9"
+    },
+    {
+      "id": "ph2-energie-e-feld-k24",
+      "frage": "Typischer Fehler: „Ist ein Kondensator nach 10 s zur Hälfte entladen, ist er nach 20 s leer.“ Was stimmt wirklich?",
+      "antwort": "Nach 20 s ist noch ein Viertel der Anfangsspannung übrig. Er entlädt sich nicht linear, sondern verliert in jeder Halbwertszeit die Hälfte dessen, was noch da ist.",
+      "bild": "physik/ph2-entladung.svg",
+      "tags": [
+        "Kondensator",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 9"
+    },
+    {
+      "id": "ph2-energie-e-feld-k25",
+      "frage": "Warum ist die Energie im Kondensator $\\frac{1}{2} Q \\cdot U$ und nicht $Q \\cdot U$?",
+      "antwort": "Beim Laden ist die Spannung nicht von Anfang an $U$, sondern wächst proportional zur Ladung. Die ersten Ladungen kosten fast keine Energie, erst die letzten die volle Spannung. Im Mittel ist es die halbe Spannung, das entspricht der Dreiecksfläche im $Q$-$U$-Diagramm.",
+      "formel": "W = \\frac{1}{2} Q U = \\frac{1}{2} C U^2",
+      "bild": "physik/ph2-energie.svg",
+      "tags": [
+        "Kondensator",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 10"
+    }
+  ],
+  "aufgaben": [],
+  "versuche": [
+    {
+      "id": "ph2-energie-e-feld-v01",
+      "titel": "Entladung eines Kondensators",
+      "ziel": "Untersuchen, wie die Spannung an einem Kondensator beim Entladen mit der Zeit abnimmt.",
+      "aufbau": [
+        "geladener Kondensator",
+        "Widerstand als Entladestrecke",
+        "Spannungsmesser und Uhr"
+      ],
+      "ablauf": [
+        "Der Kondensator wird aufgeladen und dann von der Quelle getrennt.",
+        "Man verbindet ihn mit dem Widerstand. Die große Anfangsspannung treibt einen großen Entladestrom.",
+        "Die Ladung auf den Platten nimmt schnell ab, wegen $Q = C \\cdot U$ sinkt auch die Spannung.",
+        "Die kleinere Spannung treibt nur noch einen kleineren Strom, die Entladung wird langsamer.",
+        "Man trägt $U$ gegen $t$ auf und liest ab, nach welcher Zeit sich $U$ jeweils halbiert."
+      ],
+      "beobachtung": "Die Kurve fällt erst steil und dann immer flacher. $U$ und $Q$ nähern sich dem Wert 0, erreichen ihn aber nicht.",
+      "ergebnis": "Der Kondensator entlädt sich nicht linear. Zur Beschreibung eignet sich die Halbwertszeit $T_H$, in der sich die Spannung jeweils halbiert.",
+      "bild": "physik/ph2-entladung.svg",
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 9"
+    },
+    {
+      "id": "ph2-energie-e-feld-v02",
+      "titel": "Platten eines geladenen Kondensators auseinanderziehen",
+      "ziel": "Prüfen, ob die Energie des Kondensators im elektrischen Feld steckt.",
+      "aufbau": [
+        "geladener Plattenkondensator, von der Quelle getrennt",
+        "eine verschiebbare Platte"
+      ],
+      "ablauf": [
+        "Der Kondensator wird geladen und von der Quelle getrennt. Die Ladung $Q$ kann nicht mehr abfließen.",
+        "Die Platten werden gegen ihre Anziehungskraft auseinandergezogen, dabei wird Arbeit verrichtet.",
+        "$Q$ und damit die Feldstärke $E$ bleiben gleich, der felderfüllte Raum $V = A \\cdot d$ wird größer.",
+        "Wegen $U = E \\cdot d$ steigt die Spannung.",
+        "Man vergleicht die Energie $W = \\frac{1}{2} C U^2$ vorher und nachher."
+      ],
+      "beobachtung": "Bei gleicher Ladung steigt die Energie im gleichen Maß wie das Volumen zwischen den Platten.",
+      "ergebnis": "Die Energie ist proportional zum Volumen und zu $E^2$. Das spricht dafür, dass sie im elektrischen Feld sitzt und nicht auf den Platten.",
+      "formel": "\\rho_{el} = \\frac{W}{V} = \\frac{1}{2} \\varepsilon_0 \\varepsilon_r E^2",
+      "bild": "physik/ph2-platten-auseinander.svg",
+      "quelle": "Physik_Abitur_Zusammenfassung.pdf, S. 10"
+    }
+  ]
+}

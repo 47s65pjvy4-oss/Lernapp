@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 210" width="440" height="210" font-family="Arial, Helvetica, sans-serif" font-size="17">
+<rect width="440" height="210" fill="#fff"/>
+<line x1="20.0" y1="90.0" x2="81.0" y2="90.0" stroke="#222" stroke-width="2"/>
+<line x1="81.0" y1="55.0" x2="81.0" y2="125.0" stroke="#c62828" stroke-width="4"/>
+<line x1="99.0" y1="55.0" x2="99.0" y2="125.0" stroke="#1557b0" stroke-width="4"/>
+<line x1="99.0" y1="90.0" x2="201.0" y2="90.0" stroke="#222" stroke-width="2"/>
+<text x="78.0" y="45.0" fill="#c62828" text-anchor="end" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">+Q</text>
+<text x="102.0" y="45.0" fill="#1557b0" text-anchor="start" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">−Q</text>
+<text x="90.0" y="150.0" fill="#222" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">C<tspan dy="0.28em" font-size="72%">1</tspan><tspan dy="-0.2em">​</tspan></text>
+<text x="90.0" y="175.0" fill="#222" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">U<tspan dy="0.28em" font-size="72%">1</tspan><tspan dy="-0.2em">​</tspan></text>
+<line x1="201.0" y1="55.0" x2="201.0" y2="125.0" stroke="#c62828" stroke-width="4"/>
+<line x1="219.0" y1="55.0" x2="219.0" y2="125.0" stroke="#1557b0" stroke-width="4"/>
+<line x1="219.0" y1="90.0" x2="321.0" y2="90.0" stroke="#222" stroke-width="2"/>
+<text x="198.0" y="45.0" fill="#c62828" text-anchor="end" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">+Q</text>
+<text x="222.0" y="45.0" fill="#1557b0" text-anchor="start" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">−Q</text>
+<text x="210.0" y="150.0" fill="#222" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">C<tspan dy="0.28em" font-size="72%">2</tspan><tspan dy="-0.2em">​</tspan></text>
+<text x="210.0" y="175.0" fill="#222" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">U<tspan dy="0.28em" font-size="72%">2</tspan><tspan dy="-0.2em">​</tspan></text>
+<line x1="321.0" y1="55.0" x2="321.0" y2="125.0" stroke="#c62828" stroke-width="4"/>
+<line x1="339.0" y1="55.0" x2="339.0" y2="125.0" stroke="#1557b0" stroke-width="4"/>
+<line x1="339.0" y1="90.0" x2="420.0" y2="90.0" stroke="#222" stroke-width="2"/>
+<text x="318.0" y="45.0" fill="#c62828" text-anchor="end" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">+Q</text>
+<text x="342.0" y="45.0" fill="#1557b0" text-anchor="start" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">−Q</text>
+<text x="330.0" y="150.0" fill="#222" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">C<tspan dy="0.28em" font-size="72%">3</tspan><tspan dy="-0.2em">​</tspan></text>
+<text x="330.0" y="175.0" fill="#222" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">U<tspan dy="0.28em" font-size="72%">3</tspan><tspan dy="-0.2em">​</tspan></text>
+<text x="150.0" y="80.0" fill="#777" text-anchor="middle" font-size="14" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">neutral</text>
+<text x="270.0" y="80.0" fill="#777" text-anchor="middle" font-size="14" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">neutral</text>
+<text x="20.0" y="82.0" fill="#c62828" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">+</text>
+<text x="420.0" y="82.0" fill="#1557b0" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">−</text>
+<text x="220.0" y="200.0" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">gleiche Ladung Q, Teilspannungen addieren sich</text>
+</svg>
