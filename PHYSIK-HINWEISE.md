@@ -15,6 +15,9 @@ Die Themen sind die 7 Kapitel im Inhaltsverzeichnis der PDF:
 6. Wechselstromkreise (S. 24–29)
 7. Anwendungsbeispiele (S. 30)
 
+Dazu kommt das Thema `ph8-abituraufgaben` („Aufgaben im Abiturstil“) ohne Karten, mit
+themenübergreifenden Aufgaben.
+
 ## Pflicht und Wahlpflicht
 
 Ich habe Physik als Leistungsfach. Für `baustein` und `lehrplan` gilt also die Spalte LF.

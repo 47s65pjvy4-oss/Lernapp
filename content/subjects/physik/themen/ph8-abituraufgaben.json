@@ -1,0 +1,90 @@
+{
+  "id": "ph8-abituraufgaben",
+  "titel": "Aufgaben im Abiturstil",
+  "bereich": "Felder, Induktion und Wechselspannung",
+  "baustein": "pflicht",
+  "karten": [],
+  "aufgaben": [
+    {
+      "id": "ph8-abituraufgaben-a01",
+      "titel": "Elektronenstrahl im Oszilloskop",
+      "aufgabe": "Ein Technikmuseum setzt ein altes Oszilloskop wieder in Betrieb. In seiner Braunschen Röhre werden Elektronen beschleunigt und auf einen Leuchtschirm gelenkt. Vor der Vorführung sollen die Kräfte auf die Elektronen verstanden und die Einstellungen geprüft werden. Die Elektronen starten an der Kathode aus der Ruhe.\n\nMaterialien:\nM1: Aufbau der Röhre\nM2: Messwerte für den Ausschlag $Y$ auf dem Schirm\nM3: Versuch mit einem Magnetfeld anstelle der Platten\n\n1 Beschleunigung\n1a) Beschreiben Sie anhand von M1, was mit einem Elektron zwischen Kathode und Anode geschieht. Gehen Sie auf die Kraft und die Energieumwandlung ein. (4 BE)\n1b) Berechnen Sie die Geschwindigkeit der Elektronen hinter der Anode für $U_A = 2{,}0\\,\\text{kV}$. [Kontrollwert: $2{,}65 \\cdot 10^{7}\\,\\frac{\\text{m}}{\\text{s}}$] (3 BE)\n1c) Begründen Sie, dass die Formel aus 1b) hier verwendet werden darf. (3 BE)\n\n2 Ablenkung im Kondensator\n2a) Geben Sie die Richtung des elektrischen Felds zwischen den Ablenkplatten und die Richtung der Kraft auf ein Elektron an. Begründen Sie. (3 BE)\n2b) Erklären Sie, welche Form die Bahn zwischen den Platten und welche sie hinter den Platten hat. (4 BE)\n2c) Leiten Sie her, dass am Ende der Platten $y = \\frac{U_y \\cdot l^2}{4 \\cdot d \\cdot U_A}$ gilt, und berechnen Sie $y$ für $U_y = 100\\,\\text{V}$. (4 BE)\n\n3 Messwerte\n3a) Analysieren Sie die Messwerte in M2. Bestimmen Sie, welcher Zusammenhang zwischen $Y$ und $U_y$ besteht und welcher Ausschlag bei $50\\,\\text{V}$ zu erwarten ist. (3 BE)\n3b) Erklären Sie, warum der Ausschlag auf dem Schirm viel größer ist als die in 2c) berechnete Ablenkung $y$. (2 BE)\n\n4 Ablenkung im Magnetfeld\n4a) In M3 treten die Elektronen mit der Geschwindigkeit aus 1b) nach rechts in ein Magnetfeld ein, das aus der Zeichenebene heraus zeigt. Geben Sie die Richtung der Lorentzkraft beim Eintritt an und begründen Sie. (2 BE)\n4b) Erklären Sie, warum die Elektronen im Magnetfeld einen Kreisbogen durchlaufen und dabei nicht schneller werden. (3 BE)\n\n5 Beurteilung von Änderungen\n5a) Ein Techniker will das Bild heller machen und $U_A$ auf $20\\,\\text{kV}$ erhöhen. Beurteilen Sie, wie sich das auf den Ausschlag auswirkt und ob man mit den bisherigen Formeln weiterrechnen darf. (5 BE)\n5b) Bei $U_A = 2{,}0\\,\\text{kV}$ und $U_y = 100\\,\\text{V}$ soll zusätzlich ein Magnetfeld zwischen den Platten dafür sorgen, dass der Strahl unabgelenkt bleibt. Bestimmen Sie Richtung und Betrag der nötigen Flussdichte und begründen Sie Ihre Wahl. (4 BE)",
+      "gegeben": "$e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, $m_e = 9{,}11 \\cdot 10^{-31}\\,\\text{kg}$, $c = 3{,}00 \\cdot 10^{8}\\,\\frac{\\text{m}}{\\text{s}}$, $l = 4{,}0\\,\\text{cm}$, $d = 1{,}0\\,\\text{cm}$",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "1a) Vorgang in der Elektronenkanone (4 BE)",
+          "inhalt": "Die Anode ist positiv, die Kathode negativ geladen. Das elektrische Feld zeigt von der Anode zur Kathode, die Kraft auf das negative Elektron also entgegengesetzt, zur Anode hin. Das Elektron wird dadurch immer schneller. Dabei wird elektrische Energie $e \\cdot U_A$ in Bewegungsenergie umgewandelt. Durch das Loch der Anode fliegt es weiter. BE: 1 BE für die Polung, 1 BE für die Kraftrichtung mit Begründung, 1 BE für die Beschleunigung, 1 BE für die Energieumwandlung."
+        },
+        {
+          "titel": "1b) Geschwindigkeit (3 BE)",
+          "inhalt": "Energieerhaltung: $\\frac{1}{2} m v^2 = e \\cdot U_A$, nach $v$ umgestellt und eingesetzt. BE: 1 BE für den Energieansatz, 1 BE für das Umstellen, 1 BE für das Ergebnis mit Einheit.",
+          "formel": "v = \\sqrt{\\frac{2 e U_A}{m}} = \\sqrt{\\frac{2 \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 2000\\,\\text{V}}{9{,}11 \\cdot 10^{-31}\\,\\text{kg}}} \\approx 2{,}65 \\cdot 10^{7}\\,\\frac{\\text{m}}{\\text{s}}"
+        },
+        {
+          "titel": "1c) Gültigkeit der Formel (3 BE)",
+          "inhalt": "Die Elektronen starten aus der Ruhe, ihre Bewegungsenergie stammt also vollständig aus dem Feld. In der Röhre ist Vakuum, es geht keine Energie durch Stöße verloren. Die Geschwindigkeit beträgt nur etwa 9 % der Lichtgeschwindigkeit und liegt damit unter der üblichen Grenze von 10 %, man darf nichtrelativistisch rechnen. BE: 1 BE für den Start aus der Ruhe, 1 BE für das Vakuum, 1 BE für den Vergleich mit der Lichtgeschwindigkeit.",
+          "formel": "\\frac{v}{c} = \\frac{2{,}65 \\cdot 10^{7}}{3{,}00 \\cdot 10^{8}} \\approx 0{,}09"
+        },
+        {
+          "titel": "2a) Feld- und Kraftrichtung (3 BE)",
+          "inhalt": "Das Feld zeigt von der positiven oberen zur negativen unteren Platte, also nach unten. Die Feldrichtung gibt die Kraft auf positive Ladungen an. Das Elektron ist negativ, die Kraft auf es zeigt deshalb nach oben. BE: 1 BE für die Feldrichtung, 1 BE für die Kraftrichtung, 1 BE für die Begründung mit dem Ladungsvorzeichen."
+        },
+        {
+          "titel": "2b) Bahnform (4 BE)",
+          "inhalt": "Zwischen den Platten ist das Feld homogen, die Kraft also überall gleich groß und nach oben gerichtet. Nach rechts wirkt keine Kraft, dort bleibt die Geschwindigkeit konstant. Die Überlagerung aus gleichförmiger Bewegung nach rechts und gleichmäßig beschleunigter Bewegung nach oben ergibt eine Parabel, wie beim waagerechten Wurf. Hinter den Platten wirkt keine Kraft mehr, das Elektron fliegt geradeaus in der Richtung weiter, die es beim Austritt hatte. BE: 1 BE für die konstante Kraft nach oben, 1 BE für die gleichförmige Bewegung nach rechts, 1 BE für die Parabel, 1 BE für die Gerade mit Begründung."
+        },
+        {
+          "titel": "2c) Ablenkung zwischen den Platten (4 BE), Teil 1",
+          "inhalt": "Die Beschleunigung nach oben ist $a = \\frac{e \\cdot E}{m} = \\frac{e \\cdot U_y}{m \\cdot d}$, die Flugzeit $t = \\frac{l}{v}$. Beides wird in $y = \\frac{1}{2} a t^2$ eingesetzt. BE: 1 BE für die Beschleunigung, 1 BE für die Flugzeit und das Einsetzen.",
+          "formel": "y = \\frac{1}{2} \\cdot \\frac{e \\cdot U_y}{m \\cdot d} \\cdot \\frac{l^2}{v^2}"
+        },
+        {
+          "titel": "2c) Ablenkung zwischen den Platten (4 BE), Teil 2",
+          "inhalt": "Mit $v^2 = \\frac{2 e U_A}{m}$ kürzen sich $e$ und $m$. BE: 1 BE für das Ersetzen von $v^2$, 1 BE für das Ergebnis.",
+          "formel": "y = \\frac{U_y \\cdot l^2}{4 \\cdot d \\cdot U_A} = \\frac{100\\,\\text{V} \\cdot (0{,}040\\,\\text{m})^2}{4 \\cdot 0{,}010\\,\\text{m} \\cdot 2000\\,\\text{V}} = 2{,}0 \\cdot 10^{-3}\\,\\text{m} = 2{,}0\\,\\text{mm}"
+        },
+        {
+          "titel": "3a) Auswertung der Tabelle (3 BE)",
+          "inhalt": "Die Quotienten $\\frac{Y}{U_y}$ sind im Rahmen der Messgenauigkeit gleich: 0,0225; 0,0218; 0,0222; 0,0219; 0,0221 (in cm pro V). Also ist $Y$ proportional zu $U_y$, der Mittelwert ist $0{,}022\\,\\frac{\\text{cm}}{\\text{V}}$. BE: 1 BE für die Quotienten, 1 BE für die Proportionalität, 1 BE für die Vorhersage.",
+          "formel": "Y(50\\,\\text{V}) = 0{,}022\\,\\frac{\\text{cm}}{\\text{V}} \\cdot 50\\,\\text{V} = 1{,}1\\,\\text{cm}"
+        },
+        {
+          "titel": "3b) Ausschlag und Ablenkung (2 BE)",
+          "inhalt": "$y$ ist nur die Ablenkung am Ende der Platten. Beim Austritt fliegt das Elektron schräg nach oben und legt bis zum Schirm noch 20 cm geradeaus zurück, dabei entfernt es sich weiter von der Achse. BE: 1 BE für die Bedeutung von $y$, 1 BE für die schräge Gerade bis zum Schirm."
+        },
+        {
+          "titel": "4a) Richtung der Lorentzkraft (2 BE)",
+          "inhalt": "Linke Hand, weil Elektronen negativ sind: Daumen nach rechts, Zeigefinger aus der Ebene heraus, der Mittelfinger zeigt nach oben. Die Lorentzkraft wirkt also nach oben. BE: 1 BE für die Richtung, 1 BE für die Begründung mit der Regel.",
+          "formel": "\\vec{F}_L = -e \\cdot (\\vec{v} \\times \\vec{B})"
+        },
+        {
+          "titel": "4b) Kreisbogen (3 BE)",
+          "inhalt": "Die Lorentzkraft steht immer senkrecht zur Geschwindigkeit. Sie verrichtet deshalb keine Arbeit, der Betrag der Geschwindigkeit bleibt gleich. Damit ist auch $F_L = e v B$ konstant. Eine Kraft mit konstantem Betrag, die immer senkrecht zur Bewegung steht, wirkt als Zentripetalkraft und führt auf eine Kreisbahn. BE: 1 BE für die Kraft senkrecht zur Bewegung, 1 BE für die konstante Geschwindigkeit, 1 BE für die Zentripetalkraft."
+        },
+        {
+          "titel": "5a) Beurteilung der höheren Spannung (5 BE), Teil 1",
+          "inhalt": "Wegen $y \\sim \\frac{1}{U_A}$ sinkt die Ablenkung bei zehnfacher Spannung auf ein Zehntel. Anschaulich sind die Elektronen schneller und nur kürzer im Feld. Für denselben Ausschlag müsste man $U_y$ verzehnfachen. BE: 1 BE für die Abhängigkeit, 1 BE für die Begründung mit der kürzeren Zeit.",
+          "formel": "\\frac{y_{neu}}{y_{alt}} = \\frac{2\\,\\text{kV}}{20\\,\\text{kV}} = \\frac{1}{10}"
+        },
+        {
+          "titel": "5a) Beurteilung der höheren Spannung (5 BE), Teil 2",
+          "inhalt": "Die Formel liefert eine Geschwindigkeit von etwa 28 % der Lichtgeschwindigkeit. Das liegt deutlich über 10 %, die nichtrelativistische Rechnung ist dann nur noch eine grobe Näherung. Urteil: Der Strahl wird energiereicher, der Ausschlag aber viel kleiner, und für genaue Werte reichen die Formeln nicht mehr. Ohne Anpassung von $U_y$ ist der Vorschlag ungeeignet. BE: 1 BE für die Geschwindigkeit, 1 BE für die Grenze der Formel, 1 BE für ein begründetes Urteil.",
+          "formel": "v = \\sqrt{\\frac{2 e \\cdot 20\\,000\\,\\text{V}}{m}} \\approx 8{,}4 \\cdot 10^{7}\\,\\frac{\\text{m}}{\\text{s}} \\approx 0{,}28\\,c"
+        },
+        {
+          "titel": "5b) Ausgleich durch ein Magnetfeld (4 BE), Teil 1",
+          "inhalt": "Die elektrische Kraft zeigt nach oben. Die Lorentzkraft muss also nach unten zeigen und gleich groß sein. Linke Hand: Daumen nach rechts, Mittelfinger nach unten, dann zeigt der Zeigefinger in die Zeichenebene hinein. Das Magnetfeld muss also entgegengesetzt zu M3 gerichtet sein. BE: 1 BE für das Kräftegleichgewicht, 1 BE für die Richtung von $\\vec{B}$ mit Begründung."
+        },
+        {
+          "titel": "5b) Ausgleich durch ein Magnetfeld (4 BE), Teil 2",
+          "inhalt": "Aus $e \\cdot E = e \\cdot v \\cdot B$ folgt $B = \\frac{E}{v}$ mit $E = \\frac{U_y}{d} = 1{,}0 \\cdot 10^{4}\\,\\frac{\\text{V}}{\\text{m}}$. BE: 1 BE für den Ansatz, 1 BE für das Ergebnis.",
+          "formel": "B = \\frac{E}{v} = \\frac{1{,}0 \\cdot 10^{4}\\,\\frac{\\text{V}}{\\text{m}}}{2{,}65 \\cdot 10^{7}\\,\\frac{\\text{m}}{\\text{s}}} \\approx 3{,}8 \\cdot 10^{-4}\\,\\text{T} = 0{,}38\\,\\text{mT}"
+        }
+      ],
+      "ergebnis": "1b) $v \\approx 2{,}65 \\cdot 10^{7}\\,\\frac{\\text{m}}{\\text{s}}$; 2a) Feld nach unten, Kraft nach oben; 2c) $y = 2{,}0\\,\\text{mm}$; 3a) $Y \\sim U_y$, $1{,}1\\,\\text{cm}$; 4a) nach oben; 5a) Ausschlag auf ein Zehntel, $v \\approx 0{,}28\\,c$; 5b) $B \\approx 0{,}38\\,\\text{mT}$, in die Zeichenebene hinein.",
+      "bild": "physik/ph8-a01-elektronenstrahl.svg",
+      "quelle": "Eigene Aufgabe zu Physik_Abitur_Zusammenfassung.pdf, S. 4–5, 11, 13 und 16"
+    }
+  ]
+}
