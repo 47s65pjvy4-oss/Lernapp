@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 960" width="460" height="960" font-family="Arial, Helvetica, sans-serif">
+<rect width="460" height="960" fill="#fff"/>
+<text x="10" y="24" fill="#222" text-anchor="start" font-size="18" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">M1  Massen (Neutron und neutrale Atome)</text>
+<text x="19" y="54" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Neutron: 1,008665 u</text>
+<text x="234" y="54" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan font-size="12" dy="-6">2</tspan><tspan dy="6">H: 2,014102 u</tspan></text>
+<text x="19" y="80" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan font-size="12" dy="-6">235</tspan><tspan dy="6">U: 235,043930 u</tspan></text>
+<text x="234" y="80" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan font-size="12" dy="-6">3</tspan><tspan dy="6">H: 3,016049 u</tspan></text>
+<text x="19" y="106" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan font-size="12" dy="-6">141</tspan><tspan dy="6">Ba: 140,914403 u</tspan></text>
+<text x="234" y="106" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan font-size="12" dy="-6">4</tspan><tspan dy="6">He: 4,002603 u</tspan></text>
+<text x="19" y="132" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan font-size="12" dy="-6">92</tspan><tspan dy="6">Kr: 91,926156 u</tspan></text>
+<text x="234" y="132" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan font-size="12" dy="-6">56</tspan><tspan dy="6">Fe: 55,934936 u</tspan></text>
+<line x1="10" y1="36" x2="440" y2="36" stroke="#999" stroke-width="1"/>
+<line x1="10" y1="62" x2="440" y2="62" stroke="#999" stroke-width="1"/>
+<line x1="10" y1="88" x2="440" y2="88" stroke="#999" stroke-width="1"/>
+<line x1="10" y1="114" x2="440" y2="114" stroke="#999" stroke-width="1"/>
+<line x1="10" y1="140" x2="440" y2="140" stroke="#999" stroke-width="1"/>
+<line x1="10" y1="36" x2="10" y2="140" stroke="#999" stroke-width="1"/>
+<line x1="225" y1="36" x2="225" y2="140" stroke="#999" stroke-width="1"/>
+<line x1="440" y1="36" x2="440" y2="140" stroke="#999" stroke-width="1"/>
+<text x="10" y="174" fill="#222" text-anchor="start" font-size="18" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">M2  Bindungsenergie pro Nukleon</text>
+<text x="10" y="198" fill="#222" text-anchor="start" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Bindungsenergie pro Nukleon in MeV</text>
+<line x1="50" y1="474" x2="440" y2="474" stroke="#ddd" stroke-width="1"/>
+<text x="42" y="479" fill="#222" text-anchor="end" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">0</text>
+<line x1="50" y1="422" x2="440" y2="422" stroke="#ddd" stroke-width="1"/>
+<text x="42" y="427" fill="#222" text-anchor="end" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">2</text>
+<line x1="50" y1="370" x2="440" y2="370" stroke="#ddd" stroke-width="1"/>
+<text x="42" y="375" fill="#222" text-anchor="end" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">4</text>
+<line x1="50" y1="318" x2="440" y2="318" stroke="#ddd" stroke-width="1"/>
+<text x="42" y="323" fill="#222" text-anchor="end" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">6</text>
+<line x1="50" y1="266" x2="440" y2="266" stroke="#ddd" stroke-width="1"/>
+<text x="42" y="271" fill="#222" text-anchor="end" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">8</text>
+<line x1="50" y1="214" x2="440" y2="214" stroke="#ddd" stroke-width="1"/>
+<text x="42" y="219" fill="#222" text-anchor="end" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">10</text>
+<line x1="50" y1="474" x2="50" y2="479" stroke="#222" stroke-width="1.5"/>
+<text x="50" y="495" fill="#222" text-anchor="middle" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">0</text>
+<line x1="127" y1="474" x2="127" y2="479" stroke="#222" stroke-width="1.5"/>
+<text x="127" y="495" fill="#222" text-anchor="middle" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">50</text>
+<line x1="204" y1="474" x2="204" y2="479" stroke="#222" stroke-width="1.5"/>
+<text x="204" y="495" fill="#222" text-anchor="middle" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">100</text>
+<line x1="281" y1="474" x2="281" y2="479" stroke="#222" stroke-width="1.5"/>
+<text x="281" y="495" fill="#222" text-anchor="middle" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">150</text>
+<line x1="358" y1="474" x2="358" y2="479" stroke="#222" stroke-width="1.5"/>
+<text x="358" y="495" fill="#222" text-anchor="middle" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">200</text>
+<line x1="435" y1="474" x2="435" y2="479" stroke="#222" stroke-width="1.5"/>
+<text x="435" y="495" fill="#222" text-anchor="middle" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">250</text>
+<line x1="50" y1="474" x2="442" y2="474" stroke="#222" stroke-width="1.8"/>
+<polygon points="452.0,474.0 442.0,479.5 442.0,468.5" fill="#222"/>
+<line x1="50" y1="474" x2="50" y2="216" stroke="#222" stroke-width="1.8"/>
+<polygon points="50.0,206.0 55.5,216.0 44.5,216.0" fill="#222"/>
+<text x="445" y="516" fill="#222" text-anchor="end" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Massenzahl A</text>
+<polyline points="53.1,445.1 54.6,400.5 56.2,290.1 59.2,335.4 63.9,306.0 68.5,274.3 74.6,266.5 87.0,259.2 99.3,253.5 111.6,250.9 123.9,247.3 136.2,245.5 145.5,245.5 160.9,247.0 179.4,248.1 204.0,250.4 234.8,253.0 262.5,255.9 293.3,260.8 327.2,265.2 370.3,269.6 411.9,276.6 419.6,277.7" fill="none" stroke="#1565c0" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="53.08" cy="445.088" r="4" fill="#c62828" stroke="#c62828" stroke-width="2"/>
+<circle cx="54.62" cy="400.498" r="4" fill="#c62828" stroke="#c62828" stroke-width="2"/>
+<circle cx="56.16" cy="290.076" r="4" fill="#c62828" stroke="#c62828" stroke-width="2"/>
+<circle cx="136.24" cy="245.46" r="4" fill="#c62828" stroke="#c62828" stroke-width="2"/>
+<circle cx="191.68" cy="252.662" r="4" fill="#c62828" stroke="#c62828" stroke-width="2"/>
+<circle cx="267.14" cy="257.524" r="4" fill="#c62828" stroke="#c62828" stroke-width="2"/>
+<circle cx="411.9" cy="276.634" r="4" fill="#c62828" stroke="#c62828" stroke-width="2"/>
+<text x="64.08" y="450.088" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan font-size="12" dy="-6">2</tspan><tspan dy="6">H</tspan></text>
+<text x="65.62" y="405.498" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan font-size="12" dy="-6">3</tspan><tspan dy="6">H</tspan></text>
+<text x="69.16" y="307.076" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan font-size="12" dy="-6">4</tspan><tspan dy="6">He</tspan></text>
+<text x="136.24" y="233.46" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan font-size="12" dy="-6">56</tspan><tspan dy="6">Fe</tspan></text>
+<text x="191.68" y="240.662" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan font-size="12" dy="-6">92</tspan><tspan dy="6">Kr</tspan></text>
+<text x="267.14" y="245.524" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan font-size="12" dy="-6">141</tspan><tspan dy="6">Ba</tspan></text>
+<text x="411.9" y="264.634" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan font-size="12" dy="-6">235</tspan><tspan dy="6">U</tspan></text>
+<text x="10" y="534" fill="#222" text-anchor="start" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Genaue Werte in MeV:</text>
+<rect x="10" y="544" width="427" height="26" fill="#eef2f7"/>
+<text x="19" y="562" fill="#222" text-anchor="start" font-size="16" font-weight="bold"><tspan font-size="12" dy="-6">2</tspan><tspan dy="6">H</tspan></text>
+<text x="80" y="562" fill="#222" text-anchor="start" font-size="16" font-weight="bold"><tspan font-size="12" dy="-6">3</tspan><tspan dy="6">H</tspan></text>
+<text x="141" y="562" fill="#222" text-anchor="start" font-size="16" font-weight="bold"><tspan font-size="12" dy="-6">4</tspan><tspan dy="6">He</tspan></text>
+<text x="202" y="562" fill="#222" text-anchor="start" font-size="16" font-weight="bold"><tspan font-size="12" dy="-6">56</tspan><tspan dy="6">Fe</tspan></text>
+<text x="263" y="562" fill="#222" text-anchor="start" font-size="16" font-weight="bold"><tspan font-size="12" dy="-6">92</tspan><tspan dy="6">Kr</tspan></text>
+<text x="324" y="562" fill="#222" text-anchor="start" font-size="16" font-weight="bold"><tspan font-size="12" dy="-6">141</tspan><tspan dy="6">Ba</tspan></text>
+<text x="385" y="562" fill="#222" text-anchor="start" font-size="16" font-weight="bold"><tspan font-size="12" dy="-6">235</tspan><tspan dy="6">U</tspan></text>
+<text x="19" y="588" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">1,11</text>
+<text x="80" y="588" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">2,83</text>
+<text x="141" y="588" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">7,07</text>
+<text x="202" y="588" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">8,79</text>
+<text x="263" y="588" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">8,51</text>
+<text x="324" y="588" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">8,33</text>
+<text x="385" y="588" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">7,59</text>
+<line x1="10" y1="544" x2="437" y2="544" stroke="#999" stroke-width="1"/>
+<line x1="10" y1="570" x2="437" y2="570" stroke="#999" stroke-width="1"/>
+<line x1="10" y1="596" x2="437" y2="596" stroke="#999" stroke-width="1"/>
+<line x1="10" y1="544" x2="10" y2="596" stroke="#999" stroke-width="1"/>
+<line x1="71" y1="544" x2="71" y2="596" stroke="#999" stroke-width="1"/>
+<line x1="132" y1="544" x2="132" y2="596" stroke="#999" stroke-width="1"/>
+<line x1="193" y1="544" x2="193" y2="596" stroke="#999" stroke-width="1"/>
+<line x1="254" y1="544" x2="254" y2="596" stroke="#999" stroke-width="1"/>
+<line x1="315" y1="544" x2="315" y2="596" stroke="#999" stroke-width="1"/>
+<line x1="376" y1="544" x2="376" y2="596" stroke="#999" stroke-width="1"/>
+<line x1="437" y1="544" x2="437" y2="596" stroke="#999" stroke-width="1"/>
+<text x="10" y="634" fill="#222" text-anchor="start" font-size="18" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">M3  Vorgänge im Reaktorkern (Schema)</text>
+<circle cx="20" cy="772" r="6" fill="#cfd4da" stroke="#444" stroke-width="2"/>
+<line x1="30" y1="772" x2="48" y2="772" stroke="#1565c0" stroke-width="2.6"/>
+<polygon points="58.0,772.0 48.0,777.5 48.0,766.5" fill="#1565c0"/>
+<circle cx="88" cy="772" r="26" fill="#fdecc8" stroke="#b26a00" stroke-width="2"/>
+<text x="88" y="778" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan font-size="12" dy="-6">235</tspan><tspan dy="6">U</tspan></text>
+<line x1="118" y1="750" x2="134.785" y2="722.533" stroke="#b26a00" stroke-width="2.6"/>
+<polygon points="140.0,714.0 139.5,725.4 130.1,719.7" fill="#b26a00"/>
+<line x1="118" y1="794" x2="134.785" y2="821.467" stroke="#b26a00" stroke-width="2.6"/>
+<polygon points="140.0,830.0 130.1,824.3 139.5,818.6" fill="#b26a00"/>
+<circle cx="153" cy="696" r="17" fill="#fff3e0" stroke="#b26a00" stroke-width="2"/>
+<circle cx="153" cy="848" r="20" fill="#fff3e0" stroke="#b26a00" stroke-width="2"/>
+<text x="12" y="688" fill="#222" text-anchor="start" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Bruchstück</text>
+<line x1="97" y1="684" x2="134" y2="692" stroke="#888" stroke-width="1.2"/>
+<text x="12" y="864" fill="#222" text-anchor="start" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Bruchstück</text>
+<line x1="97" y1="860" x2="131" y2="854" stroke="#888" stroke-width="1.2"/>
+<rect x="222" y="712" width="70" height="92" fill="#dbeefb" stroke="#1565c0" stroke-width="1.5"/>
+<text x="257" y="704" fill="#222" text-anchor="middle" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Moderator</text>
+<rect x="232" y="834" width="50" height="60" fill="#777" stroke="#222" stroke-width="1.5"/>
+<text x="257" y="912" fill="#222" text-anchor="middle" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Steuerstab</text>
+<line x1="122" y1="768" x2="202.061" y2="759.104" stroke="#1565c0" stroke-width="2.6"/>
+<polygon points="212.0,758.0 202.7,764.6 201.5,753.6" fill="#1565c0"/>
+<line x1="224" y1="756" x2="240" y2="738" stroke="#1565c0" stroke-width="1.8" stroke-dasharray="4 3"/>
+<line x1="240" y1="738" x2="258" y2="766" stroke="#1565c0" stroke-width="1.8" stroke-dasharray="4 3"/>
+<line x1="258" y1="766" x2="274" y2="746" stroke="#1565c0" stroke-width="1.8" stroke-dasharray="4 3"/>
+<line x1="274" y1="746" x2="290" y2="758" stroke="#1565c0" stroke-width="1.8" stroke-dasharray="4 3"/>
+<circle cx="302" cy="758" r="6" fill="#cfd4da" stroke="#444" stroke-width="2"/>
+<line x1="312" y1="758" x2="330" y2="758" stroke="#1565c0" stroke-width="2.6"/>
+<polygon points="340.0,758.0 330.0,763.5 330.0,752.5" fill="#1565c0"/>
+<circle cx="370" cy="758" r="26" fill="#fdecc8" stroke="#b26a00" stroke-width="2"/>
+<text x="370" y="764" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan font-size="12" dy="-6">235</tspan><tspan dy="6">U</tspan></text>
+<text x="424" y="764" fill="#222" text-anchor="middle" font-size="20" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">…</text>
+<line x1="121" y1="782" x2="217.753" y2="848.345" stroke="#1565c0" stroke-width="2.6"/>
+<polygon points="226.0,854.0 214.6,852.9 220.9,843.8" fill="#1565c0"/>
+<text x="10" y="656" fill="#222" text-anchor="start" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Gezeichnet sind nur zwei der frei werdenden Neutronen.</text>
+<circle cx="18" cy="940" r="6" fill="#cfd4da" stroke="#444" stroke-width="2"/>
+<text x="32" y="945" fill="#222" text-anchor="start" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Neutron</text>
+<line x1="118" y1="940" x2="158" y2="940" stroke="#1565c0" stroke-width="2.6"/>
+<polygon points="168.0,940.0 158.0,945.5 158.0,934.5" fill="#1565c0"/>
+<text x="176" y="945" fill="#222" text-anchor="start" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">schnell</text>
+<line x1="250" y1="940" x2="268" y2="940" stroke="#1565c0" stroke-width="2.6"/>
+<polygon points="278.0,940.0 268.0,945.5 268.0,934.5" fill="#1565c0"/>
+<text x="286" y="945" fill="#222" text-anchor="start" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">langsam</text>
+</svg>

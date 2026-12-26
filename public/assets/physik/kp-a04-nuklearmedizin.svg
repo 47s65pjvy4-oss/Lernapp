@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 770" width="460" height="770" font-family="Arial, Helvetica, sans-serif" font-size="16">
+<rect width="460" height="770" fill="#fff"/>
+<text x="10.0" y="24.0" fill="#222" text-anchor="start" font-size="18" font-weight="bold">M1  Betaspektrum von Iod-131</text>
+<text x="10.0" y="45.0" fill="#222" text-anchor="start" font-size="16">(häufigster Zerfallsweg, schematisch)</text>
+<line x1="45.0" y1="245.0" x2="45.0" y2="251.0" stroke="#222" stroke-width="2"/>
+<text x="45.0" y="268.0" fill="#222" text-anchor="middle" font-size="16">0</text>
+<line x1="99.0" y1="85.0" x2="99.0" y2="245.0" stroke="#ddd" stroke-width="1"/>
+<line x1="99.0" y1="245.0" x2="99.0" y2="251.0" stroke="#222" stroke-width="2"/>
+<text x="99.0" y="268.0" fill="#222" text-anchor="middle" font-size="16">0,1</text>
+<line x1="153.0" y1="85.0" x2="153.0" y2="245.0" stroke="#ddd" stroke-width="1"/>
+<line x1="153.0" y1="245.0" x2="153.0" y2="251.0" stroke="#222" stroke-width="2"/>
+<text x="153.0" y="268.0" fill="#222" text-anchor="middle" font-size="16">0,2</text>
+<line x1="207.0" y1="85.0" x2="207.0" y2="245.0" stroke="#ddd" stroke-width="1"/>
+<line x1="207.0" y1="245.0" x2="207.0" y2="251.0" stroke="#222" stroke-width="2"/>
+<text x="207.0" y="268.0" fill="#222" text-anchor="middle" font-size="16">0,3</text>
+<line x1="261.0" y1="85.0" x2="261.0" y2="245.0" stroke="#ddd" stroke-width="1"/>
+<line x1="261.0" y1="245.0" x2="261.0" y2="251.0" stroke="#222" stroke-width="2"/>
+<text x="261.0" y="268.0" fill="#222" text-anchor="middle" font-size="16">0,4</text>
+<line x1="315.0" y1="85.0" x2="315.0" y2="245.0" stroke="#ddd" stroke-width="1"/>
+<line x1="315.0" y1="245.0" x2="315.0" y2="251.0" stroke="#222" stroke-width="2"/>
+<text x="315.0" y="268.0" fill="#222" text-anchor="middle" font-size="16">0,5</text>
+<line x1="369.0" y1="85.0" x2="369.0" y2="245.0" stroke="#ddd" stroke-width="1"/>
+<line x1="369.0" y1="245.0" x2="369.0" y2="251.0" stroke="#222" stroke-width="2"/>
+<text x="369.0" y="268.0" fill="#222" text-anchor="middle" font-size="16">0,6</text>
+<line x1="423.0" y1="85.0" x2="423.0" y2="245.0" stroke="#ddd" stroke-width="1"/>
+<line x1="423.0" y1="245.0" x2="423.0" y2="251.0" stroke="#222" stroke-width="2"/>
+<text x="423.0" y="268.0" fill="#222" text-anchor="middle" font-size="16">0,7</text>
+<polyline points="47.2,97.2 49.3,96.9 51.5,96.6 53.6,96.4 55.8,96.1 58.0,95.9 60.1,95.7 62.3,95.6 64.4,95.4 66.6,95.3 68.8,95.2 70.9,95.1 73.1,95.0 75.2,95.0 77.4,95.0 79.6,95.0 81.7,95.1 83.9,95.1 86.0,95.2 88.2,95.4 90.4,95.5 92.5,95.7 94.7,95.9 96.8,96.2 99.0,96.4 101.2,96.7 103.3,97.1 105.5,97.5 107.6,97.8 109.8,98.3 112.0,98.7 114.1,99.2 116.3,99.7 118.4,100.3 120.6,100.9 122.8,101.5 124.9,102.1 127.1,102.8 129.2,103.5 131.4,104.2 133.6,105.0 135.7,105.8 137.9,106.6 140.0,107.5 142.2,108.3 144.4,109.3 146.5,110.2 148.7,111.1 150.8,112.1 153.0,113.2 155.2,114.2 157.3,115.3 159.5,116.4 161.6,117.5 163.8,118.6 166.0,119.8 168.1,121.0 170.3,122.2 172.4,123.5 174.6,124.8 176.8,126.1 178.9,127.4 181.1,128.7 183.2,130.1 185.4,131.4 187.6,132.8 189.7,134.3 191.9,135.7 194.0,137.2 196.2,138.6 198.4,140.1 200.5,141.6 202.7,143.2 204.8,144.7 207.0,146.3 209.2,147.8 211.3,149.4 213.5,151.0 215.6,152.6 217.8,154.2 220.0,155.9 222.1,157.5 224.3,159.2 226.4,160.8 228.6,162.5 230.8,164.2 232.9,165.9 235.1,167.6 237.2,169.2 239.4,170.9 241.6,172.6 243.7,174.4 245.9,176.1 248.0,177.8 250.2,179.5 252.4,181.2 254.5,182.9 256.7,184.6 258.8,186.3 261.0,188.0 263.2,189.7 265.3,191.4 267.5,193.1 269.6,194.7 271.8,196.4 274.0,198.0 276.1,199.7 278.3,201.3 280.4,202.9 282.6,204.5 284.8,206.1 286.9,207.7 289.1,209.3 291.2,210.8 293.4,212.3 295.6,213.8 297.7,215.3 299.9,216.8 302.0,218.2 304.2,219.6 306.4,221.0 308.5,222.4 310.7,223.7 312.8,225.0 315.0,226.3 317.2,227.5 319.3,228.7 321.5,229.9 323.6,231.1 325.8,232.2 328.0,233.2 330.1,234.3 332.3,235.3 334.4,236.2 336.6,237.1 338.8,238.0 340.9,238.8 343.1,239.6 345.2,240.3 347.4,241.0 349.6,241.7 351.7,242.3 353.9,242.8 356.0,243.3 358.2,243.7 360.4,244.1 362.5,244.4 364.7,244.6 366.8,244.8 369.0,244.9 371.2,245.0 372.2,245.0" fill="none" stroke="#1565c0" stroke-width="2.8"/>
+<line x1="45.0" y1="245.0" x2="440.0" y2="245.0" stroke="#222" stroke-width="2"/>
+<polygon points="450.0,245.0 439.0,240.0 439.0,250.0" fill="#222"/>
+<line x1="45.0" y1="245.0" x2="45.0" y2="76.0" stroke="#222" stroke-width="2"/>
+<polygon points="45.0,66.0 40.0,77.0 50.0,77.0" fill="#222"/>
+<text x="55.0" y="76.0" fill="#222" text-anchor="start" font-size="16">Zahl der Elektronen</text>
+<text x="450.0" y="289.0" fill="#222" text-anchor="end" font-size="16">Energie W der Elektronen in MeV</text>
+<text x="10.0" y="325.0" fill="#222" text-anchor="start" font-size="18" font-weight="bold">M2  Zählrate der Probe</text>
+<text x="10.0" y="347.0" fill="#222" text-anchor="start" font-size="16">Geschlossenes Fläschchen, fester Abstand.</text>
+<text x="10.0" y="368.0" fill="#222" text-anchor="start" font-size="16">Ohne Probe: 2,0 Impulse pro Sekunde.</text>
+<rect x="40" y="383" width="150" height="26" fill="#eee" stroke="#222" stroke-width="1.4"/>
+<text x="115.0" y="402.0" fill="#222" text-anchor="middle" font-size="16">t in Tagen</text>
+<rect x="190" y="383" width="190" height="26" fill="#eee" stroke="#222" stroke-width="1.4"/>
+<text x="285.0" y="402.0" fill="#222" text-anchor="middle" font-size="16">Zählrate k in 1/s</text>
+<rect x="40" y="409" width="150" height="26" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="115.0" y="428.0" fill="#222" text-anchor="middle" font-size="16">0</text>
+<rect x="190" y="409" width="190" height="26" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="285.0" y="428.0" fill="#222" text-anchor="middle" font-size="16">52,0</text>
+<rect x="40" y="435" width="150" height="26" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="115.0" y="454.0" fill="#222" text-anchor="middle" font-size="16">4</text>
+<rect x="190" y="435" width="190" height="26" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="285.0" y="454.0" fill="#222" text-anchor="middle" font-size="16">37,6</text>
+<rect x="40" y="461" width="150" height="26" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="115.0" y="480.0" fill="#222" text-anchor="middle" font-size="16">8</text>
+<rect x="190" y="461" width="190" height="26" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="285.0" y="480.0" fill="#222" text-anchor="middle" font-size="16">26,9</text>
+<rect x="40" y="487" width="150" height="26" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="115.0" y="506.0" fill="#222" text-anchor="middle" font-size="16">12</text>
+<rect x="190" y="487" width="190" height="26" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="285.0" y="506.0" fill="#222" text-anchor="middle" font-size="16">19,9</text>
+<rect x="40" y="513" width="150" height="26" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="115.0" y="532.0" fill="#222" text-anchor="middle" font-size="16">16</text>
+<rect x="190" y="513" width="190" height="26" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="285.0" y="532.0" fill="#222" text-anchor="middle" font-size="16">14,4</text>
+<rect x="40" y="539" width="150" height="26" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="115.0" y="558.0" fill="#222" text-anchor="middle" font-size="16">20</text>
+<rect x="190" y="539" width="190" height="26" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="285.0" y="558.0" fill="#222" text-anchor="middle" font-size="16">11,0</text>
+<text x="10.0" y="600.0" fill="#222" text-anchor="start" font-size="18" font-weight="bold">M3  Patient im Zimmer (Blick von oben)</text>
+<ellipse cx="60" cy="672" rx="22" ry="38" fill="#f4f8fc" stroke="#222" stroke-width="2"/>
+<circle cx="60" cy="672" r="6" fill="#c62828"/>
+<text x="12.0" y="626.0" fill="#222" text-anchor="start" font-size="16">Patient</text>
+<line x1="68.0" y1="672.0" x2="400.0" y2="672.0" stroke="#888" stroke-width="1.6" stroke-dasharray="6 5"/>
+<circle cx="230" cy="672" r="6" fill="#1565c0"/>
+<text x="230.0" y="658.0" fill="#1565c0" text-anchor="middle" font-size="16" font-weight="bold">P</text>
+<circle cx="400" cy="672" r="6" fill="#1565c0"/>
+<text x="400.0" y="658.0" fill="#1565c0" text-anchor="middle" font-size="16" font-weight="bold">Q</text>
+<text x="260.0" y="636.0" fill="#222" text-anchor="middle" font-size="16">Dosisleistung bei P: 26 µSv/h</text>
+<line x1="60.0" y1="712.0" x2="60.0" y2="764.0" stroke="#bbb" stroke-width="1"/>
+<line x1="230.0" y1="682.0" x2="230.0" y2="732.0" stroke="#bbb" stroke-width="1"/>
+<line x1="400.0" y1="682.0" x2="400.0" y2="764.0" stroke="#bbb" stroke-width="1"/>
+<line x1="69.0" y1="726.0" x2="221.0" y2="726.0" stroke="#222" stroke-width="1.6"/>
+<polygon points="60.0,726.0 70.0,722.0 70.0,730.0" fill="#222"/>
+<polygon points="230.0,726.0 220.0,722.0 220.0,730.0" fill="#222"/>
+<text x="145.0" y="720.0" fill="#222" text-anchor="middle" font-size="16">1,0 m</text>
+<line x1="69.0" y1="758.0" x2="391.0" y2="758.0" stroke="#222" stroke-width="1.6"/>
+<polygon points="60.0,758.0 70.0,754.0 70.0,762.0" fill="#222"/>
+<polygon points="400.0,758.0 390.0,754.0 390.0,762.0" fill="#222"/>
+<text x="230.0" y="752.0" fill="#222" text-anchor="middle" font-size="16">2,0 m</text>
+</svg>

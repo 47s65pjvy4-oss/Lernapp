@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" width="420" height="300" font-family="Arial, Helvetica, sans-serif" font-size="16">
+<rect width="420" height="300" fill="#fff"/>
+<circle cx="95" cy="115" r="45" fill="#dbe8fb" stroke="#1565c0" stroke-width="2.5"/>
+<line x1="95.0" y1="115.0" x2="129.0" y2="115.0" stroke="#222" stroke-width="2.6"/><polygon points="140.0,115.0 129.0,120.5 129.0,109.5" fill="#222"/>
+<circle cx="95" cy="115" r="3" fill="#222"/>
+<text x="114.5" y="104" fill="#222" text-anchor="middle" font-size="16" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">R</text>
+<text x="95" y="232" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Massenzahl A</text>
+<text x="95" y="253" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Radius R</text>
+<circle cx="300" cy="115" r="90" fill="#dbe8fb" stroke="#1565c0" stroke-width="2.5"/>
+<line x1="300.0" y1="115.0" x2="379.0" y2="115.0" stroke="#222" stroke-width="2.6"/><polygon points="390.0,115.0 379.0,120.5 379.0,109.5" fill="#222"/>
+<circle cx="300" cy="115" r="3" fill="#222"/>
+<text x="342.0" y="104" fill="#222" text-anchor="middle" font-size="16" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">2 · R</text>
+<text x="300" y="232" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Massenzahl 8 · A</text>
+<text x="300" y="253" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Radius 2 · R</text>
+<text x="210" y="284" fill="#222" text-anchor="middle" font-size="16" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">8-faches Volumen, 8-fache Masse: gleiche Dichte</text>
+</svg>

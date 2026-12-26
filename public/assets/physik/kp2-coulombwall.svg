@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 330" width="460" height="330" font-family="Arial, Helvetica, sans-serif" font-size="16">
+<rect width="460" height="330" fill="#fff"/>
+<polyline points="130.0,174.9 130.0,54.0 130.0,54.0 133.0,61.4 136.0,68.2 139.0,74.3 142.0,80.0 145.0,85.2 148.0,90.0 151.0,94.4 154.0,98.6 157.0,102.4 160.0,106.0 163.0,109.4 166.0,112.5 169.0,115.5 172.0,118.2 175.0,120.9 178.0,123.3 181.0,125.7 184.0,127.9 187.0,130.0 190.0,132.0 193.0,133.9 196.0,135.7 199.0,137.4 202.0,139.1 205.0,140.7 208.0,142.2 211.0,143.6 214.0,145.0 217.0,146.3 220.0,147.6 223.0,148.8 226.0,150.0 229.0,151.1 232.0,152.2 235.0,153.3 238.0,154.3 241.0,155.3 244.0,156.2 247.0,157.1 250.0,158.0 253.0,158.9 256.0,159.7 259.0,160.5 262.0,161.2 265.0,162.0 268.0,162.7 271.0,163.4 274.0,164.1 277.0,164.8 280.0,165.4 283.0,166.1 286.0,166.7 289.0,167.3 292.0,167.8 295.0,168.4 298.0,168.9 301.0,169.5 304.0,170.0 307.0,170.5 310.0,171.0 313.0,171.5 316.0,172.0 319.0,172.4 322.0,172.9 325.0,173.3 328.0,173.7 331.0,174.1 334.0,174.5 337.0,174.9 336.7,174.9" fill="#fde7c8" stroke="none" stroke-width="0"/>
+<line x1="70.0" y1="305.0" x2="70.0" y2="33.0" stroke="#222" stroke-width="2.4"/>
+<polygon points="70.0,22.0 75.5,33.0 64.5,33.0" fill="#222"/>
+<line x1="64.0" y1="210.0" x2="439.0" y2="210.0" stroke="#222" stroke-width="2.4"/>
+<polygon points="450.0,210.0 439.0,215.5 439.0,204.5" fill="#222"/>
+<polyline points="70.0,290.0 130.0,290.0 130.0,54.0 130.0,54.0 133.0,61.4 136.0,68.2 139.0,74.3 142.0,80.0 145.0,85.2 148.0,90.0 151.0,94.4 154.0,98.6 157.0,102.4 160.0,106.0 163.0,109.4 166.0,112.5 169.0,115.5 172.0,118.2 175.0,120.9 178.0,123.3 181.0,125.7 184.0,127.9 187.0,130.0 190.0,132.0 193.0,133.9 196.0,135.7 199.0,137.4 202.0,139.1 205.0,140.7 208.0,142.2 211.0,143.6 214.0,145.0 217.0,146.3 220.0,147.6 223.0,148.8 226.0,150.0 229.0,151.1 232.0,152.2 235.0,153.3 238.0,154.3 241.0,155.3 244.0,156.2 247.0,157.1 250.0,158.0 253.0,158.9 256.0,159.7 259.0,160.5 262.0,161.2 265.0,162.0 268.0,162.7 271.0,163.4 274.0,164.1 277.0,164.8 280.0,165.4 283.0,166.1 286.0,166.7 289.0,167.3 292.0,167.8 295.0,168.4 298.0,168.9 301.0,169.5 304.0,170.0 307.0,170.5 310.0,171.0 313.0,171.5 316.0,172.0 319.0,172.4 322.0,172.9 325.0,173.3 328.0,173.7 331.0,174.1 334.0,174.5 337.0,174.9 340.0,175.3 343.0,175.7 346.0,176.1 349.0,176.5 352.0,176.8 355.0,177.2 358.0,177.5 361.0,177.8 364.0,178.2 367.0,178.5 370.0,178.8 373.0,179.1 376.0,179.4 379.0,179.7 382.0,180.0 385.0,180.3 388.0,180.6 391.0,180.8 394.0,181.1 397.0,181.4 400.0,181.6 403.0,181.9 406.0,182.1 409.0,182.4 412.0,182.6 415.0,182.9 418.0,183.1 421.0,183.3 424.0,183.6 427.0,183.8 430.0,184.0 433.0,184.2 436.0,184.4" fill="none" stroke="#222" stroke-width="2.8"/>
+<line x1="65.0" y1="54.0" x2="75.0" y2="54.0" stroke="#222" stroke-width="2"/>
+<text x="60.0" y="59.0" fill="#222" text-anchor="end" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">24</text>
+<line x1="65.0" y1="174.9" x2="75.0" y2="174.9" stroke="#222" stroke-width="2"/>
+<text x="60.0" y="179.9" fill="#222" text-anchor="end" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">5,4</text>
+<line x1="65.0" y1="210.0" x2="75.0" y2="210.0" stroke="#222" stroke-width="2"/>
+<text x="60.0" y="215.0" fill="#222" text-anchor="end" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">0</text>
+<text x="12.0" y="20.0" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">W in MeV</text>
+<text x="448.0" y="232.0" fill="#222" text-anchor="end" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">r</text>
+<text x="130.0" y="230.0" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"> R</text>
+<line x1="70.0" y1="174.9" x2="130.0" y2="174.9" stroke="#c62828" stroke-width="3"/>
+<line x1="130.0" y1="174.9" x2="336.7" y2="174.9" stroke="#c62828" stroke-width="3" stroke-dasharray="7 5"/>
+<line x1="336.7" y1="174.9" x2="429.0" y2="174.9" stroke="#c62828" stroke-width="3"/>
+<polygon points="440.0,174.9 429.0,180.4 429.0,169.4" fill="#c62828"/>
+<circle cx="130" cy="174.9" r="5" fill="#c62828" stroke="#c62828" stroke-width="2"/>
+<circle cx="336.7" cy="174.9" r="5" fill="#c62828" stroke="#c62828" stroke-width="2"/>
+<text x="122.0" y="165.9" fill="#c62828" text-anchor="end" font-size="18" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">B</text>
+<text x="338.7" y="164.9" fill="#c62828" text-anchor="start" font-size="18" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">A</text>
+<text x="185.0" y="88.0" fill="#222" text-anchor="start" font-size="16" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Coulombwall</text>
+<text x="185.0" y="108.0" fill="#222" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">(24 MeV hoch)</text>
+<text x="202.0" y="165.9" fill="#c62828" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">tunnelt</text>
+<text x="300.0" y="250.0" fill="#c62828" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Alphateilchen mit</text>
+<text x="300.0" y="270.0" fill="#c62828" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">5,4 MeV: innen,</text>
+<text x="300.0" y="290.0" fill="#c62828" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">im Wall und außen</text>
+<line x1="73.0" y1="268.0" x2="127.0" y2="268.0" stroke="#1565c0" stroke-width="2"/>
+<line x1="73.0" y1="276.0" x2="127.0" y2="276.0" stroke="#1565c0" stroke-width="2"/>
+<text x="140.0" y="272.0" fill="#1565c0" text-anchor="start" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">besetzte Zustände</text>
+<text x="140.0" y="292.0" fill="#1565c0" text-anchor="start" font-size="15" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">(können nicht heraus)</text>
+<text x="100.0" y="322.0" fill="#222" text-anchor="middle" font-size="16" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Kern</text>
+</svg>

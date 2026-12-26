@@ -1,0 +1,105 @@
+{
+  "id": "kp4-kernenergie",
+  "titel": "Kernenergie",
+  "bereich": "Kernphysik",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "kp4-kernenergie-k01",
+      "frage": "Typischer Fehler: „Uran-238 hat eine größere Bindungsenergie (Trennenergie) als Eisen-56, also ist es fester gebunden.“ Was ist richtig?",
+      "antwort": "Uran-238 hat nur insgesamt mehr Bindungsenergie, etwa $1802\\,\\text{MeV}$ statt $492\\,\\text{MeV}$, weil es viel mehr Nukleonen enthält. Wie fest ein Kern gebunden ist, zeigt die Bindungsenergie pro Nukleon. Sie ist bei Eisen-56 mit $8{,}8\\,\\text{MeV}$ größer als bei Uran-238 mit $7{,}6\\,\\text{MeV}$, deshalb ist Eisen fester gebunden.",
+      "bild": "physik/kp4-bindungsenergie.svg",
+      "tags": [
+        "Bindungsenergie",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 7 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "kp4-kernenergie-k02",
+      "frage": "Die Bindungsenergie pro Nukleon ist bei mittelschweren Kernen am größten. Warum ist sie bei leichten und bei schweren Kernen kleiner?",
+      "antwort": "Die Kernkraft wirkt nur zwischen Nachbarn. In leichten Kernen liegen fast alle Nukleonen an der Oberfläche und haben wenige Nachbarn. In schweren Kernen hat ein Nukleon nicht mehr Nachbarn als in mittleren, aber jedes Proton wird von allen anderen Protonen abgestoßen, und das lockert die Bindung.",
+      "bild": "physik/kp4-bindungsenergie.svg",
+      "tags": [
+        "Bindungsenergie",
+        "Kernkraft",
+        "Kräfte"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 7 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "kp4-kernenergie-k03",
+      "frage": "Warum wird Energie frei, wenn ein sehr schwerer Kern in zwei mittelschwere Kerne gespalten wird?",
+      "antwort": "In den Bruchstücken sind die Nukleonen fester gebunden, die Bindungsenergie pro Nukleon steigt von etwa $7{,}6\\,\\text{MeV}$ auf etwa $8{,}4\\,\\text{MeV}$. Der Unterschied wird frei, bei rund 235 Nukleonen sind das fast $200\\,\\text{MeV}$. Er steckt vor allem in der Bewegungsenergie der Bruchstücke, die sich durch ihre positive Ladung stark abstoßen.",
+      "formel": "\\Delta W = |\\Delta m| \\cdot c^2",
+      "bild": "physik/kp4-bindungsenergie.svg",
+      "tags": [
+        "Kernspaltung",
+        "Energiebilanz",
+        "Bindungsenergie"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 7 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "kp4-kernenergie-k04",
+      "frage": "Typischer Fehler: „Jede Verschmelzung von Kernen setzt Energie frei.“ Was ist richtig?",
+      "antwort": "Energie wird frei, solange die Nukleonen im neuen Kern fester gebunden sind als vorher. Das gilt bei leichten Kernen, denn dort steigt die Bindungsenergie pro Nukleon im Ganzen stark an. Etwa bei Eisen und Nickel liegt das Maximum, zum Aufbau noch schwererer Kerne muss man im Allgemeinen Energie zuführen.",
+      "bild": "physik/kp4-bindungsenergie.svg",
+      "tags": [
+        "Kernfusion",
+        "Energiebilanz",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 7 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "kp4-kernenergie-k05",
+      "frage": "Ein Neutron spaltet einen Uran-235-Kern. Wovon hängt es ab, ob die folgende Kettenreaktion explosionsartig anwächst oder gleichmäßig läuft?",
+      "antwort": "Bei jeder Spaltung werden zwei bis drei Neutronen frei, die weitere Kerne spalten können. Löst im Mittel mehr als eines davon eine neue Spaltung aus, wächst die Zahl der Spaltungen exponentiell wie in der Atombombe. Im Kernreaktor ist es im Mittel genau eines, deshalb bleibt die Leistung gleich.",
+      "bild": "physik/kp4-kettenreaktion.svg",
+      "tags": [
+        "Kernspaltung",
+        "Kettenreaktion",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 7 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "kp4-kernenergie-k06",
+      "frage": "Typischer Fehler: „Der Moderator bremst die Kettenreaktion.“ Was ist richtig?",
+      "antwort": "Der Moderator bremst die Neutronen und hält die Kettenreaktion dadurch in Gang. Bei der Spaltung entstehen schnelle Neutronen, Uran-235 wird aber viel leichter von langsamen gespalten. Durch Stöße mit leichten Kernen, zum Beispiel in Wasser, verlieren die Neutronen ihre Bewegungsenergie.",
+      "bild": "physik/kp4-moderator.svg",
+      "tags": [
+        "Kernreaktor",
+        "Moderator",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 7 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "kp4-kernenergie-k07",
+      "frage": "In einem gleichmäßig laufenden Kernreaktor fährt man die Steuerstäbe tiefer ein. Was passiert mit der Leistung?",
+      "antwort": "Sie sinkt, weil die Steuerstäbe Neutronen einfangen, ohne dass dabei Kerne gespalten werden. Im Mittel löst dann weniger als ein Neutron pro Spaltung eine neue Spaltung aus. Die Zahl der Spaltungen pro Sekunde nimmt deshalb ab.",
+      "bild": "physik/kp4-kettenreaktion.svg",
+      "tags": [
+        "Kernreaktor",
+        "Steuerstäbe",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 7 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "kp4-kernenergie-k08",
+      "frage": "Warum verschmelzen leichte Kerne nur bei sehr hoher Temperatur in nennenswerter Zahl, obwohl dabei Energie frei wird?",
+      "antwort": "Beide Kerne sind positiv geladen und stoßen sich ab, die Kernkraft zieht sie erst bei winzigem Abstand zusammen. Bei hoher Temperatur sind die Kerne so schnell, dass sie sich trotz dieses Coulombwalls nahe genug kommen. Viele überwinden ihn nicht ganz, sondern durchtunneln den letzten Teil.",
+      "bild": "physik/kp4-fusion.svg",
+      "tags": [
+        "Kernfusion",
+        "Coulombwall",
+        "Kräfte"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 7 (Fachwissen ergänzt)"
+    }
+  ],
+  "aufgaben": []
+}

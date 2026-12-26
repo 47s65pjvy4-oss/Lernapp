@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" width="460" height="300" font-family="Arial, Helvetica, sans-serif" font-size="17">
+<rect width="460" height="300" fill="#fff"/>
+<line x1="230.0" y1="10.0" x2="230.0" y2="290.0" stroke="#bbb" stroke-width="1.5"/>
+<text x="115" y="28" fill="#222" text-anchor="middle" font-size="17" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Bestrahlung</text>
+<text x="345" y="28" fill="#222" text-anchor="middle" font-size="17" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Kontamination</text>
+<circle cx="170" cy="85" r="24" fill="#eceff1" stroke="#222" stroke-width="2"/>
+<rect x="138" y="113" width="64" height="112" rx="22" fill="#eceff1" stroke="#222" stroke-width="2"/>
+<circle cx="345" cy="85" r="24" fill="#eceff1" stroke="#222" stroke-width="2"/>
+<rect x="313" y="113" width="64" height="112" rx="22" fill="#eceff1" stroke="#222" stroke-width="2"/>
+<circle cx="35" cy="150" r="10" fill="#c62828"/>
+<text x="12" y="185" fill="#c62828" text-anchor="start" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Quelle</text>
+<line x1="50.0" y1="140.4" x2="119.4" y2="121.0" stroke="#e08a00" stroke-width="2.6"/>
+<polygon points="130.0,118.0 120.9,126.3 117.9,115.7" fill="#e08a00"/>
+<line x1="50.0" y1="150.0" x2="119.0" y2="150.0" stroke="#e08a00" stroke-width="2.6"/>
+<polygon points="130.0,150.0 119.0,155.5 119.0,144.5" fill="#e08a00"/>
+<line x1="50.0" y1="159.6" x2="119.4" y2="179.0" stroke="#e08a00" stroke-width="2.6"/>
+<polygon points="130.0,182.0 117.9,184.3 120.9,173.7" fill="#e08a00"/>
+<line x1="304.0" y1="150.0" x2="282.0" y2="150.0" stroke="#e08a00" stroke-width="2.6"/>
+<polygon points="271.0,150.0 282.0,144.5 282.0,155.5" fill="#e08a00"/>
+<circle cx="313" cy="150" r="6" fill="#c62828"/>
+<line x1="386.0" y1="175.0" x2="408.0" y2="175.0" stroke="#e08a00" stroke-width="2.6"/>
+<polygon points="419.0,175.0 408.0,180.5 408.0,169.5" fill="#e08a00"/>
+<circle cx="377" cy="175" r="6" fill="#c62828"/>
+<line x1="372.2" y1="66.2" x2="392.1" y2="56.9" stroke="#e08a00" stroke-width="2.6"/>
+<polygon points="402.1,52.3 394.4,61.9 389.8,51.9" fill="#e08a00"/>
+<circle cx="364" cy="70" r="6" fill="#c62828"/>
+<line x1="345.0" y1="156.0" x2="345.0" y2="134.0" stroke="#e08a00" stroke-width="2.6"/>
+<polygon points="345.0,123.0 350.5,134.0 339.5,134.0" fill="#e08a00"/>
+<circle cx="345" cy="165" r="6" fill="#c62828"/>
+<text x="115" y="256" fill="#222" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Quelle bleibt</text>
+<text x="115" y="278" fill="#222" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">außerhalb</text>
+<text x="345" y="256" fill="#c62828" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Radioaktiver Stoff</text>
+<text x="345" y="278" fill="#c62828" text-anchor="middle" font-size="17" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">auf oder im Körper</text>
+</svg>

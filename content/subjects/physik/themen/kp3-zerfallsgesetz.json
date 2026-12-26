@@ -1,0 +1,90 @@
+{
+  "id": "kp3-zerfallsgesetz",
+  "titel": "Zerfallsgesetz",
+  "bereich": "Kernphysik",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "kp3-zerfallsgesetz-k01",
+      "frage": "Bei einem einzelnen radioaktiven Kern kann niemand sagen, wann er zerfällt. Warum gibt es trotzdem ein Zerfallsgesetz?",
+      "antwort": "Der einzelne Zerfall ist Zufall, aber jeder Kern einer Sorte hat pro Sekunde dieselbe Wahrscheinlichkeit zu zerfallen. Bei sehr vielen Kernen gleichen sich die Zufälle fast aus. Deshalb lässt sich vorhersagen, wie viele zerfallen, aber nicht welche.",
+      "tags": [
+        "Zerfallsgesetz",
+        "Zufall"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 6 (Bedingung ergänzt)"
+    },
+    {
+      "id": "kp3-zerfallsgesetz-k02",
+      "frage": "Unter welchen Voraussetzungen gilt $N(t) = N_0 \\cdot e^{-\\lambda \\cdot t}$?",
+      "antwort": "Es müssen sehr viele Kerne derselben Sorte sein, denn das Gesetz gibt nur den Mittelwert an. Außerdem dürfen keine neuen Kerne nachkommen, etwa aus dem Zerfall anderer Kerne. Die Zerfallskonstante $\\lambda$ muss gleich bleiben, was der Fall ist, weil sie praktisch nicht von Temperatur oder Druck abhängt.",
+      "formel": "N(t) = N_0 \\cdot e^{-\\lambda \\cdot t} \\quad \\text{mit} \\quad \\lambda = \\frac{\\ln 2}{T_{1/2}}",
+      "tags": [
+        "Zerfallsgesetz",
+        "Voraussetzungen"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 6 (Bedingung ergänzt)"
+    },
+    {
+      "id": "kp3-zerfallsgesetz-k03",
+      "frage": "Typischer Fehler: „Dieser Kern ist schon seit drei Halbwertszeiten nicht zerfallen, also ist er jetzt bald dran.“ Was ist richtig?",
+      "antwort": "Ein Kern altert nicht. Die Wahrscheinlichkeit, dass er in der nächsten Halbwertszeit zerfällt, ist immer 50 %, egal wie lange er schon besteht. Der Zerfall hängt nicht von der Vorgeschichte ab, wie beim Münzwurf.",
+      "tags": [
+        "Halbwertszeit",
+        "Zufall",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 6 (Folgerung ergänzt)"
+    },
+    {
+      "id": "kp3-zerfallsgesetz-k04",
+      "frage": "Warum halbiert sich die Aktivität einer Probe in derselben Zeit wie die Zahl der noch nicht zerfallenen Kerne?",
+      "antwort": "Pro Sekunde zerfällt immer derselbe Anteil $\\lambda$ der Kerne, die noch da sind. Sind nur noch halb so viele übrig, gibt es auch nur noch halb so viele Zerfälle pro Sekunde. Deshalb gehört zu beiden Größen dieselbe Halbwertszeit.",
+      "formel": "A(t) = -\\frac{\\Delta N}{\\Delta t} = \\lambda \\cdot N(t)",
+      "tags": [
+        "Aktivität",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 6"
+    },
+    {
+      "id": "kp3-zerfallsgesetz-k05",
+      "frage": "Zwei Proben enthalten gleich viele radioaktive Kerne. Probe 2 hat die dreifache Halbwertszeit von Probe 1. Vergleiche ihre Aktivitäten.",
+      "antwort": "Anfangs ist Probe 1 dreimal so aktiv, weil bei kurzer Halbwertszeit pro Sekunde ein größerer Anteil der Kerne zerfällt. Dafür sind ihre Kerne schneller verbraucht. Später ist deshalb Probe 2 aktiver und strahlt länger.",
+      "formel": "A_0 = \\frac{\\ln 2}{T_{1/2}} \\cdot N_0",
+      "bild": "physik/kp3-zwei-proben.svg",
+      "tags": [
+        "Aktivität",
+        "Halbwertszeit",
+        "Vergleich"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 6 (Folgerung ergänzt)"
+    },
+    {
+      "id": "kp3-zerfallsgesetz-k06",
+      "frage": "Worin unterscheiden sich Halbwertszeit $T_{1/2}$ und mittlere Lebensdauer $\\tau$?",
+      "antwort": "Nach $T_{1/2}$ ist im Mittel noch die Hälfte der Kerne da, nach $\\tau$ nur noch etwa 37 %. $\\tau$ ist der Durchschnitt der Lebensdauern aller Kerne. Sie ist größer als $T_{1/2}$, weil einige Kerne sehr lange bestehen und den Durchschnitt anheben.",
+      "formel": "\\tau = \\frac{1}{\\lambda} = \\frac{T_{1/2}}{\\ln 2} \\approx 1{,}44 \\cdot T_{1/2}",
+      "bild": "physik/kp3-zerfallskurve.svg",
+      "tags": [
+        "Halbwertszeit",
+        "mittlere Lebensdauer",
+        "Vergleich"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 6 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "kp3-zerfallsgesetz-k07",
+      "frage": "Ein Zählrohr steht vor einem radioaktiven Präparat. Warum ist die angezeigte Zählrate nicht die Aktivität des Präparats?",
+      "antwort": "Die Aktivität zählt alle Zerfälle, das Zählrohr aber nur die Strahlung, die hineingelangt und dort eine Entladung auslöst. Der größte Teil fliegt vorbei oder bleibt im Präparat und in der Luft stecken. Außerdem zählt das Rohr den Nulleffekt aus der Umgebung mit, den man vorher ohne Präparat misst und abzieht.",
+      "formel": "k_{\\text{Präparat}} = k_{\\text{gemessen}} - k_{\\text{Nulleffekt}}",
+      "tags": [
+        "Aktivität",
+        "Zählrate",
+        "Nulleffekt"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 6 (Fachwissen ergänzt)"
+    }
+  ],
+  "aufgaben": []
+}

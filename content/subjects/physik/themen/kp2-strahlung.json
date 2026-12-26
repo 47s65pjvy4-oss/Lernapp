@@ -1,0 +1,310 @@
+{
+  "id": "kp2-strahlung",
+  "titel": "Radioaktive Strahlung",
+  "bereich": "Kernphysik",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "kp2-strahlung-k01",
+      "frage": "Was passiert beim Alphazerfall mit Massenzahl $A$ und Kernladungszahl $Z$ des Kerns, und warum?",
+      "antwort": "$A$ sinkt um 4 und $Z$ um 2. Der Kern stößt nämlich ein Alphateilchen aus, das aus zwei Protonen und zwei Neutronen besteht. Weil sich $Z$ ändert, entsteht ein anderes Element.",
+      "formel": "{}^{238}_{94}\\text{Pu} \\to {}^{234}_{92}\\text{U} + {}^{4}_{2}\\text{He}",
+      "bild": "physik/kp2-nuklidkarte.svg",
+      "tags": [
+        "Alphazerfall",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 3 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "kp2-strahlung-k02",
+      "frage": "Im Spektrum eines Alphastrahlers siehst du zwei scharfe Linien. Warum haben die Alphateilchen genau zwei verschiedene Energien?",
+      "antwort": "Der Tochterkern kann im Grundzustand oder in einem angeregten Zustand entstehen, und beide haben feste Energien. Bleibt er angeregt zurück, bekommt das Alphateilchen entsprechend weniger Energie. Die fehlende Energie sendet der Tochterkern danach meist als Gammastrahlung aus.",
+      "bild": "physik/kp2-spektren.svg",
+      "tags": [
+        "Alphastrahlung",
+        "Spektrum",
+        "Energiebilanz"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 3 (Folgerung ergänzt)"
+    },
+    {
+      "id": "kp2-strahlung-k03",
+      "frage": "Ein Alphateilchen hat im Kern 5,4 MeV, der Coulombwall ist 24 MeV hoch. Warum dürfte es klassisch nicht herauskommen?",
+      "antwort": "Im Kern hält die anziehende Kernkraft das Alphateilchen fest. Um aus ihrer kurzen Reichweite herauszukommen, müsste es erst über den Wall, und dafür fehlen ihm 18,6 MeV. Erst wenn es außerhalb dieser Reichweite ist, stößt die Coulomb-Kraft es vom Kern weg.",
+      "bild": "physik/kp2-coulombwall.svg",
+      "tags": [
+        "Alphazerfall",
+        "Coulombwall",
+        "Kräfte"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 3 (Folgerung ergänzt)"
+    },
+    {
+      "id": "kp2-strahlung-k04",
+      "frage": "Wie erklärt die Quantenphysik, dass ein Alphateilchen den Kern trotz des Coulombwalls verlassen kann?",
+      "antwort": "$|\\psi|^2$ fällt im Wall stark ab, ist dahinter aber nicht null. Deshalb gibt es eine kleine Wahrscheinlichkeit, das Alphateilchen außerhalb des Walls anzutreffen. Man nennt das Tunneleffekt.",
+      "bild": "physik/kp2-psi.svg",
+      "tags": [
+        "Tunneleffekt",
+        "Wahrscheinlichkeit"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 3"
+    },
+    {
+      "id": "kp2-strahlung-k05",
+      "frage": "Typischer Fehler: „Beim Tunneln verliert das Alphateilchen im Wall Energie.“ Was ist richtig?",
+      "antwort": "Seine Gesamtenergie bleibt gleich: 5,4 MeV vor und nach dem Tunneln. Es springt auch nicht über den Wall, dafür bräuchte es 24 MeV. Weit weg vom Kern ist die ganze Energie Bewegungsenergie, weil die potenzielle Energie dort null ist.",
+      "bild": "physik/kp2-coulombwall.svg",
+      "tags": [
+        "Tunneleffekt",
+        "Typischer Fehler",
+        "Energiebilanz"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 3 (Folgerung ergänzt)"
+    },
+    {
+      "id": "kp2-strahlung-k06",
+      "frage": "Ein Kern hat zu viele Neutronen, um stabil zu sein. Welcher Betazerfall hilft ihm, und wie ändern sich $A$ und $Z$?",
+      "antwort": "Beim Beta-minus-Zerfall wird ein Neutron zu einem Proton, dabei entstehen ein Elektron und ein Antineutrino. $Z$ steigt also um 1. $A$ bleibt gleich, weil die Zahl der Nukleonen gleich bleibt.",
+      "formel": "{}^{137}_{55}\\text{Cs} \\to {}^{137}_{56}\\text{Ba} + {}^{\\;0}_{-1}\\text{e} + \\bar{\\nu}_e",
+      "bild": "physik/kp2-nuklidkarte.svg",
+      "tags": [
+        "Betazerfall",
+        "Vorgang"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 4 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "kp2-strahlung-k07",
+      "frage": "Typischer Fehler: „Das Elektron beim Beta-minus-Zerfall kommt aus der Hülle oder war schon im Kern.“ Woher kommt es wirklich?",
+      "antwort": "Es entsteht erst beim Zerfall, wenn sich im Kern ein Neutron in ein Proton umwandelt. Die Ladungserhaltung verlangt neben dem positiven Proton ein negatives Teilchen. Das Elektron verlässt den Kern sofort.",
+      "formel": "{}^{1}_{0}\\text{n} \\to {}^{1}_{1}\\text{p} + {}^{\\;0}_{-1}\\text{e} + \\bar{\\nu}_e",
+      "tags": [
+        "Betazerfall",
+        "Typischer Fehler",
+        "Ladungserhaltung"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 4 (Folgerung ergänzt)"
+    },
+    {
+      "id": "kp2-strahlung-k08",
+      "frage": "Warum kann ein Proton im Kern durch Beta-plus-Zerfall zum Neutron werden, ein freies Proton aber nicht?",
+      "antwort": "Neutron und Positron haben zusammen mehr Masse als das Proton, einem freien Proton fehlt also Energie. Im Kern kann diese Energie frei werden, wenn der Tochterkern fester gebunden ist. Deshalb kommt der Zerfall nur bei Kernen mit Protonenüberschuss vor, $Z$ sinkt dabei um 1.",
+      "formel": "{}^{1}_{1}\\text{p} \\to {}^{1}_{0}\\text{n} + {}^{0}_{1}\\text{e} + \\nu_e \\quad \\text{(nur im Kern)}",
+      "bild": "physik/kp2-nuklidkarte.svg",
+      "tags": [
+        "Betazerfall",
+        "Voraussetzung",
+        "Energiebilanz"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 4 (Bedingung ergänzt)"
+    },
+    {
+      "id": "kp2-strahlung-k09",
+      "frage": "Elektroneneinfang und Beta-plus-Zerfall führen zum gleichen Tochterkern. Warum ist der Elektroneneinfang trotzdem manchmal als einziger möglich?",
+      "antwort": "Beim Elektroneneinfang verbindet sich ein Hüllenelektron mit einem Proton des Kerns zu Neutron und Neutrino. Es muss kein Positron erzeugt werden, und das Elektron bringt seine Masse sogar mit. Deshalb braucht dieser Weg weniger Energie aus dem Kern.",
+      "formel": "{}^{1}_{1}\\text{p} + {}^{\\;0}_{-1}\\text{e} \\to {}^{1}_{0}\\text{n} + \\nu_e",
+      "tags": [
+        "Betazerfall",
+        "Elektroneneinfang",
+        "Vergleich"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 4 (Bedingung ergänzt)"
+    },
+    {
+      "id": "kp2-strahlung-k10",
+      "frage": "Alphateilchen haben scharfe Energien, Betateilchen alle Werte bis $W_{max}$. Woran liegt das?",
+      "antwort": "Beim Betazerfall teilen sich Elektron und Antineutrino (oder Positron und Neutrino) die Energie, und zwar jedes Mal anders. $W_{max}$ hat das Betateilchen, wenn das andere Teilchen fast nichts bekommt. Beim Alphazerfall gibt es kein drittes Teilchen, also ist die Aufteilung fest.",
+      "bild": "physik/kp2-spektren.svg",
+      "tags": [
+        "Betastrahlung",
+        "Spektrum",
+        "Vergleich"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 3–4 (Folgerung ergänzt)"
+    },
+    {
+      "id": "kp2-strahlung-k11",
+      "frage": "Warum darfst du bei Betateilchen meist nicht mit $W = \\frac{1}{2} \\cdot m \\cdot v^2$ rechnen, bei Alphateilchen aber schon?",
+      "antwort": "Die Formel gilt nur, wenn die Bewegungsenergie viel kleiner als die Ruheenergie $m \\cdot c^2$ ist. Beim Elektron sind das nur 0,511 MeV, bei 1 MeV käme fast doppelte Lichtgeschwindigkeit heraus. Ein Alphateilchen hat rund 3700 MeV Ruheenergie, deshalb ist es mit einigen MeV noch langsam genug.",
+      "formel": "\\frac{1}{2} m v^2 \\text{ nur für } v \\lesssim 0{,}1 \\cdot c",
+      "tags": [
+        "Betastrahlung",
+        "Voraussetzung",
+        "Formelwahl"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 4 (Bedingung ergänzt)"
+    },
+    {
+      "id": "kp2-strahlung-k12",
+      "frage": "Typischer Fehler: „Sendet ein Kern Gammastrahlung aus, wird er zu einem anderen Element.“ Was ist richtig?",
+      "antwort": "$A$ und $Z$ bleiben gleich, denn ein Gammaquant hat weder Ladung noch Nukleonen. Der Kern geht nur von einem angeregten in einen energieärmeren Zustand über. Angeregt ist er oft nach einem Alpha- oder Betazerfall.",
+      "formel": "{}^{A}_{Z}\\text{X}^* \\to {}^{A}_{Z}\\text{X} + \\gamma",
+      "tags": [
+        "Gammastrahlung",
+        "Typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 3–5 (Folgerung ergänzt)"
+    },
+    {
+      "id": "kp2-strahlung-k13",
+      "frage": "Ein Strahler sendet Gammaquanten mit nur einer Energie aus. Warum zeigt der Detektor außer der Photolinie auch viele kleinere Energien an?",
+      "antwort": "Beim Compton-Effekt gibt das Gammaquant nur einen Teil seiner Energie an ein Elektron im Detektor ab. Entkommt das gestreute Quant, wird nur dieser Teil gemessen, und er hängt vom Streuwinkel ab. So entsteht der Compton-Untergrund, obwohl alle Quanten dieselbe Energie hatten.",
+      "bild": "physik/kp2-gammaspektrum.svg",
+      "tags": [
+        "Gammastrahlung",
+        "Spektrum",
+        "Compton-Effekt"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 5 (Folgerung ergänzt)"
+    },
+    {
+      "id": "kp2-strahlung-k14",
+      "frage": "Warum gibt man für Gammastrahlung eine Halbwertsdicke an und keine Reichweite?",
+      "antwort": "Ein Gammaquant wird nicht nach und nach gebremst, sondern trifft zufällig irgendwo im Stoff auf ein Elektron oder einen Kern. Jede gleich dicke Schicht schwächt deshalb die Strahlung um denselben Anteil, und ein Rest kommt immer durch. Nach der Halbwertsdicke $d_{1/2}$ ist noch die Hälfte übrig.",
+      "formel": "k(d) = k_0 \\cdot e^{-\\mu \\cdot d} = k_0 \\cdot \\left(\\frac{1}{2}\\right)^{\\frac{d}{d_{1/2}}}, \\quad \\mu \\cdot d_{1/2} = \\ln 2",
+      "bild": "physik/kp2-absorption.svg",
+      "tags": [
+        "Absorption",
+        "Halbwertsdicke"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 5 (Folgerung ergänzt)"
+    },
+    {
+      "id": "kp2-strahlung-k15",
+      "frage": "Unter welchen Voraussetzungen gilt das Absorptionsgesetz $k(d) = k_0 \\cdot e^{-\\mu \\cdot d}$ für Gammastrahlung?",
+      "antwort": "Alle Quanten müssen dieselbe Energie haben, weil $\\mu$ von der Energie und vom Stoff abhängt. Außerdem muss das Strahlenbündel schmal sein. Sonst gelangen auch gestreute Quanten in den Detektor, und die Zählrate ist größer als berechnet.",
+      "tags": [
+        "Absorption",
+        "Voraussetzung"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 5 (Bedingung ergänzt)"
+    },
+    {
+      "id": "kp2-strahlung-k16",
+      "frage": "Ein Gammaquant hat 0,662 MeV. Warum kann es kein Elektron-Positron-Paar erzeugen?",
+      "antwort": "Seine Energie reicht nicht für die Ruheenergie der beiden Teilchen. Elektron und Positron brauchen je 0,511 MeV, zusammen also mindestens 1,02 MeV. Selbst mit genug Energie muss ein Kern in der Nähe sein, der Impuls aufnimmt.",
+      "formel": "h \\cdot f \\geq 2 \\cdot m_e \\cdot c^2 \\approx 1{,}02\\,\\text{MeV}",
+      "tags": [
+        "Paarbildung",
+        "Voraussetzung",
+        "Energiebilanz"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 5 (Bedingung ergänzt)"
+    },
+    {
+      "id": "kp2-strahlung-k17",
+      "frage": "Warum stoppt schon Papier Alphastrahlung, während Gammastrahlung selbst durch dickes Blei teilweise hindurchkommt?",
+      "antwort": "Alphateilchen sind zweifach geladen und relativ langsam, sie ionisieren auf kurzem Weg sehr viele Atome und verlieren so schnell ihre Energie. Betateilchen ionisieren weniger dicht, für sie braucht man einige Millimeter Aluminium. Gammaquanten sind ungeladen und treffen nur selten auf ein Teilchen, deshalb schwächt Blei sie nur ab.",
+      "bild": "physik/kp2-abschirmung.svg",
+      "tags": [
+        "Ionisation",
+        "Abschirmung",
+        "Vergleich"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 3–5 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "kp2-strahlung-k18",
+      "frage": "Alpha-, Beta-minus- und Gammastrahlung fliegen nach rechts in ein Magnetfeld, das in die Zeichenebene hinein zeigt. Wie verlaufen die Bahnen?",
+      "antwort": "Die Lorentzkraft lenkt positive Alphateilchen nach oben und negative Betateilchen nach unten ab, Gammaquanten fliegen ohne Ladung geradeaus. Alphateilchen haben zwar die doppelte Ladung, aber wegen ihrer großen Masse einen viel größeren Impuls $p$. Deshalb ist ihre Bahn viel schwächer gekrümmt als die der Betateilchen.",
+      "formel": "\\vec{F}_L = q \\cdot \\vec{v} \\times \\vec{B}, \\quad r = \\frac{p}{|q| \\cdot B}",
+      "bild": "physik/kp2-bfeld.svg",
+      "tags": [
+        "Ablenkung",
+        "Kräfte",
+        "Richtung"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 3–5 (Fachwissen ergänzt)"
+    }
+  ],
+  "aufgaben": [],
+  "versuche": [
+    {
+      "id": "kp2-strahlung-v01",
+      "titel": "Alpha-Spektrum mit dem Halbleiterdetektor",
+      "ziel": "Messen, welche Energien die Alphateilchen eines Strahlers haben.",
+      "aufbau": [
+        "Alphastrahler",
+        "Halbleiterdetektor",
+        "Verstärker und Impulshöhenanalysator (Vielkanalanalysator)",
+        "luftleere Kammer für Strahler und Detektor"
+      ],
+      "ablauf": [
+        "Man pumpt die Luft aus der Kammer. In Luft würden die Alphateilchen schon unterwegs Energie verlieren.",
+        "Ein Alphateilchen wird im Detektor gestoppt und setzt dort viele Ladungsträger frei.",
+        "Es entsteht ein Spannungsimpuls. Seine Höhe ist proportional zur abgegebenen Energie.",
+        "Der Analysator sortiert die Impulse nach ihrer Höhe und zählt, wie oft jede vorkommt."
+      ],
+      "beobachtung": "Es treten nur einzelne schmale Linien bei einigen MeV auf (oberes Diagramm).",
+      "ergebnis": "Alphateilchen haben scharfe, diskrete Energien. Mehrere Linien zeigen, dass der Tochterkern in verschiedenen Zuständen entstehen kann.",
+      "bild": "physik/kp2-spektren.svg",
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 3 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "kp2-strahlung-v02",
+      "titel": "Gamma-Spektrum mit dem Germaniumdetektor",
+      "ziel": "Messen, welche Energien die Gammaquanten eines Strahlers haben.",
+      "aufbau": [
+        "Gammastrahler, zum Beispiel Caesium-137",
+        "Germanium-Lithium-Halbleiterdetektor, stark gekühlt",
+        "Impulshöhenanalysator"
+      ],
+      "ablauf": [
+        "Ein Gammaquant dringt in den Detektor ein und gibt Energie an ein Elektron ab.",
+        "Bleibt seine ganze Energie im Detektor, zählt das Ereignis zur Photolinie.",
+        "Entkommt nach einem Compton-Effekt das gestreute Quant, wird nur ein Teil der Energie gemessen.",
+        "Der Analysator zählt, wie oft jede Energie vorkommt."
+      ],
+      "beobachtung": "Man sieht eine schmale Photolinie und links davon den breiten Compton-Untergrund. Dazwischen liegt eine Lücke.",
+      "ergebnis": "Gammaquanten haben scharfe Energien, abzulesen an der Photolinie. Der Compton-Untergrund entsteht erst im Detektor.",
+      "bild": "physik/kp2-gammaspektrum.svg",
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 5 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "kp2-strahlung-v03",
+      "titel": "Absorption von Gammastrahlung in Materie",
+      "ziel": "Untersuchen, wie die Zählrate von der Dicke des Absorbers abhängt.",
+      "aufbau": [
+        "Gammastrahler",
+        "Blenden für ein schmales Strahlenbündel",
+        "Platten aus demselben Stoff, zum Beispiel Blei",
+        "Zählrohr mit Zähler"
+      ],
+      "ablauf": [
+        "Man misst zuerst die Zählrate ohne Strahler. Sie wird später von allen Messwerten abgezogen.",
+        "Man misst die Zählrate $k_0$ mit Strahler, aber ohne Platte. Die Abstände bleiben ab jetzt gleich.",
+        "Man stellt nacheinander immer mehr Platten zwischen Strahler und Zählrohr. Jedes Mal misst man gleich lange, zum Beispiel 200 s.",
+        "Man trägt die Zählrate über der Dicke $d$ auf und liest die Halbwertsdicke ab."
+      ],
+      "beobachtung": "Die Zählrate sinkt erst schnell und dann immer langsamer. Ganz null wird sie nicht.",
+      "ergebnis": "Die Schwächung ist exponentiell: Jede Halbwertsdicke halbiert die Zählrate. Eine Reichweite lässt sich nicht angeben.",
+      "formel": "k(d) = k_0 \\cdot e^{-\\mu \\cdot d}, \\quad \\mu = \\frac{\\ln 2}{d_{1/2}}",
+      "bild": "physik/kp2-absorption.svg",
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 5 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "kp2-strahlung-v04",
+      "titel": "Geiger-Müller-Zählrohr",
+      "ziel": "Einzelne Teilchen oder Quanten ionisierender Strahlung zählen.",
+      "aufbau": [
+        "Metallrohr als Kathode (Minuspol), gefüllt mit Gas unter geringem Druck",
+        "dünner Draht in der Mitte als Anode (Pluspol)",
+        "dünnes Fenster, durch das auch Alphateilchen eindringen können",
+        "Hochspannung von einigen hundert Volt, Widerstand $R$ und Zähler"
+      ],
+      "ablauf": [
+        "Strahlung dringt durch das Fenster ein und ionisiert Gasatome.",
+        "Das elektrische Feld zieht die Elektronen zum Draht und die positiven Ionen zur Rohrwand.",
+        "Nahe am Draht ist das Feld sehr stark. Die Elektronen werden so schnell, dass sie weitere Atome ionisieren, es entsteht eine Lawine.",
+        "Kurz fließt ein Strom durch den Widerstand. Der Zähler registriert den Spannungsstoß an $R$.",
+        "Die Entladung erlischt. Bis dahin kann das Zählrohr kein weiteres Teilchen zählen (Totzeit)."
+      ],
+      "beobachtung": "Jedes registrierte Teilchen erzeugt einen etwa gleich großen Impuls.",
+      "ergebnis": "Das Zählrohr zählt Teilchen, misst aber nicht ihre Energie. Für ein Spektrum braucht man deshalb einen Halbleiterdetektor. Gammaquanten werden nur selten registriert, weil die meisten hindurchfliegen, ohne etwas zu ionisieren.",
+      "bild": "physik/kp2-zaehlrohr.svg",
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 3 (Fachwissen ergänzt)"
+    }
+  ]
+}

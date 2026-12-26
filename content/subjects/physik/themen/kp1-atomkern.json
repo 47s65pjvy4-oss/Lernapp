@@ -1,0 +1,105 @@
+{
+  "id": "kp1-atomkern",
+  "titel": "Atomkern und Kernreaktionen",
+  "bereich": "Kernphysik",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "kp1-atomkern-k01",
+      "frage": "Im Atomkern stoßen sich die Protonen gegenseitig ab. Warum fliegt ein stabiler Kern trotzdem nicht auseinander?",
+      "antwort": "Zwischen benachbarten Nukleonen wirkt die anziehende Kernkraft, und zwar bei Protonen und Neutronen gleich. Bei direkten Nachbarn ist sie viel stärker als die abstoßende Coulomb-Kraft zwischen zwei Protonen. Sie reicht aber nur bis zum nächsten Nachbarn, während die Coulomb-Kraft zwischen allen Protonen im Kern wirkt.",
+      "bild": "physik/kp1-kraefte.svg",
+      "tags": [
+        "Kernkraft",
+        "Coulomb-Kraft",
+        "Kräfte"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 2 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "kp1-atomkern-k02",
+      "frage": "Ein Kern hat achtmal so viele Nukleonen wie ein anderer. Wie unterscheiden sich Radius und Dichte, und warum?",
+      "antwort": "Der Radius ist nur doppelt so groß, die Dichte etwa gleich. Weil die Kernkraft nur auf direkte Nachbarn wirkt, liegen die Nukleonen in jedem Kern etwa gleich eng, das Volumen wächst also mit der Massenzahl $A$. Achtfaches Volumen bedeutet doppelten Radius.",
+      "formel": "R_K = r_0 \\cdot A^{\\frac{1}{3}}",
+      "bild": "physik/kp1-radius.svg",
+      "tags": [
+        "Kernradius",
+        "Dichte",
+        "Was-wäre-wenn"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 2"
+    },
+    {
+      "id": "kp1-atomkern-k03",
+      "frage": "Leichte stabile Kerne haben etwa gleich viele Protonen und Neutronen. Warum brauchen schwere stabile Kerne deutlich mehr Neutronen?",
+      "antwort": "Jedes weitere Proton wird von allen anderen Protonen abgestoßen, aber nur von seinen direkten Nachbarn angezogen. Zusätzliche Neutronen bringen Anziehung durch die Kernkraft, ohne die Abstoßung zu vergrößern. Bei sehr großen Kernen reicht auch das nicht mehr, sie sind alle instabil.",
+      "tags": [
+        "Stabilität",
+        "Neutronenüberschuss",
+        "Kräfte"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 2 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "kp1-atomkern-k04",
+      "frage": "Der Atomkern wird mit dem Tröpfchenmodell und mit dem Potenzialtopf beschrieben. Wofür eignet sich welches Modell?",
+      "antwort": "Im Tröpfchenmodell halten die Nukleonen wie Moleküle in einem Flüssigkeitstropfen nur ihre Nachbarn fest, das erklärt die gleiche Dichte aller Kerne. Im Potenzialtopf sind die Nukleonen eingesperrt und können deshalb nur bestimmte Energien haben. Das erklärt, warum Kerne Gammastrahlung mit scharfen Energien aussenden.",
+      "tags": [
+        "Kernmodelle",
+        "Tröpfchenmodell",
+        "Potenzialtopf",
+        "Vergleich"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 2 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "kp1-atomkern-k05",
+      "frage": "Ein Heliumkern ist leichter als zwei einzelne Protonen und zwei einzelne Neutronen zusammen. Wo ist die fehlende Masse geblieben?",
+      "antwort": "Beim Zusammenbau zieht die Kernkraft die Nukleonen zusammen, dabei wird Energie frei und verlässt den Kern. Weil Energie und Masse zusammenhängen, ist der Kern danach um den Massendefekt $|\\Delta m|$ leichter. Es ist kein Nukleon verloren gegangen.",
+      "formel": "W = |\\Delta m| \\cdot c^2",
+      "bild": "physik/kp1-massendefekt.svg",
+      "tags": [
+        "Massendefekt",
+        "Vorgang",
+        "Energiebilanz"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 2"
+    },
+    {
+      "id": "kp1-atomkern-k06",
+      "frage": "Typischer Fehler: „Die Bindungsenergie (Trennenergie) ist im Kern gespeichert und wird frei, wenn man ihn zerlegt.“ Was ist richtig?",
+      "antwort": "Es ist umgekehrt: Diese Energie wurde schon frei, als sich der Kern aus einzelnen Nukleonen bildete. Um ihn wieder ganz in Protonen und Neutronen zu zerlegen, muss man sie gegen die anziehende Kernkraft zuführen. Deshalb ist der Name Trennenergie treffender.",
+      "tags": [
+        "Bindungsenergie",
+        "Trennenergie",
+        "typischer Fehler"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 2 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "kp1-atomkern-k07",
+      "frage": "Du berechnest den Massendefekt von Helium-4 aus zwei Protonen und zwei Neutronen. In der Tabelle steht aber nur die Atommasse. Was musst du tun?",
+      "antwort": "Ziehe die Masse der zwei Hüllenelektronen ab, denn für den Massendefekt zählt nur die Kernmasse. Sonst kommt etwa $1\\,\\text{MeV}$ zu wenig heraus, statt $28{,}3\\,\\text{MeV}$ nur $27{,}3\\,\\text{MeV}$. Rechnest du statt mit Protonen mit Wasserstoffatomen, heben sich die Elektronenmassen auf, und die Atommasse passt.",
+      "formel": "m_{Kern} \\approx m_{Atom} - Z \\cdot m_e",
+      "tags": [
+        "Massendefekt",
+        "Kernmasse",
+        "Atommasse",
+        "Voraussetzung"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 2 (Bedingung ergänzt)"
+    },
+    {
+      "id": "kp1-atomkern-k08",
+      "frage": "Neutronen sind ungeladen und ionisieren deshalb selbst kaum. Warum kann man sie trotzdem gut nachweisen?",
+      "antwort": "Ein Neutron wird vom positiven Kern nicht abgestoßen und kann auch langsam in ihn eindringen, deshalb löst es leicht Kernreaktionen aus. Dabei entstehen schnelle geladene Teilchen. Diese ionisieren Atome, und das misst der Detektor.",
+      "tags": [
+        "Neutronen",
+        "Kernreaktion",
+        "Nachweis"
+      ],
+      "quelle": "Physik_Abitur_Kernphysik.pdf, S. 2 (Fachwissen ergänzt)"
+    }
+  ],
+  "aufgaben": []
+}
