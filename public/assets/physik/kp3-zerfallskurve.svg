@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 305" width="460" height="305" font-family="Arial, Helvetica, sans-serif" font-size="16">
+<rect width="460" height="305" fill="#fff"/>
+<line x1="70.0" y1="270.0" x2="435.0" y2="270.0" stroke="#222" stroke-width="2"/>
+<polygon points="445,270 434,264.5 434,275.5" fill="#222"/>
+<line x1="70.0" y1="270.0" x2="70.0" y2="40.0" stroke="#222" stroke-width="2"/>
+<polygon points="70,30 64.5,41 75.5,41" fill="#222"/>
+<line x1="70.0" y1="165.0" x2="180.0" y2="165.0" stroke="#1565c0" stroke-width="1.8" stroke-dasharray="6 4"/>
+<line x1="180.0" y1="165.0" x2="180.0" y2="270.0" stroke="#1565c0" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="62.0" y="171.0" fill="#1565c0" text-anchor="end" font-size="16"  stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">50 %</text>
+<text x="180.0" y="292.0" fill="#1565c0" text-anchor="middle" font-size="16"  stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">T<tspan font-size="15" dy="5">1/2</tspan><tspan dy="-5">&#8203;</tspan></text>
+<line x1="70.0" y1="192.7" x2="228.7" y2="192.7" stroke="#c62828" stroke-width="1.8" stroke-dasharray="6 4"/>
+<line x1="228.7" y1="192.7" x2="228.7" y2="270.0" stroke="#c62828" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="62.0" y="198.7" fill="#c62828" text-anchor="end" font-size="16"  stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">37 %</text>
+<text x="228.7" y="292.0" fill="#c62828" text-anchor="middle" font-size="16"  stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">τ</text>
+<polyline points="70.0,60.0 72.9,63.8 75.9,67.6 78.8,71.3 81.7,75.0 84.7,78.5 87.6,82.0 90.5,85.5 93.5,88.9 96.4,92.2 99.3,95.4 102.3,98.6 105.2,101.8 108.1,104.9 111.1,107.9 114.0,110.8 116.9,113.8 119.9,116.6 122.8,119.4 125.7,122.2 128.7,124.9 131.6,127.6 134.5,130.2 137.5,132.7 140.4,135.2 143.3,137.7 146.3,140.1 149.2,142.5 152.1,144.8 155.1,147.1 158.0,149.4 160.9,151.6 163.9,153.8 166.8,155.9 169.7,158.0 172.7,160.0 175.6,162.0 178.5,164.0 181.5,166.0 184.4,167.9 187.3,169.7 190.3,171.6 193.2,173.4 196.1,175.1 199.1,176.9 202.0,178.6 204.9,180.3 207.9,181.9 210.8,183.5 213.7,185.1 216.7,186.7 219.6,188.2 222.5,189.7 225.5,191.2 228.4,192.6 231.3,194.0 234.3,195.4 237.2,196.8 240.1,198.1 243.1,199.4 246.0,200.7 248.9,202.0 251.9,203.2 254.8,204.5 257.7,205.7 260.7,206.8 263.6,208.0 266.5,209.1 269.5,210.2 272.4,211.3 275.3,212.4 278.3,213.5 281.2,214.5 284.1,215.5 287.1,216.5 290.0,217.5 292.9,218.5 295.9,219.4 298.8,220.3 301.7,221.2 304.7,222.1 307.6,223.0 310.5,223.9 313.5,224.7 316.4,225.5 319.3,226.4 322.3,227.2 325.2,227.9 328.1,228.7 331.1,229.5 334.0,230.2 336.9,230.9 339.9,231.7 342.8,232.4 345.7,233.0 348.7,233.7 351.6,234.4 354.5,235.0 357.5,235.7 360.4,236.3 363.3,236.9 366.3,237.5 369.2,238.1 372.1,238.7 375.1,239.3 378.0,239.8 380.9,240.4 383.9,240.9 386.8,241.5 389.7,242.0 392.7,242.5 395.6,243.0 398.5,243.5 401.5,244.0 404.4,244.5 407.3,244.9 410.3,245.4 413.2,245.8 416.1,246.3 419.1,246.7 422.0,247.1" fill="none" stroke="#222" stroke-width="2.8"/>
+<circle cx="180.0" cy="165.0" r="5" fill="#1565c0"/>
+<circle cx="228.7" cy="192.7" r="5" fill="#c62828"/>
+<text x="62.0" y="66.0" fill="#222" text-anchor="end" font-size="16"  stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">100 %</text>
+<text x="82.0" y="36.0" fill="#222" text-anchor="start" font-size="16"  stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Anteil der noch nicht zerfallenen Kerne</text>
+<text x="440.0" y="292.0" fill="#222" text-anchor="end" font-size="16"  stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Zeit t</text>
+<text x="205.0" y="110.0" fill="#1565c0" text-anchor="start" font-size="16"  stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Halbwertszeit: noch die Hälfte</text>
+<text x="238.0" y="165.0" fill="#c62828" text-anchor="start" font-size="16"  stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">mittlere Lebensdauer:</text>
+<text x="238.0" y="185.0" fill="#c62828" text-anchor="start" font-size="16"  stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">noch etwa 37 %</text>
+<line x1="66.0" y1="60.0" x2="74.0" y2="60.0" stroke="#222" stroke-width="2"/>
+</svg>
