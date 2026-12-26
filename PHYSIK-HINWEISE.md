@@ -15,6 +15,21 @@ Die Themen sind die 7 Kapitel im Inhaltsverzeichnis der PDF:
 6. Wechselstromkreise (S. 24–29)
 7. Anwendungsbeispiele (S. 30)
 
+## Pflicht und Wahlpflicht
+
+Nach dem Lehrplan Physik für Grund- und Leistungsfach in Rheinland-Pfalz
+(`Physik_SekII.pdf`, GF = Grundfach, LF = Leistungsfach):
+
+| Kapitel | GF | LF | Lehrplan |
+|---|---|---|---|
+| 1 | Pflicht | Pflicht | S. 27, 55 |
+| 2 | Pflicht | Pflicht | S. 28, 56 |
+| 3 | Pflicht, Hall-Effekt nur Wahlpflicht | Pflicht | S. 29, 35, 57 |
+| 4 | Pflicht | Pflicht | S. 29, 58 |
+| 5 | kein eigener Baustein | Pflicht | S. 56, 58 |
+| 6 | Wahlpflicht | Wahlpflicht | S. 37, 68 |
+| 7 | Wahlpflicht | Wahlpflicht, Wien-Filter Pflicht | S. 35, 57, 65 |
+
 ## Korrekturen und Lesehilfen zur PDF
 
 - S. 2: Influenz = Ladungsverschiebung im Leiter durch ein äußeres Feld; die Feldlinien
