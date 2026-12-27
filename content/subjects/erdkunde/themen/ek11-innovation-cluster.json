@@ -1,0 +1,97 @@
+{
+  "id": "ek11-innovation-cluster",
+  "titel": "Innovation, Produktionskonzepte, Cluster",
+  "bereich": "Wirtschaft",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek11-innovation-cluster-k01",
+      "frage": "Wie erklärt die Theorie der langen Wellen, dass eine Region erst aufsteigt und später absteigt?",
+      "antwort": "Eine Basisinnovation löst Investitionen und neue Branchen aus, ihre Zentren wachsen. Ist der Markt gesättigt, lässt der Schwung nach. Die nächste Basisinnovation entsteht oft anderswo, das Ruhrgebiet war zum Beispiel in der Welle von Eisenbahn und Stahl stark.",
+      "tags": [
+        "Kondratjew",
+        "Modell",
+        "Region"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 10"
+    },
+    {
+      "id": "ek11-innovation-cluster-k02",
+      "frage": "Warum taugt die Theorie von Kondratjew kaum für Vorhersagen?",
+      "antwort": "Die Wellen lassen sich erst im Rückblick abgrenzen, und die letzten dauerten kürzer als die angenommenen 40 bis 60 Jahre. Kriege, Politik und Ölpreise kommen nicht vor. Außerdem setzt sie voraus, dass allein Technik die Wirtschaft antreibt.",
+      "tags": [
+        "Kondratjew",
+        "Annahmen",
+        "Grenzen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 10 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek11-innovation-cluster-k03",
+      "frage": "Warum ging die Industrie seit den 1970er-Jahren vom Fordismus zum Postfordismus über?",
+      "antwort": "Kunden wollten mehr Varianten, und der weltweite Wettbewerb wurde härter. Die starre Massenproduktion am Fließband konnte darauf nur teuer reagieren. Flexible Maschinen und spezialisierte Zulieferer machten kleine Serien bezahlbar.",
+      "tags": [
+        "Fordismus",
+        "Postfordismus",
+        "Wirkungskette"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 10–11"
+    },
+    {
+      "id": "ek11-innovation-cluster-k04",
+      "frage": "Just in time spart Lager. Wer trägt dafür welche Nachteile?",
+      "antwort": "Die Zulieferer müssen auf die Minute liefern und zahlen bei Verspätung oft Strafen. Anwohner und Umwelt tragen den zusätzlichen Lkw-Verkehr. Auch der Hersteller ist verwundbar, denn fehlt ein Teil, steht das Band.",
+      "tags": [
+        "just in time",
+        "Perspektiven"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 11"
+    },
+    {
+      "id": "ek11-innovation-cluster-k05",
+      "frage": "Viele Firmen einer Branche sitzen in einem Tal. Warum ist das noch kein Cluster?",
+      "antwort": "Nähe allein ist nur eine Agglomeration. Ein Cluster entsteht erst, wenn Firmen, Zulieferer und Hochschulen vernetzt sind und zugleich konkurrieren. Dieser Austausch erzeugt neue Ideen, Fachkräfte und Gründungen, die den Standort weiter stärken.",
+      "bild": "erdkunde/ek11-cluster.svg",
+      "tags": [
+        "Cluster",
+        "Porter",
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek11-innovation-cluster-k06",
+      "frage": "Unter welchen Bedingungen hilft eine Sonderwirtschaftszone dem Land dauerhaft?",
+      "antwort": "Sie braucht gute Häfen, Strom und verlässliche Regeln, damit Investoren kommen. Dauerhaft nützt sie nur, wenn heimische Zulieferer liefern, Arbeitskräfte lernen und Arbeitsrechte gelten. Sonst bleibt sie eine Insel, und die Firmen ziehen weiter, sobald ein anderes Land billiger ist.",
+      "tags": [
+        "Sonderwirtschaftszone",
+        "Direktinvestitionen",
+        "Voraussetzungen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 12–13 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek11-innovation-cluster-k07",
+      "frage": "„Walmart ist wirtschaftlich größer als Bangladesch, denn sein Umsatz übertrifft das BIP.“ Was stimmt an dem Vergleich nicht?",
+      "antwort": "Der Umsatz enthält alle eingekauften Waren, das BIP zählt nur die neu geschaffene Wertschöpfung. Vergleichbar wäre die Wertschöpfung des Konzerns, und die ist viel kleiner. Macht haben Konzerne trotzdem, weil sie mit dem Abzug von Aufträgen drohen können.",
+      "tags": [
+        "Kennzahl",
+        "Global Player",
+        "typischer Fehler"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 13 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek11-innovation-cluster-k08",
+      "frage": "Warum erzeugt der Erfolg des Silicon Valley seine eigenen Probleme?",
+      "antwort": "Gut bezahlte Fachkräfte ziehen zu, dadurch steigen Mieten und Löhne, und die Straßen sind überlastet. Ärmere werden verdrängt, einige Firmen verlegen ihren Sitz. Diese Agglomerationsnachteile bremsen das Wachstum, der Vorsprung bei Wissen und Kapital hält viele trotzdem dort.",
+      "tags": [
+        "Raumbeispiel",
+        "Silicon Valley",
+        "Agglomerationsnachteile"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 13"
+    }
+  ],
+  "aufgaben": []
+}
