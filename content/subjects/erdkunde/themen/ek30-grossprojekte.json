@@ -1,0 +1,70 @@
+{
+  "id": "ek30-grossprojekte",
+  "titel": "Großprojekte: prüfen, beteiligen, entscheiden",
+  "bereich": "Raumplanung",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek30-grossprojekte-k01",
+      "frage": "Die Raumverträglichkeitsprüfung (früher Raumordnungsverfahren) genehmigt nichts. Wozu dient sie dann?",
+      "antwort": "Sie vergleicht früh Standorte oder Trassen und deckt Konflikte auf, solange Änderungen noch wenig kosten. Das Ergebnis ist ein Gutachten, das im späteren Verfahren berücksichtigt werden muss. Baurecht gibt erst die Genehmigung, bei Großprojekten meist die Planfeststellung.",
+      "bild": "erdkunde/ek30-grossprojekt.svg",
+      "tags": [
+        "Raumverträglichkeitsprüfung",
+        "Verfahren"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 7; § 15 ROG (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek30-grossprojekte-k02",
+      "frage": "Beim Flughafen BER hielt das Raumordnungsverfahren Sperenberg für geeignet und Schönefeld nicht. Gebaut wurde trotzdem in Schönefeld. Was folgte daraus?",
+      "antwort": "Die Politik entschied 1996 für den stadtnahen Standort, das Verfahren konnte das nicht verhindern. Dort wohnen deutlich mehr Menschen im Lärm, deshalb gab es viele Klagen und ein Flugverbot von 0 bis 5 Uhr. Das Beispiel zeigt die Stärke und die Schwäche des Verfahrens: Es macht Nachteile sichtbar, bindet aber nicht.",
+      "tags": [
+        "Flughafen BER",
+        "Standortwahl"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 7 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek30-grossprojekte-k03",
+      "frage": "Warum reicht es nicht, die Umwelt erst beim fertigen Bauprojekt mit einer UVP zu prüfen?",
+      "antwort": "Dann steht der Standort meist fest, und es geht fast nur noch um Lärmschutz oder Ausgleichsflächen. Die strategische Umweltprüfung (SUP) setzt früher an, beim Plan oder Programm. Dort lassen sich noch ganz andere Lösungen vergleichen.",
+      "tags": [
+        "SUP und UVP",
+        "Vergleich"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek30-grossprojekte-k04",
+      "frage": "„Bürgerbeteiligung macht Großprojekte nur langsamer.“ Was ist daran richtig, was falsch?",
+      "antwort": "Richtig ist, dass Anhörungen und Tausende Einwendungen Zeit und Geld kosten. Früh begonnen verbessert Beteiligung aber die Planung und kann spätere Klagen und Proteste wie bei Stuttgart 21 abmildern. Zu spät oder nur zum Schein kostet sie Zeit, ohne Vertrauen zu schaffen.",
+      "tags": [
+        "Beteiligung",
+        "Tempo oder Beteiligung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 3, 9"
+    },
+    {
+      "id": "ek30-grossprojekte-k05",
+      "frage": "Seit Juli 2026 entfällt die Raumverträglichkeitsprüfung bei Bundesstraßen und Schienenwegen des Bundes meist. Was spricht für die Regel, was dagegen?",
+      "antwort": "Dafür spricht das Tempo, denn im Genehmigungsverfahren wird vieles ohnehin noch einmal geprüft. Dagegen spricht, dass Trassen dann seltener früh und fachübergreifend verglichen werden. Erwartet die Raumordnungsbehörde erhebliche Konflikte, kann sie widersprechen.",
+      "tags": [
+        "Raumverträglichkeitsprüfung",
+        "Zielkonflikt"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 7; § 16 Abs. 2 ROG (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek30-grossprojekte-k06",
+      "frage": "Eine Stromtrasse nützt dem ganzen Land, ein Dorf protestiert. Warum ist „die sind nur egoistisch“ zu einfach?",
+      "antwort": "Der Nutzen verteilt sich auf Millionen, die Belastung auf wenige, die Lärm, Baustelle oder Wertverlust allein tragen. Oft fehlt auch das Vertrauen, weil sie erst spät informiert wurden. Fairer wird es mit echten Alternativen, Schutzmaßnahmen und einem Ausgleich vor Ort.",
+      "tags": [
+        "Interessen",
+        "Perspektiven"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 3, 11 (Fachwissen ergänzt)"
+    }
+  ],
+  "aufgaben": []
+}
