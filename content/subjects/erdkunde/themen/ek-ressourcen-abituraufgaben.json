@@ -154,6 +154,83 @@
         }
       ],
       "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 13–14; Trase und SEI 2024 und 2026; BPS 2024; PwC und Katadata nach Generaldirektion Plantagen; USDA 2018; Conab 2026; Argus 2026; EU-Kommission zur Entwaldungsverordnung (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-ressourcen-abituraufgaben-a03",
+      "titel": "Chololo in Tansania: Ecofarming als Modell für Trockenräume?",
+      "aufgabe": "Leitfrage: Ist das Chololo Ecovillage ein übertragbares Modell für Landwirtschaft in Trockenräumen?\n\nDer Raum: Chololo ist ein Dorf in der Region Dodoma im Inneren Tansanias. Hier geht die Trockensavanne in die Dornsavanne über. Die Böden sind sandig-lehmig, haben wenig Humus und verkrusten leicht. Die meisten Familien leben von Regenfeldbau und Viehhaltung und kochen mit Feuerholz. Von 2011 bis 2014 förderte die EU hier mit 600 000 Euro ein Projekt mit dürrefester Hirse, Mischanbau, Sparöfen, Biogas, Aufforstung und einem Sanddamm.\n\nMaterialien:\nM1: Klima in Dodoma\nM2: Regen und Bevölkerung in der Region Dodoma\nM3: Ergebnisse des Projekts\nM4: Vergleichsraum Sahel\nM5: Zwei Stimmen (eigener Text, zugespitzt)\n\nM5\nEine Bäuerin: „Mit den neuen Sorten haben wir auch in einem schlechten Jahr etwas geerntet. Durch den Ofen muss ich seltener Holz holen. Aber Saatgut und Reparaturen müssen wir jetzt selbst bezahlen.“\nEin Agrarberater: „Kleine Projekte ernähren keine wachsenden Städte. Das Land braucht Bewässerung, Dünger und größere Betriebe.“\n\nAufgaben:\n1 Beschreiben Sie das Klima in Dodoma mit M1. (8 BE)\n2 Erläutern Sie, warum die Landwirtschaft in diesem Raum riskant ist und wie Desertifikation entstehen kann (M1, M2). (20 BE)\n3 Analysieren Sie, an welchen Stellen die Maßnahmen in Chololo ansetzen und wie erfolgreich sie nach M3 sind. Prüfen Sie dabei die Aussagekraft der Daten. (23 BE)\n4 Vergleichen Sie den Ansatz mit der Zaï-Methode im Sahel (M4) und beurteilen Sie, ob Chololo ein übertragbares Modell für Trockenräume ist (M2–M5). (25 BE)",
+      "schwierigkeit": 3,
+      "schritte": [
+        {
+          "titel": "1) Klima (8 BE)",
+          "inhalt": "• Temperatur: ganzjährig warm, 20 bis 25 °C, Mittel 23 °C, geringe Schwankung im Jahr (2 BE). • Niederschlag: 578 mm im Jahr, davon rund 86 % von Dezember bis März, fast kein Regen von Mai bis Oktober (3 BE). • M1 zeigt, dass die mögliche Verdunstung in jedem Monat über dem mittleren Niederschlag liegt, im Jahr etwa viermal so hoch (2 BE). • Einordnung: wechselfeuchte Tropen, semiarid (1 BE)."
+        },
+        {
+          "titel": "1) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Temperatur, Niederschlag, Wasserbilanz, Einordnung, jeweils mit Werten. Fachbegriffe: Regenzeit, Trockenzeit, semiarid, Tageszeitenklima."
+        },
+        {
+          "titel": "2) Risiko für den Anbau (9 BE)",
+          "inhalt": "• Kurze Vegetationsperiode von etwa vier Monaten, nur eine Ernte (2 BE). • M2 zeigt große Schwankungen: Im Mittel fallen 556 mm, in einem von fünf Jahren weniger als 410 mm. Regenfeldbau liegt damit nahe der agronomischen Trockengrenze (4 BE). • Der Boden speichert wenig Wasser, auf verkrusteter Oberfläche fließt Starkregen ab (3 BE)."
+        },
+        {
+          "titel": "2) Entstehung der Desertifikation (11 BE)",
+          "inhalt": "• M2: Die Bevölkerung wuchs von 2012 bis 2022 um rund 48 %. Der Bedarf an Nahrung, Weide und Feuerholz steigt (3 BE). • Bäume werden geschlagen, Brachen verkürzt, Weiden übernutzt, der Boden liegt frei (3 BE). • Starkregen und Wind tragen ihn ab, Humus und Wasserspeicherung nehmen ab, Ernten sinken (3 BE). • Darauf wird noch mehr Fläche genutzt: ein sich verstärkender Kreislauf (2 BE)."
+        },
+        {
+          "titel": "2) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: natürliches Risiko und menschliche Nutzung trennen, dann als Kreislauf verbinden. Fachbegriffe: Regenfeldbau, Variabilität, agronomische Trockengrenze, Desertifikation, Tragfähigkeit, Rückkopplung."
+        },
+        {
+          "titel": "3) Ansatzpunkte der Maßnahmen (10 BE)",
+          "inhalt": "• Dürrefeste Hirse passt den Bedarf an Wasser an die kurze Regenzeit an (2 BE). • Mischanbau mit Bohnen bedeckt den Boden, bindet Stickstoff und senkt das Risiko eines Totalausfalls (2 BE). • Der Sanddamm speichert Wasser im Sand, geschützt vor der hohen Verdunstung aus M1 (2 BE). • Sparofen, Biogas und Aufforstung mindern den Druck auf den Wald, Gärreste düngen (2 BE). • Entscheidend ist die Verbindung: Mehrere Glieder des Kreislaufs werden zugleich getroffen (2 BE)."
+        },
+        {
+          "titel": "3) Erfolg nach M3 (7 BE)",
+          "inhalt": "• Sorghum steigt um rund 42 %, Perlhirse um rund 56 % (3 BE). • Mais liegt nach Projektangabe fast beim Fünffachen (1 BE). • Der Holzverbrauch sinkt um rund 56 % und spart Zeit, meist für Frauen (2 BE). • Bei Sonnenblumen und Erdnüssen ist kein Erfolg gesichert (1 BE)."
+        },
+        {
+          "titel": "3) Aussagekraft (6 BE)",
+          "inhalt": "• Der Maiswert stammt vom Projekt selbst, das am Erfolg interessiert ist (2 BE). • Ein gutes Regenjahr kann den Ertrag erhöhen, Niederschläge und eine Vergleichsgruppe fehlen (2 BE). • Die Befragung erfolgte später und beruht auf Angaben der Bauern (1 BE). • Auch 1 210 kg/ha bleiben ein niedriger Ertrag (1 BE). Fachbegriffe: angepasste Technologie, Intercropping, Quellenkritik."
+        },
+        {
+          "titel": "4) Vergleich mit der Zaï-Methode (10 BE)",
+          "inhalt": "• Gemeinsam: Beide nutzen einfache, billige Technik, fangen Regen auf und verbessern den Boden mit organischem Material (4 BE). • M4 zeigt 400 bis 1 200 kg/ha Mehrertrag, in Chololo waren es bei Hirse rund 350 kg/ha (2 BE). • Unterschied: Zaï ist eine einzelne, traditionelle Methode mit über 300 Stunden Handarbeit je Hektar. Chololo ist ein Bündel, das auch Energie und Wasser einbezieht, aber Geld von außen brauchte (4 BE)."
+        },
+        {
+          "titel": "4) Argumente für die Übertragbarkeit (4 BE)",
+          "inhalt": "• Ähnliche Probleme in anderen semiariden Räumen: unsicherer Regen, arme Böden, Holzmangel. • Einfache Technik kann vor Ort gebaut und repariert werden. • Der Nutzen liegt in Ernährung, Umwelt und Alltag zugleich (M5, Bäuerin). • Die Risiken sind kleiner als bei teurer Bewässerung."
+        },
+        {
+          "titel": "4) Argumente dagegen (4 BE)",
+          "inhalt": "• Kosten für Saatgut und Reparaturen nach Projektende (M5). • Sanddämme brauchen passende Flussbetten, Biogas braucht Vieh und Wasser. • Bei schnellem Bevölkerungswachstum (M2) reichen die Zuwächse womöglich nicht. • Ein Dorf mit 600 000 Euro Förderung lässt sich nicht einfach vervielfachen."
+        },
+        {
+          "titel": "4) Kriterien und mögliches Fazit (7 BE)",
+          "inhalt": "Kriterien: Anpassung an den Naturraum, Bezahlbarkeit, Dauerhaftigkeit, Beitrag zur Ernährung (3 BE). Mögliches Fazit: Übertragbar ist das Prinzip, mehrere angepasste Maßnahmen zu verbinden, nicht das fertige Paket. Es sichert vor allem Kleinbauern ab und muss durch Beratung, Kredite und Marktzugang ergänzt werden. Für die Versorgung der Städte braucht es weitere Wege (4 BE). Andere gut begründete Urteile sind auch richtig."
+        },
+        {
+          "titel": "Das unterscheidet eine sehr gute von einer guten Antwort",
+          "inhalt": "• Sie ordnet jede Maßnahme einem Glied des Teufelskreises zu. • Sie nutzt die Schwankung des Regens und nicht nur den Mittelwert. • Sie unterscheidet zwischen der Übertragbarkeit des Prinzips und der einzelnen Technik."
+        }
+      ],
+      "ergebnis": "1) semiarides, wechselfeuchtes Klima mit Regen von Dezember bis März; 2) unsicherer Regen und wachsender Nutzungsdruck verstärken sich zur Desertifikation; 3) Maßnahmen setzen an mehreren Gliedern an, Hirseerträge steigen um rund 40 bis 55 %, Daten sind begrenzt aussagekräftig; 4) Prinzip übertragbar, Paket nicht (begründetes Urteil).",
+      "bild": "erdkunde/ek-a03-chololo.svg",
+      "links": [
+        {
+          "titel": "FAO: Bodenstudie Dodoma",
+          "url": "https://www.fao.org/4/as018e/as018e.pdf"
+        },
+        {
+          "titel": "IntechOpen: Ökodörfer in Tansania",
+          "url": "https://www.intechopen.com/chapters/77362"
+        },
+        {
+          "titel": "NBS: Region Dodoma, Volkszählung 2022",
+          "url": "https://sensa.nbs.go.tz/publication/Dodoma.pdf"
+        }
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 17–20; FAO, Bodenstudie Hauptstadtregion Dodoma (AS018E), Tabellen 1 und 2; Volkszählung Tansania 2022 (NBS); IntechOpen, Studie zu Chololo; Studien zu Zaï in Burkina Faso (Fachwissen ergänzt)"
     }
   ]
 }
