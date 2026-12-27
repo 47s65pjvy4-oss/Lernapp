@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" width="460" height="300" font-family="Arial, Helvetica, sans-serif"><rect width="460" height="300" fill="#fff"/>
+<text x="10" y="22" text-anchor="start" font-size="14" fill="#222" font-weight="bold">Der Ölpreis als Schalter beim Fracking</text>
+<rect x="150" y="45" width="160" height="44" rx="7" fill="#fff6dc" stroke="#b26a00" stroke-width="1.5"/>
+<text x="230.0" y="71.7" text-anchor="middle" font-size="13.5" fill="#222" font-weight="bold">Ölpreis hoch</text>
+<rect x="270" y="125" width="170" height="48" rx="7" fill="#e3f0fb" stroke="#1f6fb2" stroke-width="1.5"/>
+<text x="355.0" y="145.2" text-anchor="middle" font-size="13.5" fill="#222">Fracking lohnt sich,</text>
+<text x="355.0" y="162.2" text-anchor="middle" font-size="13.5" fill="#222">Angebot wächst</text>
+<rect x="150" y="210" width="160" height="44" rx="7" fill="#fff6dc" stroke="#b26a00" stroke-width="1.5"/>
+<text x="230.0" y="236.7" text-anchor="middle" font-size="13.5" fill="#222" font-weight="bold">Ölpreis niedrig</text>
+<rect x="20" y="125" width="170" height="48" rx="7" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+<text x="105.0" y="145.2" text-anchor="middle" font-size="13.5" fill="#222">Firmen geben auf,</text>
+<text x="105.0" y="162.2" text-anchor="middle" font-size="13.5" fill="#222">Angebot sinkt</text>
+<polyline points="310,67 355,67 355,125" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="355.0,125.0 350.0,116.0 360.0,116.0" fill="#444"/>
+<polyline points="355,173 355,232 310,232" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="310.0,232.0 319.0,227.0 319.0,237.0" fill="#444"/>
+<polyline points="150,232 105,232 105,173" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="105.0,173.0 110.0,182.0 100.0,182.0" fill="#444"/>
+<polyline points="105,125 105,67 150,67" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="150.0,67.0 141.0,72.0 141.0,62.0" fill="#444"/>
+<text x="10" y="284" text-anchor="start" font-size="12" fill="#555">Dämpfende Rückkopplung: Jede Bewegung löst ihre Gegenbewegung aus.</text>
+</svg>

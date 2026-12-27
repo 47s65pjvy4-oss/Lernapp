@@ -14,6 +14,7 @@ import {
   Factory,
   Flame,
   FlaskConical,
+  Fuel,
   GitFork,
   Globe,
   Layers,
@@ -75,6 +76,7 @@ const OPTIK: Record<string, [Sachgebiet, LucideIcon]> = {
   'ek2-intensivierung': [RES, Wheat],
   'ek3-agrarhandel': [RES, Globe],
   'ek4-zukunft-landwirtschaft': [RES, Sprout],
+  'ek5-fossile-rohstoffe': [RES, Fuel],
 }
 
 export function themenOptik(id: string, bereich: string): { sachgebiet: Sachgebiet; Icon: LucideIcon } {
