@@ -1,0 +1,127 @@
+{
+  "id": "ek15-globalisierung",
+  "titel": "Globalisierung: Handel, Kapital, Warenketten",
+  "bereich": "Wirtschaft",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek15-globalisierung-k01",
+      "frage": "„Ohne Technik wäre die Globalisierung nicht möglich, ohne Politik nicht erlaubt.“ Was ist damit gemeint?",
+      "antwort": "Container, große Schiffe und Internet machten Transport und Kommunikation billig. Das nützt aber wenig, wenn Zölle und Verbote den Handel bremsen. Erst Technik und der Abbau von Handelshemmnissen zusammen machten weltweite Arbeitsteilung lohnend.",
+      "tags": [
+        "Globalisierung",
+        "Ursachen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 24–25"
+    },
+    {
+      "id": "ek15-globalisierung-k02",
+      "frage": "Warum sind ausländische Direktinvestitionen für ein Land meist stabiler als Portfolioinvestitionen?",
+      "antwort": "Bei einer Direktinvestition steckt das Geld in Fabriken und Beteiligungen, die man nicht schnell abziehen kann. Portfolioinvestitionen sind Aktien oder Fonds, die Anleger in einer Krise sofort verkaufen. Dafür gewinnt der ausländische Konzern bei Direktinvestitionen Einfluss auf den Betrieb.",
+      "tags": [
+        "Direktinvestitionen",
+        "Vergleich"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 24"
+    },
+    {
+      "id": "ek15-globalisierung-k03",
+      "frage": "Hub-and-Spoke-Netze machen den Welthandel billiger. Warum machen sie ihn auch verwundbarer?",
+      "antwort": "Große Schiffe werden zwischen wenigen Knoten gut ausgelastet, kleine Häfen sind über Zubringer angebunden. Fällt ein Knoten oder ein Kanal aus, stauen sich Waren aus vielen Ländern. Weniger Kosten bedeuten hier also weniger Ausweichmöglichkeiten.",
+      "tags": [
+        "Hub-and-Spoke",
+        "Zielkonflikt"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 24–25"
+    },
+    {
+      "id": "ek15-globalisierung-k04",
+      "frage": "Portugal stellt bei Ricardo Tuch und Wein mit weniger Arbeitern her als Großbritannien. Warum lohnt sich der Handel trotzdem?",
+      "antwort": "Portugals Vorsprung ist beim Wein größer als beim Tuch. Spezialisiert sich jedes Land auf das, was es im Vergleich am günstigsten kann, entsteht mit gleich viel Arbeit insgesamt mehr. Durch Tausch können beide mehr verbrauchen.",
+      "tags": [
+        "Ricardo",
+        "Modell",
+        "komparative Kostenvorteile"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 25–26"
+    },
+    {
+      "id": "ek15-globalisierung-k05",
+      "frage": "Unter welchen Annahmen gilt Ricardos Modell, und wen übersieht es?",
+      "antwort": "Es nimmt an, dass Arbeit und Kapital nicht ins Ausland wandern, aber im Inland leicht die Branche wechseln, und dass Transport nichts kostet. Tatsächlich verlagern Konzerne Kapital, und Entlassene finden oft keine passende Stelle. Der Gewinn für das ganze Land sagt deshalb nichts über die Verlierer im Land.",
+      "tags": [
+        "Ricardo",
+        "Annahmen",
+        "Grenzen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 26 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek15-globalisierung-k06",
+      "frage": "Ein Entwicklungsland schützt seine junge Industrie mit Zöllen. Was spricht dafür, was dagegen?",
+      "antwort": "Dafür spricht, dass neue Betriebe Zeit bekommen, um gegen erfahrene Weltkonzerne bestehen zu können. Dagegen sprechen höhere Preise für Verbraucher, Gegenzölle und die Gefahr, dass geschützte Firmen bequem werden. Sinnvoll ist der Schutz deshalb nur befristet.",
+      "tags": [
+        "Protektionismus",
+        "Perspektiven"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 25 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek15-globalisierung-k07",
+      "frage": "Freihandelszone, Zollunion, Binnenmarkt: Was kommt bei jeder Stufe dazu?",
+      "antwort": "In der Freihandelszone fallen die Zölle zwischen den Mitgliedern weg. Die Zollunion hat zusätzlich einen gemeinsamen Zoll nach außen. Im Binnenmarkt dürfen sich außerdem Personen, Dienstleistungen und Kapital frei bewegen, wie in der EU.",
+      "tags": [
+        "Freihandel",
+        "EU",
+        "Vergleich"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 25 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek15-globalisierung-k08",
+      "frage": "Die Terms of Trade eines Landes sinken. Was bedeutet das, und was sagt die Zahl nicht?",
+      "antwort": "Die Exportpreise fallen im Verhältnis zu den Importpreisen, das Land muss für dieselben Importe mehr exportieren. Über Mengen und Verteilung sagt die Zahl nichts. Exportiert das Land mehr und produktiver, kann es trotzdem wachsen.",
+      "tags": [
+        "Terms of Trade",
+        "Kennzahl"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 26"
+    },
+    {
+      "id": "ek15-globalisierung-k09",
+      "frage": "Australien wurde mit Rohstoffexporten wohlhabend, viele andere Rohstoffländer bleiben verwundbar. Wie helfen die Terms of Trade beim Erklären?",
+      "antwort": "Steigen die Rohstoffpreise, verbessern sich die Terms of Trade in beiden Fällen, sinken sie, wird der Import überall teurer. Australien fängt das mit stabilen Institutionen und einem starken Dienstleistungssektor auf. Wer nur ein bis zwei Rohstoffe exportiert und wenig selbst verarbeitet, gerät leicht in Schulden.",
+      "tags": [
+        "Terms of Trade",
+        "Rohstoffe",
+        "Vergleich",
+        "Verbindung Ressourcen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 26 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek15-globalisierung-k10",
+      "frage": "Warum hat eine Textilfabrik gegenüber einer Modemarke weniger Macht als ein Spezialzulieferer gegenüber einem Autokonzern?",
+      "antwort": "In käuferdominierten Ketten kontrolliert die Marke Design und Absatz, nähen können viele Fabriken. Sie sind austauschbar und unterbieten sich bei Lohn und Sicherheit. In produzentendominierten Ketten zählt Technik, und ein Zulieferer mit eigenem Wissen ist schwerer zu ersetzen.",
+      "bild": "erdkunde/ek15-warenkette.svg",
+      "tags": [
+        "Warenkette",
+        "Macht",
+        "Vergleich"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 27 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek15-globalisierung-k11",
+      "frage": "Warum wäre ein Boykott von Kleidung aus Bangladesch gut gemeint, aber riskant?",
+      "antwort": "Er träfe zuerst die Näherinnen, die ihr Einkommen verlieren, denn Kleidung macht den größten Teil der Exporte aus. Die Marken könnten einfach in ein anderes Land ausweichen. Verbindliche Standards und faire Preise setzen dagegen an den Arbeitsbedingungen an, müssen aber kontrolliert werden.",
+      "tags": [
+        "Raumbeispiel",
+        "Bangladesch",
+        "Dilemma"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 28"
+    }
+  ],
+  "aufgaben": []
+}
