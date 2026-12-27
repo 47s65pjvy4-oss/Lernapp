@@ -1,0 +1,80 @@
+{
+  "id": "ek29-land-region-gemeinde",
+  "titel": "Land, Region und Gemeinde: Zentrale Orte und Bauleitplanung",
+  "bereich": "Raumplanung",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek29-land-region-gemeinde-k01",
+      "frage": "Rund um ein Krankenhaus sinkt die Einwohnerzahl. Warum gerät es in Gefahr, obwohl niemand weiter fahren muss als vorher?",
+      "antwort": "Um genug Patienten zu haben, braucht es jetzt ein größeres Einzugsgebiet, seine untere Reichweite wächst. Die obere Reichweite, also der Weg, den Menschen noch auf sich nehmen, bleibt gleich. Übersteigt die untere die obere, trägt sich das Angebot nicht mehr.",
+      "tags": [
+        "Zentrale Orte",
+        "Reichweite"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 12–13"
+    },
+    {
+      "id": "ek29-land-region-gemeinde-k02",
+      "frage": "Christallers Sechsecke findet man in keiner echten Landschaft. Warum arbeitet die Landesplanung trotzdem mit zentralen Orten?",
+      "antwort": "Das Modell nimmt eine Ebene mit gleich verteilter Kaufkraft an, Relief, Pendler und Onlinehandel fehlen. Als Abbild taugt es deshalb kaum. Als Leitlinie hilft es: Angebote werden in gut erreichbaren Orten gebündelt, damit niemand unversorgt bleibt.",
+      "tags": [
+        "Christaller",
+        "Modellkritik"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 12–13"
+    },
+    {
+      "id": "ek29-land-region-gemeinde-k03",
+      "frage": "Rund um Berlin sollen neue Wohngebiete an den Bahnachsen entstehen. Warum ärgert das Gemeinden zwischen den Achsen?",
+      "antwort": "Sie dürfen weniger bauen und fürchten, Einwohner, Steuern und Läden zu verlieren. Dafür bleiben ihre Felder und Wälder als Erholungsraum für alle frei, und es entsteht weniger Autoverkehr. Den Nutzen hat also die ganze Region, den Verzicht tragen wenige.",
+      "tags": [
+        "Siedlungsstern",
+        "Wohnen oder Freiraum"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 4–5"
+    },
+    {
+      "id": "ek29-land-region-gemeinde-k04",
+      "frage": "Jemand kauft einen Acker, der im Flächennutzungsplan als Wohnfläche steht. Darf dort jetzt ein Haus gebaut werden?",
+      "antwort": "Nein, der Flächennutzungsplan zeigt nur, was die Gemeinde vorhat, und bindet Behörden. Baurecht schafft in der Regel erst der Bebauungsplan, den der Rat als Satzung beschließt. Er legt zum Beispiel fest, wie viel vom Grundstück überbaut werden darf.",
+      "tags": [
+        "Flächennutzungsplan",
+        "Bebauungsplan",
+        "Typischer Fehler"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 8–9"
+    },
+    {
+      "id": "ek29-land-region-gemeinde-k05",
+      "frage": "Was passiert, wenn eine Gemeinde gegen ein verbindliches Ziel der Landesplanung plant?",
+      "antwort": "Sie muss ihre Bauleitpläne an die Ziele anpassen, das schreibt das Baugesetzbuch vor. Tut sie es nicht, kann die Genehmigung ausbleiben oder ein Gericht den Plan aufheben. Der legale Ausweg ist ein Antrag auf Zielabweichung, über den die Raumordnungsbehörde entscheidet.",
+      "tags": [
+        "Planungshoheit",
+        "Zielabweichung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 6, 8; § 1 Abs. 4 BauGB, § 6 ROG (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek29-land-region-gemeinde-k06",
+      "frage": "Ein Investor will eine Logistikhalle, die Gemeinde hofft auf Steuern, die Fläche ist Vorranggebiet für Landwirtschaft. Wer setzt sich durch?",
+      "antwort": "Zunächst der Regionalplan, denn in einem Vorranggebiet sind unvereinbare Nutzungen ausgeschlossen, und daran ist die Gemeinde gebunden. Begründet wird das mit fruchtbarem Boden, der sich nicht verlegen lässt. Die Gemeinde kann eine Brache anbieten oder eine Abweichung beantragen.",
+      "tags": [
+        "Vorranggebiet",
+        "Fallbeispiel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 15–16 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek29-land-region-gemeinde-k07",
+      "frage": "Der „Bau-Turbo“ im Baugesetzbuch erlaubt seit 2025 Wohnungen auch ohne neuen Bebauungsplan. Was gewinnt eine Gemeinde, was riskiert sie?",
+      "antwort": "Sie spart Jahre im Verfahren und kann schneller auf Wohnungsnot reagieren. Dafür fallen Schritte weg, in denen Bürger und Behörden Probleme wie Hochwasser oder fehlende Schulen melden. Sie muss zustimmen und kann Bedingungen stellen, ihr Schweigen gilt aber nach drei Monaten als Ja.",
+      "tags": [
+        "Tempo oder Beteiligung",
+        "Baugesetzbuch"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 9; § 36a und § 246e BauGB (Fachwissen ergänzt)"
+    }
+  ],
+  "aufgaben": []
+}
