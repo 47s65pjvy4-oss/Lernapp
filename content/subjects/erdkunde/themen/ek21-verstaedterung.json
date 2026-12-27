@@ -1,0 +1,79 @@
+{
+  "id": "ek21-verstaedterung",
+  "titel": "Verstädterung weltweit und Metropolisierung",
+  "bereich": "Stadt und Land",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek21-verstaedterung-k01",
+      "frage": "Eine Regierung stoppt die Landflucht vollständig. Warum wächst die Hauptstadt trotzdem weiter?",
+      "antwort": "Zugezogen sind vor allem junge Menschen, die in der Stadt Familien gründen. Auch wenn jede Frau weniger Kinder bekommt als auf dem Land, gibt es dort sehr viele Eltern und wenige Alte. Die Stadt wächst dann durch Geburtenüberschuss statt durch Zuzug.",
+      "tags": [
+        "Verstädterung",
+        "Ursachen"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 3"
+    },
+    {
+      "id": "ek21-verstaedterung-k02",
+      "frage": "Wie verstärkt sich die Vormacht einer Primatstadt von selbst?",
+      "antwort": "Gute Netze, Behörden und Fachkräfte ziehen Betriebe an, neue Stellen ziehen Menschen an. Der größere Markt lockt weitere Betriebe, und der Staat investiert dort, wo schon viele leben. Den Anfang macht oft ein Vorsprung wie Hafen, Kolonialverwaltung oder Hauptstadtfunktion.",
+      "tags": [
+        "Primatstadt",
+        "Rückkopplung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 5 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek21-verstaedterung-k03",
+      "frage": "Eine Metropole wächst wirtschaftlich stark. Wer verliert dabei trotzdem?",
+      "antwort": "Das Hinterland verliert junge Fachkräfte, Kaufkraft und Investitionen, kleinere Städte bleiben zurück. In der Metropole selbst verdrängen steigende Bodenpreise ärmere Haushalte. Die Polarisierung wächst also auf zwei Ebenen: zwischen den Regionen und innerhalb der Stadt.",
+      "tags": [
+        "Metropolisierung",
+        "Polarisierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek21-verstaedterung-k04",
+      "frage": "São Paulo hatte 2022 im Stadtgebiet 11,45 Mio. Einwohner, Rio de Janeiro 6,21 Mio. Ist São Paulo eine Primatstadt?",
+      "antwort": "Nach der Einwohnerzahl nicht: 11,45 ÷ 6,21 ergibt rund 1,8, eine Primatstadt braucht einen Wert über 2. Auch funktional ist Brasilien geteilt, denn regiert wird das Land von Brasília aus. São Paulo ist trotzdem Megacity und wirtschaftliches Zentrum, die Begriffe messen Verschiedenes.",
+      "tags": [
+        "Primatstadt",
+        "São Paulo"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 5; IBGE, Zensus 2022 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek21-verstaedterung-k05",
+      "frage": "Viele Zugezogene finden in der Großstadt nur informelle Arbeit. Warum kommen trotzdem immer neue?",
+      "antwort": "Sie vergleichen nicht mit einer festen Stelle, sondern mit dem Leben im Dorf ohne Land, Klinik und weiterführende Schule. Schon die Aussicht auf Aufstieg, auch für die Kinder, kann den Umzug lohnen. Bilder in Medien und Berichte von Verwandten zeigen dabei oft nur die Erfolge.",
+      "tags": [
+        "Landflucht",
+        "Push und Pull"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 3 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek21-verstaedterung-k06",
+      "frage": "Warum kann hohe Dichte einer Millionenstadt zugleich nützen und schaden?",
+      "antwort": "Leitungen, Busse und Kliniken erreichen auf wenig Fläche viele Menschen und kosten je Kopf weniger. Wächst die Stadt aber schneller als ihre Netze, werden aus denselben kurzen Wegen Engpässe, Seuchen und Wohnungsnot. Entscheidend ist also nicht die Größe, sondern ob Planung und Geld mithalten.",
+      "tags": [
+        "Megacity",
+        "Zielkonflikt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 6–7"
+    },
+    {
+      "id": "ek21-verstaedterung-k07",
+      "frage": "Die UN gaben für São Paulo 2025 in der alten Statistik 23,0 Mio. Einwohner an, in der neuen 18,9 Mio. Sind 4 Mio. Menschen weggezogen?",
+      "antwort": "Nein, geändert hat sich nur die Abgrenzung der Agglomeration. Die neue Reihe grenzt Städte weltweit einheitlich nach dichter, zusammenhängender Besiedlung ab, die alte mischte Abgrenzungen der einzelnen Länder. Vergleiche deshalb nur Zahlen mit gleichem Raum, gleicher Quelle und gleicher Definition.",
+      "tags": [
+        "Agglomeration",
+        "Typischer Fehler"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 4; UN World Urbanization Prospects 2018 und 2025 (Fachwissen ergänzt)"
+    }
+  ],
+  "aufgaben": []
+}
