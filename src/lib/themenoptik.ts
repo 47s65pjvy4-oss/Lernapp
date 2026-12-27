@@ -14,6 +14,8 @@ import {
   ChartLine,
   ChartPie,
   ClipboardList,
+  Compass,
+  Construction,
   Cpu,
   Dna,
   Factory,
@@ -25,9 +27,11 @@ import {
   HandCoins,
   House,
   KeyRound,
+  Landmark,
   Layers,
   LayoutGrid,
   MapPin,
+  MapPinned,
   Microscope,
   Pickaxe,
   Plane,
@@ -67,6 +71,7 @@ const RES: Sachgebiet = { titel: 'Ressourcen', thema: 'teal' }
 const WIR: Sachgebiet = { titel: 'Wirtschaft', thema: 'amber' }
 const BEV: Sachgebiet = { titel: 'Bevölkerung', thema: 'violet' }
 const STL: Sachgebiet = { titel: 'Stadt und Land', thema: 'blue' }
+const RPL: Sachgebiet = { titel: 'Raumplanung', thema: 'rose' }
 
 const OPTIK: Record<string, [Sachgebiet, LucideIcon]> = {
   'lt1-biosysteme': [LT1, Microscope],
@@ -128,6 +133,12 @@ const OPTIK: Record<string, [Sachgebiet, LucideIcon]> = {
   'ek25-laendlicher-raum': [STL, House],
   'ek26-nachhaltige-stadt': [STL, Trees],
   'ek-stadt-land-abituraufgaben': [STL, ClipboardList],
+
+  'ek27-planung-grundlagen': [RPL, Compass],
+  'ek28-bund-eu-foerderung': [RPL, Landmark],
+  'ek29-land-region-gemeinde': [RPL, MapPinned],
+  'ek30-grossprojekte': [RPL, Construction],
+  'ek-raumplanung-abituraufgaben': [RPL, ClipboardList],
 }
 
 export function themenOptik(id: string, bereich: string): { sachgebiet: Sachgebiet; Icon: LucideIcon } {

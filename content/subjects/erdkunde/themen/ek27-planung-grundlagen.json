@@ -1,0 +1,70 @@
+{
+  "id": "ek27-planung-grundlagen",
+  "titel": "Raumplanung: Leitbilder, Ebenen, Gegenstromprinzip",
+  "bereich": "Raumplanung",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek27-planung-grundlagen-k01",
+      "frage": "Warum überlässt der Staat die Nutzung von Flächen nicht einfach dem Markt?",
+      "antwort": "Boden ist begrenzt und lässt sich nicht verschieben, den Zuschlag bekäme meist das höchste Gebot. Wald, Rückhalteräume oder Spielplätze bringen dem Eigentümer wenig Geld, nützen aber vielen. Deshalb wägt die Raumplanung private Interessen gegen das Gemeinwohl ab.",
+      "tags": [
+        "Flächennutzungskonflikt",
+        "Ursachen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 1 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek27-planung-grundlagen-k02",
+      "frage": "„Gleichwertige Lebensverhältnisse heißt: Jedes Dorf bekommt ein Krankenhaus.“ Was ist daran falsch?",
+      "antwort": "Gleichwertig heißt nicht gleichartig, gemeint sind vergleichbare Chancen. Das Krankenhaus darf im Nachbarort stehen, wenn man es in zumutbarer Zeit erreicht. Auf dem Land kann deshalb ein Rufbus wichtiger sein als ein zweites Gebäude.",
+      "tags": [
+        "Gleichwertige Lebensverhältnisse",
+        "Typischer Fehler"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 1–2"
+    },
+    {
+      "id": "ek27-planung-grundlagen-k03",
+      "frage": "Der Staat hat Geld für ein Forschungszentrum. Was spricht für die Metropole, was für die schrumpfende Region?",
+      "antwort": "In der Metropole trifft es auf Fachkräfte und Firmen und bringt schneller Wachstum. In der schwachen Region kann es Abwanderung bremsen und Unterschiede verringern, braucht aber länger und kann scheitern. Hier stoßen die Prinzipien Wachstum und Ausgleich zusammen.",
+      "tags": [
+        "Zielkonflikt",
+        "Leitbilder"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 1, 15"
+    },
+    {
+      "id": "ek27-planung-grundlagen-k04",
+      "frage": "Warum plant in Deutschland nicht der Bund allein, was wo gebaut wird?",
+      "antwort": "Föderalismus und kommunale Planungshoheit verteilen die Macht: Gemeinden dürfen ihre Entwicklung selbst steuern. Sie kennen Bedarf und Konflikte vor Ort besser als ein Ministerium. Der Preis sind lange Abstimmungen und Konkurrenz zwischen den Gemeinden.",
+      "tags": [
+        "Planungshoheit",
+        "Föderalismus"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 6 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek27-planung-grundlagen-k05",
+      "frage": "Was ginge schief, wenn beim Gegenstromprinzip nur eine der beiden Richtungen wirken würde?",
+      "antwort": "Nur von oben entstünden Pläne, die am Bedarf vor Ort vorbeigehen und wenig Rückhalt haben. Nur von unten würde jede Gemeinde für sich planen, etwa mit zu vielen Gewerbegebieten nebeneinander. Erst beides zusammen verbindet den Gesamtraum mit den Orten.",
+      "bild": "erdkunde/ek27-gegenstrom.svg",
+      "tags": [
+        "Gegenstromprinzip",
+        "Folgen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek27-planung-grundlagen-k06",
+      "frage": "Eine Gemeinde will auf einer Freifläche bauen. Warum ist entscheidend, ob deren Schutz im Plan ein Ziel oder nur ein Grundsatz ist?",
+      "antwort": "Ein Ziel der Raumordnung ist bindend, die Gemeinde kann es nicht wegdiskutieren. Einen Grundsatz muss sie nur ernsthaft mit abwägen. Mit guten Gründen, etwa Wohnungsnot, darf sie sich dann gegen ihn entscheiden.",
+      "tags": [
+        "Ziele und Grundsätze",
+        "Fallbeispiel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 6"
+    }
+  ],
+  "aufgaben": []
+}

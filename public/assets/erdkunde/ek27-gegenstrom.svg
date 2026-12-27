@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 422" width="460" height="422" font-family="Arial, Helvetica, sans-serif"><rect width="460" height="422" fill="#fff"/>
+<text x="10" y="24" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">Planungsebenen und Gegenstromprinzip</text>
+<rect x="105" y="62" width="250" height="62" fill="#fde8ee" rx="8" stroke="#be123c" stroke-width="1.2"/>
+<text x="230" y="81" text-anchor="middle" font-size="14" fill="#222" font-weight="bold">Bund</text>
+<text x="230" y="98" text-anchor="middle" font-size="12.5" fill="#222">setzt Rahmen und Grundsätze</text>
+<text x="230" y="115" text-anchor="middle" font-size="12.5" fill="#9f1239">Raumordnungsgesetz</text>
+<rect x="105" y="140" width="250" height="62" fill="#fde8ee" rx="8" stroke="#be123c" stroke-width="1.2"/>
+<text x="230" y="159" text-anchor="middle" font-size="14" fill="#222" font-weight="bold">Land</text>
+<text x="230" y="176" text-anchor="middle" font-size="12.5" fill="#222">legt verbindliche Ziele fest</text>
+<text x="230" y="193" text-anchor="middle" font-size="12.5" fill="#9f1239">Landesentwicklungsprogramm</text>
+<rect x="105" y="218" width="250" height="62" fill="#fde8ee" rx="8" stroke="#be123c" stroke-width="1.2"/>
+<text x="230" y="237" text-anchor="middle" font-size="14" fill="#222" font-weight="bold">Region</text>
+<text x="230" y="254" text-anchor="middle" font-size="12.5" fill="#222">übersetzt Ziele für Teilräume</text>
+<text x="230" y="271" text-anchor="middle" font-size="12.5" fill="#9f1239">Regionalplan</text>
+<rect x="105" y="296" width="250" height="62" fill="#f9c6d3" rx="8" stroke="#be123c" stroke-width="1.2"/>
+<text x="230" y="315" text-anchor="middle" font-size="14" fill="#222" font-weight="bold">Gemeinde</text>
+<text x="230" y="332" text-anchor="middle" font-size="12.5" fill="#222">plant die einzelne Fläche</text>
+<text x="230" y="349" text-anchor="middle" font-size="12.5" fill="#9f1239">Flächennutzungsplan, Bebauungsplan</text>
+<polyline points="80,66 80,347" fill="none" stroke="#be123c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="80,356 75,347 85,347" fill="#be123c"/>
+<polyline points="380,356 380,75" fill="none" stroke="#1f5f99" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="380,66 385,75 375,75" fill="#1f5f99"/>
+<text x="52" y="48" text-anchor="middle" font-size="13" fill="#be123c" font-weight="bold">von oben</text>
+<text x="408" y="48" text-anchor="middle" font-size="13" fill="#1f5f99" font-weight="bold">von unten</text>
+<text x="42" y="205" text-anchor="middle" font-size="12.5" fill="#be123c">Ziele</text>
+<text x="42" y="221" text-anchor="middle" font-size="12.5" fill="#be123c">binden</text>
+<text x="420" y="190" text-anchor="middle" font-size="12.5" fill="#1f5f99">Bedarf,</text>
+<text x="420" y="206" text-anchor="middle" font-size="12.5" fill="#1f5f99">Konflikte,</text>
+<text x="420" y="222" text-anchor="middle" font-size="12.5" fill="#1f5f99">Orts-</text>
+<text x="420" y="238" text-anchor="middle" font-size="12.5" fill="#1f5f99">kenntnis</text>
+<text x="10" y="392" text-anchor="start" font-size="11.5" fill="#555">Je weiter unten, desto kleiner der Raum und desto genauer der Plan.</text>
+<text x="10" y="407" text-anchor="start" font-size="11.5" fill="#555">Vereinfacht: Fachplanungen (z. B. Verkehr) und EU fehlen.</text>
+</svg>
