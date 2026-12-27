@@ -58,3 +58,45 @@ Korrekturen gegenüber den Lernzetteln:
 - S. 23: Zwischen den Absenkungen gibt es auch eine Hebung (M4).
 - Nicht verwendet: Antibiotika-Mengen (S. 8), Förderkosten und Klimafaktor bei Fracking und Ölsand (S. 24),
   Windpark-Karte (S. 34, Orkney und Shetland vertauscht), Menschen ohne Strom (S. 32), Zahlen ohne Jahr.
+
+## Baustein "Wirtschaft"
+
+- `bereich` ist bei allen Themen genau `Wirtschaft`. Grundlage: `Erdkunde_Lernzettel_Wirtschaft_komplett.pdf` (Buchkapitel 5).
+  Seitenangaben meinen die PDF-Seiten 1–29, nicht die Fußzeilen.
+- Höchstens 15 Karten pro Unterthema, zusammen etwa 60. Pro Raumbeispiel höchstens 2 Karten, der Rest steht in der Aufgabe.
+
+| Thema | Seiten | Raumbeispiel |
+|---|---|---|
+| `ek8-sektoren-strukturwandel` | 1–3 | keins |
+| `ek9-industriestandorte` | 4, 7–8 | keins |
+| `ek10-altindustrie` | 4–6, 8–9 | Ruhrgebiet |
+| `ek11-innovation-cluster` | 10–13 | Silicon Valley |
+| `ek12-dienstleistungen` | 14–17 | Vereinigtes Königreich |
+| `ek13-handel-global-cities` | 18–20 | Frankfurt (keine eigene Aufgabe) |
+| `ek14-tourismus` | 21–23 | Kanarische Inseln |
+| `ek15-globalisierung` | 24–29 | Bangladesch |
+| `ek-wirtschaft-abituraufgaben` | alle | je eine Aufgabe zu den fünf großen Raumbeispielen |
+
+- Aufgaben: vier Teilaufgaben mit 8, 20, 23 und 25 Punkten (zusammen 76). Daten dafür dürfen recherchiert werden,
+  Jahr und Quelle stehen unter dem Material. Die Aufgabe Ruhrgebiet verknüpft den Baustein mit "Ressourcen".
+- Lücken der Lernzettel sind mit Fachwissen gefüllt, `quelle` endet dann auf "(Fachwissen ergänzt)".
+- Nur eine Karte verbindet beide Bausteine: Terms of Trade und Rohstoffexport in `ek15-globalisierung`.
+
+Korrekturen gegenüber den Lernzetteln:
+
+- S. 1 und 4: Bergbau ist im Sektorenmodell primär, in der amtlichen Statistik Teil des produzierenden Gewerbes.
+- S. 2: Outsourcing heißt andere Firma, Offshoring heißt anderes Land.
+- S. 3: Informelle Arbeit wird in BIP und BNE teils geschätzt, aber unvollständig erfasst.
+- S. 5: "Kein Stahl mehr" gilt nur für die Stadt Pittsburgh, nicht für das Umland.
+- S. 6: Die Jeansfabrik von C&A in Mönchengladbach wurde 2025 geschlossen.
+- S. 7: Ubiquitäten ziehen den Standort zum Absatzmarkt, sie sind nicht ohne Einfluss.
+- S. 13: Nach Texas ging Hewlett Packard Enterprise, nicht HP Inc. Umsatz und BIP sind nicht direkt vergleichbar.
+- S. 15: Fourastiés Annahme ist eingeschränkt, nicht widerlegt.
+- S. 19: Global Cities folgen der Logik globaler Netzwerke, nicht der zentraler Orte.
+- S. 21: Die Fahrt von Thomas Cook 1841 war ein Tagesausflug, keine Pauschalreise mit Unterkunft.
+- S. 22–23: Der Tourismus stand 2025 für 9,8 % des Welt-BIP (WTTC, mit indirekten Effekten).
+- S. 23: Butlers Modell hat im Original sechs Phasen. Touristische Intensität meint meist Übernachtungen je 100 Einwohner.
+- S. 25: Über See laufen gut 80 % der Handelsmenge (UNCTAD), nicht 90 %.
+- S. 29: Altindustrien verloren Stellen je nach Branche durch Verlagerung (Textil) oder Produktivität (Stahl).
+- Nicht verwendet: Löhne in Bangladesch (S. 6, 28), 20 % des BIP und ein Drittel der Armutsreduktion (S. 28),
+  Arbeitslose im Ruhrgebiet (S. 9), genaue Sickerraten (S. 22), Zahlen ohne Jahr.
