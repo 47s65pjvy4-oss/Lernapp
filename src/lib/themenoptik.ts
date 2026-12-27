@@ -10,6 +10,7 @@ import {
   BookOpen,
   Brain,
   Briefcase,
+  ChartLine,
   ChartPie,
   ClipboardList,
   Cpu,
@@ -54,6 +55,7 @@ const LT4: Sachgebiet = { titel: 'Lebewesen in ihrer Umwelt', thema: 'teal' }
 const LT5: Sachgebiet = { titel: 'Informationsverarbeitung in Lebewesen', thema: 'blue' }
 const RES: Sachgebiet = { titel: 'Ressourcen', thema: 'teal' }
 const WIR: Sachgebiet = { titel: 'Wirtschaft', thema: 'amber' }
+const BEV: Sachgebiet = { titel: 'Bevölkerung', thema: 'violet' }
 
 const OPTIK: Record<string, [Sachgebiet, LucideIcon]> = {
   'lt1-biosysteme': [LT1, Microscope],
@@ -100,6 +102,8 @@ const OPTIK: Record<string, [Sachgebiet, LucideIcon]> = {
   'ek14-tourismus': [WIR, Plane],
   'ek15-globalisierung': [WIR, Ship],
   'ek-wirtschaft-abituraufgaben': [WIR, ClipboardList],
+
+  'ek16-demographischer-uebergang': [BEV, ChartLine],
 }
 
 export function themenOptik(id: string, bereich: string): { sachgebiet: Sachgebiet; Icon: LucideIcon } {
