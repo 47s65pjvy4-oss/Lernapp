@@ -1,0 +1,86 @@
+{
+  "id": "ek-wirtschaft-abituraufgaben",
+  "titel": "Raumbeispiele im Abiturstil: Wirtschaft",
+  "bereich": "Wirtschaft",
+  "baustein": "pflicht",
+  "karten": [],
+  "aufgaben": [
+    {
+      "id": "ek-wirtschaft-abituraufgaben-a01",
+      "titel": "Ruhrgebiet: Neustart mit grünem Stahl?",
+      "aufgabe": "Leitfrage: Kann grüner Stahl den Strukturwandel im Ruhrgebiet voranbringen?\n\nDer Raum: Das Ruhrgebiet in Nordrhein-Westfalen war über hundert Jahre lang ein führendes Montanrevier. Ende 2018 schloss das letzte Steinkohlebergwerk. In Dortmund endete die Stahlerzeugung, dort entstanden Technologiefirmen neben der Universität. Duisburg am Rhein ist bis heute ein großer Stahlstandort. Thyssenkrupp Steel will bis 2030 rund 11 000 seiner 27 000 Stellen abbauen oder auslagern und baut zugleich eine Anlage, die Eisen ohne Kokskohle herstellen soll.\n\nMaterialien:\nM1: Stahlindustrie in Deutschland\nM2: Erwerbstätige nach Sektoren\nM3: Direktreduktionsanlage in Duisburg\nM4: Vergleichsraum Schweden\nM5: Vergleichsprojekt und zwei Positionen (eigener Text, Positionen zugespitzt)\n\nM5\nVergleichsprojekt: In Boden in Nordschweden baut die Firma Stegra ein neues Stahlwerk mit eigener Wasserstofferzeugung. In der dünn besiedelten Region gibt es Wasserkraft, Windkraft und Eisenerzbergbau. Im Juni 2026 sicherte eine Finanzierung über 1,4 Mrd. Euro den Weiterbau. Im November 2026 meldete die Presse, dass erneut viel Geld fehlt.\nEin Betriebsrat aus Duisburg: „Ohne eigenen Stahl hängen Autobau und Maschinenbau vom Ausland ab. Hier gibt es Fachleute, Hafen und Kunden. Das darf man nicht aufgeben.“\nEine Wirtschaftsforscherin: „Der Staat soll keine Branche retten, der hier die billige Energie fehlt. Das Geld wäre in Hochschulen und neuen Firmen besser angelegt.“\n\nAufgaben:\n1 Beschreiben Sie die Entwicklung der Stahlindustrie (M1) und der Erwerbstätigkeit in Dortmund und Duisburg (M2). (8 BE)\n2 Erläutern Sie, wie das Ruhrgebiet zum Montanrevier aufstieg und warum die Krise die Region so hart traf. (20 BE)\n3 Analysieren Sie, wie sich die Standortfaktoren durch die Umstellung auf Wasserstoff verändern und welche neuen Abhängigkeiten entstehen (M3, M4). (23 BE)\n4 Vergleichen Sie Duisburg mit Nordschweden (M4, M5) und beurteilen Sie, ob die Förderung von grünem Stahl den Strukturwandel im Ruhrgebiet voranbringt. (25 BE)",
+      "schwierigkeit": 3,
+      "schritte": [
+        {
+          "titel": "1) Entwicklung beschreiben (8 BE)",
+          "inhalt": "• M1: Die Produktion sank von 43,8 Mio. t (1980) auf 35,7 Mio. t (2020) und 34,1 Mio. t (2025), also bis 2020 um knapp ein Fünftel (2 BE). • Die Beschäftigung fiel von 288 000 auf 83 000, also um gut 70 % (2 BE). • M2: In Dortmund wuchs die Erwerbstätigkeit um rund 23 %, die Dienste erreichen 85,7 % (2 BE). • Duisburg wuchs nur um rund 4 % und hat mit 21,7 % noch mehr produzierendes Gewerbe (2 BE)."
+        },
+        {
+          "titel": "1) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: erst Deutschland, dann beide Städte im Vergleich mit dem Land. Hinweis: Der Wert von 1980 gilt nur für Westdeutschland. Fachbegriffe: Tertiärisierung, sektoraler Strukturwandel."
+        },
+        {
+          "titel": "2) Aufstieg (8 BE)",
+          "inhalt": "• Kohle lag vor Ort, und weil man mehr Kohle als Erz brauchte, kam das Erz zur Kohle (3 BE). • Rhein und Kanäle machten den Transport billig (2 BE). • Verbundwirtschaft sparte Energie und Wege, Zulieferer und Arbeitskräfte kamen dazu (3 BE)."
+        },
+        {
+          "titel": "2) Krise und ihre Härte (12 BE)",
+          "inhalt": "• Ab 1957 verdrängten Erdöl, Erdgas und Importkohle die teure Kohle aus dem Untertagebau (3 BE). • Ab 1974 drückten Überkapazitäten, neue Anbieter und Ersatzstoffe den Stahlpreis (3 BE). • Monostruktur: Bricht die Leitbranche ein, verlieren auch Zulieferer, Handel und Stadtkassen (3 BE). • Es fehlten Mittelstand und lange auch Hochschulen, Subventionen verzögerten den Wandel zusätzlich (3 BE)."
+        },
+        {
+          "titel": "2) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Kette vom Standortvorteil zum Nachteil. Fachbegriffe: Montanindustrie, Verbundwirtschaft, Monostruktur, Substitution, Deindustrialisierung."
+        },
+        {
+          "titel": "3) Veränderte Standortfaktoren (12 BE)",
+          "inhalt": "• Bei der Direktreduktion ersetzt Wasserstoff die Kokskohle, die alte Bindung an die Kohle entfällt (3 BE). • Wichtig wird billiger erneuerbarer Strom, denn Wasserstoff aus Elektrolyse braucht sehr viel davon (3 BE). • M4: Große Betriebe zahlten in Deutschland Anfang 2026 rund 13,8 ct/kWh, in Schweden 9,0 ct/kWh, der Abstand ist aber kleiner geworden (3 BE). • Es bleiben Hafen, Fachkräfte, Werke zur Weiterverarbeitung und nahe Kunden, das spricht für Persistenz (3 BE)."
+        },
+        {
+          "titel": "3) Neue Abhängigkeiten (11 BE)",
+          "inhalt": "• M3: Die Ausschreibung deckt mit 20 000–40 000 t nur etwa 14 bis 28 % des späteren Bedarfs von rund 143 000 t (3 BE). • Bis dahin läuft die Anlage mit mehr Erdgas, das importiert wird und CO₂ verursacht (3 BE). • Wasserstoff wird wohl über Pipelines und Schiffe kommen, damit wechselt die Abhängigkeit von Kohle zu Energieimporten (2 BE). • Eisenerz muss weiter importiert werden, für die Direktreduktion eignen sich besonders hochwertige Erze. Hier hilft das Wissen aus dem Baustein „Ressourcen“ zu Eisenerz, Erdgas und Energiewende (3 BE)."
+        },
+        {
+          "titel": "3) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Was verliert, was gewinnt, was bleibt? Danach die Abhängigkeiten. Fachbegriffe: Direktreduktion, Elektrolyse, Persistenz, Standortfaktor, Rohstoffabhängigkeit."
+        },
+        {
+          "titel": "4) Vergleich mit Nordschweden (10 BE)",
+          "inhalt": "• Energie: Schweden hat günstigeren Strom, in Boden soll der Wasserstoff am Werk entstehen (3 BE). • Rohstoff: Erz liegt in der Region, Duisburg importiert es (2 BE). • Markt und Arbeit: Duisburg hat Kunden, Hafen und erfahrene Beschäftigte, in Nordschweden sind Arbeitskräfte knapp und die Kunden weit weg (3 BE). • Gemeinsam: Beide Projekte sind teuer, verspätet und auf Geldgeber angewiesen (2 BE)."
+        },
+        {
+          "titel": "4) Argumente für die Förderung (4 BE)",
+          "inhalt": "• Sie sichert Industriearbeit und Wissen für Autobau und Maschinenbau. • Bis zu 3,5 Mio. t CO₂ je Jahr lassen sich vermeiden, wenn wirklich genug Wasserstoff da ist. • Eigene Stahlerzeugung macht weniger abhängig vom Weltmarkt. • Der Umbau an einem bestehenden Standort nutzt Hafen, Flächen und Fachkräfte."
+        },
+        {
+          "titel": "4) Argumente dagegen (4 BE)",
+          "inhalt": "• Die Anlage braucht viel Geld, während trotzdem Tausende Stellen wegfallen. • Bleibt Energie teuer, werden Dauersubventionen nötig. • Eine einzelne Branche zu stützen, kann die alte Monostruktur in Duisburg verlängern. • Dortmund zeigt, dass Hochschulen und neue Firmen mehr Beschäftigung bringen können (M2)."
+        },
+        {
+          "titel": "4) Kriterien und mögliches Fazit (7 BE)",
+          "inhalt": "Kriterien: Arbeitsplätze, Klimaschutz, Kosten für den Staat, Unabhängigkeit, Dauerhaftigkeit (3 BE). Mögliches Fazit: Grüner Stahl kann einen Teil der Industrie erhalten, ist aber kein Ersatz für Diversifizierung. Sinnvoll ist die Förderung, wenn sie an Fortschritte beim Wasserstoff gebunden ist und zugleich Bildung und neue Betriebe gestärkt werden (4 BE). Auch ein ablehnendes Urteil ist möglich, zum Beispiel, wenn Roheisen aus Ländern mit billigem Strom importiert und nur in Duisburg weiterverarbeitet wird."
+        },
+        {
+          "titel": "Das unterscheidet eine sehr gute von einer guten Antwort",
+          "inhalt": "• Sie erkennt, dass die meisten Stahljobs durch Produktivität wegfielen, eine neue Anlage bringt sie nicht zurück. • Sie vergleicht den ausgeschriebenen Wasserstoff mit dem Bedarf. • Sie unterscheidet zwischen dem Erhalt einer Branche und dem Wandel einer Region."
+        }
+      ],
+      "ergebnis": "1) Produktion bis 2020 um ein Fünftel, Beschäftigung um gut 70 % gesunken, Dortmund stärker tertiärisiert als Duisburg; 2) Kohle, Wasserwege und Verbund brachten den Aufstieg, die Monostruktur die Härte der Krise; 3) Energie ersetzt Kohle als wichtigsten Standortfaktor, neue Abhängigkeit von Wasserstoff und Erdgas; 4) Förderung kann helfen, ersetzt aber keine Diversifizierung (begründetes Urteil).",
+      "bild": "erdkunde/ek-w01-ruhrgebiet.svg",
+      "links": [
+        {
+          "titel": "Bundeswirtschaftsministerium: Förderung der Anlage in Duisburg",
+          "url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2023/07/20230720-europaeische-kommission-genehmigt-bislang-groesstes-dekarbonisierungsprojekt-in-deutschland.html"
+        },
+        {
+          "titel": "Rheinpfalz: Start der Anlage verzögert sich",
+          "url": "https://www.rheinpfalz.de/wirtschaft_artikel,-start-einer-produktionsanlage-f%C3%BCr-gr%C3%BCnstahl-verz%C3%B6gert-sich-_arid,5946144.html"
+        },
+        {
+          "titel": "ESG Today: Finanzierung von Stegra",
+          "url": "https://www.esgtoday.com/stegra-completes-1-6-billion-capital-raise-to-build-largest-green-steel-plant-in-europe/"
+        }
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 4–6, 8–9; Eurostat 2026; Wirtschaftsvereinigung Stahl 2026; thyssenkrupp Steel und Bundeswirtschaftsministerium 2023; Presseberichte 2025 und 2026 zu thyssenkrupp und Stegra (Fachwissen ergänzt)"
+    }
+  ]
+}

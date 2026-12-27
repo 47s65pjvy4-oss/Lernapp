@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 876" width="460" height="876" font-family="Arial, Helvetica, sans-serif"><rect width="460" height="876" fill="#fff"/>
+<text x="10" y="24" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M1  Stahlindustrie in Deutschland</text>
+<text x="10" y="46" text-anchor="start" font-size="11" fill="#555">1980: nur Westdeutschland</text>
+<text x="120" y="68" text-anchor="middle" font-size="12.5" fill="#222" font-weight="bold">Rohstahl in Mio. t</text>
+<text x="340" y="68" text-anchor="middle" font-size="12.5" fill="#222" font-weight="bold">Beschäftigte in Tausend</text>
+<line x1="30" y1="200" x2="205" y2="200" stroke="#888" stroke-width="1"/>
+<rect x="40.0" y="103.6" width="36.0" height="96.4" fill="#1f6fb2"/>
+<text x="58" y="98.64" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">43,8</text>
+<text x="58" y="216" text-anchor="middle" font-size="12" fill="#222">1980</text>
+<rect x="95.0" y="121.5" width="36.0" height="78.5" fill="#1f6fb2"/>
+<text x="113" y="116.46" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">35,7</text>
+<text x="113" y="216" text-anchor="middle" font-size="12" fill="#222">2020</text>
+<rect x="150.0" y="125.0" width="36.0" height="75.0" fill="#1f6fb2"/>
+<text x="168" y="119.98" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">34,1</text>
+<text x="168" y="216" text-anchor="middle" font-size="12" fill="#222">2025</text>
+<line x1="255" y1="200" x2="430" y2="200" stroke="#888" stroke-width="1"/>
+<rect x="279.0" y="104.0" width="36.0" height="96.0" fill="#1f6fb2"/>
+<text x="297" y="99.0" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">288</text>
+<text x="297" y="216" text-anchor="middle" font-size="12" fill="#222">1980</text>
+<rect x="334.0" y="172.3" width="36.0" height="27.7" fill="#1f6fb2"/>
+<text x="352" y="167.33333333333334" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">83</text>
+<text x="352" y="216" text-anchor="middle" font-size="12" fill="#222">2020</text>
+<text x="10" y="238" text-anchor="start" font-size="11" fill="#555">Quellen: Lernzettel S. 6 (1980, 2020); Wirtschaftsvereinigung Stahl (2025, nur Produktion)</text>
+<text x="10" y="276" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M2  Erwerbstätige nach Sektoren (Arbeitsort)</text>
+<rect x="10.0" y="288.0" width="440.0" height="24.0" fill="#e8eef4"/>
+<text x="14" y="304" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">Raum</text>
+<text x="265" y="304" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">insgesamt</text>
+<text x="365" y="304" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">produzierend</text>
+<text x="446" y="304" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">Dienste</text>
+<line x1="10" y1="312" x2="450" y2="312" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="328" text-anchor="start" font-size="12.5" fill="#222">Dortmund 2000</text>
+<text x="265" y="328" text-anchor="end" font-size="12.5" fill="#222">282 000</text>
+<text x="365" y="328" text-anchor="end" font-size="12.5" fill="#222">20,0 %</text>
+<text x="446" y="328" text-anchor="end" font-size="12.5" fill="#222">79,9 %</text>
+<line x1="10" y1="336" x2="450" y2="336" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="352" text-anchor="start" font-size="12.5" fill="#222">Dortmund 2023</text>
+<text x="265" y="352" text-anchor="end" font-size="12.5" fill="#222">346 000</text>
+<text x="365" y="352" text-anchor="end" font-size="12.5" fill="#222">14,2 %</text>
+<text x="446" y="352" text-anchor="end" font-size="12.5" fill="#222">85,7 %</text>
+<line x1="10" y1="360" x2="450" y2="360" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="376" text-anchor="start" font-size="12.5" fill="#222">Duisburg 2000</text>
+<text x="265" y="376" text-anchor="end" font-size="12.5" fill="#222">223 000</text>
+<text x="365" y="376" text-anchor="end" font-size="12.5" fill="#222">28,2 %</text>
+<text x="446" y="376" text-anchor="end" font-size="12.5" fill="#222">71,7 %</text>
+<line x1="10" y1="384" x2="450" y2="384" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="400" text-anchor="start" font-size="12.5" fill="#222">Duisburg 2023</text>
+<text x="265" y="400" text-anchor="end" font-size="12.5" fill="#222">232 000</text>
+<text x="365" y="400" text-anchor="end" font-size="12.5" fill="#222">21,7 %</text>
+<text x="446" y="400" text-anchor="end" font-size="12.5" fill="#222">78,2 %</text>
+<line x1="10" y1="408" x2="450" y2="408" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="424" text-anchor="start" font-size="12.5" fill="#222">Nordrhein-Westfalen 2000</text>
+<text x="265" y="424" text-anchor="end" font-size="12.5" fill="#222">8 619 000</text>
+<text x="365" y="424" text-anchor="end" font-size="12.5" fill="#222">28,3 %</text>
+<text x="446" y="424" text-anchor="end" font-size="12.5" fill="#222">70,7 %</text>
+<line x1="10" y1="432" x2="450" y2="432" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="448" text-anchor="start" font-size="12.5" fill="#222">Nordrhein-Westfalen 2023</text>
+<text x="265" y="448" text-anchor="end" font-size="12.5" fill="#222">9 815 000</text>
+<text x="365" y="448" text-anchor="end" font-size="12.5" fill="#222">21,6 %</text>
+<text x="446" y="448" text-anchor="end" font-size="12.5" fill="#222">77,6 %</text>
+<line x1="10" y1="456" x2="450" y2="456" stroke="#bbb" stroke-width="1"/>
+<text x="10" y="472" text-anchor="start" font-size="11" fill="#555">Quelle: Eurostat 2026 (nama_10r_3empers), Anteile berechnet; Rest: Landwirtschaft</text>
+<text x="10" y="510" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M3  Direktreduktionsanlage in Duisburg</text>
+<rect x="10.0" y="522.0" width="440.0" height="24.0" fill="#e8eef4"/>
+<text x="14" y="538" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">Merkmal</text>
+<text x="446" y="538" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">Wert</text>
+<line x1="10" y1="546" x2="450" y2="546" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="562" text-anchor="start" font-size="12.5" fill="#222">geplante Menge</text>
+<text x="446" y="562" text-anchor="end" font-size="12.5" fill="#222">2,5 Mio. t Eisen je Jahr</text>
+<line x1="10" y1="570" x2="450" y2="570" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="586" text-anchor="start" font-size="12.5" fill="#222">Beginn (früher geplant: 2027)</text>
+<text x="446" y="586" text-anchor="end" font-size="12.5" fill="#222">voraussichtlich 2029</text>
+<line x1="10" y1="594" x2="450" y2="594" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="610" text-anchor="start" font-size="12.5" fill="#222">Wasserstoffbedarf bei vollem Betrieb</text>
+<text x="446" y="610" text-anchor="end" font-size="12.5" fill="#222">rund 143 000 t je Jahr</text>
+<line x1="10" y1="618" x2="450" y2="618" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="634" text-anchor="start" font-size="12.5" fill="#222">Ausschreibung Nov. 2026, Lieferung ab 2031</text>
+<text x="446" y="634" text-anchor="end" font-size="12.5" fill="#222">20 000–40 000 t je Jahr</text>
+<line x1="10" y1="642" x2="450" y2="642" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="658" text-anchor="start" font-size="12.5" fill="#222">mögliche Einsparung</text>
+<text x="446" y="658" text-anchor="end" font-size="12.5" fill="#222">bis 3,5 Mio. t CO₂ je Jahr</text>
+<line x1="10" y1="666" x2="450" y2="666" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="682" text-anchor="start" font-size="12.5" fill="#222">staatliche Förderung</text>
+<text x="446" y="682" text-anchor="end" font-size="12.5" fill="#222">bis zu 2 Mrd. €</text>
+<line x1="10" y1="690" x2="450" y2="690" stroke="#bbb" stroke-width="1"/>
+<text x="10" y="706" text-anchor="start" font-size="11" fill="#555">Quellen: thyssenkrupp Steel und Bundeswirtschaftsministerium 2023; Presse Nov. 2026</text>
+<text x="10" y="744" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M4  Vergleichsraum Schweden</text>
+<rect x="10.0" y="756.0" width="440.0" height="24.0" fill="#e8eef4"/>
+<text x="14" y="772" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">Strompreis für große Betriebe</text>
+<text x="340" y="772" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">Deutschland</text>
+<text x="446" y="772" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">Schweden</text>
+<line x1="10" y1="780" x2="450" y2="780" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="796" text-anchor="start" font-size="12.5" fill="#222">2. Halbjahr 2025</text>
+<text x="340" y="796" text-anchor="end" font-size="12.5" fill="#222">14,4 ct/kWh</text>
+<text x="446" y="796" text-anchor="end" font-size="12.5" fill="#222">7,3 ct/kWh</text>
+<line x1="10" y1="804" x2="450" y2="804" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="820" text-anchor="start" font-size="12.5" fill="#222">1. Halbjahr 2026</text>
+<text x="340" y="820" text-anchor="end" font-size="12.5" fill="#222">13,8 ct/kWh</text>
+<text x="446" y="820" text-anchor="end" font-size="12.5" fill="#222">9,0 ct/kWh</text>
+<line x1="10" y1="828" x2="450" y2="828" stroke="#bbb" stroke-width="1"/>
+<text x="10" y="844" text-anchor="start" font-size="11" fill="#555">Verbrauch 70 000–150 000 MWh je Jahr, ohne Mehrwertsteuer, ganzes Land</text>
+<text x="10" y="858" text-anchor="start" font-size="11" fill="#555">Quelle: Eurostat 2026 (nrg_pc_205)</text>
+</svg>
