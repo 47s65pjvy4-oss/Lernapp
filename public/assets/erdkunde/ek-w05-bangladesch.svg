@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 914" width="460" height="914" font-family="Arial, Helvetica, sans-serif"><rect width="460" height="914" fill="#fff"/>
+<text x="10" y="24" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M1  BIP je Einwohner</text>
+<text x="10" y="44" text-anchor="start" font-size="11" fill="#555">in US-Dollar, laufende Preise</text>
+<line x1="50" y1="216.0" x2="450" y2="216.0" stroke="#ddd" stroke-width="1"/>
+<text x="44" y="220.0" text-anchor="end" font-size="11.5" fill="#222">0</text>
+<line x1="50" y1="156.0" x2="450" y2="156.0" stroke="#ddd" stroke-width="1"/>
+<text x="44" y="160.0" text-anchor="end" font-size="11.5" fill="#222">2 000</text>
+<line x1="50" y1="96.0" x2="450" y2="96.0" stroke="#ddd" stroke-width="1"/>
+<text x="44" y="100.0" text-anchor="end" font-size="11.5" fill="#222">4 000</text>
+<rect x="200.0" y="34.0" width="12.0" height="12.0" fill="#9dc3e6"/>
+<text x="217" y="44" text-anchor="start" font-size="12" fill="#222">Bangladesch</text>
+<rect x="320.0" y="34.0" width="12.0" height="12.0" fill="#1f6fb2"/>
+<text x="337" y="44" text-anchor="start" font-size="12" fill="#222">Vietnam</text>
+<rect x="66.0" y="206.7" width="34.0" height="9.3" fill="#9dc3e6"/>
+<text x="81" y="201.73" text-anchor="middle" font-size="12" fill="#222">309</text>
+<rect x="104.0" y="207.4" width="34.0" height="8.6" fill="#1f6fb2"/>
+<text x="123" y="202.36" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">288</text>
+<text x="102" y="233" text-anchor="middle" font-size="12" fill="#222">1995</text>
+<rect x="164.0" y="201.6" width="34.0" height="14.4" fill="#9dc3e6"/>
+<text x="179" y="196.6" text-anchor="middle" font-size="12" fill="#222">480</text>
+<rect x="202.0" y="194.7" width="34.0" height="21.3" fill="#1f6fb2"/>
+<text x="221" y="189.67000000000002" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">711</text>
+<text x="200" y="233" text-anchor="middle" font-size="12" fill="#222">2005</text>
+<rect x="262.0" y="179.3" width="34.0" height="36.7" fill="#9dc3e6"/>
+<text x="277" y="174.28" text-anchor="middle" font-size="12" fill="#222">1 224</text>
+<rect x="300.0" y="138.7" width="34.0" height="77.3" fill="#1f6fb2"/>
+<text x="319" y="133.66" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">2 578</text>
+<text x="298" y="233" text-anchor="middle" font-size="12" fill="#222">2015</text>
+<rect x="360.0" y="138.1" width="34.0" height="77.9" fill="#9dc3e6"/>
+<text x="375" y="133.09" text-anchor="middle" font-size="12" fill="#222">2 597</text>
+<rect x="398.0" y="64.0" width="34.0" height="152.0" fill="#1f6fb2"/>
+<text x="417" y="59.02000000000001" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">5 066</text>
+<text x="396" y="233" text-anchor="middle" font-size="12" fill="#222">2025</text>
+<text x="10" y="254" text-anchor="start" font-size="11" fill="#555">Quelle: Weltbank, Stand Dezember 2026</text>
+<text x="10" y="294" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M2  Wirtschaftsstruktur</text>
+<rect x="10.0" y="306.0" width="440.0" height="24.0" fill="#e8eef4"/>
+<text x="14" y="322" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">Merkmal</text>
+<text x="388" y="322" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">Bangladesch</text>
+<text x="446" y="322" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">Vietnam</text>
+<line x1="10" y1="330" x2="450" y2="330" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="346" text-anchor="start" font-size="12.5" fill="#222">Exporte in % des BIP 2025</text>
+<text x="388" y="346" text-anchor="end" font-size="12.5" fill="#222">11</text>
+<text x="446" y="346" text-anchor="end" font-size="12.5" fill="#222">98</text>
+<line x1="10" y1="354" x2="450" y2="354" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="370" text-anchor="start" font-size="12.5" fill="#222">ausländische Direktinvestitionen in % des BIP 2025</text>
+<text x="388" y="370" text-anchor="end" font-size="12.5" fill="#222">0,4</text>
+<text x="446" y="370" text-anchor="end" font-size="12.5" fill="#222">4,3</text>
+<line x1="10" y1="378" x2="450" y2="378" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="394" text-anchor="start" font-size="12.5" fill="#222">Industrie (ohne Bau und Energie) in % des BIP 2025</text>
+<text x="388" y="394" text-anchor="end" font-size="12.5" fill="#222">22</text>
+<text x="446" y="394" text-anchor="end" font-size="12.5" fill="#222">25</text>
+<line x1="10" y1="402" x2="450" y2="402" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="418" text-anchor="start" font-size="12.5" fill="#222">Hochtechnik in % der Industrieexporte 2018</text>
+<text x="388" y="418" text-anchor="end" font-size="12.5" fill="#222">0,5</text>
+<text x="446" y="418" text-anchor="end" font-size="12.5" fill="#222">40,8</text>
+<line x1="10" y1="426" x2="450" y2="426" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="442" text-anchor="start" font-size="12.5" fill="#222">Erwerbsbeteiligung der Frauen 2025</text>
+<text x="388" y="442" text-anchor="end" font-size="12.5" fill="#222">39 %</text>
+<text x="446" y="442" text-anchor="end" font-size="12.5" fill="#222">69 %</text>
+<line x1="10" y1="450" x2="450" y2="450" stroke="#bbb" stroke-width="1"/>
+<text x="10" y="466" text-anchor="start" font-size="11" fill="#555">2018 ist das letzte Jahr mit Werten für beide Länder. Quelle: Weltbank, Dezember 2026</text>
+<text x="10" y="506" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M3  Armut</text>
+<text x="10" y="524" text-anchor="start" font-size="11" fill="#555">Anteil der Menschen mit weniger als 4,20 US-$ am Tag (Kaufkraft von 2021)</text>
+<rect x="10.0" y="534.0" width="440.0" height="24.0" fill="#e8eef4"/>
+<text x="14" y="550" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">Land</text>
+<text x="360" y="550" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">2010</text>
+<text x="446" y="550" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">2022</text>
+<line x1="10" y1="558" x2="450" y2="558" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="574" text-anchor="start" font-size="12.5" fill="#222">Bangladesch</text>
+<text x="360" y="574" text-anchor="end" font-size="12.5" fill="#222">52,1 %</text>
+<text x="446" y="574" text-anchor="end" font-size="12.5" fill="#222">20,5 %</text>
+<line x1="10" y1="582" x2="450" y2="582" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="598" text-anchor="start" font-size="12.5" fill="#222">Vietnam</text>
+<text x="360" y="598" text-anchor="end" font-size="12.5" fill="#222">13,7 %</text>
+<text x="446" y="598" text-anchor="end" font-size="12.5" fill="#222">4,2 %</text>
+<line x1="10" y1="606" x2="450" y2="606" stroke="#bbb" stroke-width="1"/>
+<text x="10" y="622" text-anchor="start" font-size="11" fill="#555">Quelle: Weltbank, Dezember 2026</text>
+<text x="10" y="662" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M4  Bekleidung in Bangladesch und Regeln</text>
+<rect x="10.0" y="674.0" width="440.0" height="24.0" fill="#e8eef4"/>
+<text x="14" y="690" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">Merkmal</text>
+<text x="446" y="690" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">Wert</text>
+<line x1="10" y1="698" x2="450" y2="698" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="714" text-anchor="start" font-size="12.5" fill="#222">Anteil der Kleidung am Warenexport 2024/25</text>
+<text x="446" y="714" text-anchor="end" font-size="12.5" fill="#222">rund 81 %</text>
+<line x1="10" y1="722" x2="450" y2="722" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="738" text-anchor="start" font-size="12.5" fill="#222">Mindestlohn der Branche bis Nov. 2026</text>
+<text x="446" y="738" text-anchor="end" font-size="12.5" fill="#222">12 500 Taka im Monat</text>
+<line x1="10" y1="746" x2="450" y2="746" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="762" text-anchor="start" font-size="12.5" fill="#222">neuer Mindestlohn ab Dez. 2026</text>
+<text x="446" y="762" text-anchor="end" font-size="12.5" fill="#222">17 000 Taka im Monat</text>
+<line x1="10" y1="770" x2="450" y2="770" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="786" text-anchor="start" font-size="12.5" fill="#222">Forderung aus der Arbeiterschaft</text>
+<text x="446" y="786" text-anchor="end" font-size="12.5" fill="#222">30 000 Taka oder mehr</text>
+<line x1="10" y1="794" x2="450" y2="794" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="810" text-anchor="start" font-size="12.5" fill="#222">Status als LDC, Zollvorteile</text>
+<text x="446" y="810" text-anchor="end" font-size="12.5" fill="#222">bis November 2029</text>
+<line x1="10" y1="818" x2="450" y2="818" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="834" text-anchor="start" font-size="12.5" fill="#222">deutsches Lieferkettengesetz</text>
+<text x="446" y="834" text-anchor="end" font-size="12.5" fill="#222">ab 1 000 Beschäftigten</text>
+<line x1="10" y1="842" x2="450" y2="842" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="858" text-anchor="start" font-size="12.5" fill="#222">EU-Lieferkettenrichtlinie (ab 2029)</text>
+<text x="446" y="858" text-anchor="end" font-size="12.5" fill="#222">ab 5 000 Beschäftigten</text>
+<line x1="10" y1="866" x2="450" y2="866" stroke="#bbb" stroke-width="1"/>
+<text x="10" y="882" text-anchor="start" font-size="11" fill="#555">LDC = am wenigsten entwickeltes Land laut UN</text>
+<text x="10" y="896" text-anchor="start" font-size="11" fill="#555">Quellen: Exportbehörde EPB, Presse und IHK, Stand Ende 2026</text>
+</svg>
