@@ -80,7 +80,7 @@ export default function Uebersicht() {
   const fach = findeFach(useParams().fach)
   const bereich = useSearchParams()[0].get('bereich')
   if (!fach) return <NichtGefunden />
-  if (bereich === null) return <FachUebersicht fach={fach} />
+  if (bereich === null) return <FachUebersicht key={fach.id} fach={fach} />
   const themen = bausteine(fach).find(([name]) => name === bereich)?.[1]
   if (!themen) return <Navigate to={`/${fach.id}`} replace />
   return <BausteinSeite key={bereich} fach={fach} bereich={bereich} themen={themen} />

@@ -189,7 +189,9 @@ const eintragVarianten: Variants = {
   },
 }
 
-/** Raster, das seine Karten beim ersten Sichtbarwerden gestaffelt einblendet. */
+/** Raster, das seine Karten beim Aufbau gestaffelt einblendet. Bewusst `animate`
+ *  statt `whileInView` mit `once`: Das löst nur einmal aus, danach hinzukommende
+ *  Karten (Fachwechsel, neues Thema, Sync) blieben sonst unsichtbar. */
 export function Karte3DRaster({ children }: { children: ReactNode }) {
   return (
     <motion.ul
@@ -197,8 +199,7 @@ export function Karte3DRaster({ children }: { children: ReactNode }) {
       style={{ perspective: 1500 }}
       variants={rasterVarianten}
       initial="hidden"
-      whileInView="visible"
-      viewport={{ once: true, amount: 0.05 }}
+      animate="visible"
     >
       {children}
     </motion.ul>
