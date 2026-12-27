@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 522" width="460" height="522" font-family="Arial, Helvetica, sans-serif"><rect width="460" height="522" fill="#fff"/>
+<text x="10" y="24" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">Großprojekt: vom Bedarf bis zum Bau</text>
+<text x="75" y="50" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">Schritt</text>
+<text x="268" y="50" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">Was wird entschieden?</text>
+<rect x="72" y="64" width="176" height="46" fill="#fde8ee" rx="8" stroke="#be123c" stroke-width="1.2"/>
+<text x="160" y="92" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">1 Bedarf</text>
+<text x="260" y="84" text-anchor="start" font-size="12.5" fill="#222">Ob: Wird das Projekt</text>
+<text x="260" y="101" text-anchor="start" font-size="12.5" fill="#222">überhaupt gebraucht?</text>
+<polyline points="160,110 160,117" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="160,126 155,117 165,117" fill="#444"/>
+<rect x="72" y="126" width="176" height="46" fill="#fde8ee" rx="8" stroke="#be123c" stroke-width="1.2"/>
+<text x="160" y="154" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">2 Varianten</text>
+<text x="260" y="146" text-anchor="start" font-size="12.5" fill="#222">Wo: Welche Standorte oder</text>
+<text x="260" y="163" text-anchor="start" font-size="12.5" fill="#222">Trassen kommen infrage?</text>
+<polyline points="160,172 160,179" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="160,188 155,179 165,179" fill="#444"/>
+<rect x="72" y="188" width="176" height="46" fill="#fde8ee" rx="8" stroke="#be123c" stroke-width="1.2"/>
+<text x="160" y="208" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">3 Raumverträglichkeit</text>
+<text x="160" y="225" text-anchor="middle" font-size="10.8" fill="#222">früher: Raumordnungsverfahren</text>
+<text x="260" y="208" text-anchor="start" font-size="12.5" fill="#222">Passt es in den Raum?</text>
+<text x="260" y="225" text-anchor="start" font-size="12.5" fill="#222">Empfehlung, keine Genehmigung</text>
+<polyline points="160,234 160,241" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="160,250 155,241 165,241" fill="#444"/>
+<rect x="72" y="250" width="176" height="46" fill="#f9c6d3" rx="8" stroke="#be123c" stroke-width="1.2"/>
+<text x="160" y="270" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">4 Planfeststellung</text>
+<text x="160" y="287" text-anchor="middle" font-size="12" fill="#222">= Genehmigung</text>
+<text x="260" y="270" text-anchor="start" font-size="12.5" fill="#222">Wie: Lage, Lärmschutz, Aus-</text>
+<text x="260" y="287" text-anchor="start" font-size="12.5" fill="#222">gleich. Mit UVP und Einwänden</text>
+<polyline points="160,296 160,303" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="160,312 155,303 165,303" fill="#444"/>
+<rect x="72" y="312" width="176" height="46" fill="#fde8ee" rx="8" stroke="#be123c" stroke-width="1.2"/>
+<text x="160" y="340" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">5 Klage möglich</text>
+<text x="260" y="332" text-anchor="start" font-size="12.5" fill="#222">Gericht prüft Fehler,</text>
+<text x="260" y="349" text-anchor="start" font-size="12.5" fill="#222">plant aber nicht selbst</text>
+<polyline points="160,358 160,365" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="160,374 155,365 165,365" fill="#444"/>
+<rect x="72" y="374" width="176" height="46" fill="#fde8ee" rx="8" stroke="#be123c" stroke-width="1.2"/>
+<text x="160" y="402" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">6 Bau und Kontrolle</text>
+<text x="260" y="394" text-anchor="start" font-size="12.5" fill="#222">Auflagen einhalten,</text>
+<text x="260" y="411" text-anchor="start" font-size="12.5" fill="#222">Folgen messen</text>
+<polygon points="14,64 58,64 39,420 33,420" fill="#cfe0f0" stroke="#1f5f99" stroke-width="1"/>
+<text x="36" y="84" text-anchor="middle" font-size="11.5" fill="#1f5f99" font-weight="bold">viel</text>
+<text x="36" y="98" text-anchor="middle" font-size="11.5" fill="#1f5f99" font-weight="bold">Spiel-</text>
+<text x="36" y="112" text-anchor="middle" font-size="11.5" fill="#1f5f99" font-weight="bold">raum</text>
+<text x="36" y="436" text-anchor="middle" font-size="11.5" fill="#1f5f99" font-weight="bold">wenig</text>
+<text x="10" y="458" text-anchor="start" font-size="12" fill="#222">Blauer Keil: Am Anfang ist noch fast alles offen, aber wenige bemerken das</text>
+<text x="10" y="474" text-anchor="start" font-size="12" fill="#222">Projekt. Am Ende ist der Protest groß und kaum noch etwas änderbar.</text>
+<text x="10" y="492" text-anchor="start" font-size="11.5" fill="#555">Vereinfacht. UVP = Umweltverträglichkeitsprüfung. Schritt 3 entfällt seit Juli</text>
+<text x="10" y="507" text-anchor="start" font-size="11.5" fill="#555">2026 meist bei Bundesstraßen und Bahnstrecken des Bundes.</text>
+</svg>

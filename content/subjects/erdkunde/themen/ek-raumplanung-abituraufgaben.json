@@ -1,0 +1,159 @@
+{
+  "id": "ek-raumplanung-abituraufgaben",
+  "titel": "Raumbeispiele im Abiturstil: Raumplanung",
+  "bereich": "Raumplanung",
+  "baustein": "pflicht",
+  "karten": [],
+  "aufgaben": [
+    {
+      "id": "ek-raumplanung-abituraufgaben-a01",
+      "titel": "Fehmarnbeltquerung: Europas Abkürzung, Fehmarns Last?",
+      "aufgabe": "Leitfrage: Rechtfertigt der europäische Nutzen der Fehmarnbeltquerung die Belastungen vor Ort?\n\nDer Raum: Der Fehmarnbelt ist eine rund 18 km breite Meerenge zwischen der deutschen Insel Fehmarn und der dänischen Insel Lolland. Heute verbindet eine Fähre beide Seiten. Ein Tunnel für Autobahn und Bahn soll Hamburg und Kopenhagen näher zusammenbringen und eine Lücke im Transeuropäischen Verkehrsnetz schließen. Fehmarn ist dünn besiedelt und lebt vor allem vom Tourismus. Beide Küstenregionen liegen weit entfernt von den großen Zentren.\n\nMaterialien:\nM1: Lage und Verkehrswege (vereinfachte Kartenskizze)\nM2: Vom Plan zum Bau\nM3: Reisezeit und Kosten\nM4: Die Insel Fehmarn und die Baustelle\nM5: Stimmen zum Projekt (fiktiv)\n\nAufgaben:\n1 Beschreiben Sie die Lage der Querung (M1) und den Ablauf des Projekts (M2). (8 BE)\n2 Erläutern Sie, warum die Planung so lange dauert. Gehen Sie auf Planungsebenen, Prüfverfahren und Beteiligung ein (M2, M4). (20 BE)\n3 Analysieren Sie die räumlichen Wirkungen der Querung auf europäischer, regionaler und lokaler Ebene (M1, M3, M4). Beziehen Sie Ihr Wissen aus dem Baustein „Wirtschaft“ ein. (23 BE)\n4 Vergleichen Sie die Positionen der Beteiligten (M5) und beurteilen Sie, ob der europäische Nutzen die Belastungen vor Ort rechtfertigt. (25 BE)",
+      "schwierigkeit": 3,
+      "schritte": [
+        {
+          "titel": "1) Lage und Ablauf beschreiben (8 BE)",
+          "inhalt": "• M1: Der Tunnel führt rund 18 km von Fehmarn nach Rødby auf Lolland und liegt auf der Linie Hamburg–Lübeck–Kopenhagen (2 BE). • M1: Güterzüge fahren heute über Flensburg und Odense, das sind rund 160 km mehr (2 BE). • M2: Auf Zustimmung (1999) und Staatsvertrag (2008) folgen der Wechsel von der Brücke zum Tunnel, das Raumordnungsverfahren für die Bahnstrecke (2014) und die Planfeststellung (2019) (2 BE). • M2: Nach dem Urteil von 2020 wird gebaut, aus der Eröffnung 2029 wird frühestens 2031. Vom Staatsvertrag bis dahin vergehen mindestens 23 Jahre (2 BE)."
+        },
+        {
+          "titel": "1) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: erst der Raum, dann die Zeit. Fasse M2 in Phasen zusammen (Entscheidung, Prüfung, Streit, Bau), statt jede Zeile abzuschreiben. Fachbegriffe: Transeuropäisches Verkehrsnetz, Hinterlandanbindung, Planfeststellung. Nenne die Vereinfachung der Karte."
+        },
+        {
+          "titel": "2) Viele Ebenen, zwei Staaten (10 BE)",
+          "inhalt": "• International: Zwei Staaten müssen einen Vertrag schließen und haben eigenes Planungsrecht (3 BE). • Geteilte Verantwortung: Dänemark baut die Querung, Deutschland die Zufahrten. Verzögert sich ein Teil, verliert der andere an Wert (3 BE). • Bund, Land, Gemeinden: Die Bahnstrecke dient einem überörtlichen Ziel, berührt aber die Planung vieler Orte. Das Gegenstromprinzip verlangt, sie anzuhören (2 BE). • Technik: Der Wechsel von der Brücke zum Tunnel machte neue Unterlagen nötig (2 BE)."
+        },
+        {
+          "titel": "2) Prüfung und Beteiligung (10 BE)",
+          "inhalt": "• Raumordnungsverfahren (heute Raumverträglichkeitsprüfung): prüft Trassen, bindet aber nicht. Die Genehmigung folgt erst mit der Planfeststellung (3 BE). • Umwelt: Riffe, Meerestiere und Haselmaus verlangen eine Umweltverträglichkeitsprüfung und Ausgleich (2 BE). • Beteiligung: Über 12 000 Einwendungen mussten bearbeitet werden, danach entschied das Gericht über die Klagen (3 BE). • Die Zeit war nicht nur verloren: Orte an der Strecke erreichten, dass Güterzüge erst nach dem Bau des Lärmschutzes fahren (2 BE)."
+        },
+        {
+          "titel": "2) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: nach Ursachen ordnen, nicht nach Jahren. Fachbegriffe: Gegenstromprinzip, Planungshoheit, UVP, Träger öffentlicher Belange. Rechtsstand: Seit Juli 2026 entfällt die Raumverträglichkeitsprüfung bei Schienenwegen des Bundes in der Regel, 2014 war sie noch üblich."
+        },
+        {
+          "titel": "3) Europäische und regionale Ebene (11 BE)",
+          "inhalt": "• Zeit: Hamburg–Kopenhagen halbiert sich von rund 5 auf 2,5 Stunden, ein Zeitgewinn von 50 % (2 BE). • Güter: Der Wegfall von 160 km Umweg macht die Bahn billiger und schneller, das passt zu weltweiter Arbeitsteilung und Just-in-time-Lieferung (3 BE). • Wachstum: Hamburg und Kopenhagen können Arbeits- und Forschungsmärkte enger verknüpfen, es entstehen Fühlungsvorteile (2 BE). • Engpass: Der Tunnel am Fehmarnsund ist erst „bis 2035“ geplant, bis dahin bleibt der Bahnnutzen begrenzt (2 BE). • Kosten: Die Schätzung für die deutsche Bahnanbindung stieg von 3,5 auf 10,7 Mrd. €, also auf rund das Dreifache (+206 %). Sie übersteigt damit den Tunnel mit rund 7 Mrd. € (2 BE)."
+        },
+        {
+          "titel": "3) Lokale Ebene und Verknüpfung mit „Wirtschaft“ (12 BE)",
+          "inhalt": "• Bauzeit: Baustelle, Lärm und Verkehr treffen eine Insel mit 13 200 Einwohnern, deren wichtigster Standortfaktor die Landschaft ist (3 BE). • Tourismus: Bessere Erreichbarkeit kann Gäste aus Dänemark bringen, Lärm und Güterzüge können andere vertreiben (3 BE). • Arbeitsplätze: Der Fährverkehr verliert Kunden, Logistik kann gewinnen. Fachkräfte lassen sich aber nicht einfach austauschen, das ist Strukturwandel im Kleinen (3 BE). • Entleerung: Ohne eigene Angebote wird Fehmarn zum Transitraum, denn Wachstum entsteht dann an den Enden der Achse. Das sind Entzugseffekte statt Ausbreitungseffekte (3 BE)."
+        },
+        {
+          "titel": "3) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: vom großen zum kleinen Maßstab. Zwischenfazit: Der Nutzen wächst mit der Entfernung, die Last mit der Nähe. Fachbegriffe: Standortfaktor, Entwicklungsachse, Wachstumspol, Transitraum. Die 12 000 Kfz und 111 Züge am Tag sind Prognosen, die Preisstände der Kosten können verschieden sein."
+        },
+        {
+          "titel": "4) Vergleich der Positionen (8 BE)",
+          "inhalt": "• Land und Spedition wollen die Verbindung. Die Spediteurin knüpft den Nutzen aber an fertige Gleise (2 BE). • Stadtrat und Vermieter sehen die Last vor Ort, der eine fragt nach Arbeit, der andere fürchtet um die Ruhe (2 BE). • Der Umweltverband bezweifelt den Ausgleich, solange ihn niemand über Jahre gemessen hat (2 BE). • Der Mitarbeiter der Fähre verliert womöglich direkt. Gemeinsam ist den Kritikern: Sie tragen Risiken, über die andere entscheiden (2 BE)."
+        },
+        {
+          "titel": "4) Argumente für das Projekt (5 BE)",
+          "inhalt": "• Die Reisezeit halbiert sich, Güterzüge sparen 160 km (2 BE). • Die Bahn kann Flüge und Lkw ersetzen, wenn die Anbindung stimmt (1 BE). • Zwei Randregionen rücken an die Achse der Metropolen (1 BE). • Den Tunnel finanziert Dänemark über Kredite und Maut, nicht der deutsche Haushalt (1 BE)."
+        },
+        {
+          "titel": "4) Argumente gegen das Projekt (5 BE)",
+          "inhalt": "• Die deutsche Anbindung kostet nach neuer Schätzung 10,7 Mrd. €, dieses Geld fehlt anderen Strecken (2 BE). • Riffe und Lebensräume werden zerstört. Die Angabe zum Ersatzriff mit 42 ha stammt vom Bauherrn selbst (1 BE). • Tourismus und Fährverkehr auf Fehmarn tragen das Risiko (1 BE). • Verkehrsprognosen sind unsicher, und bessere Straßen können zusätzlichen Autoverkehr erzeugen (1 BE)."
+        },
+        {
+          "titel": "4) Kriterien und mögliches Fazit (7 BE)",
+          "inhalt": "Kriterien: Nutzen für Europa, Kosten, Umwelt, faire Verteilung, Beteiligung, Umkehrbarkeit (3 BE). Mögliches Fazit: Der Nutzen ist groß genug, um das Projekt zu rechtfertigen, aber nur unter Bedingungen. Die Bahnanbindung muss fertig werden, der Lärmschutz vor den Güterzügen stehen, das Riff dauerhaft überprüft werden und Fehmarn Hilfe beim Wandel bekommen (4 BE). Ein ablehnendes Urteil ist möglich, wenn du Kosten und Meeresschutz stärker gewichtest. Weil längst gebaut wird, geht es heute aber eher um das Wie als um das Ob."
+        },
+        {
+          "titel": "Das unterscheidet eine sehr gute von einer guten Antwort",
+          "inhalt": "• Sie trennt die Ebenen: Dasselbe Projekt kann europäisch sinnvoll und lokal nachteilig sein. • Sie prüft Interessen hinter Quellen, etwa beim Bauherrn. • Sie erkennt, dass Tunnel und Anbindung nur zusammen wirken. • Sie urteilt mit Bedingungen statt mit einem bloßen Ja oder Nein."
+        }
+      ],
+      "ergebnis": "1) 18 km Tunnel auf der Achse Hamburg–Kopenhagen, vom Staatsvertrag 2008 bis zur Eröffnung frühestens 2031; 2) zwei Staaten, mehrere Ebenen, Umweltprüfung, über 12 000 Einwendungen und Klagen; 3) großer Zeitgewinn für Europa, Risiken für Tourismus, Fähre und Natur auf Fehmarn, deutsche Anbindung mit 10,7 Mrd. € teurer als der Tunnel; 4) vertretbar, wenn Bahnanbindung, Lärmschutz, Naturausgleich und Hilfe für die Insel gesichert sind (begründetes Urteil).",
+      "bild": "erdkunde/ek-r01-fehmarnbelt.svg",
+      "links": [
+        {
+          "titel": "Wikipedia: Fehmarnbelttunnel",
+          "url": "https://de.wikipedia.org/wiki/Fehmarnbelttunnel"
+        },
+        {
+          "titel": "Raumordnungsgesetz, § 15 und § 16",
+          "url": "https://www.gesetze-im-internet.de/rog_2008/__15.html"
+        }
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 7, 10–11; Destatis, Wikipedia und Presseberichte, abgerufen im Dezember 2026 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-raumplanung-abituraufgaben-a02",
+      "titel": "FOC Montabaur: Magnet an der Autobahn oder Gefahr für die Innenstädte?",
+      "aufgabe": "Leitfrage: War es richtig, das Factory Outlet Center in Montabaur wachsen zu lassen?\n\nDer Raum: Montabaur liegt im Westerwald in Rheinland-Pfalz, etwa auf halbem Weg zwischen Koblenz und Limburg. Die Stadt hat rund 15 000 Einwohner, einen Anschluss an die A3 und einen ICE-Bahnhof an der Strecke Köln–Rhein/Main. Direkt am Bahnhof eröffnete 2015 ein Factory Outlet Center (FOC), in dem Hersteller Markenware mit Rabatt verkaufen. Limburg gehört bereits zu Hessen. Seit 2026 wird das FOC erweitert.\n\nMaterialien:\nM1: Lage des FOC (vereinfachte Kartenskizze)\nM2: Städte im Einzugsgebiet\nM3: Das FOC in Zahlen\nM4: Regeln der Landesplanung und Verfahren\nM5: Stimmen zur Erweiterung (fiktiv)\n\nAufgaben:\n1 Beschreiben Sie die Lage des FOC (M1) und seine Entwicklung (M3). (8 BE)\n2 Erläutern Sie, warum die Landesplanung großen Einzelhandel steuert und wie sie im Fall Montabaur vorgegangen ist (M2, M4). (20 BE)\n3 Analysieren Sie mögliche Folgen der Erweiterung für Montabaur, die Nachbarstädte und die Umwelt (M1 bis M3). Beziehen Sie Ihr Wissen aus dem Baustein „Stadt und Land“ ein. (23 BE)\n4 Vergleichen Sie die Möglichkeiten Ablehnung, Genehmigung wie beantragt (21 800 m²) und Genehmigung mit Auflagen (19 800 m²). Beurteilen Sie die Entscheidung des Landes (M3 bis M5). (25 BE)",
+      "schwierigkeit": 3,
+      "schritte": [
+        {
+          "titel": "1) Lage und Entwicklung beschreiben (8 BE)",
+          "inhalt": "• M1: Das FOC liegt am ICE-Bahnhof von Montabaur nahe der A3, zwischen Koblenz im Westen und Limburg im Osten (2 BE). • M1: Koblenz und Limburg sind jeweils unter 20 km Luftlinie entfernt, die Grenze zu Hessen ist nah (2 BE). • M3: 2015 eröffnete es mit 10 000 m² und über 60 Geschäften, 2016 kamen 1,3 Mio. Besucher (2 BE). • M3: Beantragt waren 21 800 m², genehmigt wurden 19 800 m². Das ist fast eine Verdopplung (+98 %) (2 BE)."
+        },
+        {
+          "titel": "1) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Lage im Großraum, Verkehrsanbindung, dann Größe und Entwicklung. Fachbegriffe: großflächiger Einzelhandel, Verkaufsfläche, Einzugsgebiet, Verkehrsgunst. Bleibe beim Beschreiben und bewerte noch nicht."
+        },
+        {
+          "titel": "2) Warum gesteuert wird (9 BE)",
+          "inhalt": "• Zentrale Orte sollen ihr Umland erreichbar versorgen. Zieht ein Standort zu viel Kaufkraft ab, verlieren andere ihre Funktion (3 BE). • Gemeinden konkurrieren um Steuern und Arbeit. Montabaur gewinnt, die Verluste entstehen in Nachbarstädten, deshalb braucht es eine überörtliche Instanz (3 BE). • Regeln im LEP IV: große Flächen nur in Zentren passender Stufe, Innenstadtwaren in zentrale Lagen, keine wesentliche Beeinträchtigung der Nachbarn (3 BE)."
+        },
+        {
+          "titel": "2) Anwendung auf Montabaur (11 BE)",
+          "inhalt": "• Zentralität: Montabaur ist Mittelzentrum, Flächen über 2 000 m² sind dort grundsätzlich möglich (2 BE). • Integration: Markenkleidung ist typische Innenstadtware, das FOC liegt aber am Bahnhof und nicht im Zentrum. Deshalb war eine Zielabweichung nötig (3 BE). • Beeinträchtigung: Das Land begrenzte Fläche und Sortiment, 2024 auf 19 800 m², davon höchstens 16 500 m² Bekleidung. Das sind gut 83 % (3 BE). • Gericht 2009: Die Klagen der Nachbarstädte waren unzulässig, weil die Regel zur Integration ihnen kein eigenes Klagerecht gibt. Über die Verträglichkeit des FOC sagt das Urteil nichts (3 BE)."
+        },
+        {
+          "titel": "2) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Problem, Regel, Anwendung. Fachbegriffe: Zielabweichungsverfahren, Mittelzentrum, Oberzentrum, Raumordnungsverfahren (heute Raumverträglichkeitsprüfung). Typischer Fehler: Die Begrenzung auf 10 000 m² stammt vom Land, nicht vom Bundesverwaltungsgericht."
+        },
+        {
+          "titel": "3) Montabaur und das Einzugsgebiet (11 BE)",
+          "inhalt": "• Größenverhältnis: 1,3 Mio. Besucher auf 14 884 Einwohner sind rund 87 je Einwohner. Das FOC lebt also von auswärtiger Kaufkraft (3 BE). • Arbeitsplätze: 350 auf 10 000 m² sind 35 je 1 000 m². Bei gleicher Dichte brächten 9 800 m² rund 340 zusätzliche Stellen. Das ist eine Obergrenze, denn Personal wächst selten im selben Maß (3 BE). • Verkehr: Zu 3 800 Kfz je Verkaufstag kommen weitere hinzu, trotz ICE-Bahnhof reisen viele mit dem Auto an (2 BE). • Altstadt: Sie gewinnt nur, wenn Gäste den Weg vom FOC in die Stadt finden, sonst entsteht eine Insel an der Autobahn (3 BE)."
+        },
+        {
+          "titel": "3) Nachbarstädte, Umwelt und Verknüpfung mit „Stadt und Land“ (12 BE)",
+          "inhalt": "• Betroffenheit: Koblenz ist mit 113 378 Einwohnern groß und vielseitig, das kleine Diez mit 11 428 trifft ein geschlossenes Modegeschäft eher härter (3 BE). • Kernstadt und Umland: Wie bei der Suburbanisierung wandert eine Nutzung an den gut erreichbaren Rand, während die Kernstadt Theater und Kliniken für alle weiterbezahlt (3 BE). • Abwärtsspirale: Weniger Kunden führen zu Leerstand, der senkt die Attraktivität weiter. Onlinehandel wirkt aber in dieselbe Richtung, das FOC ist nicht die einzige Ursache (3 BE). • Umwelt: mehr Autoverkehr, Parkflächen und Versiegelung widersprechen dem Leitbild der kompakten Stadt mit kurzen Wegen (3 BE)."
+        },
+        {
+          "titel": "3) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Montabaur, Nachbarstädte, Umwelt, dann ein Zwischenfazit zu Gewinnern und Verlierern. Fachbegriffe: Kaufkraftabfluss, Umsatzverlagerung, induzierter Verkehr, Kernstadt und Umland. Grenze des Materials: M1 bis M3 nennen keine Umsätze der Nachbarstädte, ein Schaden lässt sich damit nicht beweisen."
+        },
+        {
+          "titel": "4) Vergleich der drei Möglichkeiten (9 BE)",
+          "inhalt": "• Ablehnung: schützt die Innenstädte und spart Verkehr. Montabaur verliert aber Entwicklung, und Kunden könnten zu anderen Outlets oder ins Internet ausweichen (3 BE). • Wie beantragt: größter Vorteil für Betreiber und Stadt, höchstes Risiko für die Nachbarn und kaum Steuerung (3 BE). • Mit Auflagen: 2 000 m² oder gut 9 % weniger als beantragt und Grenzen je Sortiment. Ein Kompromiss, der Wachstum erlaubt, aber überwacht werden muss (3 BE)."
+        },
+        {
+          "titel": "4) Argumente für die Entscheidung (5 BE)",
+          "inhalt": "• Das Land prüfte überörtlich, statt den Fall Montabaur oder den Nachbarn allein zu überlassen (2 BE). • Der Standort hat Autobahn und ICE und entwickelt eine Lage weiter, die es schon gibt (1 BE). • Arbeitsplätze und Bekanntheit stärken eine Stadt im ländlichen Westerwald (1 BE). • Koblenz verzichtete 2026 auf eine Klage gegen den Bebauungsplan. Das kann auch an geringen Erfolgsaussichten liegen, Zustimmung ist es nicht (1 BE)."
+        },
+        {
+          "titel": "4) Argumente gegen die Entscheidung (4 BE)",
+          "inhalt": "• Trotz Auflagen verdoppelt sich die Fläche fast, die Kürzung gegenüber dem Antrag ist klein (1 BE). • Zweimal vom Ziel der Integration abzuweichen schwächt dessen Glaubwürdigkeit (1 BE). • Der Handel in kleineren Nachbarstädten steht schon durch den Onlinehandel unter Druck (1 BE). • Ein Ziel für Einkaufsfahrten bis 90 Minuten passt schlecht zum Klimaschutz (1 BE)."
+        },
+        {
+          "titel": "4) Kriterien und mögliches Fazit (7 BE)",
+          "inhalt": "Kriterien: Versorgung der Bevölkerung, Schutz der Innenstädte, Arbeitsplätze, Verkehr und Klima, Gleichbehandlung der Gemeinden (3 BE). Mögliches Fazit: Die Genehmigung mit Auflagen ist vertretbar, weil sie Interessen abwägt und den Standort nicht ungebremst wachsen lässt. Überzeugend wird sie erst, wenn Umsätze und Leerstände in den Nachbarstädten regelmäßig geprüft, Busse und Bahn verbessert und weitere Erweiterungen ausgeschlossen werden (4 BE). Ein ablehnendes Urteil ist ebenso möglich, wenn du die Glaubwürdigkeit der Landesplanung und den Schutz kleiner Zentren stärker gewichtest."
+        },
+        {
+          "titel": "Das unterscheidet eine sehr gute von einer guten Antwort",
+          "inhalt": "• Sie unterscheidet das Klagerecht der Städte von der Frage, ob ihnen Schaden entsteht. • Sie benennt fehlende Daten, statt den Kaufkraftabfluss einfach zu behaupten. • Sie erkennt, dass große und kleine Nachbarn verschieden betroffen sind. • Sie prüft, wer in M5 welches Interesse hat."
+        }
+      ],
+      "ergebnis": "1) Verkehrsgünstige Lage an A3 und ICE, Verkaufsfläche von 10 000 auf 19 800 m²; 2) das Land schützt zentrale Orte, ließ aber Abweichungen mit Auflagen zu; 3) Stellen und Besucher für Montabaur, Risiken für den Modehandel der Nachbarn und mehr Autoverkehr, ein Schaden ist mit dem Material nicht bewiesen; 4) Genehmigung mit Auflagen vertretbar, wenn Folgen überprüft und weitere Erweiterungen begrenzt werden (begründetes Urteil).",
+      "bild": "erdkunde/ek-r02-montabaur.svg",
+      "links": [
+        {
+          "titel": "Stadt Koblenz: Beteiligung zum FOC Montabaur",
+          "url": "https://www.koblenz.de/umwelt-und-planung/stadtplanung/beteiligung-foc-montabaur/"
+        },
+        {
+          "titel": "Land Rheinland-Pfalz: Landesentwicklungsprogramm",
+          "url": "https://mwtek.rlp.de/themen/raumentwicklung-in-rheinland-pfalz/landesentwicklungsprogramm"
+        },
+        {
+          "titel": "Bundesverwaltungsgericht: Verfahren 4 C 3.09",
+          "url": "https://www.bverwg.de/4C3.09"
+        }
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 6, 8, 12–13, 17; Destatis, LEP IV, SGD Nord und Presseberichte, abgerufen im Dezember 2026 (Fachwissen ergänzt)"
+    }
+  ]
+}

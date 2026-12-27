@@ -21,7 +21,7 @@
 
 ## Umfang und Arbeitsweise
 
-- Höchstens 20 Karten pro Thema und etwa 205 pro Fach. Vokabelkarten extra, höchstens 25 pro Thema.
+- Höchstens 20 Karten pro Thema und etwa 230 pro Fach. Vokabelkarten extra, höchstens 25 pro Thema.
 - Aufgaben kommen in ein eigenes Thema "Aufgaben im Abiturstil" pro Baustein.
 - Noch offen: Bausteine, Pflichtthemen und Prüfungsformat, sie kommen aus meinen Unterlagen.
 - Sparsam arbeiten: nur die angegebenen Seiten lesen, keine Unteragenten, build einmal pro Thema,
@@ -180,3 +180,47 @@ Korrekturen gegenüber dem Lernzettel:
 - S. 44: Neuere Werte am Neckartor: 31 (2024) und 34 µg/m³ NO₂ (2025). Die Station ist wegen Bauarbeiten umgezogen.
 - Nicht verwendet: Immobilienpreise in Altstadt-Lehel (S. 24, unplausibel niedrig für diese Lage), Einwohner im Perlflussdelta (S. 4),
   Abflusskurven (S. 35), Projektion für Köln (S. 38, ohne Ausgangswert), Ressourcenanteil der Städte (S. 39).
+
+## Baustein "Raumplanung"
+
+- `bereich` ist bei allen Themen genau `Raumplanung`. Grundlage: `Erdkunde_Lernzettel_Raumplanung_komplett.pdf` (Buchkapitel 8).
+  Seitenangaben meinen die PDF-Seiten 1–17, nicht die Fußzeilen (Kapitel 8.2 beginnt auf PDF-Seite 6, 8.3 auf Seite 12).
+- Höchstens 8 Karten pro Unterthema, zusammen etwa 25. Schwerpunkt sind Begründungen, Fallbeispiele und Zielkonflikte,
+  keine Zuständigkeitslisten.
+
+| Thema | Seiten | Raumbeispiel |
+|---|---|---|
+| `ek27-planung-grundlagen` | 1–2, 6, 15 | keins |
+| `ek28-bund-eu-foerderung` | 3, 7, 9–10, 13–15, 17 | Nationalpark Hunsrück-Hochwald (keine eigene Aufgabe) |
+| `ek29-land-region-gemeinde` | 4–6, 8–9, 12–13, 15–16 | Berlin und Brandenburg (keine eigene Aufgabe) |
+| `ek30-grossprojekte` | 3, 7, 9, 11 | Flughafen BER (keine eigene Aufgabe) |
+| `ek-raumplanung-abituraufgaben` | 6–8, 10–13, 17 | `a01` Fehmarnbeltquerung, `a02` FOC Montabaur |
+
+- Aufgaben: vier Teilaufgaben mit 8, 20, 23 und 25 Punkten (zusammen 76). `a01` verknüpft mit "Wirtschaft",
+  `a02` mit "Stadt und Land". Stimmen von Beteiligten sind als fiktiv gekennzeichnet.
+- `a01` ist nicht der BER, weil der Lernzettel die Fehmarnbeltquerung viel ausführlicher behandelt.
+- Nicht wiederholt, weil schon vorhanden: Schrumpfungsspirale, Flächenverbrauch und Leerstand im Ortskern (`ek25`),
+  Kaltluft und Nachverdichtung (`ek26`), Standorte von Läden (`ek12`), Handel am Stadtrand (`ek13`).
+- Rechtsstand: Dezember 2026. Ergänztes Fachwissen und recherchierte Daten: `quelle` endet auf "(Fachwissen ergänzt)".
+- In Rheinland-Pfalz gilt das LEP IV (2008, vier Teilfortschreibungen, zuletzt 2023), das LEP 5 ist in Arbeit.
+  Die Seiten zur Landesplanung stehen beim Ministerium für Wirtschaft, Tourismus, Energie und Klima.
+
+Korrekturen gegenüber dem Lernzettel:
+
+- S. 6: Der Bund hat kein verbindliches Raumordnungsprogramm für das ganze Land. Er setzt Grundsätze und Leitbilder,
+  Pläne macht er nur für Teilbereiche (z. B. Meeresgebiete, Hochwasserschutz).
+- S. 6: Die Investitionen von Krankenhäusern fördern vor allem die Länder, nicht der Bund. Maßstäbe von Regionalplänen
+  sind je nach Land verschieden, 1 : 25 000 ist keine feste Regel.
+- S. 7: Es fehlt, dass die Raumordnung seit 2006 zur konkurrierenden Gesetzgebung gehört und die Länder abweichen dürfen
+  (Art. 72 Abs. 3 GG).
+- S. 7: Für Bundesstraßen, Bundeswasserstraßen und Schienenwege des Bundes entfällt die Raumverträglichkeitsprüfung
+  in der Regel (§ 16 Abs. 2 ROG, für Verfahren ab 29. Juli 2026). ICE-Strecke und Autobahn passen als Beispiele nur noch für ältere Verfahren.
+- S. 8: Die Regionalplanung genehmigt keine Bauleitpläne, sie gibt Ziele vor und nimmt Stellung.
+- S. 9: Der Kohäsionsfonds geht nur an Mitgliedstaaten mit niedrigem Nationaleinkommen, nicht an Deutschland.
+- S. 10: Die sechs INTERREG-Räume sind nur die transnationalen, dazu kommen Programme direkt an der Grenze.
+- S. 11: Die deutsche Bahnanbindung des Fehmarnbelttunnels wurde 2026 auf 10,7 Mrd. € geschätzt (Buch 0,8 bis 3).
+  Die Eröffnung des Tunnels wird um 2031 erwartet.
+- S. 13: Die Klagen gegen das FOC Montabaur waren 2009 unzulässig, über einen Schaden für die Nachbarstädte wurde nicht entschieden.
+  Die Grenze von 10 000 m² stammt vom Land, nicht vom Gericht.
+- Nicht verwendet: Summen der EU-Förderung (S. 9–10, Preisstand unklar), Gütermengen (S. 11, Einheit unklar),
+  Hauspreise bei Berlin (S. 4, von 2019), Einwohnerrichtwerte der zentralen Orte (S. 13, je Land verschieden).
