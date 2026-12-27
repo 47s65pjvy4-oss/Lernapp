@@ -19,6 +19,7 @@ import {
   Globe,
   Layers,
   Microscope,
+  Pickaxe,
   Recycle,
   Scissors,
   Sprout,
@@ -77,6 +78,7 @@ const OPTIK: Record<string, [Sachgebiet, LucideIcon]> = {
   'ek3-agrarhandel': [RES, Globe],
   'ek4-zukunft-landwirtschaft': [RES, Sprout],
   'ek5-fossile-rohstoffe': [RES, Fuel],
+  'ek6-metalle-syndrome': [RES, Pickaxe],
 }
 
 export function themenOptik(id: string, bereich: string): { sachgebiet: Sachgebiet; Icon: LucideIcon } {
