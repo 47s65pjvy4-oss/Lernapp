@@ -81,6 +81,7 @@ const OPTIK: Record<string, [Sachgebiet, LucideIcon]> = {
   'ek5-fossile-rohstoffe': [RES, Fuel],
   'ek6-metalle-syndrome': [RES, Pickaxe],
   'ek7-energie': [RES, Wind],
+  'ek-ressourcen-abituraufgaben': [RES, ClipboardList],
 }
 
 export function themenOptik(id: string, bereich: string): { sachgebiet: Sachgebiet; Icon: LucideIcon } {
