@@ -24,6 +24,7 @@ import {
   Globe,
   HandCoins,
   Layers,
+  LayoutGrid,
   MapPin,
   Microscope,
   Pickaxe,
@@ -119,6 +120,7 @@ const OPTIK: Record<string, [Sachgebiet, LucideIcon]> = {
 
   'ek21-verstaedterung': [STL, Building2],
   'ek22-stadtentwicklung': [STL, TrainFront],
+  'ek23-stadtmodelle': [STL, LayoutGrid],
 }
 
 export function themenOptik(id: string, bereich: string): { sachgebiet: Sachgebiet; Icon: LucideIcon } {
