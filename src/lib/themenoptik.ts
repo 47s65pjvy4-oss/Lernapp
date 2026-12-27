@@ -43,6 +43,7 @@ import {
   Tractor,
   TrainFront,
   TreeDeciduous,
+  Trees,
   Users,
   Wheat,
   Wind,
@@ -125,6 +126,7 @@ const OPTIK: Record<string, [Sachgebiet, LucideIcon]> = {
   'ek23-stadtmodelle': [STL, LayoutGrid],
   'ek24-segregation-gentrifizierung': [STL, KeyRound],
   'ek25-laendlicher-raum': [STL, House],
+  'ek26-nachhaltige-stadt': [STL, Trees],
 }
 
 export function themenOptik(id: string, bereich: string): { sachgebiet: Sachgebiet; Icon: LucideIcon } {
