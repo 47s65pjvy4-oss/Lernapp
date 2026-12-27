@@ -1,0 +1,98 @@
+{
+  "id": "en2-diversity",
+  "titel": "Diversity",
+  "bereich": "Topics",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "en2-diversity-k01",
+      "frage": "What is the difference between equality and equity?",
+      "antwort": "Equality gives everyone the same, while equity makes up for unequal starting conditions. If all pupils receive the same textbook, that is equality; if pupils who need it also receive extra tuition, that is equity.",
+      "tags": [
+        "Key terms"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 7"
+    },
+    {
+      "id": "en2-diversity-k02",
+      "frage": "Why is diversity not the same as inclusion?",
+      "antwort": "Diversity merely describes the fact that people are different, whereas inclusion is about how fairly a society deals with these differences. Where diversity is put on display but not put into practice, critics speak of tokenism.",
+      "tags": [
+        "Key terms",
+        "Tokenism"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 7"
+    },
+    {
+      "id": "en2-diversity-k03",
+      "frage": "“Melting pot” or “salad bowl”: what is the difference between the two images?",
+      "antwort": "In a melting pot, cultures blend into one; in a salad bowl, they live side by side and keep their character. Only use these images if the text actually shows cultures blending or existing next to each other, as they are mere buzzwords otherwise.",
+      "tags": [
+        "Key terms",
+        "Typical mistake"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 7, 9"
+    },
+    {
+      "id": "en2-diversity-k04",
+      "frage": "Signal in the text:\n“‘You express yourself so beautifully,’ said the landlady, without letting go of his hand. ‘Where did you learn that?’”\n\nWhich background knowledge fits, and how could you phrase it?",
+      "antwort": "Knowledge: microaggression and unconscious bias.\n\nPhrase: “What is meant as a compliment reveals an unconscious bias. The landlady’s surprise shows that she had expected less of him.”",
+      "tags": [
+        "Signal in the text",
+        "Microaggression"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 7, 9"
+    },
+    {
+      "id": "en2-diversity-k05",
+      "frage": "Signal in the text:\n“The brochure showed twelve smiling trainees, with Amina in the middle. She had left the firm in March.”\n\nWhich background knowledge fits, and how could you phrase it?",
+      "antwort": "Knowledge: tokenism.\n\nPhrase: “Amina’s presence serves the company’s image rather than her own career. The laconic final sentence exposes the gap between the diversity on display and the reality behind it.”",
+      "tags": [
+        "Signal in the text",
+        "Tokenism"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 7, 9"
+    },
+    {
+      "id": "en2-diversity-k06",
+      "frage": "The Hate U Give (film, 2018)\nSituation: After Starr’s friend Khalil has been shot by a police officer, pupils at her mostly white school stage a protest. Starr realises that many of them mainly want to miss lessons.\n\nExtract: A company posts a rainbow logo for a month. In the same month, it rejects an employee’s complaint about insults in the workplace.\n\nCompare the two: similarity, difference, insight.",
+      "antwort": "Similarity: Like the pupils at Starr’s school, the company makes a public show of solidarity.\n\nDifference: While the pupils act thoughtlessly, the company uses diversity deliberately to improve its image.\n\nInsight: The comparison shows that support remains hollow as long as nobody listens to those concerned.",
+      "tags": [
+        "Work",
+        "The Hate U Give"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 7, 10 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "en2-diversity-k07",
+      "frage": "Comment: How can you use the US debate about affirmative action as evidence?",
+      "antwort": "In 2023, the US Supreme Court ruled in Students for Fair Admissions v. Harvard that considering race in college admissions is unconstitutional. For supporters of the ruling, applicants must be judged as individuals; for critics, it ignores unequal starting conditions. The case shows that both sides claim fairness but mean different things by it.",
+      "tags": [
+        "Real example",
+        "extra"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 7–8"
+    },
+    {
+      "id": "en2-diversity-k08",
+      "frage": "Comment: Should companies and universities actively promote diversity, for example through quotas?\n\nWhat is the strongest argument in favour of promoting diversity? Support it with evidence.",
+      "antwort": "Equal opportunities do not come about by themselves, because people tend to aim for what they have seen others achieve. If a girl from a poor family never meets a female engineer, for example, she may not even consider the job. Active support creates role models and thus shows what is possible.",
+      "tags": [
+        "Comment",
+        "Argument"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 8"
+    },
+    {
+      "id": "en2-diversity-k09",
+      "frage": "Comment: Should companies and universities actively promote diversity, for example through quotas?\n\nYour view: Yes, active support is necessary.\n\nWhich counterargument should you address, and how can you refute it?",
+      "antwort": "Opponents argue that quotas select people by a characteristic and may lead to them being dismissed as tokens. This objection is serious, but it concerns the method rather than the goal. Before the most qualified person can be chosen, everyone must have had the chance to become qualified, which is why support should start at school.",
+      "tags": [
+        "Comment",
+        "Counterargument"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 8–9"
+    }
+  ],
+  "aufgaben": []
+}

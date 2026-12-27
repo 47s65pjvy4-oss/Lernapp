@@ -2,5 +2,17 @@
   "id": "englisch",
   "titel": "Englisch",
   "reihenfolge": 3,
-  "themen": []
+  "themen": [
+    "en1-identity",
+    "en2-diversity",
+    "en3-black-lives-matter",
+    "en4-migration",
+    "en5-ecology",
+    "en6-climate-change",
+    "en7-activism",
+    "en8-us-political-system",
+    "en9-dystopia",
+    "en10-technology",
+    "en11-shakespeare"
+  ]
 }

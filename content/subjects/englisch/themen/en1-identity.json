@@ -1,0 +1,88 @@
+{
+  "id": "en1-identity",
+  "titel": "Identity",
+  "bereich": "Topics",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "en1-identity-k01",
+      "frage": "What is the difference between personal identity and social identity?",
+      "antwort": "Personal identity grows out of a person’s experiences, values and character, whereas social identity is based on categories such as origin, gender, religion, class or language. The two influence each other. A text often becomes interesting where a character’s self-image and the image imposed by others do not match.",
+      "tags": [
+        "Key terms"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 4"
+    },
+    {
+      "id": "en1-identity-k02",
+      "frage": "When does code-switching turn into a loss of identity?",
+      "antwort": "Code-switching means that people change their language and behaviour depending on their surroundings, which can be a perfectly normal choice. It becomes a problem when someone adapts so much in order to belong that their own voice disappears.",
+      "tags": [
+        "Key terms",
+        "Code-switching"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 4–6"
+    },
+    {
+      "id": "en1-identity-k03",
+      "frage": "Signal in the text:\n“At the school gate, Samir became Sam. He folded his real name and put it into his pocket, next to the house key.”\n\nWhich background knowledge fits, and how could you phrase it?",
+      "antwort": "Knowledge: code-switching and the wish to belong.\n\nPhrase: “The shortened name can be described as a form of code-switching. By folding his name away like a piece of paper, Samir hides his origin but does not give it up.”",
+      "tags": [
+        "Signal in the text",
+        "Code-switching"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 4–6"
+    },
+    {
+      "id": "en1-identity-k04",
+      "frage": "Signal in the text:\n“She studied the girl in the mirror. The blazer fitted perfectly. The girl did not.”\n\nWhich background knowledge fits, and how could you phrase it?",
+      "antwort": "Knowledge: the gap between self-perception and the way others see you.\n\nPhrase: “The mirror serves as a symbol of her divided self. While the blazer meets every expectation, the short final sentence reveals that she feels out of place.”",
+      "tags": [
+        "Signal in the text",
+        "Symbol"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 4–6"
+    },
+    {
+      "id": "en1-identity-k05",
+      "frage": "The Hate U Give (film, 2018)\nSituation: Starr lives in a mainly Black neighbourhood but attends a mostly white private school. She has one version of herself for each place.\n\nExtract: A trainee laughs at his colleagues’ jokes about the district he comes from. Only on the way home does he notice how easy it was.\n\nCompare the two: similarity, difference, insight.",
+      "antwort": "Similarity: Much like Starr, the trainee plays a role in order to be accepted by a more privileged group.\n\nDifference: Whereas Starr is aware of her two versions, he only realises afterwards what he has done.\n\nInsight: This suggests that the pressure to fit in is strongest once it has become a habit.",
+      "tags": [
+        "Work",
+        "The Hate U Give"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 4, 6 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "en1-identity-k06",
+      "frage": "Comment: Which historical concept can you use as evidence that identity is also shaped by other people’s views?",
+      "antwort": "In 1903, W. E. B. Du Bois used the term “double consciousness” for the experience of Black Americans who constantly see themselves through the eyes of a white society as well. It shows that identity is never a purely private matter: those who are judged by others have to live with that judgement.",
+      "tags": [
+        "Real example",
+        "extra"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 4"
+    },
+    {
+      "id": "en1-identity-k07",
+      "frage": "Comment: Is it desirable to adapt one’s identity in order to fit in?\n\nWhat is the strongest argument in favour of adapting? Support it with evidence.",
+      "antwort": "Adapting opens up opportunities at school and at work, because shared norms make it easier to live together. Someone who speaks dialect with friends and formal English in a job interview, for instance, remains the same person. Switching roles is therefore a skill rather than a betrayal.",
+      "tags": [
+        "Comment",
+        "Argument"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 5"
+    },
+    {
+      "id": "en1-identity-k08",
+      "frage": "Comment: Is it desirable to adapt one’s identity in order to fit in?\n\nYour view: Yes, up to a point.\n\nWhich counterargument should you address, and how can you refute it?",
+      "antwort": "Critics rightly object that it is usually only minorities who have to adapt and that constant pretending damages self-respect. However, this is an argument against one-sided pressure, not against adapting as such. Fitting in is worth the effort where a society is also willing to accept those who make it.",
+      "tags": [
+        "Comment",
+        "Counterargument"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 5–6"
+    }
+  ],
+  "aufgaben": []
+}

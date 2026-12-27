@@ -1,0 +1,99 @@
+{
+  "id": "en9-dystopia",
+  "titel": "Dystopia",
+  "bereich": "Topics",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "en9-dystopia-k01",
+      "frage": "Why is a dystopia a warning rather than a prediction?",
+      "antwort": "A dystopia takes a trend of the present and follows it to its logical conclusion. It does not claim that this future will come true but criticises a development of its own time. You should therefore always ask which present-day development the author has in mind.",
+      "tags": [
+        "Key terms"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 29"
+    },
+    {
+      "id": "en9-dystopia-k02",
+      "frage": "Which two kinds of control can you distinguish in dystopian texts?",
+      "antwort": "A system can control people through fear and violence or through pleasure and distraction. In the second case, it promises security or happiness and takes away freedom in return, so that many citizens do not even notice their loss.",
+      "tags": [
+        "Key terms",
+        "Control"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 29"
+    },
+    {
+      "id": "en9-dystopia-k03",
+      "frage": "How does a typical dystopian protagonist develop?",
+      "antwort": "The protagonist is usually an outsider who begins to have doubts. The typical pattern is conformity, doubt, rebellion and finally defeat or uncertain hope. In an extract, you can use it to determine which stage a character has reached.",
+      "tags": [
+        "Key terms",
+        "Protagonist"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 29"
+    },
+    {
+      "id": "en9-dystopia-k04",
+      "frage": "Signal in the text:\n“‘Good morning, 4417,’ said the door warmly. ‘You were restless last night.’”\n\nWhich background knowledge fits, and how could you phrase it?",
+      "antwort": "Knowledge: dehumanisation and control disguised as convenience.\n\nPhrase: “Being addressed by a number deprives him of his identity. The warm voice of the door disguises total surveillance as care.”",
+      "tags": [
+        "Signal in the text",
+        "Surveillance"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 29, 31"
+    },
+    {
+      "id": "en9-dystopia-k05",
+      "frage": "Signal in the text:\n“He kept the pencil behind a loose tile. Nobody had banned pencils. It was just that nobody owned one any more.”\n\nWhich background knowledge fits, and how could you phrase it?",
+      "antwort": "Knowledge: the hidden object as an act of resistance.\n\nPhrase: “The hidden pencil is a silent act of resistance. Since pencils are not even forbidden, the passage suggests that the system no longer needs bans because people have given up writing of their own accord.”",
+      "tags": [
+        "Signal in the text",
+        "Symbol"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 29, 31"
+    },
+    {
+      "id": "en9-dystopia-k06",
+      "frage": "“Franchise” (Isaac Asimov, 1955)\nSituation: Norman Muller does not want to be the only voter at first. After all the attention from the state, he ends up feeling proud of his role.\n\nExtract: A woman is honoured as “Citizen of the Month”. She may stand next to the minister but notices that her microphone is switched off.\n\nCompare the two: similarity, difference, insight.",
+      "antwort": "Similarity: In both texts, the system secures obedience through prestige instead of violence.\n\nDifference: Whereas Norman comes to believe in his importance, the woman recognises that she has no voice.\n\nInsight: Her discovery marks the moment of doubt with which rebellion could begin.",
+      "tags": [
+        "Work",
+        "Franchise"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 29 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "en9-dystopia-k07",
+      "frage": "Comment: Which real case shows that dystopian fears about surveillance are not pure fiction?",
+      "antwort": "In 2013, Edward Snowden revealed mass surveillance by intelligence agencies. The case shows that democracies, too, can collect data on a large scale. A fair comparison must also name the difference: citizens of a democracy can criticise this in public and vote for change.",
+      "tags": [
+        "Real example",
+        "Surveillance",
+        "extra"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 31–32"
+    },
+    {
+      "id": "en9-dystopia-k08",
+      "frage": "Comment: Are dystopian stories still relevant today?\n\nWhat is the strongest argument in favour? Support it with evidence.",
+      "antwort": "Dystopian stories let readers experience abstract risks and teach them to be sceptical of power. In Asimov’s “Franchise” (1955), for example, a computer replaces the election, which turns the vague fear of powerful algorithms into a concrete situation. Such stories help us to recognise a danger before it has become normal.",
+      "tags": [
+        "Comment",
+        "Argument"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 26, 30"
+    },
+    {
+      "id": "en9-dystopia-k09",
+      "frage": "Comment: Are dystopian stories still relevant today?\n\nYour view: Yes, they are.\n\nWhich counterargument should you address, and how can you refute it?",
+      "antwort": "Critics claim that constant gloom paralyses people instead of spurring them into action, and that surveillance today is voluntary and commercial. A warning, however, only makes sense if things can still be changed. The fact that we give away our data voluntarily does not make the question less urgent but more subtle: how much privacy are we prepared to give up for convenience?",
+      "tags": [
+        "Comment",
+        "Counterargument"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 30–31"
+    }
+  ],
+  "aufgaben": []
+}

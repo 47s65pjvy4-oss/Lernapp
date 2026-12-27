@@ -7,7 +7,9 @@
 // Farben: slate, blue, teal, violet, amber, rose (siehe Karte3D.tsx).
 // Themen ohne Eintrag landen im Sachgebiet ihres "bereich" (grau, Buch-Symbol).
 import {
+  Blend,
   BookOpen,
+  Bot,
   Brain,
   Briefcase,
   Building2,
@@ -18,21 +20,30 @@ import {
   Construction,
   Cpu,
   Dna,
+  Drama,
+  Eye,
   Factory,
+  FileText,
+  Fingerprint,
   Flame,
   FlaskConical,
   Fuel,
   GitFork,
   Globe,
   HandCoins,
+  HandFist,
   House,
   KeyRound,
   Landmark,
   Layers,
   LayoutGrid,
+  Leaf,
+  Luggage,
   MapPin,
   MapPinned,
+  Megaphone,
   Microscope,
+  PencilLine,
   Pickaxe,
   Plane,
   Pyramid,
@@ -44,6 +55,7 @@ import {
   Sprout,
   Store,
   Sun,
+  Thermometer,
   Tractor,
   TrainFront,
   TreeDeciduous,
@@ -72,6 +84,9 @@ const WIR: Sachgebiet = { titel: 'Wirtschaft', thema: 'amber' }
 const BEV: Sachgebiet = { titel: 'Bevölkerung', thema: 'violet' }
 const STL: Sachgebiet = { titel: 'Stadt und Land', thema: 'blue' }
 const RPL: Sachgebiet = { titel: 'Raumplanung', thema: 'rose' }
+const TOP: Sachgebiet = { titel: 'Topics', thema: 'blue' }
+const VOC: Sachgebiet = { titel: 'Vocabulary', thema: 'teal' }
+const EXA: Sachgebiet = { titel: 'Exam Practice', thema: 'amber' }
 
 const OPTIK: Record<string, [Sachgebiet, LucideIcon]> = {
   'lt1-biosysteme': [LT1, Microscope],
@@ -139,6 +154,33 @@ const OPTIK: Record<string, [Sachgebiet, LucideIcon]> = {
   'ek29-land-region-gemeinde': [RPL, MapPinned],
   'ek30-grossprojekte': [RPL, Construction],
   'ek-raumplanung-abituraufgaben': [RPL, ClipboardList],
+
+  'en1-identity': [TOP, Fingerprint],
+  'en2-diversity': [TOP, Blend],
+  'en3-black-lives-matter': [TOP, HandFist],
+  'en4-migration': [TOP, Luggage],
+  'en5-ecology': [TOP, Leaf],
+  'en6-climate-change': [TOP, Thermometer],
+  'en7-activism': [TOP, Megaphone],
+  'en8-us-political-system': [TOP, Landmark],
+  'en9-dystopia': [TOP, Eye],
+  'en10-technology': [TOP, Bot],
+  'en11-shakespeare': [TOP, Drama],
+
+  'en-vocab-identity': [VOC, Fingerprint],
+  'en-vocab-diversity': [VOC, Blend],
+  'en-vocab-black-lives-matter': [VOC, HandFist],
+  'en-vocab-migration': [VOC, Luggage],
+  'en-vocab-ecology': [VOC, Leaf],
+  'en-vocab-climate-change': [VOC, Thermometer],
+  'en-vocab-activism': [VOC, Megaphone],
+  'en-vocab-us-political-system': [VOC, Landmark],
+  'en-vocab-dystopia': [VOC, Eye],
+  'en-vocab-technology': [VOC, Bot],
+  'en-vocab-shakespeare': [VOC, Drama],
+
+  'en-exam-skills': [EXA, PencilLine],
+  'en-exam-tasks': [EXA, FileText],
 }
 
 export function themenOptik(id: string, bereich: string): { sachgebiet: Sachgebiet; Icon: LucideIcon } {

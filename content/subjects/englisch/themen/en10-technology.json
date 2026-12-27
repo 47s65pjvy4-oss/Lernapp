@@ -1,0 +1,90 @@
+{
+  "id": "en10-technology",
+  "titel": "Technological Development",
+  "bereich": "Topics",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "en10-technology-k01",
+      "frage": "Why can an algorithm be unfair although it appears neutral?",
+      "antwort": "An AI system learns patterns from data. If this data is biased, the results are unfair as well, which is known as algorithmic bias. The danger is that people trust the result because a machine has produced it.",
+      "tags": [
+        "Key terms",
+        "Algorithmic bias"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 32"
+    },
+    {
+      "id": "en10-technology-k02",
+      "frage": "Why do deepfakes also damage trust in genuine recordings?",
+      "antwort": "Deepfakes are deceptively realistic images or voices. Once everybody knows that recordings can be faked, even genuine evidence is called into question.",
+      "tags": [
+        "Key terms",
+        "Deepfakes"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 32"
+    },
+    {
+      "id": "en10-technology-k03",
+      "frage": "Signal in the text:\n“‘Your request has been reviewed,’ the screen announced. ‘No further contact is possible.’”\n\nWhich background knowledge fits, and how could you phrase it?",
+      "antwort": "Knowledge: a lack of responsibility, concealed by the passive voice.\n\nPhrase: “The passive voice conceals who is responsible. The applicant looks for a person to persuade, but the system offers only a result.”",
+      "tags": [
+        "Signal in the text",
+        "Passive voice"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 34"
+    },
+    {
+      "id": "en10-technology-k04",
+      "frage": "Signal in the text:\n“After dinner, they thanked each other and took out their phones. Four stars, thought Ines. The soup had deserved five.”\n\nWhich background knowledge fits, and how could you phrase it?",
+      "antwort": "Knowledge: rating systems and the pressure to conform.\n\nPhrase: “The rating system turns friendship into a transaction. The contrast between the polite thanks and the silent verdict shows that nobody can be sincere any longer.”",
+      "tags": [
+        "Signal in the text",
+        "Ratings"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 33–34"
+    },
+    {
+      "id": "en10-technology-k05",
+      "frage": "“There Will Come Soft Rains” (Ray Bradbury, 1950)\nSituation: An automated house prepares breakfast and reads out a poem, although its owners have died in a nuclear disaster.\n\nExtract: A care robot lays the table every evening for an old man who was taken to hospital weeks ago.\n\nCompare the two: similarity, difference, insight.",
+      "antwort": "Similarity: Like the house in Bradbury’s story, the robot carries out its programme perfectly although nobody needs it.\n\nDifference: In the story, humans have destroyed themselves; in the extract, someone has simply forgotten to switch the machine off.\n\nInsight: Both texts suggest that technology can imitate care but cannot notice that a person is missing.",
+      "tags": [
+        "Work",
+        "There Will Come Soft Rains"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 16, 32 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "en10-technology-k06",
+      "frage": "Comment: Which real case shows that personal data can be used for political purposes?",
+      "antwort": "The name Cambridge Analytica (2018) stands for the misuse of Facebook data in election campaigns. It illustrates that many services seem to be free because users pay with their data and attention. What is at stake is therefore not only privacy but also democracy.",
+      "tags": [
+        "Real example",
+        "Data",
+        "extra"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 32"
+    },
+    {
+      "id": "en10-technology-k07",
+      "frage": "Comment: Should artificial intelligence be allowed to make important decisions about people?\n\nWhat is the strongest argument in favour? Support it with evidence.",
+      "antwort": "AI works fast, is not affected by having a bad day and can uncover human prejudice. In a hospital, for example, it could sort through thousands of scans and ease the burden on doctors, who would gain time for their patients. It makes sense to use this support where humans reach their limits.",
+      "tags": [
+        "Comment",
+        "Argument"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 33"
+    },
+    {
+      "id": "en10-technology-k08",
+      "frage": "Comment: Should artificial intelligence be allowed to make important decisions about people?\n\nYour view: AI may support decisions but must not take them alone.\n\nWhich counterargument should you address, and how can you refute it?",
+      "antwort": "Supporters claim that algorithms are more objective than people. A program trained on past decisions, however, also learns past injustice and repeats it at far greater speed. AI may therefore prepare a decision, but a human being must take it and answer for it.",
+      "tags": [
+        "Comment",
+        "Counterargument"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 33–34"
+    }
+  ],
+  "aufgaben": []
+}

@@ -1,0 +1,88 @@
+{
+  "id": "en3-black-lives-matter",
+  "titel": "Black Lives Matter",
+  "bereich": "Topics",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "en3-black-lives-matter-k01",
+      "frage": "What distinguishes systemic racism from individual racism?",
+      "antwort": "Individual racism is based on the attitudes and actions of particular people. Systemic racism refers to disadvantages caused by rules and structures, for example in justice, housing, education or health care. It can therefore exist even without racist intent on the part of individuals.",
+      "tags": [
+        "Key terms"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 10"
+    },
+    {
+      "id": "en3-black-lives-matter-k02",
+      "frage": "How did Black Lives Matter begin, and what turned it into a global movement?",
+      "antwort": "The hashtag was coined in 2013 by Alicia Garza, Patrisse Cullors and Opal Tometi after George Zimmerman had been acquitted over the death of the teenager Trayvon Martin. It gained worldwide attention when the police officer Derek Chauvin killed George Floyd in Minneapolis on 25 May 2020. BLM is a decentralised movement against police violence and systemic racism.",
+      "tags": [
+        "Key terms"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 10"
+    },
+    {
+      "id": "en3-black-lives-matter-k03",
+      "frage": "Signal in the text:\n“‘Hands on the wheel,’ said his father, in the voice he used for recipes. ‘Move slowly. Say sir. Then say it again.’”\n\nWhich background knowledge fits, and how could you phrase it?",
+      "antwort": "Knowledge: “the talk”, in which many Black parents explain to their children how to behave when they are stopped by the police.\n\nPhrase: “The short imperatives echo what is known as ‘the talk’. The father’s calm tone clashes with the danger he describes and shows that fear has become a practical skill.”",
+      "tags": [
+        "Signal in the text",
+        "The talk"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 12"
+    },
+    {
+      "id": "en3-black-lives-matter-k04",
+      "frage": "Signal in the text:\n“‘One bad apple,’ said the mayor. He had said it in March, too, and in the summer before that.”\n\nWhich background knowledge fits, and how could you phrase it?",
+      "antwort": "Knowledge: the debate about whether racism is a problem of individual offenders or of institutions.\n\nPhrase: “The mayor’s metaphor reduces the problem to a single offender. The narrator’s remark that he keeps repeating it, however, points to a systemic cause.”",
+      "tags": [
+        "Signal in the text",
+        "Systemic racism"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 10, 12"
+    },
+    {
+      "id": "en3-black-lives-matter-k05",
+      "frage": "The Hate U Give (film, 2018)\nSituation: Starr sees a police officer shoot her unarmed friend Khalil during a traffic stop. Although she is afraid, she finally testifies and speaks out in public.\n\nExtract: Malik has filmed an arrest. Three times he dials the number on the detective’s card, three times he hangs up.\n\nCompare the two: similarity, difference, insight.",
+      "antwort": "Similarity: Like Starr, Malik fears the price of speaking up.\n\nDifference: While Starr finally makes her voice heard, Malik remains trapped between knowledge and silence.\n\nInsight: The repetition thus shows that injustice survives not only because of offenders but also because witnesses have good reason to be afraid.",
+      "tags": [
+        "Work",
+        "The Hate U Give"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 10, 12 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "en3-black-lives-matter-k06",
+      "frage": "Comment: Which figure on police violence can you use as evidence, and what should you bear in mind?",
+      "antwort": "In 2025, Black people in the US were 2.6 times as likely as white people to be killed by the police, relative to their share of the population (Mapping Police Violence, an organisation that campaigns against police violence). Some researchers compare the figures with the number of police encounters instead and find smaller differences or none at all in fatal shootings. Others object that these encounters are themselves unequally distributed.",
+      "tags": [
+        "Real example",
+        "Data",
+        "extra"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 10"
+    },
+    {
+      "id": "en3-black-lives-matter-k07",
+      "frage": "Comment: Has the Black Lives Matter movement achieved its goals?\n\nWhat is the strongest argument for saying that it has at least partly succeeded? Support it with evidence.",
+      "antwort": "The movement has turned racism into an issue that is discussed worldwide. After the death of George Floyd in 2020, protests spread around the world, and some US cities and states reformed their policing rules. It has therefore changed both the public debate and, in some places, the law.",
+      "tags": [
+        "Comment",
+        "Argument"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 10–11"
+    },
+    {
+      "id": "en3-black-lives-matter-k08",
+      "frage": "Comment: Has the Black Lives Matter movement achieved its goals?\n\nYour view: It has been a partial success.\n\nWhich counterargument should you address, and how can you refute it?",
+      "antwort": "Sceptics point out that the George Floyd Justice in Policing Act failed in the Senate and that support for BLM fell from 67 per cent in June 2020 to 52 per cent in early 2025 (Pew). This shows that awareness is not the same as progress, but it does not make the movement a failure. Laws rarely change before people have begun to see a problem.",
+      "tags": [
+        "Comment",
+        "Counterargument"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 10–12"
+    }
+  ],
+  "aufgaben": []
+}

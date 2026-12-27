@@ -1,0 +1,96 @@
+{
+  "id": "en7-activism",
+  "titel": "Activism",
+  "bereich": "Topics",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "en7-activism-k01",
+      "frage": "What distinguishes civil disobedience from ordinary crime?",
+      "antwort": "Civil disobedience means deliberately breaking the law without violence and accepting the punishment. An ordinary offender, by contrast, acts for personal gain and tries not to be caught.",
+      "tags": [
+        "Key terms"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 22"
+    },
+    {
+      "id": "en7-activism-k02",
+      "frage": "What is the difference between digital activism and slacktivism?",
+      "antwort": "Digital activism uses online campaigns to reach many people quickly and make it easy to join in. It turns into slacktivism when commitment stops at a click and requires no effort. The question is therefore whether a hashtag leads to action.",
+      "tags": [
+        "Key terms"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 22"
+    },
+    {
+      "id": "en7-activism-k03",
+      "frage": "What dilemma does every protest movement face?",
+      "antwort": "Protest has to disrupt in order to be noticed. If it disrupts too much, however, it loses support. This is why the key question is almost always which means are justified and which ones work.",
+      "tags": [
+        "Key terms",
+        "Dilemma"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 22"
+    },
+    {
+      "id": "en7-activism-k04",
+      "frage": "Signal in the text:\n“Everyone on the bus had heard it. Everyone found something interesting to look at outside the window.”\n\nWhich background knowledge fits, and how could you phrase it?",
+      "antwort": "Knowledge: the role of the bystander.\n\nPhrase: “Their silence makes the passengers bystanders rather than victims. The anaphora ‘Everyone’ stresses that the failure is collective, and the irony of ‘something interesting’ exposes their excuse.”",
+      "tags": [
+        "Signal in the text",
+        "Bystander"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 24"
+    },
+    {
+      "id": "en7-activism-k05",
+      "frage": "Signal in the text:\n“‘Not next year. Not after the election. Now.’”\n\nWhich background knowledge fits, and how could you phrase it?",
+      "antwort": "Knowledge: the rhetoric of urgency.\n\nPhrase: “The elliptical sentences convey impatience. The repeated ‘Not’ rejects every excuse for delay, so that the single word ‘Now’ sounds like the only possible answer.”",
+      "tags": [
+        "Signal in the text",
+        "Ellipsis"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 24"
+    },
+    {
+      "id": "en7-activism-k06",
+      "frage": "The Hate U Give (film, 2018)\nSituation: The officer who shot Khalil is not charged. At the demonstration that follows, Starr takes a megaphone and speaks out for her friend.\n\nExtract: A nurse who has always avoided politics reads out the names of patients who died while waiting for treatment.\n\nCompare the two: similarity, difference, insight.",
+      "antwort": "Similarity: Like Starr, the nurse turns something she has witnessed into a public act.\n\nDifference: Starr speaks up for a close friend, whereas the nurse speaks for people she hardly knew.\n\nInsight: This shows that activism need not begin with an ideology; it can begin with the refusal to stay silent.",
+      "tags": [
+        "Work",
+        "The Hate U Give"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 22 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "en7-activism-k07",
+      "frage": "Comment: How can you use the suffragettes as evidence in a comment on radical protest?",
+      "antwort": "From 1903, the British suffragettes fought for women’s right to vote under the motto “Deeds not words”. Some of them damaged property and went on hunger strike. The example shows that a cause accepted today may once have been considered radical, but it does not prove that every radical method is justified.",
+      "tags": [
+        "Real example"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 22"
+    },
+    {
+      "id": "en7-activism-k08",
+      "frage": "Comment: Is it justified to break the law for a good cause?\n\nWhat is the strongest argument in favour? Support it with evidence.",
+      "antwort": "Many rights were won by breaking the rules at a time when legal protest was ignored. A case in point is the tradition of non-violent resistance, from Gandhi’s Salt March in 1930 to Martin Luther King’s campaign in Birmingham in 1963. Those who accept a penalty for their beliefs show how serious they are.",
+      "tags": [
+        "Comment",
+        "Argument"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 22–23"
+    },
+    {
+      "id": "en7-activism-k09",
+      "frage": "Comment: Is it justified to break the law for a good cause?\n\nYour view: Yes, but only under strict conditions.\n\nWhich counterargument should you address, and how can you refute it?",
+      "antwort": "Opponents argue that a democracy offers legal ways to bring about change and ask who decides which cause is good enough. This is precisely why there must be limits: the protest has to be non-violent, and those involved must accept the consequences. Where uninvolved people are put at risk, protesters damage the very cause they claim to serve.",
+      "tags": [
+        "Comment",
+        "Counterargument"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 23–24"
+    }
+  ],
+  "aufgaben": []
+}
