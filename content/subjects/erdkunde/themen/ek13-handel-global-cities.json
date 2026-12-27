@@ -1,0 +1,64 @@
+{
+  "id": "ek13-handel-global-cities",
+  "titel": "Einzelhandel, Innenstadt, Global Cities",
+  "bereich": "Wirtschaft",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek13-handel-global-cities-k01",
+      "frage": "Warum zog der Einzelhandel seit den 1970er-Jahren an den Stadtrand?",
+      "antwort": "Mit dem Auto erreichten viele Kunden den Stadtrand leicht, und immer mehr Menschen wohnten im Umland. Dort war Platz für große Märkte und Parkplätze zu niedrigen Bodenpreisen. Große Flächen mit Selbstbedienung erlaubten niedrige Preise.",
+      "tags": [
+        "Einzelhandel",
+        "Suburbanisierung",
+        "Wirkungskette"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 18"
+    },
+    {
+      "id": "ek13-handel-global-cities-k02",
+      "frage": "Warum kann schon ein einzelner Leerstand in der Innenstadt weitere nach sich ziehen?",
+      "antwort": "Jedes geschlossene Geschäft nimmt Passanten einen Grund, in die Stadt zu kommen. Davon leben aber die Nachbarläden, deshalb sinkt auch ihr Umsatz. Gemischte Nutzung mit Wohnen und Kultur kann den Kreislauf bremsen, weil dann nicht nur das Einkaufen Menschen anzieht.",
+      "bild": "erdkunde/ek13-innenstadt.svg",
+      "tags": [
+        "Innenstadt",
+        "Rückkopplung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 18"
+    },
+    {
+      "id": "ek13-handel-global-cities-k03",
+      "frage": "Eine Stadt will Märkte auf der „grünen Wiese“ per Bebauungsplan begrenzen. Welche Interessen stoßen aufeinander?",
+      "antwort": "Ladenbesitzer im Zentrum und Menschen ohne Auto profitieren von kurzen Wegen. Händler am Rand und viele Autofahrer wollen niedrige Preise und Parkplätze. Lehnt die Stadt ab, baut der Markt vielleicht im Nachbarort, deshalb müssen sich Gemeinden abstimmen.",
+      "tags": [
+        "Stadtplanung",
+        "Zielkonflikt"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 18 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek13-handel-global-cities-k04",
+      "frage": "Typischer Fehler: „Global Cities sind einfach die größten Städte der Welt.“ Was ist richtig?",
+      "antwort": "Entscheidend ist die Kommandofunktion: Zentralen, Banken und Börsen treffen Entscheidungen mit weltweiter Wirkung. Größe allein macht nur eine Megacity. Eine Global City ist auch keine Steigerung des Oberzentrums, denn sie ist mit anderen Zentren vernetzt und versorgt nicht vor allem ihr Umland.",
+      "tags": [
+        "Global City",
+        "Megacity",
+        "typischer Fehler"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 19 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek13-handel-global-cities-k05",
+      "frage": "Frankfurt erreicht im Ranking nach Bronger 222 von 800 Punkten (2012). Ist es damit keine Global City?",
+      "antwort": "Nach diesem Modell hat es nur teilweise globale Kommandofunktion, stark bei Finanzen und Flughafen, schwächer bei Konzernzentralen. Das Ergebnis hängt aber von Auswahl und Gewichtung der acht Indikatoren ab. Andere Rankings können Frankfurt höher einstufen, soziale Folgen wie hohe Mieten zeigt keines der acht Merkmale.",
+      "tags": [
+        "Raumbeispiel",
+        "Frankfurt",
+        "Kennzahl",
+        "Grenzen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 19–20"
+    }
+  ],
+  "aufgaben": []
+}

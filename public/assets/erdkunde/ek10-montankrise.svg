@@ -36,6 +36,7 @@
 <polygon points="110,165 101.0,170.0 101.0,160.0" fill="#444"/>
 <polyline points="110,251 50,251 50,361 110,361" fill="none" stroke="#c0392b" stroke-width="2"/>
 <polygon points="110,361 101.0,366.0 101.0,356.0" fill="#c0392b"/>
-<text x="8" y="410" text-anchor="start" font-size="11.5" fill="#c0392b">Geld für Neues fehlt</text>
+<text x="8" y="300" text-anchor="start" font-size="11.5" fill="#c0392b">Geld</text>
+<text x="8" y="314" text-anchor="start" font-size="11.5" fill="#c0392b">fehlt</text>
 <text x="10" y="430" text-anchor="start" font-size="11" fill="#555">Grauer Pfeil = „führt zu“, roter Pfeil = „bremst“</text>
 </svg>
