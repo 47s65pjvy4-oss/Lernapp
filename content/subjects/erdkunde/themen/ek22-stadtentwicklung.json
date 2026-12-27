@@ -1,0 +1,80 @@
+{
+  "id": "ek22-stadtentwicklung",
+  "titel": "Stadtentwicklung: Kernstadt und Umland",
+  "bereich": "Stadt und Land",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek22-stadtentwicklung-k01",
+      "frage": "Die Kernstadt wächst wieder, die Stadtregion insgesamt schrumpft noch. In welcher Phase ist sie, und warum ist das kein Widerspruch?",
+      "antwort": "Das passt zur Reurbanisierung. Der Kern gewinnt bereits Menschen, die Vororte verlieren aber noch mehr. Lies deshalb im Modell immer Kern, Umland und Summe getrennt.",
+      "bild": "erdkunde/ek22-phasen.svg",
+      "tags": [
+        "Phasenmodell",
+        "Anwendung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 31"
+    },
+    {
+      "id": "ek22-stadtentwicklung-k02",
+      "frage": "Wie treiben sich Autoverkehr und Suburbanisierung gegenseitig an?",
+      "antwort": "Autos und neue Straßen machen billiges Bauland im Umland erreichbar. Weil dort locker gebaut wird, lohnt sich kaum eine Bahnlinie, und fast alle Wege laufen über die Straße. Auf den Stau folgen neue Straßen, die noch weiter entfernte Orte erschließen.",
+      "tags": [
+        "Suburbanisierung",
+        "Rückkopplung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 16, 30 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek22-stadtentwicklung-k03",
+      "frage": "Eine Familie zieht aus der Kernstadt in den Speckgürtel und arbeitet weiter in der Stadt. Wer gewinnt, wer verliert?",
+      "antwort": "Die Familie gewinnt Platz, die Umlandgemeinde Einwohner und deren Anteil an der Einkommensteuer. Die Kernstadt verliert diese Einnahmen, bezahlt aber weiter Theater, Kliniken und Straßen, die das Umland mitnutzt. Dazu kommen Pendelverkehr und Flächenverbrauch, die alle tragen.",
+      "tags": [
+        "Suburbanisierung",
+        "Stadt-Umland"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 16, 31 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek22-stadtentwicklung-k04",
+      "frage": "Warum kann eine erfolgreiche Reurbanisierung die nächste Abwanderung auslösen?",
+      "antwort": "Kurze Wege und Kultur ziehen Junge, kleine Haushalte und Ältere in die Kernstadt. Werden Bauflächen knapp, steigen Mieten und Preise. Familien weichen dann wieder an den Rand aus, das Modell nennt das neue Suburbanität.",
+      "tags": [
+        "Reurbanisierung",
+        "Rückkopplung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 31"
+    },
+    {
+      "id": "ek22-stadtentwicklung-k05",
+      "frage": "Berlins Einwohnerzahl verdoppelte sich 1920 fast. Welche Phase der Stadtentwicklung zeigt das?",
+      "antwort": "Gar keine, denn Umlandgemeinden wurden zu Groß-Berlin eingemeindet. Die Grenze wanderte, nicht die Menschen. Das Phasenmodell lässt sich nur mit gleichbleibenden Grenzen von Kern und Umland anwenden und läuft auch dann nicht überall in fester Reihenfolge ab.",
+      "tags": [
+        "Phasenmodell",
+        "Grenzen"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 14, 31"
+    },
+    {
+      "id": "ek22-stadtentwicklung-k06",
+      "frage": "Bremen verliert Einwohner an sein Umland. Warum wuchs die Stadt von 2014 bis 2021 trotzdem?",
+      "antwort": "Der Verlust betrifft nur den Austausch mit dem Umland. Zuzüge aus anderen Regionen und dem Ausland können ihn mehr als ausgleichen. Weil viele Weggezogene ihre Stelle in Bremen behalten, wächst zugleich die Zahl der Einpendler.",
+      "tags": [
+        "Bremen",
+        "Pendeln"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 23 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek22-stadtentwicklung-k07",
+      "frage": "In vielen deutschen Industriestädten liegen Villen im Westen und Arbeiterviertel im Osten. Wie entstand das?",
+      "antwort": "Der Wind kommt meist aus Westen und trieb den Rauch der Fabriken nach Osten. Wer es sich leisten konnte, baute auf der sauberen Seite, Arbeiter wohnten nah an Bahn und Fabrik. Das ist nur eine Faustregel, Flüsse, Hänge und Bahntrassen verschieben das Muster.",
+      "tags": [
+        "Stadtstruktur",
+        "Industrialisierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 16 (Fachwissen ergänzt)"
+    }
+  ],
+  "aufgaben": []
+}

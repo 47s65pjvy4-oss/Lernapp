@@ -1,0 +1,80 @@
+{
+  "id": "ek26-nachhaltige-stadt",
+  "titel": "Stadtklima und nachhaltige Stadt",
+  "bereich": "Stadt und Land",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek26-nachhaltige-stadt-k01",
+      "frage": "Warum ist die Wärmeinsel einer Stadt nachts stärker als am Nachmittag?",
+      "antwort": "Stein und Asphalt speichern tagsüber Wärme und geben sie nachts langsam ab, das Umland kühlt dagegen schnell aus. Enge Straßen halten die Wärme zusätzlich fest. Am größten ist der Unterschied in klaren, windstillen Nächten.",
+      "bild": "erdkunde/ek26-kaltluft.svg",
+      "tags": [
+        "Stadtklima",
+        "Wärmeinsel"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 35"
+    },
+    {
+      "id": "ek26-nachhaltige-stadt-k02",
+      "frage": "Nachverdichtung gilt als nachhaltig. Wann schadet sie einer Stadt?",
+      "antwort": "Sie spart Fläche am Stadtrand und macht Bus und Nahversorgung rentabel. Wird dafür aber ein Park oder eine Kaltluftbahn bebaut, steigen Hitze und Abfluss bei Starkregen. Besser sind Aufstockung, Umbau und das Bauen auf Parkplätzen.",
+      "tags": [
+        "Nachverdichtung",
+        "Zielkonflikt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 42 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek26-nachhaltige-stadt-k03",
+      "frage": "Warum hilft das Prinzip der Schwammstadt gegen Überflutung und gegen Hitze, und wo endet seine Wirkung?",
+      "antwort": "Dächer, Mulden und Zisternen halten Regen zurück und entlasten den Kanal. Später verdunstet das Wasser über Pflanzen und kühlt. Bei extremem Regen sind die Speicher voll, nach langer Dürre leer, deshalb braucht es weiter Abflusswege und Bewässerung.",
+      "tags": [
+        "Schwammstadt",
+        "Klimaanpassung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 38, 40"
+    },
+    {
+      "id": "ek26-nachhaltige-stadt-k04",
+      "frage": "In einer engen Straße mit viel Verkehr sollen Bäume die Luft verbessern. Warum kann das schiefgehen?",
+      "antwort": "Ein dichtes Kronendach bremst den Austausch mit der frischen Luft über den Dächern, die Abgase bleiben unten. Schatten und Kühlung sind trotzdem wertvoll. Lockere Pflanzung oder grüne Fassaden passen dort besser, am meisten hilft weniger Verkehr.",
+      "tags": [
+        "Luftbelastung",
+        "Typischer Fehler"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 37"
+    },
+    {
+      "id": "ek26-nachhaltige-stadt-k05",
+      "frage": "Warum war die Luft in Stuttgart lange schlechter als in anderen Städten mit ähnlich viel Verkehr?",
+      "antwort": "Das Zentrum liegt in einem Kessel, die Hänge bremsen den Wind. Bei Inversion liegt warme Luft wie ein Deckel über der kalten, Abgase bleiben am Boden. Die Lage erzeugt keine Schadstoffe, sie lässt dieselbe Menge nur stärker wirken.",
+      "tags": [
+        "Stuttgart",
+        "Inversion"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 43–44"
+    },
+    {
+      "id": "ek26-nachhaltige-stadt-k06",
+      "frage": "Howard wollte mit der Gartenstadt Pendeln vermeiden. Warum entstand aus der Idee oft das Gegenteil?",
+      "antwort": "Übernommen wurde meist nur das Wohnen im Grünen, nicht die eigenen Arbeitsplätze und der begrenzende Grüngürtel. So wurden daraus Vororte, deren Bewohner in die Großstadt fahren. Die lockere Bebauung verbraucht außerdem viel Fläche.",
+      "tags": [
+        "Gartenstadt",
+        "Leitbild"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 39"
+    },
+    {
+      "id": "ek26-nachhaltige-stadt-k07",
+      "frage": "Wer profitiert von der 15-Minuten-Stadt, und wer könnte verlieren?",
+      "antwort": "Kinder, Ältere und Menschen ohne Auto gewinnen kurze Wege, kleine Läden mehr Kundschaft. Werden nur beliebte Viertel umgebaut, steigen dort die Mieten, und Ärmere müssen an den Rand mit weiten Wegen. Pendler mit speziellen Berufen brauchen weiter gute Bahnen.",
+      "tags": [
+        "15-Minuten-Stadt",
+        "Leitbild"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 41–42 (Fachwissen ergänzt)"
+    }
+  ],
+  "aufgaben": []
+}

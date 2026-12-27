@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 474" width="460" height="474" font-family="Arial, Helvetica, sans-serif"><rect width="460" height="474" fill="#fff"/>
+<text x="10" y="22" text-anchor="start" font-size="14" fill="#222" font-weight="bold">Stadtklima im Tal: Tag und Nacht</text>
+<rect x="0" y="34" width="460" height="166" fill="#fdf0d5"/>
+<text x="10" y="54" text-anchor="start" font-size="13.5" fill="#222" font-weight="bold">Tag</text>
+<circle cx="420" cy="60" r="14" fill="#f0a020"/>
+<path d="M0,114 C60,116 90,184 140,184 L320,184 C370,184 400,116 460,114 L460,200 L0,200 Z" fill="#b9d3a8" stroke="#7d9c6a" stroke-width="1.5"/>
+<rect x="158" y="160" width="18" height="24" fill="#8a8f98" stroke="#666" stroke-width="1.5"/>
+<rect x="182" y="146" width="18" height="38" fill="#8a8f98" stroke="#666" stroke-width="1.5"/>
+<rect x="206" y="130" width="18" height="54" fill="#8a8f98" stroke="#666" stroke-width="1.5"/>
+<rect x="232" y="138" width="18" height="46" fill="#8a8f98" stroke="#666" stroke-width="1.5"/>
+<rect x="258" y="152" width="18" height="32" fill="#8a8f98" stroke="#666" stroke-width="1.5"/>
+<rect x="284" y="162" width="18" height="22" fill="#8a8f98" stroke="#666" stroke-width="1.5"/>
+<text x="230" y="72" text-anchor="middle" font-size="12.5" fill="#222">Stein und Asphalt heizen sich auf</text>
+<line x1="190" y1="118" x2="190" y2="95" stroke="#c0392b" stroke-width="2.5"/>
+<polygon points="190.0,86.0 195.0,95.0 185.0,95.0" fill="#c0392b"/>
+<line x1="230" y1="118" x2="230" y2="95" stroke="#c0392b" stroke-width="2.5"/>
+<polygon points="230.0,86.0 235.0,95.0 225.0,95.0" fill="#c0392b"/>
+<line x1="270" y1="118" x2="270" y2="95" stroke="#c0392b" stroke-width="2.5"/>
+<polygon points="270.0,86.0 275.0,95.0 265.0,95.0" fill="#c0392b"/>
+<rect x="0" y="212" width="460" height="190" fill="#dde4f2"/>
+<text x="10" y="232" text-anchor="start" font-size="13.5" fill="#222" font-weight="bold">Klare Nacht</text>
+<path d="M0,316 C60,318 90,386 140,386 L320,386 C370,386 400,318 460,316 L460,402 L0,402 Z" fill="#b9d3a8" stroke="#7d9c6a" stroke-width="1.5"/>
+<rect x="158" y="362" width="18" height="24" fill="#8a8f98" stroke="#666" stroke-width="1.5"/>
+<rect x="182" y="348" width="18" height="38" fill="#8a8f98" stroke="#666" stroke-width="1.5"/>
+<rect x="206" y="332" width="18" height="54" fill="#8a8f98" stroke="#666" stroke-width="1.5"/>
+<rect x="232" y="340" width="18" height="46" fill="#8a8f98" stroke="#666" stroke-width="1.5"/>
+<rect x="258" y="354" width="18" height="32" fill="#8a8f98" stroke="#666" stroke-width="1.5"/>
+<rect x="284" y="364" width="18" height="22" fill="#8a8f98" stroke="#666" stroke-width="1.5"/>
+<path d="M60,262 C130,246 330,246 400,262" fill="none" stroke="#d9822b" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="230" y="242" text-anchor="middle" font-size="12.5" fill="#9a4f00">Bei Inversion: warme Luft als Deckel</text>
+<line x1="62" y1="298" x2="111.859" y2="351.421" stroke="#1f5f99" stroke-width="3.5"/>
+<polygon points="118.0,358.0 108.2,354.8 115.5,348.0" fill="#1f5f99"/>
+<line x1="398" y1="298" x2="348.141" y2="351.421" stroke="#1f5f99" stroke-width="3.5"/>
+<polygon points="342.0,358.0 344.5,348.0 351.8,354.8" fill="#1f5f99"/>
+<text x="20" y="284" text-anchor="start" font-size="12.5" fill="#1f5f99" font-weight="bold">Kaltluft</text>
+<text x="440" y="284" text-anchor="end" font-size="12.5" fill="#1f5f99" font-weight="bold">Kaltluft</text>
+<text x="230" y="284" text-anchor="middle" font-size="12.5" fill="#c0392b" font-weight="bold">Stadt gibt Wärme ab</text>
+<line x1="190" y1="324" x2="190" y2="303" stroke="#c0392b" stroke-width="2.5"/>
+<polygon points="190.0,294.0 195.0,303.0 185.0,303.0" fill="#c0392b"/>
+<line x1="230" y1="324" x2="230" y2="303" stroke="#c0392b" stroke-width="2.5"/>
+<polygon points="230.0,294.0 235.0,303.0 225.0,303.0" fill="#c0392b"/>
+<line x1="270" y1="324" x2="270" y2="303" stroke="#c0392b" stroke-width="2.5"/>
+<polygon points="270.0,294.0 275.0,303.0 265.0,303.0" fill="#c0392b"/>
+<text x="10" y="424" text-anchor="start" font-size="12.5" fill="#222">Hänge und Wiesen kühlen schnell aus, Kaltluft fließt ins Tal.</text>
+<text x="10" y="443" text-anchor="start" font-size="12.5" fill="#222">Freie Schneisen lassen sie in die Stadt, Gebäuderiegel bremsen sie.</text>
+<text x="10" y="462" text-anchor="start" font-size="12.5" fill="#222">Der Deckel hält Abgase unten, bis Wind oder Sonne ihn auflösen.</text>
+</svg>

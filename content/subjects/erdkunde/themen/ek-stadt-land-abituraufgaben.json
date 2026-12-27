@@ -1,0 +1,305 @@
+{
+  "id": "ek-stadt-land-abituraufgaben",
+  "titel": "Raumbeispiele im Abiturstil: Stadt und Land",
+  "bereich": "Stadt und Land",
+  "baustein": "pflicht",
+  "karten": [],
+  "aufgaben": [
+    {
+      "id": "ek-stadt-land-abituraufgaben-a01",
+      "titel": "São Paulo: Wächst die Megacity über ihr Wasser hinaus?",
+      "aufgabe": "Leitfrage: Kann São Paulo alle Bewohner sicher mit Wasser versorgen, obwohl die Region weiter wächst?\n\nDer Raum: São Paulo liegt im Südosten Brasiliens auf einer Hochfläche rund 50 km vom Atlantik entfernt. 2022 lebten im Stadtgebiet 11,5 Mio. und in der Metropolregion 20,7 Mio. Menschen, sie ist das wirtschaftliche Zentrum des Landes. Die Stadt liegt nahe den Quellgebieten ihrer Flüsse, das Wasser kommt deshalb aus Stauseen, zum Teil aus entfernten Einzugsgebieten. Der meiste Regen fällt im Sommer von Oktober bis März. 2014/15 und erneut 2025/26 waren wichtige Speicher fast leer.\n\nMaterialien:\nM1: Einwohner der Metropolregion\nM2: Wohnen in Favelas\nM3: Wasserverbrauch und Leitungsverluste\nM4: Füllstand des Speichersystems Cantareira\nM5: Stimmen aus der Region (fiktiv)\n\nAufgaben:\n1 Beschreiben Sie die Bevölkerungsentwicklung der Metropolregion (M1) und die Wohnsituation im Stadtgebiet (M2). (8 BE)\n2 Erläutern Sie Ursachen und Folgen des Wachstums von Stadt und Umland (M1, M2, M5). (20 BE)\n3 Analysieren Sie die Wasserkrise als Zusammenspiel natürlicher und menschlicher Ursachen (M2 bis M5). Beziehen Sie Ihr Wissen aus dem Baustein „Ressourcen“ ein. (23 BE)\n4 Vergleichen Sie Reparatur des Leitungsnetzes, neue Speicher, nächtliche Drucksenkung und Schutz der Einzugsgebiete. Beurteilen Sie, womit São Paulo die Versorgung aller am ehesten sichern kann. (25 BE)",
+      "schwierigkeit": 3,
+      "schritte": [
+        {
+          "titel": "1) Bevölkerung und Wohnen beschreiben (8 BE)",
+          "inhalt": "• M1: Die Region wuchs von 15,4 Mio. (1991) auf 20,7 Mio. (2022), das Wachstum wurde zuletzt langsamer (2 BE). • Das Stadtgebiet wuchs um rund 19 %, das Umland um rund 60 % (2 BE). • Der Anteil der Stadt an der Region sank von rund 62 auf rund 55 % (2 BE). • M2: 1,73 Mio. Menschen leben in Favelas, das sind 15,1 % der Stadtbewohner und damit fast doppelt so viel wie im Landesmittel von 8,1 % (2 BE)."
+        },
+        {
+          "titel": "1) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: erst die Region, dann Stadt und Umland im Vergleich, danach M2. Trenne Stadtgebiet und Metropolregion. Fachbegriffe: Kernstadt, Metropolregion, Suburbanisierung, Favela."
+        },
+        {
+          "titel": "2) Ursachen des Wachstums (10 BE)",
+          "inhalt": "• Selbstverstärkung: Industrie, Zentralen und Dienste zogen Arbeitskräfte an, diese wieder Betriebe (3 BE). • Landflucht: Mechanisierung und ungleicher Landbesitz drängten Menschen vom Land in die Stadt, viele kamen aus dem armen Nordosten (3 BE). • Eigenwachstum: Junge Zugezogene bekamen Kinder. Heute sinkt die Kinderzahl, deshalb flacht M1 ab (2 BE). • Umland: Bauland in der Stadt ist knapp und teuer, günstige Flächen liegen außen (M5, Investor) (2 BE)."
+        },
+        {
+          "titel": "2) Folgen des Wachstums (10 BE)",
+          "inhalt": "• Wohnen: Wer auf dem regulären Markt nichts findet, baut selbst, oft an Hängen oder Stauseen (3 BE). • Fragmentierung: Hochhäuser mit eigenen Tanks und Favelas ohne Tanks liegen nah beieinander (M5) (3 BE). • Netze: Leitungen, Straßen und Bahnen müssen immer weiter reichen, Pendelwege werden länger (2 BE). • Regierbarkeit: Die Region besteht aus 39 Gemeinden, die Wasser und Verkehr gemeinsam regeln müssen (2 BE)."
+        },
+        {
+          "titel": "2) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Ursachen für die Stadt, dann für das Umland, danach Folgen für Wohnen, Netze und Politik. Fachbegriffe: Push- und Pull-Faktoren, Agglomerationsvorteile, Marginalisierung, Fragmentierung. Hinweis: M1 zeigt nur Summen, einzelne Umzüge von der Stadt ins Umland belegt es nicht."
+        },
+        {
+          "titel": "3) Natürliche Ursachen (7 BE)",
+          "inhalt": "• Regenzeit und Trockenzeit: Speicher müssen im Sommer gefüllt werden. Bleibt der Regen aus, fehlt die Reserve für Monate (2 BE). • M4: Der Füllstand lag im Dezember 2025 und Januar 2026 unter 20 %, also ausgerechnet in der Regenzeit. Ein Jahr später waren es 68,5 % (3 BE). • Feuchte Luft aus Amazonien bringt einen Teil des Regens. Weniger Wald kann den Nachschub schwächen, 2014 blockierte aber vor allem ein Hoch die Regenfronten (2 BE)."
+        },
+        {
+          "titel": "3) Menschliche Ursachen (10 BE)",
+          "inhalt": "• Nachfrage: 176 Liter je Person und Tag liegen rund 16 % über dem Landeswert von 152,1 (M3) (2 BE). • Verluste: Rund ein Drittel des Wassers geht im Netz verloren. Rechnung: Damit 176 Liter ankommen, müssen bei 34,4 % Verlust 176 ÷ 0,656 ≈ 268 Liter eingespeist werden (3 BE). • Abhängigkeit: 2015 hing rund 40 % der Haushalte an einem einzigen System (2 BE). • Siedlungen an Stauseen: Ohne Kanalisation gelangt Abwasser ins Rohwasser, vorhandenes Wasser wird unbrauchbar (3 BE)."
+        },
+        {
+          "titel": "3) Verknüpfung mit „Ressourcen“ und Folgen (6 BE)",
+          "inhalt": "• Nutzungskonkurrenz: Landwirtschaft, Stromerzeugung und Industrie brauchen dasselbe Wasser, wie bei anderen knappen Ressourcen verlagert sich der Konflikt ins Umland (2 BE). • Übernutzung: Wird mehr entnommen, als nachfließt, ist die Ressource trotz Erneuerbarkeit erschöpft (2 BE). • Die Folgen sind ungleich: Haushalte ohne Tank trifft die Drucksenkung zuerst (M5) (2 BE)."
+        },
+        {
+          "titel": "3) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Angebot, Nachfrage, Verteilung, dann das Zusammenwirken. Fachbegriffe: Einzugsgebiet, Vulnerabilität, Nutzungskonkurrenz, erneuerbare Ressource. Kernsatz: Die Dürre ist der Auslöser, Verluste und Abhängigkeit machen aus ihr eine Krise."
+        },
+        {
+          "titel": "4) Vergleich der vier Maßnahmen (10 BE)",
+          "inhalt": "• Netz reparieren: Bei 20 statt 34,4 % Verlust wären nur 176 ÷ 0,8 = 220 Liter nötig, rund 18 % weniger. Das wirkt dauerhaft, dauert aber Jahre und kostet viel (3 BE). • Neue Speicher und Fernleitungen: schaffen Reserven, belasten andere Regionen und helfen nicht, wenn dort auch der Regen fehlt (2 BE). • Drucksenkung: wirkt sofort und mindert auch Verluste, benachteiligt aber hohe Lagen und Haushalte ohne Tank (3 BE). • Einzugsgebiete schützen: sichert die Wasserqualität langfristig, braucht aber Kanalisation und Ersatzwohnungen (2 BE)."
+        },
+        {
+          "titel": "4) Argumente für eine sichere Versorgung (4 BE)",
+          "inhalt": "• Die Bevölkerung wächst nur noch langsam, die Nachfrage lässt sich planen. • Das Sparpotenzial im Netz ist groß. • Der schnelle Anstieg auf 68,5 % zeigt, dass gute Regenzeiten die Speicher füllen. • Als reiche Region kann São Paulo Investitionen eher bezahlen als andere Städte des Landes."
+        },
+        {
+          "titel": "4) Argumente dagegen (4 BE)",
+          "inhalt": "• Zwei schwere Krisen in rund zehn Jahren zeigen, dass die Reserve zu klein ist. • Höhere Wasserpreise für neue Rohre treffen arme Haushalte (M5). • Umsiedlungen von den Stauseen scheitern ohne Ersatzwohnungen, das Siedeln geht weiter. • Ein Versorger, der Gewinn machen soll, investiert womöglich zuerst dort, wo es sich lohnt."
+        },
+        {
+          "titel": "4) Kriterien und mögliches Fazit (7 BE)",
+          "inhalt": "Kriterien: Wirkung in Trockenjahren, Dauer, Kosten, Gerechtigkeit, Folgen für andere Regionen (3 BE). Mögliches Fazit: Am ehesten hilft die Reparatur des Netzes zusammen mit Kanalisation in den Siedlungen an den Stauseen. Die Drucksenkung bleibt ein Notmittel und ist nur vertretbar, wenn Haushalte ohne Speicher Tanks bekommen. Neue Speicher ergänzen das, ersetzen es aber nicht (4 BE). Du kannst neue Speicher stärker gewichten, wenn du die Gefahr langer Dürren höher einschätzt."
+        },
+        {
+          "titel": "Das unterscheidet eine sehr gute von einer guten Antwort",
+          "inhalt": "• Sie trennt Auslöser (Dürre) und Ursachen (Verluste, Abhängigkeit, Siedlungsdruck). • Sie erkennt, dass M3 für den Bundesstaat gilt und nicht nur für die Stadt. • Sie fragt bei jeder Maßnahme, wer die Last trägt, und unterscheidet Hochhaus mit Tank und Favela."
+        }
+      ],
+      "ergebnis": "1) Die Region wächst langsamer, das Umland viel stärker als die Stadt, 15,1 % leben in Favelas; 2) Selbstverstärkung, Landflucht und teurer Boden treiben das Wachstum, Folgen sind Favelas, lange Wege und Fragmentierung; 3) Trockenheit löst die Krise aus, Verluste, Abhängigkeit und verschmutzte Stauseen verschärfen sie; 4) Netz und Kanalisation zuerst, Drucksenkung nur als Notmittel mit Ausgleich (begründetes Urteil).",
+      "bild": "erdkunde/ek-s01-sao-paulo.svg",
+      "links": [
+        {
+          "titel": "IBGE: Daten zu São Paulo",
+          "url": "https://www.ibge.gov.br/cidades-e-estados.html?c=3550308"
+        },
+        {
+          "titel": "UN: World Urbanization Prospects",
+          "url": "https://population.un.org/wup/"
+        }
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 3–8; IBGE, Volkszählungen 1991 bis 2022; Sabesp nach Presseberichten, Dezember 2026 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-stadt-land-abituraufgaben-a02",
+      "titel": "Kreis Euskirchen: Rettet der Zuzug aus Köln das Land?",
+      "aufgabe": "Leitfrage: Sichert der Zuzug aus den Großstädten die Zukunft des ländlichen Raums?\n\nDer Raum: Der Kreis Euskirchen liegt im Südwesten von Nordrhein-Westfalen zwischen dem Ballungsraum Köln/Bonn und der belgischen Grenze. Der flache Norden gehört zur fruchtbaren Bördenlandschaft, Bahn und Autobahn führen schnell an den Rhein. Der Süden liegt in der bewaldeten Eifel, ist dünn besiedelt und hat lange Wege. Im ganzen Kreis leben rund 200 000 Menschen. Im Juli 2021 traf ein schweres Hochwasser viele Orte an Erft, Urft und Olef.\n\nMaterialien:\nM1: Einwohner und Prognose für die Gemeinden\nM2: Bevölkerungsbilanz des Kreises\nM3: Zwei Vorausberechnungen\nM4: Pendeln über die Kreisgrenze\nM5: Stimmen aus dem Kreis (fiktiv)\n\nAufgaben:\n1 Beschreiben Sie die erwartete Entwicklung der Gemeinden (M1) und die Bevölkerungsbilanz des Kreises (M2). (8 BE)\n2 Erläutern Sie das Gefälle zwischen Norden und Süden des Kreises (M1, M4, M5). (20 BE)\n3 Analysieren Sie die Bevölkerungsentwicklung bis 2050 und ihre Folgen (M2, M3). Beziehen Sie Ihr Wissen aus dem Baustein „Bevölkerung“ ein. (23 BE)\n4 Vergleichen Sie die Strategien „neue Baugebiete am Ortsrand“ und „Umbau der Ortskerne mit guter Versorgung“. Beurteilen Sie, ob der Zuzug die Zukunft des Kreises sichert. (25 BE)",
+      "schwierigkeit": 3,
+      "schritte": [
+        {
+          "titel": "1) Prognose und Bilanz beschreiben (8 BE)",
+          "inhalt": "• M1: Nur Weilerswist sollte von 2012 bis 2030 wachsen (+4,2 %), Euskirchen, Zülpich und Mechernich blieben mit −0,3 bis −1,7 % fast stabil (2 BE). • Am stärksten schrumpfen sollten Nettersheim (−11,3 %) und Hellenthal (−12,5 %) (2 BE). • M2: Das Geburtendefizit wuchs von −2,3 (2006) auf −3,2 (2020) je 1 000 Einwohner (2 BE). • Der Wanderungsgewinn stieg von +4,2 auf +7,0, die Gesamtbilanz damit von +1,9 auf +3,8 (2 BE)."
+        },
+        {
+          "titel": "1) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: M1 nach Gruppen ordnen statt jede Gemeinde aufzuzählen, dann M2 berechnen. Die Prognose als solche benennen. Fachbegriffe: natürlicher Saldo, Wanderungssaldo, Prognose."
+        },
+        {
+          "titel": "2) Warum der Norden gewinnt (10 BE)",
+          "inhalt": "• Lage: Bahn und Autobahn machen Köln und Bonn erreichbar, die Arbeitsstelle bleibt, nur die Wohnung wechselt (3 BE). • Kosten: In Köln fehlt bezahlbarer Wohnraum, im Umland gibt es Haus und Garten für weniger Geld (M5, Familie) (3 BE). • M4: 34 587 Auspendlern stehen 15 048 Einpendler gegenüber, auf einen Einpendler kommen also rund 2,3 Auspendler. Der Kreis ist vor allem Wohnort (2 BE). • Rückkopplung: Neue Familien sichern Kita, Läden und Bahnangebot, das zieht weitere an (2 BE)."
+        },
+        {
+          "titel": "2) Warum der Süden zurückfällt (10 BE)",
+          "inhalt": "• Entfernung: Aus der Eifel dauert das Pendeln lange, viele Wege gehen nur mit dem Auto (3 BE). • Selektive Abwanderung: Junge gehen für Ausbildung und Studium, zurück bleiben mehr Ältere (3 BE). • Versorgung: Arztpraxis und Bus lohnen sich weniger, das macht den Ort unattraktiver (M5, Rentner) (2 BE). • Häuser stehen leer und verlieren an Wert, das hält Eigentümer von Investitionen ab (2 BE)."
+        },
+        {
+          "titel": "2) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Norden und Süden mit denselben Merkmalen vergleichen: Lage, Wohnen, Arbeit, Versorgung. Fachbegriffe: Suburbanisierung, Speckgürtel, Peripherie, selektive Migration, Daseinsvorsorge. Einschränkung: Tourismus, Nationalpark und Arbeit von zu Hause können auch dem Süden helfen."
+        },
+        {
+          "titel": "3) Auswertung der Vorausberechnungen (11 BE)",
+          "inhalt": "• Beide erwarten einen Sterbeüberschuss von rund 16 % der heutigen Bevölkerung, nur der Zuzug verhindert die Schrumpfung (3 BE). • Rechnung zur neueren: 201 800 × 0,169 ≈ 34 100 Menschen Wanderungsgewinn gegen 201 800 × 0,160 ≈ 32 300 Menschen Sterbeüberschuss, es bleiben rund +1 800 (4 BE). • Verteilt auf 27 Jahre sind das netto rund 1 260 Zuzüge im Jahr, die dauerhaft kommen müssen (2 BE). • Von +4,0 auf +0,9 %: Weil weniger Zuzug angenommen wird, schrumpft das Wachstum fast auf null. Das Ergebnis hängt an einer Annahme (2 BE)."
+        },
+        {
+          "titel": "3) Verknüpfung mit „Bevölkerung“ und Folgen (12 BE)",
+          "inhalt": "• Die Geburten liegen in Deutschland seit Jahrzehnten unter dem Ersatzniveau, 2025 bei 1,32 Kindern je Frau. Das passt zu Phase V des demographischen Übergangs (3 BE). • Große Jahrgänge kommen ins hohe Alter, deshalb steigen die Sterbefälle, auch wenn die Menschen länger leben (3 BE). • Zuzug von Familien verjüngt nur teilweise, denn auch Zugezogene altern, und ihre Kinder ziehen zur Ausbildung wieder fort (3 BE). • Folgen: mehr Pflegebedarf, weniger Nachwuchs für Betriebe, im Süden dazu sinkende Auslastung von Schulen und Netzen (3 BE)."
+        },
+        {
+          "titel": "3) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Saldo berechnen, Annahmen vergleichen, dann Folgen für Altersaufbau und Versorgung. Fachbegriffe: Projektion, Altersstruktureffekt, Phase V, Abhängigenquotient. Hinweis: Die Basisjahre unterscheiden sich, die beiden Einwohnerzahlen sind keine Zeitreihe."
+        },
+        {
+          "titel": "4) Vergleich der Strategien (10 BE)",
+          "inhalt": "• Einwohner: Neubaugebiete ziehen schnell Familien an, der Umbau im Kern dauert länger und spricht auch Ältere und Singles an (3 BE). • Kosten: Neue Straßen, Kanäle und Kitas zahlt die Gemeinde zuerst (M5), im Kern sind die Netze schon da, dafür ist der Umbau alter Höfe teuer (3 BE). • Fläche: Am Rand gehen gute Ackerböden verloren, und versiegelter Boden erhöht den Abfluss, was nach dem Hochwasser 2021 besonders zählt (2 BE). • Versorgung: Neubaugebiete ohne Laden verstärken den Autoverkehr, belebte Kerne tragen Arzt, Laden und Bus eher (2 BE)."
+        },
+        {
+          "titel": "4) Argumente für den Zuzug als Rettung (4 BE)",
+          "inhalt": "• Ohne ihn verlöre der Kreis rechnerisch rund ein Sechstel seiner Einwohner. • Zuzug bringt Einkommensteuer, Kaufkraft und Kinder für die Schulen. • Arbeit von zu Hause macht auch weiter entfernte Orte bewohnbar. • Zugezogene bringen neue Ideen in Vereine und Betriebe."
+        },
+        {
+          "titel": "4) Argumente dagegen (4 BE)",
+          "inhalt": "• Er kommt vor allem im Norden an, der Süden altert weiter. • Er hängt an den Preisen in Köln und an der Bahn, der Kreis kann beides kaum steuern. • Mehr Pendler heißt mehr Verkehr, und reine Schlafdörfer beleben den Ort wenig. • Steigen durch Zuzug die Preise, finden Junge aus dem Kreis selbst nichts mehr."
+        },
+        {
+          "titel": "4) Kriterien und mögliches Fazit (7 BE)",
+          "inhalt": "Kriterien: Einwohnerzahl, Altersaufbau, Versorgung, Kosten, Fläche, Ausgleich zwischen Nord und Süd (3 BE). Mögliches Fazit: Der Zuzug stabilisiert die Einwohnerzahl, sichert aber nicht von allein die Zukunft. Im Norden sollten wenige, dichte Baugebiete nahe am Bahnhof entstehen, sonst geht Umbau vor. Der Süden braucht gebündelte Dienste, flexible Busse und Ausbildungsplätze, weil er vom Zuzug kaum profitiert (4 BE). Ein positiveres Urteil ist möglich, wenn du Arbeit von zu Hause stärker gewichtest."
+        },
+        {
+          "titel": "Das unterscheidet eine sehr gute von einer guten Antwort",
+          "inhalt": "• Sie zeigt, dass der Mittelwert des Kreises das Gefälle verdeckt. • Sie prüft die Prognosen: M1 reicht nur bis 2030 und ist alt, M3 ändert sich mit der angenommenen Wanderung. • Sie nennt Verlierer des Wachstums, etwa Landwirte und junge Einheimische."
+        }
+      ],
+      "ergebnis": "1) Norden stabil oder wachsend, Eifel schrumpfend, Zuzug übertrifft das Geburtendefizit; 2) Nähe zu Köln und Bonn, Preise und Verkehr begünstigen den Norden, Entfernung und selektive Abwanderung schwächen den Süden; 3) Bis 2050 fehlen rund 32 300 Menschen durch Sterbeüberschuss, nur dauerhafter Zuzug gleicht das aus; 4) Zuzug stabilisiert, Umbau und Versorgung müssen dazukommen (begründetes Urteil).",
+      "bild": "erdkunde/ek-s02-euskirchen.svg",
+      "links": [
+        {
+          "titel": "IT.NRW: Statistik für Nordrhein-Westfalen",
+          "url": "https://statistik.nrw/"
+        },
+        {
+          "titel": "Destatis: Geburten",
+          "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Geburten/_inhalt.html"
+        }
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 11–13; IT.NRW, Vorausberechnungen 2021 und 2024 bis 2050; Destatis 2026; gemeindeverzeichnis.de 2025 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-stadt-land-abituraufgaben-a03",
+      "titel": "Chicago: Eine Stadt, getrennte Welten",
+      "aufgabe": "Leitfrage: Kann ein neuer Park einem abgehängten Viertel helfen, ohne seine Bewohner zu verdrängen?\n\nDer Raum: Chicago liegt am Südwestufer des Michigansees und ist mit rund 2,7 Mio. Einwohnern im Stadtgebiet die drittgrößte Stadt der USA. Eisenbahn, Schlachthöfe, Stahl und Maschinenbau machten sie groß, heute dominieren Finanzen, Handel und andere Dienste. Der CBD liegt am See. Nördlich davon folgen wohlhabende Viertel wie Lake View, im Süden und Westen viele Viertel mit hoher Armut wie Englewood.\n\nMaterialien:\nM1: Bewohner und Einkommen\nM2: Bildungsabschlüsse\nM3: Einwohner 2000 und 2020–2024\nM4: Stationen der Stadtgeschichte\nM5: Englewood Nature Trail, Plan und Stimmen (Stimmen fiktiv)\n\nAufgaben:\n1 Beschreiben Sie die Unterschiede zwischen den Vierteln (M1, M2) und die Einwohnerentwicklung (M3). (8 BE)\n2 Erläutern Sie Ursachen der Segregation in Chicago (M1, M4). (20 BE)\n3 Analysieren Sie, wie der wirtschaftliche Strukturwandel die Gegensätze verstärkt (M1 bis M4). Beziehen Sie Ihr Wissen aus dem Baustein „Wirtschaft“ ein. (23 BE)\n4 Vergleichen Sie die Interessen der beteiligten Gruppen am Englewood Nature Trail (M5). Beurteilen Sie, ob das Projekt dem Viertel hilft. (25 BE)",
+      "schwierigkeit": 3,
+      "schritte": [
+        {
+          "titel": "1) Viertel und Einwohner beschreiben (8 BE)",
+          "inhalt": "• M1 Herkunft: In Lake View, Gage Park, Englewood und Armour Square stellt jeweils eine andere Gruppe 70 bis 92 % der Bewohner, in der ganzen Stadt hat keine Gruppe die Mehrheit (2 BE). • M1 Einkommen: In Englewood haben 55,0 % der Haushalte unter 25 000 US-Dollar, in Lake View 10,6 % (2 BE). • M2: Einen Bachelor haben 82,6 % in Lake View, aber nur 8,9 % in Englewood (2 BE). • M3: Lake View wuchs um 8,4 %, die Stadt verlor 6,4 %, Englewood 42,3 % (2 BE)."
+        },
+        {
+          "titel": "1) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Lake View und Englewood als Gegensatz, die Stadt als Vergleichswert, dann M3. Unterscheide Prozent und Prozentpunkte. Fachbegriffe: ethnische und soziale Segregation, Haushaltseinkommen."
+        },
+        {
+          "titel": "2) Zwang und Diskriminierung (11 BE)",
+          "inhalt": "• Zuwanderung: Ab 1916 suchten Schwarze Familien aus dem Süden Arbeit in der Industrie, bekamen Wohnungen aber nur in wenigen Vierteln (3 BE). • Redlining: Als riskant eingestufte Viertel erhielten kaum Kredite, Häuser verfielen, und Familien konnten kein Vermögen bilden (4 BE). • Das Gesetz von 1968 verbot die Diskriminierung, glich aber die Rückstände nicht aus (2 BE). • Weiße Haushalte zogen ins Umland: In der Region stellen sie 50,6 %, in der Stadt 33,3 %. Das passt zum White Flight, beweist ihn ohne Zeitreihe aber nicht (2 BE)."
+        },
+        {
+          "titel": "2) Markt, Netzwerke und Lage (9 BE)",
+          "inhalt": "• Wohnkosten: Wer wenig verdient, findet nur in bestimmten Vierteln Platz, ethnische und soziale Segregation überlagern sich (3 BE). • Netzwerke: In Gage Park und Armour Square erleichtern Sprache, Läden und Verwandte das Ankommen (3 BE). • Schulen werden zum Teil aus der örtlichen Grundsteuer bezahlt, arme Gebiete haben es schwerer, und wer kann, zieht fort (3 BE)."
+        },
+        {
+          "titel": "2) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: historische Ursachen, heutige Marktkräfte, Zusammenwirken. Fachbegriffe: Redlining, White Flight, selektive Abwanderung, Übergangszone. Achtung: Die Zugehörigkeit zu einer Gruppe erklärt keine Armut, der ungleiche Zugang zu Wohnraum, Kredit und Arbeit tut es."
+        },
+        {
+          "titel": "3) Strukturwandel als Auslöser (11 BE)",
+          "inhalt": "• M4: Schlachthöfe (1971) und Stahlwerk (1992) boten viele Stellen ohne Studium, mit ihnen fiel im Süden die Lebensgrundlage ganzer Viertel weg (4 BE). • Neue Stellen entstanden in Finanzen und Diensten im CBD und im Norden. Sie verlangen meist einen Abschluss, den in Englewood nur 8,9 % haben (4 BE). • Verknüpfung „Wirtschaft“: Wie im Ruhrgebiet wurde die einseitige Ausrichtung zum Risiko, die neuen Stellen passten nicht zu den entlassenen Arbeitern (3 BE)."
+        },
+        {
+          "titel": "3) Verstärkung in den Vierteln (12 BE)",
+          "inhalt": "• Kreislauf: weniger Lohn, weniger Kaufkraft, Läden schließen, wer kann, zieht weg. Englewood verlor so rund 17 000 von 40 000 Einwohnern (4 BE). • Beispiel Supermarkt: Trotz Förderung schloss er nach sechs Jahren, einzelne Leuchttürme tragen sich ohne Kaufkraft nicht (3 BE). • Lake View gewinnt: Gut bezahlte Dienstleister suchen Nähe zum CBD, 28,3 % der Haushalte haben über 150 000 US-Dollar (2 BE). • Gegenprobe: Gage Park hat ebenso wenige Abschlüsse, aber nur 28,3 % arme Haushalte. Bildung allein erklärt die Unterschiede also nicht, Erwerbstätigkeit und Haushaltsgröße spielen mit (3 BE)."
+        },
+        {
+          "titel": "3) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Verlust alter Stellen, neue Stellen, Folgen im Viertel, Gegenprobe. Fachbegriffe: Deindustrialisierung, Tertiärisierung, Polarisierung, Mismatch von Stellen und Qualifikation. Ein Vergleich mit dem Vereinigten Königreich (London und Norden) passt ebenfalls."
+        },
+        {
+          "titel": "4) Vergleich der Interessen (10 BE)",
+          "inhalt": "• Bewohner: wollen Grün, Sicherheit und kurze Wege, Mieter fürchten steigende Mieten, Hausbesitzer profitieren von höheren Werten, zahlen aber eventuell mehr Grundsteuer (4 BE). • Investoren: kaufen billige leere Grundstücke und hoffen auf steigende Preise (2 BE). • Kleine Betriebe: gewinnen Kunden und Flächen für Gartenbau, sind aber auf niedrige Pachten angewiesen (2 BE). • Stadt: will Steuern, neue Einwohner und weniger Leerstand, muss aber 72 Mio. US-Dollar oder mehr aufbringen (2 BE)."
+        },
+        {
+          "titel": "4) Argumente für das Projekt (4 BE)",
+          "inhalt": "• Der Weg verbindet Nachbarschaften und schafft einen öffentlichen Raum, der heute fehlt. • Nach dem Verlust von 42,3 % der Einwohner ist viel Platz, Zuzug muss niemanden verdrängen. • Gartenbau und Bau können Stellen schaffen. • Öffentliches Geld fließt endlich in ein lange vernachlässigtes Viertel."
+        },
+        {
+          "titel": "4) Argumente dagegen (4 BE)",
+          "inhalt": "• Ein Park schafft kaum dauerhafte Stellen und ersetzt weder Schulen noch Läden. • In Chicago stiegen rund um den Bahntrassenpark „The 606“ im Nordwesten die Preise deutlich. • Kosten und Baubeginn sind unsicher, Verzögerungen kosten Vertrauen. • Ohne Bauland in öffentlicher Hand entscheiden Investoren über die Folgen."
+        },
+        {
+          "titel": "4) Kriterien und mögliches Fazit (7 BE)",
+          "inhalt": "Kriterien: Nutzen für heutige Bewohner, Arbeitsplätze, Schutz vor Verdrängung, Kosten, Beteiligung (3 BE). Mögliches Fazit: Der Trail hilft, wenn er Teil eines größeren Plans ist. Die Stadt müsste vorab Grundstücke für bezahlbare Wohnungen und Gartenbau sichern, Bewohner bei Stellen bevorzugen und Mieten beobachten. Ohne das nützt er vor allem künftigen Zuziehenden (4 BE). Ein klar positives Urteil ist möglich, wenn du Leerstand für das größere Problem hältst als Verdrängung."
+        },
+        {
+          "titel": "Das unterscheidet eine sehr gute von einer guten Antwort",
+          "inhalt": "• Sie erklärt Segregation mit Regeln und Märkten statt mit Eigenschaften der Gruppen. • Sie nutzt Gage Park als Gegenprobe. • Sie fragt, woran man Erfolg messen würde: Nutzung durch Anwohner, Mieten, Fortzüge und neue Stellen über mehrere Jahre."
+        }
+      ],
+      "ergebnis": "1) Herkunft, Einkommen und Bildung unterscheiden die Viertel stark, Englewood schrumpft, Lake View wächst; 2) Diskriminierung und Kreditverweigerung schufen die Trennung, Wohnkosten und Netzwerke erhalten sie; 3) Industriestellen fielen im Süden weg, neue Dienste entstanden im Zentrum und Norden, ein Kreislauf verstärkt das; 4) Der Trail hilft nur mit Schutz vor Verdrängung und Arbeitsplätzen (begründetes Urteil).",
+      "bild": "erdkunde/ek-s03-chicago.svg",
+      "links": [
+        {
+          "titel": "CMAP: Daten zu den Vierteln von Chicago",
+          "url": "https://cmap.illinois.gov/data/community-data-snapshots/"
+        },
+        {
+          "titel": "City of Chicago: Englewood Nature Trail",
+          "url": "https://www.chicago.gov/city/en/sites/livable-streets-chicago/home/_LS_projects/englewood-nature-trail.html"
+        }
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 22, 26, 32–33; U.S. Census Bureau und CMAP 2026; City of Chicago 2025; Block Club Chicago 2023 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-stadt-land-abituraufgaben-a04",
+      "titel": "Stuttgart: Wohnungen oder frische Luft?",
+      "aufgabe": "Leitfrage: Wie kann Stuttgart Wohnraum schaffen, ohne Klima und Luft im Kessel zu verschlechtern?\n\nDer Raum: Stuttgart ist die Hauptstadt von Baden-Württemberg und Zentrum einer starken Industrieregion mit Autobau und Zulieferern. Im Stadtgebiet leben gut 600 000 Menschen. Das Zentrum liegt in einem Talkessel, der sich nur nach Nordosten zum Neckar öffnet, die Hänge sind teils bewaldet, teils mit Reben oder Häusern bedeckt. Wind weht hier selten kräftig. Mit dem neuen Tiefbahnhof sollen große Gleisflächen mitten in der Stadt frei werden.\n\nMaterialien:\nM1: Stickstoffdioxid und Feinstaub am Neckartor\nM2: Klima der Stadt im Vergleich zum Umland\nM3: Relief und Luftaustausch (Schema)\nM4: Projekt Stuttgart Rosenstein\nM5: Stimmen zum Projekt (fiktiv)\n\nAufgaben:\n1 Beschreiben Sie die Entwicklung der Luftbelastung (M1) und die Besonderheiten des Stadtklimas (M2). (8 BE)\n2 Erläutern Sie, warum Hitze und Schadstoffe Stuttgart besonders belasten (M1 bis M3). (20 BE)\n3 Analysieren Sie den Konflikt um die Bebauung der Gleisflächen (M3 bis M5). (23 BE)\n4 Vergleichen Sie den Bau im neuen Quartier mit neuen Wohngebieten im Umland. Beurteilen Sie, unter welchen Bedingungen das Projekt nachhaltig ist. (25 BE)",
+      "schwierigkeit": 3,
+      "schritte": [
+        {
+          "titel": "1) Luftbelastung und Stadtklima beschreiben (8 BE)",
+          "inhalt": "• M1: Das Jahresmittel von NO₂ fiel von 87 µg/m³ (2015) auf 35 (2021), also um rund 60 % (2 BE). • Seitdem schwankt es zwischen 31 und 35. Das liegt unter dem Grenzwert von 40, aber deutlich über 20, die ab 2030 gelten (2 BE). • Die Tage mit zu viel Feinstaub sanken von 72 auf 11 (1 BE). • M2: Städte sind im Mittel etwa 2 °C wärmer, speichern bis 40 % mehr Wärme und haben bis 20 % weniger Wind und geringere Verdunstung (3 BE)."
+        },
+        {
+          "titel": "1) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: erst Trend, dann Vergleich mit den Grenzwerten, dann M2. Weise auf die ungleichen Zeitabstände und die umgezogene Station hin. Fachbegriffe: Jahresmittel, Immission, Grenzwert, Wärmeinsel."
+        },
+        {
+          "titel": "2) Hitze im Kessel (10 BE)",
+          "inhalt": "• Speicherung: Stein und Asphalt nehmen tagsüber Wärme auf und geben sie nachts langsam ab (3 BE). • Verdunstung: Auf versiegelten Flächen läuft Wasser ab, die Kühlung fehlt (2 BE). • Relief: Hänge schwächen den Wind, warme Luft bleibt im Tal (2 BE). • M3: Nachts fließt Kaltluft von Hängen und Hochflächen herab. Riegel aus Gebäuden bremsen sie, bevor sie die Mitte erreicht (3 BE)."
+        },
+        {
+          "titel": "2) Schadstoffe im Kessel (10 BE)",
+          "inhalt": "• Quellen: Am Neckartor treffen stark befahrene Straßen aufeinander, dazu kommen Heizungen (3 BE). • Inversion: Warme Luft liegt über der kalten im Tal, Abgase steigen nicht auf und sammeln sich am Boden (3 BE). • Kaltluft ist nicht immer sauber, sie kann auf dem Weg Abgase aufnehmen (1 BE). • Rückgang seit 2015: sauberere Fahrzeuge, Fahrverbote für ältere Diesel und weniger Verkehr wirkten zusammen, den Anteil jeder Maßnahme zeigt M1 nicht (3 BE)."
+        },
+        {
+          "titel": "2) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Wärme und Schadstoffe getrennt erklären, dann das Relief als gemeinsamen Verstärker nennen. Fachbegriffe: Emission, Immission, Inversion, Kaltluftabfluss, Luftleitbahn. M2 enthält allgemeine Werte, für Stuttgart selbst bräuchte man Messungen."
+        },
+        {
+          "titel": "3) Was für die Bebauung spricht (8 BE)",
+          "inhalt": "• Wohnungsmangel: 4 700 bis 5 700 Wohnungen für rund 10 000 Menschen entlasten den Markt (3 BE). • Lage: Kurze Wege zu Bahn, Arbeit und Kultur sparen Autofahrten (3 BE). • Fläche: Es wird eine frühere Verkehrsfläche genutzt, statt Äcker im Umland zu bebauen (2 BE)."
+        },
+        {
+          "titel": "3) Was dagegen spricht und wer betroffen ist (15 BE)",
+          "inhalt": "• Klima: Offene Gleisflächen heizen sich tags auf, kühlen nachts aber stark ab und lassen Luft durch. Werden sie dicht bebaut, kann der Austausch leiden (4 BE). • Miete: Neue teure Wohnungen können das benachbarte Nordbahnhofviertel aufwerten und Mieter verdrängen (M5) (3 BE). • Geld: 1,2 bis 1,6 Mrd. € für die Erschließung erhöhen den Druck, teuer zu verkaufen, das steht gegen günstige Mieten und viel Grün (3 BE). • Zeit: Gebaut werden kann erst, wenn der Tiefbahnhof alles übernimmt. Wohnungssuchenden hilft das bis in die 2030er-Jahre wenig (3 BE). • Bahn: Kritiker wollen Gleise behalten, um für mehr Zugverkehr gerüstet zu sein (2 BE)."
+        },
+        {
+          "titel": "3) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Gruppen nach Zielen ordnen (Wohnen, Rendite, Klima, Verkehr) und zeigen, wo sie sich widersprechen. Fachbegriffe: Konversionsfläche, Nachverdichtung, Nutzungskonflikt, Gentrifizierung. Ausgleich ist möglich, denn Klima und Wohnen schließen sich nur bei falscher Anordnung der Gebäude aus."
+        },
+        {
+          "titel": "4) Vergleich Quartier und Umland (10 BE)",
+          "inhalt": "• Fläche: 4 700 bis 5 700 Wohnungen auf 85 ha sind im Schnitt 55 bis 67 je Hektar. Im Umland wären bei angenommenen 20 Wohnungen je Hektar rund 235 bis 285 ha nötig (4 BE). • Verkehr: Im Quartier reichen Bahn und Rad, aus dem Umland pendeln viele mit dem Auto in den Kessel (2 BE). • Klima: Das Quartier greift in den Luftaustausch der Innenstadt ein, Wohngebiete im Umland können Kaltluft an ihrer Quelle verringern (2 BE). • Kosten und Tempo: Im Umland geht es schneller und billiger je Baugebiet, die Folgekosten für Straßen und Netze trägt aber die Allgemeinheit (2 BE)."
+        },
+        {
+          "titel": "4) Argumente für das Projekt (4 BE)",
+          "inhalt": "• Es verbindet Wohnen, Arbeit und Bahn und schont Freiflächen. • Ein neues Quartier lässt sich von Anfang an als Schwammstadt planen. • Die Stadt besitzt Boden und kann günstige Wohnungen vorschreiben. • Mehr Einwohner im Zentrum halten Läden und Schulen am Leben."
+        },
+        {
+          "titel": "4) Argumente dagegen (4 BE)",
+          "inhalt": "• Ein Fehler bei der Anordnung der Gebäude lässt sich später kaum beheben. • Hohe Kosten und lange Bauzeit machen das Projekt unsicher. • Umbau, Aufstockung und leere Büros könnten schneller Wohnungen schaffen. • Ohne Mietbindung profitieren vor allem Gutverdienende."
+        },
+        {
+          "titel": "4) Kriterien und mögliches Fazit (7 BE)",
+          "inhalt": "Kriterien: Klima, Flächenverbrauch, bezahlbares Wohnen, Verkehr, Kosten und Zeit (3 BE). Mögliches Fazit: Bauen auf Gleisen ist nachhaltiger als neue Wohngebiete am Rand, aber nur unter Bedingungen: freie Schneisen für Kaltluft, viel Grün und Regenspeicher, ein hoher Anteil gebundener Wohnungen und wenig Autoverkehr. Bis dahin sollte die Stadt bestehende Gebäude umbauen (4 BE). Ein ablehnendes Urteil ist möglich, wenn du Luftaustausch oder Reserven für die Bahn höher gewichtest."
+        },
+        {
+          "titel": "Das unterscheidet eine sehr gute von einer guten Antwort",
+          "inhalt": "• Sie prüft die Daten: ungleiche Jahre, umgezogene Station, eine Messstelle steht nicht für die ganze Stadt. • Sie denkt Stadt und Umland zusammen, denn wer in Stuttgart keine Wohnung findet, pendelt hinein. • Sie nennt überprüfbare Bedingungen statt nur „mit mehr Grün“."
+        }
+      ],
+      "ergebnis": "1) NO₂ sank um rund 60 %, liegt aber über dem Grenzwert ab 2030, Städte sind wärmer und windärmer; 2) Speicherwärme, Verkehr und fehlender Luftaustausch wirken im Kessel zusammen; 3) Wohnraum und kurze Wege stehen gegen Kaltluft, Kosten und Mietdruck; 4) Bauen auf Gleisen ist besser als Bauen am Rand, wenn Schneisen, Grün und Mietbindung gesichert sind (begründetes Urteil).",
+      "bild": "erdkunde/ek-s04-stuttgart.svg",
+      "links": [
+        {
+          "titel": "Projekt Stuttgart Rosenstein",
+          "url": "https://rosenstein-stuttgart.de/en/project"
+        },
+        {
+          "titel": "LUBW: Messstation Am Neckartor",
+          "url": "https://www.lubw.baden-wuerttemberg.de/en/-/luftmessstation-%E2%80%9Estuttgart-am-neckartor-wegen-bauarbeiten-umgezogen"
+        }
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 34–40, 42–44; LUBW 2026; Landtag Baden-Württemberg 2025; Projekt Rosenstein und Staatsanzeiger 2026 (Fachwissen ergänzt)"
+    }
+  ]
+}

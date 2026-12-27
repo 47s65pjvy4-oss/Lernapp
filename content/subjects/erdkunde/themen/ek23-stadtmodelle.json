@@ -1,0 +1,71 @@
+{
+  "id": "ek23-stadtmodelle",
+  "titel": "Stadtmodelle im Vergleich",
+  "bereich": "Stadt und Land",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek23-stadtmodelle-k01",
+      "frage": "In der spanischen Kolonialstadt wohnte die Oberschicht an der Plaza. Warum zog sie später weg, und was geschah mit den alten Häusern?",
+      "antwort": "Mit Wachstum, Lärm und Enge verlor das Zentrum an Reiz, neue Straßen erschlossen bessere Lagen. Dorthin folgte ihr ein eigener Sektor mit Geschäften. Die alten Häuser wurden aufgeteilt und vermietet, ohne Investitionen verfielen sie, andere wichen Büros.",
+      "bild": "erdkunde/ek23-lateinamerika.svg",
+      "tags": [
+        "Lateinamerikanische Stadt",
+        "Modell"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 19–20"
+    },
+    {
+      "id": "ek23-stadtmodelle-k02",
+      "frage": "Reiche ziehen hinter Mauern in Barrios Cerrados. Wer hat Vorteile, und wie verändert das die ganze Stadt?",
+      "antwort": "Bewohner kaufen Sicherheit und eigene Dienste, Investoren verdienen am teuren Bauland. Nachbarn erhalten höchstens schlecht bezahlte Arbeit und verlieren Durchwege und öffentlichen Raum. Wer privat versorgt ist, drängt weniger auf gute öffentliche Schulen und Busse, so verfestigt sich die Fragmentierung.",
+      "tags": [
+        "Fragmentierung",
+        "Gated Community"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 20, 27 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek23-stadtmodelle-k03",
+      "frage": "Warum werden manche Marginalviertel mit der Zeit zu soliden Wohnvierteln, andere nicht?",
+      "antwort": "Wer keine Räumung fürchten muss, steckt Geld und Arbeit in Mauern und Dach, und die Stadt verlegt eher Leitungen. So festigt sich das Viertel Schritt für Schritt. An Rutschhängen oder ohne sicheres Wohnrecht bleibt das aus, und die Ärmsten weichen an den neuen Stadtrand aus.",
+      "tags": [
+        "Marginalviertel",
+        "Konsolidierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 19–20, 27 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek23-stadtmodelle-k04",
+      "frage": "Im Modell der orientalischen Stadt verliert die Medina Funktionen an den neuen CBD. Passt das auf Marrakesch?",
+      "antwort": "Teilweise. Mit Guéliz entstand in der Kolonialzeit ein zweiter Pol für Büros, Verwaltung und modernen Handel. Die Medina blieb aber durch Souks und Tourismus belebt, dafür wächst dort die Abhängigkeit von Gästen, und Wohnraum kann zu Unterkünften werden.",
+      "tags": [
+        "Orientalische Stadt",
+        "Marrakesch",
+        "Grenzen"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 17–18 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek23-stadtmodelle-k05",
+      "frage": "Wie machte das Auto aus der US-amerikanischen Stadt mit einem Zentrum eine Stadt mit vielen Kernen?",
+      "antwort": "Über Freeways erreichten Haushalte Eigenheime im Umland, Läden und Büros folgten der Kundschaft und den Arbeitskräften. An Kreuzungen wuchsen Malls und Edge Cities, die dem CBD Konkurrenz machen. Die Einwohnerdichte hat deshalb nicht mehr nur nahe der Mitte ein Maximum, sondern auch außen.",
+      "tags": [
+        "Nordamerikanische Stadt",
+        "Edge City"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 21–22"
+    },
+    {
+      "id": "ek23-stadtmodelle-k06",
+      "frage": "In der US-Stadt lagen arme Viertel lange nah am Zentrum, in der lateinamerikanischen am Rand. Warum ist das so verschieden?",
+      "antwort": "In den USA zog die Mittelschicht mit Auto und Kredit ins Umland, zurück blieben alte, billige Häuser in der Übergangszone. In Lateinamerika fanden arme Zugezogene freies Land vor allem außen und bauten dort selbst. Heute verwischen beide Muster, denn Aufwertung im Zentrum und reiche Enklaven am Rand gibt es hier wie dort.",
+      "tags": [
+        "Vergleich",
+        "Segregation"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 20, 22 (Fachwissen ergänzt)"
+    }
+  ],
+  "aufgaben": []
+}

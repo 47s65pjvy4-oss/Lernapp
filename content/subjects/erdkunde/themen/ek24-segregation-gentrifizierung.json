@@ -1,0 +1,81 @@
+{
+  "id": "ek24-segregation-gentrifizierung",
+  "titel": "Flächenkonkurrenz, Segregation und Gentrifizierung",
+  "bereich": "Stadt und Land",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek24-segregation-gentrifizierung-k01",
+      "frage": "Warum verschwinden Wohnungen aus dem Stadtzentrum, obwohl viele dort leben möchten?",
+      "antwort": "Büros und Läden verdienen mit der zentralen Lage mehr und bieten deshalb mehr für den Boden. Eigentümer wandeln Wohnungen um oder vermieten teurer. Ohne Vorgaben der Stadt wird das Zentrum tagsüber voll und abends leer.",
+      "tags": [
+        "City",
+        "Flächenkonkurrenz"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 24 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek24-segregation-gentrifizierung-k02",
+      "frage": "Wie rutscht ein Altbauviertel in eine Abwärtsspirale?",
+      "antwort": "Eigentümer sparen an Heizung und Bad, wer genug verdient, zieht weg. Die Mieten sinken, Läden verlieren Kunden, und der Ruf leidet, also wird noch weniger investiert. Für Haushalte mit wenig Geld ist das Viertel dann oft die einzige bezahlbare Wahl.",
+      "tags": [
+        "Segregation",
+        "Rückkopplung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 25–26"
+    },
+    {
+      "id": "ek24-segregation-gentrifizierung-k03",
+      "frage": "Warum lösen die Pioniere der Gentrifizierung oft ihre eigene Verdrängung aus?",
+      "antwort": "Studierende und Kunstschaffende suchen billigen Raum und machen das Viertel mit Cafés und Kultur bekannt. Das senkt das Risiko für Investoren, die sanieren und teurer vermieten. Nun ziehen Gutverdienende zu, und auch die Pioniere können die Miete oft nicht mehr zahlen.",
+      "bild": "erdkunde/ek24-gentrifizierung.svg",
+      "tags": [
+        "Gentrifizierung",
+        "Modell"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 28"
+    },
+    {
+      "id": "ek24-segregation-gentrifizierung-k04",
+      "frage": "Ein Viertel wird saniert. Warum bewerten Eigentümer, Mieter, Ladenbesitzer und Kommune das verschieden?",
+      "antwort": "Eigentümer gewinnen durch höhere Werte, die Kommune durch weniger Leerstand und bessere Bausubstanz. Mieter bekommen bessere Wohnungen, aber nur, wenn sie die neue Miete zahlen können. Alte Läden gewinnen kaufkräftige Kunden, scheitern aber oft an der Gewerbemiete.",
+      "tags": [
+        "Gentrifizierung",
+        "Perspektiven"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 29"
+    },
+    {
+      "id": "ek24-segregation-gentrifizierung-k05",
+      "frage": "Zwei Fotos zeigen erst eine graue, dann eine renovierte Fassade. Belegt das Gentrifizierung?",
+      "antwort": "Nein, eine Sanierung ändert zunächst nur das Gebäude. Nötig sind Zeitreihen zu Mieten, Einkommen und Fortzügen und möglichst die Gründe der Umzüge. Auch sinkende Anteile einer Gruppe beweisen keine Verdrängung, wenn vor allem Neubauten dazukamen.",
+      "tags": [
+        "Gentrifizierung",
+        "Grenzen",
+        "Typischer Fehler"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 28–29 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek24-segregation-gentrifizierung-k06",
+      "frage": "Kann eine Stadt die Verdrängung mit Milieuschutz stoppen?",
+      "antwort": "Sie kann damit Luxusmodernisierung und die Umwandlung in Eigentumswohnungen erschweren und so den Prozess bremsen. Neue Wohnungen entstehen dadurch aber nicht, und bei Neuvermietung hilft er kaum. Fehlen Sozialwohnungen und Neubau, wandert der Druck ins nächste günstige Viertel.",
+      "tags": [
+        "Gentrifizierung",
+        "Steuerung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 29 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek24-segregation-gentrifizierung-k07",
+      "frage": "Menschen gleicher Herkunft wohnen oft im selben Viertel. Warum reicht „sie wollen unter sich bleiben“ als Erklärung nicht?",
+      "antwort": "Netzwerke helfen beim Ankommen, das ist die freiwillige Seite. Oft lassen Miete und Diskriminierung aber keine andere Wahl: In Chicago verweigerten Makler und Banken Schwarzen Familien lange Wohnungen und Kredite. Das wirkt bis heute nach, weil Hausbesitz und Vermögen vererbt werden.",
+      "tags": [
+        "Segregation",
+        "Chicago"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 26, 33 (Fachwissen ergänzt)"
+    }
+  ],
+  "aufgaben": []
+}
