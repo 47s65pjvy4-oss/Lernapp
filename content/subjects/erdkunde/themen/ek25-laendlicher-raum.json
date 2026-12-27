@@ -1,0 +1,79 @@
+{
+  "id": "ek25-laendlicher-raum",
+  "titel": "Ländlicher Raum: Funktionen und Wandel",
+  "bereich": "Stadt und Land",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek25-laendlicher-raum-k01",
+      "frage": "Wie wird aus dem Wegzug einiger junger Leute eine Schrumpfungsspirale für das ganze Dorf?",
+      "antwort": "Mit ihnen gehen Kaufkraft, Steuern und künftige Eltern. Laden, Schule und Bus lohnen sich nicht mehr, die Kosten für Straßen und Kanal verteilen sich auf weniger Köpfe. Der Ort wird unattraktiver, und es gehen wieder zuerst die, die es sich leisten können.",
+      "tags": [
+        "Schrumpfung",
+        "Rückkopplung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek25-laendlicher-raum-k02",
+      "frage": "Die Stadt bezieht vom Land Strom, Wasser und Nahrung. Warum fühlen sich Dörfer dabei oft benachteiligt?",
+      "antwort": "Windräder, Deponien und Trassen stehen vor ihrer Tür, der Nutzen entsteht großenteils in der Stadt. Dafür erhält das Land Kaufkraft von Pendlern und Ausflüglern und nutzt Kliniken und Hochschulen der Stadt. Gerechter wird der Tausch, wenn Gemeinden an den Einnahmen beteiligt werden.",
+      "tags": [
+        "Stadt-Land",
+        "Zielkonflikt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 11 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek25-laendlicher-raum-k03",
+      "frage": "Der Kreis Euskirchen gewinnt Einwohner, obwohl dort mehr Menschen sterben als geboren werden. Warum profitieren nicht alle Gemeinden?",
+      "antwort": "Der Zuzug gleicht das Geburtendefizit aus, er zielt aber vor allem auf den Norden nahe Köln und Bonn. Abgelegene Orte in der Eifel haben längere Wege und weniger Stellen. Der Mittelwert des Kreises verdeckt also Wachstum und Schrumpfung nebeneinander.",
+      "tags": [
+        "Euskirchen",
+        "Bevölkerungsbilanz"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 13"
+    },
+    {
+      "id": "ek25-laendlicher-raum-k04",
+      "frage": "Bauland auf dem Dorf ist viel billiger als in der Stadt. Warum geht die Rechnung für Familien trotzdem oft nicht auf?",
+      "antwort": "Häufig braucht der Haushalt ein zweites Auto, dazu kommen Sprit und täglich verlorene Zeit. Steigen die Energiepreise, trifft das lange Wege besonders. Günstig wird es eher, wenn eine Bahnstation nah ist oder ein Teil der Arbeit zu Hause geht.",
+      "tags": [
+        "Pendeln",
+        "Wohnkosten"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 11, 30 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek25-laendlicher-raum-k05",
+      "frage": "Ein Dorf weist am Rand ein Neubaugebiet aus, im Kern stehen Höfe leer. Was läuft hier schief?",
+      "antwort": "Neubauten ziehen Familien an, aber das Leben wandert an den Rand, und der Ortskern verödet. Die Gemeinde bezahlt Straßen und Kanäle doppelt und verbraucht Boden, bundesweit waren es 2022 bis 2025 rund 48 Hektar am Tag. Umbau im Kern spart Fläche, scheitert aber oft an Erben, Kosten und Denkmalschutz.",
+      "tags": [
+        "Flächenverbrauch",
+        "Dorfentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 12, 34; Destatis 2026 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek25-laendlicher-raum-k06",
+      "frage": "Im Dorf schließt der letzte Laden. Unter welchen Bedingungen trägt sich ein Dorfladen des Vereins?",
+      "antwort": "Er bündelt mehrere Dienste, etwa Einkauf, Post, Medikamente und Café, und wird so zum Treffpunkt. Viele Bewohner müssen aber regelmäßig dort kaufen und nicht nur das Vergessene. Hängt alles an wenigen Ehrenamtlichen, endet das Angebot mit ihnen.",
+      "tags": [
+        "Daseinsvorsorge",
+        "Übertragbarkeit"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 11"
+    },
+    {
+      "id": "ek25-laendlicher-raum-k07",
+      "frage": "Typischer Fehler: „Auf dem Land leben die Leute von der Landwirtschaft.“ Was ist richtig?",
+      "antwort": "In Deutschland arbeiten dort nur wenige in der Landwirtschaft, viel mehr in Industrie und Handwerk. Im ländlichen Raum ist der Anteil des produzierenden Gewerbes sogar höher als in den Städten, auch weil große Grundstücke günstiger sind. Dazu kommen Dienstleistungen und Auspendler.",
+      "tags": [
+        "Ländlicher Raum",
+        "Typischer Fehler"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 11 (Fachwissen ergänzt)"
+    }
+  ],
+  "aufgaben": []
+}
