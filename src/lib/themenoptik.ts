@@ -112,6 +112,7 @@ const OPTIK: Record<string, [Sachgebiet, LucideIcon]> = {
   'ek18-tragfaehigkeit': [BEV, Scale],
   'ek19-migration-ursachen': [BEV, Route],
   'ek20-migration-folgen': [BEV, HandCoins],
+  'ek-bevoelkerung-abituraufgaben': [BEV, ClipboardList],
 }
 
 export function themenOptik(id: string, bereich: string): { sachgebiet: Sachgebiet; Icon: LucideIcon } {

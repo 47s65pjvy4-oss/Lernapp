@@ -21,7 +21,7 @@
 
 ## Umfang und Arbeitsweise
 
-- Höchstens 20 Karten pro Thema und etwa 150 pro Fach. Vokabelkarten extra, höchstens 25 pro Thema.
+- Höchstens 20 Karten pro Thema und etwa 165 pro Fach. Vokabelkarten extra, höchstens 25 pro Thema.
 - Aufgaben kommen in ein eigenes Thema "Aufgaben im Abiturstil" pro Baustein.
 - Noch offen: Bausteine, Pflichtthemen und Prüfungsformat, sie kommen aus meinen Unterlagen.
 - Sparsam arbeiten: nur die angegebenen Seiten lesen, keine Unteragenten, build einmal pro Thema,
@@ -100,3 +100,39 @@ Korrekturen gegenüber den Lernzetteln:
 - S. 29: Altindustrien verloren Stellen je nach Branche durch Verlagerung (Textil) oder Produktivität (Stahl).
 - Nicht verwendet: Löhne in Bangladesch (S. 6, 28), 20 % des BIP und ein Drittel der Armutsreduktion (S. 28),
   Arbeitslose im Ruhrgebiet (S. 9), genaue Sickerraten (S. 22), Zahlen ohne Jahr.
+
+## Baustein "Bevölkerung"
+
+- `bereich` ist bei allen Themen genau `Bevölkerung`. Grundlage: `Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf` (Buchkapitel 6.1 und 6.2).
+  Seitenangaben meinen die PDF-Seiten 1–8, nicht die Fußzeilen (Kapitel 6.2 beginnt auf PDF-Seite 6).
+- Höchstens 10 Karten pro Unterthema, zusammen etwa 40. Schwerpunkt sind Modelle: Ablauf, Voraussetzungen, Grenzen, Anwendung.
+- Zu Marokko/Nigeria und zu den USA je höchstens 2 Karten, der Rest steht in den Aufgaben.
+
+| Thema | Seiten | Raumbeispiel |
+|---|---|---|
+| `ek16-demographischer-uebergang` | 1–2 | keins |
+| `ek17-altersstruktur` | 3 | Marokko und Nigeria |
+| `ek18-tragfaehigkeit` | 4–5 | keins |
+| `ek19-migration-ursachen` | 6–7 | USA |
+| `ek20-migration-folgen` | 7–8 | USA |
+| `ek-bevoelkerung-abituraufgaben` | alle | `a01` Marokko und Nigeria, `a02` USA |
+
+- Aufgaben: vier Teilaufgaben mit 8, 20, 23 und 25 Punkten (zusammen 76). `a01` verknüpft mit "Ressourcen", `a02` mit "Wirtschaft".
+- Daten: UN World Population Prospects 2024 (über die Weltbank), Stand Dezember 2026. Rechtslage der USA: Herbst 2026.
+- Ergänztes Fachwissen und recherchierte Daten: `quelle` endet auf "(Fachwissen ergänzt)".
+
+Korrekturen gegenüber dem Lernzettel:
+
+- S. 1: Die Ein-Kind-Politik endete durch einen Beschluss von 2015, die Zwei-Kind-Regel gilt seit 2016.
+- S. 1: Die Buchprojektion (10,4 Mrd. im Jahr 2100) ist überholt, die UN erwarteten 2024 noch 10,2 Mrd.
+- S. 2: Notestein formulierte das Modell des Übergangs erst 1945, Thompson 1929.
+- S. 4: Planetare Grenzen sind Vorsorgewerte. Überschritten heißt höheres Risiko, nicht erreichter Kipppunkt.
+- S. 5: Nigeria liegt 2024 in der frühen Phase III (Geburtenrate 32,5 ‰, 4,4 Kinder je Frau), nicht mehr in Phase II.
+- S. 5: Marokko nähert sich der Glocke, eine Urne ist es noch nicht (2,2 Kinder je Frau, die Bevölkerung wächst bis nach 2050).
+- S. 5: Projektion 2050 nach UN 2024: Marokko 43,4 Mio. (Buch 45), Nigeria 359,2 Mio. (Buch 374,7).
+- S. 6: Flüchtling ist man durch die Verfolgung, der Schutzstatus stellt das nur fest. Binnenvertriebene sind keine Flüchtlinge im Sinn der Konvention.
+- S. 8: Hispanics sind Menschen mit Herkunft aus spanischsprachigen Ländern, sie müssen nicht selbst Spanisch sprechen.
+- S. 8: Es fehlte das Einwanderungsgesetz von 1965, das die Quoten nach Herkunft abschaffte. Die Regeln Kaliforniens von 1994
+  (Proposition 187) wurden gerichtlich gestoppt und galten größtenteils nie.
+- Nicht verwendet: Zahl der Vertriebenen Ende 2025 (S. 6, nicht nachgeprüft), konstante UN-Variante (S. 1),
+  Fußabdruck von Nigeria (S. 5, ohne Zahl), Beginn des Rückgangs der Arbeitskräfte in China (S. 3).

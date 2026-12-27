@@ -1,0 +1,304 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 1486" width="460" height="1486" font-family="Arial, Helvetica, sans-serif"><rect width="460" height="1486" fill="#fff"/>
+<text x="10" y="24" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M1  Geburten- und Sterberate, Kinderzahl je Frau</text>
+<rect x="10.0" y="36.0" width="440.0" height="24.0" fill="#e8eef4"/>
+<text x="14" y="52" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">Land und Jahr</text>
+<text x="235" y="52" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">Geburten ‰</text>
+<text x="340" y="52" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">Sterbefälle ‰</text>
+<text x="446" y="52" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">Kinder je Frau</text>
+<text x="14" y="76" text-anchor="start" font-size="12.5" fill="#222">Marokko 1970</text>
+<text x="235" y="76" text-anchor="end" font-size="12.5" fill="#222">44,7</text>
+<text x="340" y="76" text-anchor="end" font-size="12.5" fill="#222">16,6</text>
+<text x="446" y="76" text-anchor="end" font-size="12.5" fill="#222">6,7</text>
+<line x1="10" y1="84" x2="450" y2="84" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="100" text-anchor="start" font-size="12.5" fill="#222">Marokko 1990</text>
+<text x="235" y="100" text-anchor="end" font-size="12.5" fill="#222">29,8</text>
+<text x="340" y="100" text-anchor="end" font-size="12.5" fill="#222">7,8</text>
+<text x="446" y="100" text-anchor="end" font-size="12.5" fill="#222">4,1</text>
+<line x1="10" y1="108" x2="450" y2="108" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="124" text-anchor="start" font-size="12.5" fill="#222">Marokko 2010</text>
+<text x="235" y="124" text-anchor="end" font-size="12.5" fill="#222">21,9</text>
+<text x="340" y="124" text-anchor="end" font-size="12.5" fill="#222">6,0</text>
+<text x="446" y="124" text-anchor="end" font-size="12.5" fill="#222">2,6</text>
+<line x1="10" y1="132" x2="450" y2="132" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="148" text-anchor="start" font-size="12.5" fill="#222">Marokko 2024</text>
+<text x="235" y="148" text-anchor="end" font-size="12.5" fill="#222">16,4</text>
+<text x="340" y="148" text-anchor="end" font-size="12.5" fill="#222">5,7</text>
+<text x="446" y="148" text-anchor="end" font-size="12.5" fill="#222">2,2</text>
+<line x1="10" y1="156" x2="450" y2="156" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="172" text-anchor="start" font-size="12.5" fill="#222">Nigeria 1970</text>
+<text x="235" y="172" text-anchor="end" font-size="12.5" fill="#222">47,4</text>
+<text x="340" y="172" text-anchor="end" font-size="12.5" fill="#222">24,2</text>
+<text x="446" y="172" text-anchor="end" font-size="12.5" fill="#222">6,5</text>
+<line x1="10" y1="180" x2="450" y2="180" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="196" text-anchor="start" font-size="12.5" fill="#222">Nigeria 1990</text>
+<text x="235" y="196" text-anchor="end" font-size="12.5" fill="#222">44,5</text>
+<text x="340" y="196" text-anchor="end" font-size="12.5" fill="#222">18,9</text>
+<text x="446" y="196" text-anchor="end" font-size="12.5" fill="#222">6,5</text>
+<line x1="10" y1="204" x2="450" y2="204" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="220" text-anchor="start" font-size="12.5" fill="#222">Nigeria 2010</text>
+<text x="235" y="220" text-anchor="end" font-size="12.5" fill="#222">42,1</text>
+<text x="340" y="220" text-anchor="end" font-size="12.5" fill="#222">14,4</text>
+<text x="446" y="220" text-anchor="end" font-size="12.5" fill="#222">5,9</text>
+<line x1="10" y1="228" x2="450" y2="228" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="244" text-anchor="start" font-size="12.5" fill="#222">Nigeria 2024</text>
+<text x="235" y="244" text-anchor="end" font-size="12.5" fill="#222">32,5</text>
+<text x="340" y="244" text-anchor="end" font-size="12.5" fill="#222">11,6</text>
+<text x="446" y="244" text-anchor="end" font-size="12.5" fill="#222">4,4</text>
+<line x1="10" y1="252" x2="450" y2="252" stroke="#bbb" stroke-width="1"/>
+<text x="10" y="268" text-anchor="start" font-size="11" fill="#555">Je 1 000 Einwohner und Jahr. Quelle: Weltbank, Stand Dezember 2026</text>
+<text x="10" y="304" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M2  Altersaufbau 2024</text>
+<text x="10" y="322" text-anchor="start" font-size="11" fill="#555">Anteil an der Gesamtbevölkerung in %</text>
+<text x="108" y="340" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">Marokko</text>
+<line x1="84" y1="350" x2="84" y2="588" stroke="#e3e3e3" stroke-width="1"/>
+<line x1="132" y1="350" x2="132" y2="588" stroke="#e3e3e3" stroke-width="1"/>
+<line x1="60" y1="350" x2="60" y2="588" stroke="#e3e3e3" stroke-width="1"/>
+<line x1="156" y1="350" x2="156" y2="588" stroke="#e3e3e3" stroke-width="1"/>
+<line x1="36" y1="350" x2="36" y2="588" stroke="#e3e3e3" stroke-width="1"/>
+<line x1="180" y1="350" x2="180" y2="588" stroke="#e3e3e3" stroke-width="1"/>
+<line x1="12" y1="350" x2="12" y2="588" stroke="#e3e3e3" stroke-width="1"/>
+<line x1="204" y1="350" x2="204" y2="588" stroke="#e3e3e3" stroke-width="1"/>
+<rect x="57.4" y="574.5" width="50.6" height="13.0" fill="#1f6fb2"/>
+<rect x="108.0" y="574.5" width="48.5" height="13.0" fill="#c9772b"/>
+<rect x="55.4" y="560.5" width="52.6" height="13.0" fill="#1f6fb2"/>
+<rect x="108.0" y="560.5" width="50.0" height="13.0" fill="#c9772b"/>
+<rect x="53.6" y="546.5" width="54.4" height="13.0" fill="#1f6fb2"/>
+<rect x="108.0" y="546.5" width="51.5" height="13.0" fill="#c9772b"/>
+<rect x="56.6" y="532.5" width="51.4" height="13.0" fill="#1f6fb2"/>
+<rect x="108.0" y="532.5" width="49.1" height="13.0" fill="#c9772b"/>
+<rect x="60.6" y="518.5" width="47.4" height="13.0" fill="#1f6fb2"/>
+<rect x="108.0" y="518.5" width="45.0" height="13.0" fill="#c9772b"/>
+<rect x="61.9" y="504.5" width="46.1" height="13.0" fill="#1f6fb2"/>
+<rect x="108.0" y="504.5" width="44.1" height="13.0" fill="#c9772b"/>
+<rect x="61.1" y="490.5" width="46.9" height="13.0" fill="#1f6fb2"/>
+<rect x="108.0" y="490.5" width="44.9" height="13.0" fill="#c9772b"/>
+<rect x="62.6" y="476.5" width="45.4" height="13.0" fill="#1f6fb2"/>
+<rect x="108.0" y="476.5" width="44.3" height="13.0" fill="#c9772b"/>
+<rect x="66.2" y="462.5" width="41.8" height="13.0" fill="#1f6fb2"/>
+<rect x="108.0" y="462.5" width="41.5" height="13.0" fill="#c9772b"/>
+<rect x="71.0" y="448.5" width="37.0" height="13.0" fill="#1f6fb2"/>
+<rect x="108.0" y="448.5" width="37.3" height="13.0" fill="#c9772b"/>
+<rect x="75.5" y="434.5" width="32.5" height="13.0" fill="#1f6fb2"/>
+<rect x="108.0" y="434.5" width="32.5" height="13.0" fill="#c9772b"/>
+<rect x="79.9" y="420.5" width="28.1" height="13.0" fill="#1f6fb2"/>
+<rect x="108.0" y="420.5" width="29.0" height="13.0" fill="#c9772b"/>
+<rect x="83.2" y="406.5" width="24.8" height="13.0" fill="#1f6fb2"/>
+<rect x="108.0" y="406.5" width="25.7" height="13.0" fill="#c9772b"/>
+<rect x="87.6" y="392.5" width="20.4" height="13.0" fill="#1f6fb2"/>
+<rect x="108.0" y="392.5" width="20.4" height="13.0" fill="#c9772b"/>
+<rect x="94.4" y="378.5" width="13.6" height="13.0" fill="#1f6fb2"/>
+<rect x="108.0" y="378.5" width="14.3" height="13.0" fill="#c9772b"/>
+<rect x="100.8" y="364.5" width="7.2" height="13.0" fill="#1f6fb2"/>
+<rect x="108.0" y="364.5" width="8.9" height="13.0" fill="#c9772b"/>
+<rect x="103.0" y="350.5" width="5.0" height="13.0" fill="#1f6fb2"/>
+<rect x="108.0" y="350.5" width="7.9" height="13.0" fill="#c9772b"/>
+<text x="108" y="602" text-anchor="middle" font-size="11" fill="#555">0</text>
+<text x="84" y="602" text-anchor="middle" font-size="11" fill="#555">2</text>
+<text x="132" y="602" text-anchor="middle" font-size="11" fill="#555">2</text>
+<text x="60" y="602" text-anchor="middle" font-size="11" fill="#555">4</text>
+<text x="156" y="602" text-anchor="middle" font-size="11" fill="#555">4</text>
+<text x="36" y="602" text-anchor="middle" font-size="11" fill="#555">6</text>
+<text x="180" y="602" text-anchor="middle" font-size="11" fill="#555">6</text>
+<text x="12" y="602" text-anchor="middle" font-size="11" fill="#555">8</text>
+<text x="204" y="602" text-anchor="middle" font-size="11" fill="#555">8</text>
+<text x="48" y="618" text-anchor="middle" font-size="12" fill="#1f6fb2" font-weight="bold">Männer</text>
+<text x="168" y="618" text-anchor="middle" font-size="12" fill="#a85a12" font-weight="bold">Frauen</text>
+<text x="352" y="340" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">Nigeria</text>
+<line x1="328" y1="350" x2="328" y2="588" stroke="#e3e3e3" stroke-width="1"/>
+<line x1="376" y1="350" x2="376" y2="588" stroke="#e3e3e3" stroke-width="1"/>
+<line x1="304" y1="350" x2="304" y2="588" stroke="#e3e3e3" stroke-width="1"/>
+<line x1="400" y1="350" x2="400" y2="588" stroke="#e3e3e3" stroke-width="1"/>
+<line x1="280" y1="350" x2="280" y2="588" stroke="#e3e3e3" stroke-width="1"/>
+<line x1="424" y1="350" x2="424" y2="588" stroke="#e3e3e3" stroke-width="1"/>
+<line x1="256" y1="350" x2="256" y2="588" stroke="#e3e3e3" stroke-width="1"/>
+<line x1="448" y1="350" x2="448" y2="588" stroke="#e3e3e3" stroke-width="1"/>
+<rect x="263.7" y="574.5" width="88.3" height="13.0" fill="#1f6fb2"/>
+<rect x="352.0" y="574.5" width="86.1" height="13.0" fill="#c9772b"/>
+<rect x="268.8" y="560.5" width="83.2" height="13.0" fill="#1f6fb2"/>
+<rect x="352.0" y="560.5" width="80.8" height="13.0" fill="#c9772b"/>
+<rect x="273.9" y="546.5" width="78.1" height="13.0" fill="#1f6fb2"/>
+<rect x="352.0" y="546.5" width="75.5" height="13.0" fill="#c9772b"/>
+<rect x="283.5" y="532.5" width="68.5" height="13.0" fill="#1f6fb2"/>
+<rect x="352.0" y="532.5" width="65.9" height="13.0" fill="#c9772b"/>
+<rect x="294.6" y="518.5" width="57.4" height="13.0" fill="#1f6fb2"/>
+<rect x="352.0" y="518.5" width="55.3" height="13.0" fill="#c9772b"/>
+<rect x="305.5" y="504.5" width="46.5" height="13.0" fill="#1f6fb2"/>
+<rect x="352.0" y="504.5" width="44.9" height="13.0" fill="#c9772b"/>
+<rect x="313.1" y="490.5" width="38.9" height="13.0" fill="#1f6fb2"/>
+<rect x="352.0" y="490.5" width="37.7" height="13.0" fill="#c9772b"/>
+<rect x="318.9" y="476.5" width="33.1" height="13.0" fill="#1f6fb2"/>
+<rect x="352.0" y="476.5" width="32.3" height="13.0" fill="#c9772b"/>
+<rect x="323.1" y="462.5" width="28.9" height="13.0" fill="#1f6fb2"/>
+<rect x="352.0" y="462.5" width="28.2" height="13.0" fill="#c9772b"/>
+<rect x="328.1" y="448.5" width="23.9" height="13.0" fill="#1f6fb2"/>
+<rect x="352.0" y="448.5" width="23.5" height="13.0" fill="#c9772b"/>
+<rect x="333.8" y="434.5" width="18.2" height="13.0" fill="#1f6fb2"/>
+<rect x="352.0" y="434.5" width="18.2" height="13.0" fill="#c9772b"/>
+<rect x="338.1" y="420.5" width="13.9" height="13.0" fill="#1f6fb2"/>
+<rect x="352.0" y="420.5" width="14.2" height="13.0" fill="#c9772b"/>
+<rect x="341.4" y="406.5" width="10.6" height="13.0" fill="#1f6fb2"/>
+<rect x="352.0" y="406.5" width="11.1" height="13.0" fill="#c9772b"/>
+<rect x="344.4" y="392.5" width="7.6" height="13.0" fill="#1f6fb2"/>
+<rect x="352.0" y="392.5" width="8.3" height="13.0" fill="#c9772b"/>
+<rect x="347.0" y="378.5" width="5.0" height="13.0" fill="#1f6fb2"/>
+<rect x="352.0" y="378.5" width="5.5" height="13.0" fill="#c9772b"/>
+<rect x="349.1" y="364.5" width="2.9" height="13.0" fill="#1f6fb2"/>
+<rect x="352.0" y="364.5" width="3.2" height="13.0" fill="#c9772b"/>
+<rect x="350.1" y="350.5" width="1.9" height="13.0" fill="#1f6fb2"/>
+<rect x="352.0" y="350.5" width="2.2" height="13.0" fill="#c9772b"/>
+<text x="352" y="602" text-anchor="middle" font-size="11" fill="#555">0</text>
+<text x="328" y="602" text-anchor="middle" font-size="11" fill="#555">2</text>
+<text x="376" y="602" text-anchor="middle" font-size="11" fill="#555">2</text>
+<text x="304" y="602" text-anchor="middle" font-size="11" fill="#555">4</text>
+<text x="400" y="602" text-anchor="middle" font-size="11" fill="#555">4</text>
+<text x="280" y="602" text-anchor="middle" font-size="11" fill="#555">6</text>
+<text x="424" y="602" text-anchor="middle" font-size="11" fill="#555">6</text>
+<text x="256" y="602" text-anchor="middle" font-size="11" fill="#555">8</text>
+<text x="448" y="602" text-anchor="middle" font-size="11" fill="#555">8</text>
+<text x="292" y="618" text-anchor="middle" font-size="12" fill="#1f6fb2" font-weight="bold">Männer</text>
+<text x="412" y="618" text-anchor="middle" font-size="12" fill="#a85a12" font-weight="bold">Frauen</text>
+<text x="230" y="585" text-anchor="middle" font-size="11" fill="#222">0–4</text>
+<text x="230" y="571" text-anchor="middle" font-size="11" fill="#222">5–9</text>
+<text x="230" y="557" text-anchor="middle" font-size="11" fill="#222">10–14</text>
+<text x="230" y="543" text-anchor="middle" font-size="11" fill="#222">15–19</text>
+<text x="230" y="529" text-anchor="middle" font-size="11" fill="#222">20–24</text>
+<text x="230" y="515" text-anchor="middle" font-size="11" fill="#222">25–29</text>
+<text x="230" y="501" text-anchor="middle" font-size="11" fill="#222">30–34</text>
+<text x="230" y="487" text-anchor="middle" font-size="11" fill="#222">35–39</text>
+<text x="230" y="473" text-anchor="middle" font-size="11" fill="#222">40–44</text>
+<text x="230" y="459" text-anchor="middle" font-size="11" fill="#222">45–49</text>
+<text x="230" y="445" text-anchor="middle" font-size="11" fill="#222">50–54</text>
+<text x="230" y="431" text-anchor="middle" font-size="11" fill="#222">55–59</text>
+<text x="230" y="417" text-anchor="middle" font-size="11" fill="#222">60–64</text>
+<text x="230" y="403" text-anchor="middle" font-size="11" fill="#222">65–69</text>
+<text x="230" y="389" text-anchor="middle" font-size="11" fill="#222">70–74</text>
+<text x="230" y="375" text-anchor="middle" font-size="11" fill="#222">75–79</text>
+<text x="230" y="361" text-anchor="middle" font-size="11" fill="#222">80+</text>
+<text x="10" y="638" text-anchor="start" font-size="11" fill="#555">Quelle: UN World Population Prospects 2024 über Weltbank; eigene Darstellung</text>
+<text x="10" y="674" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M3  Bevölkerung und Altersgruppen</text>
+<rect x="10.0" y="686.0" width="440.0" height="24.0" fill="#e8eef4"/>
+<text x="14" y="702" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">Land und Jahr</text>
+<text x="190" y="702" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">Mio.</text>
+<text x="280" y="702" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">unter 15</text>
+<text x="370" y="702" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">15 bis 64</text>
+<text x="446" y="702" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">ab 65</text>
+<text x="14" y="726" text-anchor="start" font-size="12.5" fill="#222">Marokko 1990</text>
+<text x="190" y="726" text-anchor="end" font-size="12.5" fill="#222">24,4</text>
+<text x="280" y="726" text-anchor="end" font-size="12.5" fill="#222">40,2 %</text>
+<text x="370" y="726" text-anchor="end" font-size="12.5" fill="#222">56,8 %</text>
+<text x="446" y="726" text-anchor="end" font-size="12.5" fill="#222">3,1 %</text>
+<line x1="10" y1="734" x2="450" y2="734" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="750" text-anchor="start" font-size="12.5" fill="#222">Marokko 2024</text>
+<text x="190" y="750" text-anchor="end" font-size="12.5" fill="#222">38,1</text>
+<text x="280" y="750" text-anchor="end" font-size="12.5" fill="#222">25,6 %</text>
+<text x="370" y="750" text-anchor="end" font-size="12.5" fill="#222">66,2 %</text>
+<text x="446" y="750" text-anchor="end" font-size="12.5" fill="#222">8,1 %</text>
+<line x1="10" y1="758" x2="450" y2="758" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="774" text-anchor="start" font-size="12.5" fill="#222">Marokko 2040*</text>
+<text x="190" y="774" text-anchor="end" font-size="12.5" fill="#222">42,2</text>
+<text x="280" y="774" text-anchor="end" font-size="12.5" fill="#222">20,4 %</text>
+<text x="370" y="774" text-anchor="end" font-size="12.5" fill="#222">66,7 %</text>
+<text x="446" y="774" text-anchor="end" font-size="12.5" fill="#222">12,9 %</text>
+<line x1="10" y1="782" x2="450" y2="782" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="798" text-anchor="start" font-size="12.5" fill="#222">Marokko 2050*</text>
+<text x="190" y="798" text-anchor="end" font-size="12.5" fill="#222">43,4</text>
+<text x="280" y="798" text-anchor="end" font-size="12.5" fill="#222">18,8 %</text>
+<text x="370" y="798" text-anchor="end" font-size="12.5" fill="#222">64,7 %</text>
+<text x="446" y="798" text-anchor="end" font-size="12.5" fill="#222">16,4 %</text>
+<line x1="10" y1="806" x2="450" y2="806" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="822" text-anchor="start" font-size="12.5" fill="#222">Nigeria 1990</text>
+<text x="190" y="822" text-anchor="end" font-size="12.5" fill="#222">97,1</text>
+<text x="280" y="822" text-anchor="end" font-size="12.5" fill="#222">45,3 %</text>
+<text x="370" y="822" text-anchor="end" font-size="12.5" fill="#222">51,5 %</text>
+<text x="446" y="822" text-anchor="end" font-size="12.5" fill="#222">3,1 %</text>
+<line x1="10" y1="830" x2="450" y2="830" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="846" text-anchor="start" font-size="12.5" fill="#222">Nigeria 2024</text>
+<text x="190" y="846" text-anchor="end" font-size="12.5" fill="#222">232,7</text>
+<text x="280" y="846" text-anchor="end" font-size="12.5" fill="#222">41,0 %</text>
+<text x="370" y="846" text-anchor="end" font-size="12.5" fill="#222">55,9 %</text>
+<text x="446" y="846" text-anchor="end" font-size="12.5" fill="#222">3,0 %</text>
+<line x1="10" y1="854" x2="450" y2="854" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="870" text-anchor="start" font-size="12.5" fill="#222">Nigeria 2040*</text>
+<text x="190" y="870" text-anchor="end" font-size="12.5" fill="#222">312,7</text>
+<text x="280" y="870" text-anchor="end" font-size="12.5" fill="#222">34,5 %</text>
+<text x="370" y="870" text-anchor="end" font-size="12.5" fill="#222">61,8 %</text>
+<text x="446" y="870" text-anchor="end" font-size="12.5" fill="#222">3,7 %</text>
+<line x1="10" y1="878" x2="450" y2="878" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="894" text-anchor="start" font-size="12.5" fill="#222">Nigeria 2050*</text>
+<text x="190" y="894" text-anchor="end" font-size="12.5" fill="#222">359,2</text>
+<text x="280" y="894" text-anchor="end" font-size="12.5" fill="#222">30,9 %</text>
+<text x="370" y="894" text-anchor="end" font-size="12.5" fill="#222">64,6 %</text>
+<text x="446" y="894" text-anchor="end" font-size="12.5" fill="#222">4,5 %</text>
+<line x1="10" y1="902" x2="450" y2="902" stroke="#bbb" stroke-width="1"/>
+<text x="10" y="918" text-anchor="start" font-size="11" fill="#555">* Projektion, mittlere Variante. Rundung kann von 100 % abweichen.</text>
+<text x="10" y="933" text-anchor="start" font-size="11" fill="#555">Quelle: UN World Population Prospects 2024 über Weltbank</text>
+<text x="10" y="968" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M4  Wirtschaft, Arbeit und Familie</text>
+<rect x="10.0" y="980.0" width="440.0" height="24.0" fill="#e8eef4"/>
+<text x="14" y="996" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">Merkmal</text>
+<text x="350" y="996" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">Marokko</text>
+<text x="446" y="996" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">Nigeria</text>
+<text x="14" y="1020" text-anchor="start" font-size="12.5" fill="#222">BIP je Einw. 2010 (KKP-$, Preise 2021)</text>
+<text x="350" y="1020" text-anchor="end" font-size="12.5" fill="#222">7 211</text>
+<text x="446" y="1020" text-anchor="end" font-size="12.5" fill="#222">7 963</text>
+<line x1="10" y1="1028" x2="450" y2="1028" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="1044" text-anchor="start" font-size="12.5" fill="#222">BIP je Einw. 2025 (KKP-$, Preise 2021)</text>
+<text x="350" y="1044" text-anchor="end" font-size="12.5" fill="#222">9 584</text>
+<text x="446" y="1044" text-anchor="end" font-size="12.5" fill="#222">8 145</text>
+<line x1="10" y1="1052" x2="450" y2="1052" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="1068" text-anchor="start" font-size="12.5" fill="#222">Arbeitslose 15 bis 24 Jahre, 2025</text>
+<text x="350" y="1068" text-anchor="end" font-size="12.5" fill="#222">21,9 %</text>
+<text x="446" y="1068" text-anchor="end" font-size="12.5" fill="#222">5,3 %</text>
+<line x1="10" y1="1076" x2="450" y2="1076" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="1092" text-anchor="start" font-size="12.5" fill="#222">Erwerbsquote der Frauen, 2025</text>
+<text x="350" y="1092" text-anchor="end" font-size="12.5" fill="#222">19,7 %</text>
+<text x="446" y="1092" text-anchor="end" font-size="12.5" fill="#222">80,7 %</text>
+<line x1="10" y1="1100" x2="450" y2="1100" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="1116" text-anchor="start" font-size="12.5" fill="#222">Frauen mit Familienplanung (Buch 2022)</text>
+<text x="350" y="1116" text-anchor="end" font-size="12.5" fill="#222">59 %</text>
+<text x="446" y="1116" text-anchor="end" font-size="12.5" fill="#222">12 %</text>
+<line x1="10" y1="1124" x2="450" y2="1124" stroke="#bbb" stroke-width="1"/>
+<text x="10" y="1140" text-anchor="start" font-size="11" fill="#555">Schätzung der ILO, informell Arbeitende gelten als beschäftigt</text>
+<text x="10" y="1155" text-anchor="start" font-size="11" fill="#555">Quellen: Weltbank, Stand Dezember 2026; Lernzettel S. 5 (Familienplanung)</text>
+<text x="10" y="1190" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M5  Boden, Wasser und Ernährung</text>
+<rect x="10.0" y="1202.0" width="440.0" height="24.0" fill="#e8eef4"/>
+<text x="14" y="1218" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">Merkmal</text>
+<text x="350" y="1218" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">Marokko</text>
+<text x="446" y="1218" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">Nigeria</text>
+<text x="14" y="1242" text-anchor="start" font-size="12.5" fill="#222">Ackerland je Einw. 1970 (ha)</text>
+<text x="350" y="1242" text-anchor="end" font-size="12.5" fill="#222">0,47</text>
+<text x="446" y="1242" text-anchor="end" font-size="12.5" fill="#222">0,45</text>
+<line x1="10" y1="1250" x2="450" y2="1250" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="1266" text-anchor="start" font-size="12.5" fill="#222">Ackerland je Einw. 2024 (ha)</text>
+<text x="350" y="1266" text-anchor="end" font-size="12.5" fill="#222">0,19</text>
+<text x="446" y="1266" text-anchor="end" font-size="12.5" fill="#222">0,16</text>
+<line x1="10" y1="1274" x2="450" y2="1274" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="1290" text-anchor="start" font-size="12.5" fill="#222">Erneuerbares Wasser je Einw. 1970 (m³)</text>
+<text x="350" y="1290" text-anchor="end" font-size="12.5" fill="#222">1 917</text>
+<text x="446" y="1290" text-anchor="end" font-size="12.5" fill="#222">3 954</text>
+<line x1="10" y1="1298" x2="450" y2="1298" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="1314" text-anchor="start" font-size="12.5" fill="#222">Erneuerbares Wasser je Einw. 2022 (m³)</text>
+<text x="350" y="1314" text-anchor="end" font-size="12.5" fill="#222">777</text>
+<text x="446" y="1314" text-anchor="end" font-size="12.5" fill="#222">990</text>
+<line x1="10" y1="1322" x2="450" y2="1322" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="1338" text-anchor="start" font-size="12.5" fill="#222">Wasserstress 2022 (Entnahme, Anteil)</text>
+<text x="350" y="1338" text-anchor="end" font-size="12.5" fill="#222">50,8 %</text>
+<text x="446" y="1338" text-anchor="end" font-size="12.5" fill="#222">9,7 %</text>
+<line x1="10" y1="1346" x2="450" y2="1346" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="1362" text-anchor="start" font-size="12.5" fill="#222">Getreideertrag 2021 (t je ha)</text>
+<text x="350" y="1362" text-anchor="end" font-size="12.5" fill="#222">2,3</text>
+<text x="446" y="1362" text-anchor="end" font-size="12.5" fill="#222">1,6</text>
+<line x1="10" y1="1370" x2="450" y2="1370" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="1386" text-anchor="start" font-size="12.5" fill="#222">Getreideertrag 2022 (t je ha)</text>
+<text x="350" y="1386" text-anchor="end" font-size="12.5" fill="#222">0,9</text>
+<text x="446" y="1386" text-anchor="end" font-size="12.5" fill="#222">1,7</text>
+<line x1="10" y1="1394" x2="450" y2="1394" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="1410" text-anchor="start" font-size="12.5" fill="#222">Unterernährte 2010</text>
+<text x="350" y="1410" text-anchor="end" font-size="12.5" fill="#222">4,7 %</text>
+<text x="446" y="1410" text-anchor="end" font-size="12.5" fill="#222">10,5 %</text>
+<line x1="10" y1="1418" x2="450" y2="1418" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="1434" text-anchor="start" font-size="12.5" fill="#222">Unterernährte 2024</text>
+<text x="350" y="1434" text-anchor="end" font-size="12.5" fill="#222">6,5 %</text>
+<text x="446" y="1434" text-anchor="end" font-size="12.5" fill="#222">22,2 %</text>
+<line x1="10" y1="1442" x2="450" y2="1442" stroke="#bbb" stroke-width="1"/>
+<text x="10" y="1458" text-anchor="start" font-size="11" fill="#555">Wasser: nur im Land gebildet, ohne Zufluss aus Nachbarländern</text>
+<text x="10" y="1473" text-anchor="start" font-size="11" fill="#555">Quelle: Weltbank (Daten der FAO), Stand Dezember 2026</text>
+</svg>
