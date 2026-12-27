@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 400" width="460" height="400" font-family="Arial, Helvetica, sans-serif"><rect width="460" height="400" fill="#fff"/>
+<text x="10" y="22" text-anchor="start" font-size="14" fill="#222" font-weight="bold">Warum der Markt die Intensivierung nicht bremst</text>
+<rect x="150" y="45" width="160" height="54" rx="7" fill="#e3f0fb" stroke="#1f6fb2" stroke-width="1.5"/>
+<text x="230.0" y="68.2" text-anchor="middle" font-size="13.5" fill="#222" font-weight="bold">Intensivierung</text>
+<text x="230.0" y="85.2" text-anchor="middle" font-size="13.5" fill="#222" font-weight="bold">und Spezialisierung</text>
+<rect x="10" y="140" width="170" height="48" rx="7" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<text x="95.0" y="160.2" text-anchor="middle" font-size="13.5" fill="#222">Angebot steigt,</text>
+<text x="95.0" y="177.2" text-anchor="middle" font-size="13.5" fill="#222">Erzeugerpreise sinken</text>
+<rect x="280" y="140" width="170" height="48" rx="7" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<text x="365.0" y="160.2" text-anchor="middle" font-size="13.5" fill="#222">Nährstoffüberschuss,</text>
+<text x="365.0" y="177.2" text-anchor="middle" font-size="13.5" fill="#222">Monokultur, Verdichtung</text>
+<rect x="10" y="230" width="170" height="48" rx="7" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<text x="95.0" y="258.7" text-anchor="middle" font-size="13.5" fill="#222">Gewinn je Einheit sinkt</text>
+<rect x="280" y="230" width="170" height="48" rx="7" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<text x="365.0" y="250.2" text-anchor="middle" font-size="13.5" fill="#222">Boden und Arten-</text>
+<text x="365.0" y="267.2" text-anchor="middle" font-size="13.5" fill="#222">vielfalt leiden</text>
+<rect x="280" y="325" width="170" height="48" rx="7" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+<text x="365.0" y="345.2" text-anchor="middle" font-size="13.5" fill="#222">externe Kosten</text>
+<text x="365.0" y="362.2" text-anchor="middle" font-size="13.5" fill="#222">für die Allgemeinheit</text>
+<rect x="10" y="325" width="170" height="48" rx="7" fill="#e6f4ea" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="95.0" y="353.7" text-anchor="middle" font-size="13.5" fill="#222">Auflagen und Förderung</text>
+<polyline points="190,99 130,140" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="130.0,140.0 134.6,130.8 140.3,139.1" fill="#444"/>
+<polyline points="270,99 330,140" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="330.0,140.0 319.7,139.1 325.4,130.8" fill="#444"/>
+<polyline points="95,188 95,230" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="95.0,230.0 90.0,221.0 100.0,221.0" fill="#444"/>
+<polyline points="365,188 365,230" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="365.0,230.0 360.0,221.0 370.0,221.0" fill="#444"/>
+<polyline points="180,254 205,254 205,99" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="205.0,99.0 210.0,108.0 200.0,108.0" fill="#444"/>
+<text x="200" y="215" text-anchor="end" font-size="12.5" fill="#444">mehr Menge</text>
+<polyline points="280,254 255,254 255,99" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="255.0,99.0 260.0,108.0 250.0,108.0" fill="#444"/>
+<text x="260" y="215" text-anchor="start" font-size="12.5" fill="#444">mehr Dünger</text>
+<polyline points="365,278 365,325" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="365.0,325.0 360.0,316.0 370.0,316.0" fill="#444"/>
+<polyline points="280,349 180,349" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="180.0,349.0 189.0,344.0 189.0,354.0" fill="#444"/>
+<text x="230" y="342" text-anchor="middle" font-size="12.5" fill="#444">Druck</text>
+<polyline points="150,325 230,300 230,99" fill="none" stroke="#2e7d32" stroke-width="2"/>
+<polygon points="230.0,99.0 235.0,108.0 225.0,108.0" fill="#2e7d32"/>
+<text x="236" y="292" text-anchor="start" font-size="12.5" fill="#2e7d32">bremst (−)</text>
+</svg>

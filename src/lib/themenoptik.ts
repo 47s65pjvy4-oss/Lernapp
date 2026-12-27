@@ -14,15 +14,21 @@ import {
   Factory,
   Flame,
   FlaskConical,
+  Fuel,
   GitFork,
+  Globe,
   Layers,
   Microscope,
+  Pickaxe,
   Recycle,
   Scissors,
   Sprout,
   Sun,
+  Tractor,
   TreeDeciduous,
   Users,
+  Wheat,
+  Wind,
   Zap,
   type LucideIcon,
 } from 'lucide-react'
@@ -39,6 +45,7 @@ const LT2: Sachgebiet = { titel: 'Genetische Grundlagen des Lebens', thema: 'vio
 const LT3: Sachgebiet = { titel: 'Entstehung und Entwicklung des Lebens', thema: 'rose' }
 const LT4: Sachgebiet = { titel: 'Lebewesen in ihrer Umwelt', thema: 'teal' }
 const LT5: Sachgebiet = { titel: 'Informationsverarbeitung in Lebewesen', thema: 'blue' }
+const RES: Sachgebiet = { titel: 'Ressourcen', thema: 'teal' }
 
 const OPTIK: Record<string, [Sachgebiet, LucideIcon]> = {
   'lt1-biosysteme': [LT1, Microscope],
@@ -66,6 +73,15 @@ const OPTIK: Record<string, [Sachgebiet, LucideIcon]> = {
   'lt5-neuronen-hormone': [LT5, Zap],
   'lt5-gehirn': [LT5, Brain],
   'lt5-verfahren': [LT5, ClipboardList],
+
+  'ek1-agrarstruktur': [RES, Tractor],
+  'ek2-intensivierung': [RES, Wheat],
+  'ek3-agrarhandel': [RES, Globe],
+  'ek4-zukunft-landwirtschaft': [RES, Sprout],
+  'ek5-fossile-rohstoffe': [RES, Fuel],
+  'ek6-metalle-syndrome': [RES, Pickaxe],
+  'ek7-energie': [RES, Wind],
+  'ek-ressourcen-abituraufgaben': [RES, ClipboardList],
 }
 
 export function themenOptik(id: string, bereich: string): { sachgebiet: Sachgebiet; Icon: LucideIcon } {

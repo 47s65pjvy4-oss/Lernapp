@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 892" width="460" height="892" font-family="Arial, Helvetica, sans-serif"><rect width="460" height="892" fill="#fff"/>
+<text x="10" y="24" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M1  Indonesien: Fläche der Ölpalmplantagen</text>
+<text x="10" y="46" text-anchor="start" font-size="12" fill="#555">in Millionen Hektar</text>
+<line x1="50" y1="226" x2="440" y2="226" stroke="#ddd" stroke-width="1"/>
+<text x="44" y="230" text-anchor="end" font-size="11.5" fill="#222">0</text>
+<line x1="50" y1="181" x2="440" y2="181" stroke="#ddd" stroke-width="1"/>
+<text x="44" y="185" text-anchor="end" font-size="11.5" fill="#222">5</text>
+<line x1="50" y1="136" x2="440" y2="136" stroke="#ddd" stroke-width="1"/>
+<text x="44" y="140" text-anchor="end" font-size="11.5" fill="#222">10</text>
+<line x1="50" y1="91" x2="440" y2="91" stroke="#ddd" stroke-width="1"/>
+<text x="44" y="95" text-anchor="end" font-size="11.5" fill="#222">15</text>
+<rect x="60.0" y="190.9" width="34.0" height="35.1" fill="#1f6fb2"/>
+<text x="77" y="185.9" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">3,9</text>
+<text x="77" y="242" text-anchor="middle" font-size="12" fill="#222">1999</text>
+<rect x="190.0" y="160.3" width="34.0" height="65.7" fill="#1f6fb2"/>
+<text x="207" y="155.3" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">7,3</text>
+<text x="207" y="242" text-anchor="middle" font-size="12" fill="#222">2009</text>
+<rect x="281.0" y="120.7" width="34.0" height="105.3" fill="#1f6fb2"/>
+<text x="298" y="115.7" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">11,7</text>
+<text x="298" y="242" text-anchor="middle" font-size="12" fill="#222">2016</text>
+<rect x="385.0" y="82.0" width="34.0" height="144.0" fill="#1f6fb2"/>
+<text x="402" y="77.0" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">16,0</text>
+<text x="402" y="242" text-anchor="middle" font-size="12" fill="#222">2024</text>
+<text x="10" y="262" text-anchor="start" font-size="11" fill="#555">2019 wurde die Statistik neu berechnet, die Fläche stieg allein dadurch um 1,7 Mio. ha.</text>
+<text x="10" y="276" text-anchor="start" font-size="11" fill="#555">Quellen: Generaldirektion Plantagen, zitiert nach PwC (1999, 2009) und Katadata (2016);</text>
+<text x="10" y="290" text-anchor="start" font-size="11" fill="#555">Statistikamt BPS (2024)</text>
+<text x="10" y="328" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M2  Rodung für Palmöl und Verbrauch im Inland</text>
+<rect x="10.0" y="340.0" width="440.0" height="24.0" fill="#e8eef4"/>
+<text x="14" y="356" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">Indonesien</text>
+<text x="446" y="356" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">Wert</text>
+<line x1="10" y1="364" x2="450" y2="364" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="380" text-anchor="start" font-size="12.5" fill="#222">Rodung für industrielle Plantagen,</text>
+<text x="14" y="395" text-anchor="start" font-size="12.5" fill="#222">Mittel 2018–2022</text>
+<text x="446" y="380" text-anchor="end" font-size="12.5" fill="#222">32 406 ha je Jahr</text>
+<line x1="10" y1="403" x2="450" y2="403" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="419" text-anchor="start" font-size="12.5" fill="#222">Anteil dieses Werts am Mittel 2008–2012</text>
+<text x="446" y="419" text-anchor="end" font-size="12.5" fill="#222">rund 18 %</text>
+<line x1="10" y1="427" x2="450" y2="427" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="443" text-anchor="start" font-size="12.5" fill="#222">Rodung für Palmöl in Papua 2024 / 2025</text>
+<text x="446" y="443" text-anchor="end" font-size="12.5" fill="#222">3 600 ha / 7 300 ha</text>
+<line x1="10" y1="451" x2="450" y2="451" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="467" text-anchor="start" font-size="12.5" fill="#222">Verbrauch im Inland, Anteil an der</text>
+<text x="14" y="482" text-anchor="start" font-size="12.5" fill="#222">Produktion 2018 / 2022</text>
+<text x="446" y="467" text-anchor="end" font-size="12.5" fill="#222">32 % / 44 %</text>
+<line x1="10" y1="490" x2="450" y2="490" stroke="#bbb" stroke-width="1"/>
+<text x="10" y="506" text-anchor="start" font-size="11" fill="#555">Quelle: Trase und Stockholm Environment Institute (SEI), 2024 und 2026</text>
+<text x="10" y="544" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M3  Naturraum auf Sumatra und Kalimantan</text>
+<rect x="10.0" y="556.0" width="440.0" height="24.0" fill="#e8eef4"/>
+<text x="14" y="572" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">Merkmal</text>
+<text x="446" y="572" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">Ausprägung</text>
+<line x1="10" y1="580" x2="450" y2="580" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="596" text-anchor="start" font-size="12.5" fill="#222">Klima</text>
+<text x="446" y="596" text-anchor="end" font-size="12.5" fill="#222">ganzjährig um 26 °C, meist über 2 000 mm Regen</text>
+<line x1="10" y1="604" x2="450" y2="604" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="620" text-anchor="start" font-size="12.5" fill="#222">verbreiteter Bodentyp</text>
+<text x="446" y="620" text-anchor="end" font-size="12.5" fill="#222">Ferralsol, tief verwittert</text>
+<line x1="10" y1="628" x2="450" y2="628" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="644" text-anchor="start" font-size="12.5" fill="#222">Sitz der Nährstoffe</text>
+<text x="446" y="644" text-anchor="end" font-size="12.5" fill="#222">überwiegend in der Vegetation</text>
+<line x1="10" y1="652" x2="450" y2="652" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="668" text-anchor="start" font-size="12.5" fill="#222">Tiefland</text>
+<text x="446" y="668" text-anchor="end" font-size="12.5" fill="#222">ausgedehnte Moorwälder auf Torf</text>
+<line x1="10" y1="676" x2="450" y2="676" stroke="#bbb" stroke-width="1"/>
+<text x="10" y="692" text-anchor="start" font-size="11" fill="#555">Quelle: Lernzettel S. 13</text>
+<text x="10" y="730" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M4  Vergleichsraum: Soja in Brasilien</text>
+<rect x="10.0" y="742.0" width="440.0" height="24.0" fill="#e8eef4"/>
+<text x="14" y="758" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">Merkmal</text>
+<text x="446" y="758" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">Wert</text>
+<line x1="10" y1="766" x2="450" y2="766" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="782" text-anchor="start" font-size="12.5" fill="#222">Anbaufläche 2018/19 (Prognose)</text>
+<text x="446" y="782" text-anchor="end" font-size="12.5" fill="#222">35,8 Mio. ha</text>
+<line x1="10" y1="790" x2="450" y2="790" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="806" text-anchor="start" font-size="12.5" fill="#222">Anbaufläche 2026/27 (erste Schätzung)</text>
+<text x="446" y="806" text-anchor="end" font-size="12.5" fill="#222">49,3 Mio. ha</text>
+<line x1="10" y1="814" x2="450" y2="814" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="830" text-anchor="start" font-size="12.5" fill="#222">Anteil Chinas am Export seit 2020</text>
+<text x="446" y="830" text-anchor="end" font-size="12.5" fill="#222">mindestens 70 %</text>
+<line x1="10" y1="838" x2="450" y2="838" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="854" text-anchor="start" font-size="12.5" fill="#222">Verwendung</text>
+<text x="446" y="854" text-anchor="end" font-size="12.5" fill="#222">vor allem Tierfutter</text>
+<line x1="10" y1="862" x2="450" y2="862" stroke="#bbb" stroke-width="1"/>
+<text x="10" y="878" text-anchor="start" font-size="11" fill="#555">Quellen: USDA 2018, Conab 2026, Exportverband Anec nach Argus 2026</text>
+</svg>

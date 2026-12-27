@@ -1,0 +1,113 @@
+{
+  "id": "ek3-agrarhandel",
+  "titel": "Agrarhandel und Kampf um Land",
+  "bereich": "Ressourcen",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek3-agrarhandel-k01",
+      "frage": "In der Agrarkette stehen viele Bauern und viele Käufer wenigen Konzernen gegenüber. Welche Folge hat diese „Sanduhr“ für die Bauern?",
+      "antwort": "Die wenigen Unternehmen in Verarbeitung und Handel können Preise und Bedingungen bestimmen. Ein einzelner Bauer kann kaum ausweichen und muss sie annehmen. Deshalb bleibt der größte Teil des Gewinns in der Mitte der Kette.",
+      "tags": [
+        "Marktkonzentration",
+        "Macht"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 10–11"
+    },
+    {
+      "id": "ek3-agrarhandel-k02",
+      "frage": "Die WTO will Zölle abbauen, damit für alle dieselben Regeln gelten. Warum können gleiche Regeln für arme Länder trotzdem ungerecht sein?",
+      "antwort": "Betriebe in reichen Ländern sind kapitalstark und werden oft gefördert, Kleinbauern nicht. Ohne Schutzzölle verdrängen billige Importe, zum Beispiel Hühnerteile aus Europa, die einheimische Ware. Der Staat verliert zugleich Zolleinnahmen, Verbraucher in der Stadt profitieren aber von niedrigen Preisen.",
+      "tags": [
+        "WTO",
+        "Freihandel",
+        "Perspektiven"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 10–11 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek3-agrarhandel-k03",
+      "frage": "Warum kann es ein armes Land abhängiger machen, wenn der Staat Cash Crops für den Export fördert?",
+      "antwort": "Die Cash Crops bringen Devisen, verdrängen aber den Anbau von Grundnahrungsmitteln. Diese müssen dann importiert werden, und dafür braucht das Land wieder Devisen. Steigen die Weltmarktpreise für Nahrung, öffnet sich die Schere zwischen Importen und Exporten weiter.",
+      "tags": [
+        "Welthandelsschere",
+        "Wirkungskette"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 11"
+    },
+    {
+      "id": "ek3-agrarhandel-k04",
+      "frage": "Typischer Fehler: „Menschen hungern, weil weltweit zu wenig Getreide wächst.“ Was ist richtig?",
+      "antwort": "Die Getreidemenge pro Kopf stieg weltweit von 261 kg (1961) auf 348 kg (2020). Ein großer Teil davon wird aber Futter oder Energie. Hunger ist vor allem ein Problem von Armut und Verteilung.",
+      "tags": [
+        "Hunger",
+        "typischer Fehler"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 11"
+    },
+    {
+      "id": "ek3-agrarhandel-k05",
+      "frage": "Pflanzen nehmen das CO₂ auf, das beim Verbrennen von Biosprit frei wird. Warum kann seine Klimabilanz trotzdem schlechter sein als die von fossilem Treibstoff?",
+      "antwort": "Dünger, Anbau und Verarbeitung verursachen zusätzliche Treibhausgase. Am stärksten wirkt die Rodung: Wird dafür Regenwald oder Moor zerstört, wird sehr viel gespeicherter Kohlenstoff frei. Außerdem konkurriert der Anbau mit Nahrung um Boden und Wasser.",
+      "tags": [
+        "Agrartreibstoff",
+        "Klimabilanz"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 11"
+    },
+    {
+      "id": "ek3-agrarhandel-k06",
+      "frage": "Warum kann dieselbe Warenterminbörse Bauern schützen und arme Haushalte gefährden?",
+      "antwort": "Bauern und Käufer sichern sich mit einem festen Preis gegen Schwankungen ab. Wetten viele Anleger auf steigende Preise, können sie den Anstieg verstärken, wie stark, ist umstritten. Arme Haushalte trifft das am härtesten, weil sie einen großen Teil ihres Einkommens für Essen ausgeben.",
+      "tags": [
+        "Spekulation",
+        "Perspektiven"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 12"
+    },
+    {
+      "id": "ek3-agrarhandel-k07",
+      "frage": "Warum verlieren beim Landgrabbing gerade Kleinbauern ihr Land, obwohl sie es seit Generationen nutzen?",
+      "antwort": "Viele haben nur informelle Landrechte, also keine Urkunde, die vor Behörden zählt. Investoren schließen Verträge mit dem Staat oder mit Mächtigen vor Ort. Wer sein Land verliert, verliert mit ihm seine Existenzgrundlage, Entschädigungen bleiben oft aus.",
+      "bild": "erdkunde/ek3-flaechenkonkurrenz.svg",
+      "tags": [
+        "Landgrabbing",
+        "Landrechte"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 12–13"
+    },
+    {
+      "id": "ek3-agrarhandel-k08",
+      "frage": "Die UN-Leitlinien von 2012 sollen auch Landrechte ohne Urkunde schützen. Warum ändern sie die Lage vor Ort oft nur wenig?",
+      "antwort": "Sie sind freiwillig, bei Verstößen drohen keine Strafen. Umsetzen müssten sie Staaten, die selbst an Investitionen interessiert sind oder schwache Behörden haben. Nützlich sind sie trotzdem, weil sich Betroffene und Organisationen auf einen anerkannten Maßstab berufen können.",
+      "tags": [
+        "Landrechte",
+        "Politik",
+        "Grenzen"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 13 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek3-agrarhandel-k09",
+      "frage": "Was zeigt das Palmöl in Indonesien über Gunsträume in den immerfeuchten Tropen?",
+      "antwort": "Das Klima ist für Ölpalmen ideal, viele Böden sind aber nährstoffarm, weil die Nährstoffe in der Vegetation stecken. Nach der Rodung bricht dieser Kreislauf ab, und Starkregen wäscht den Boden aus. Der wirtschaftliche Gunstraum ist deshalb ökologisch sehr verwundbar.",
+      "tags": [
+        "Raumbeispiel",
+        "Indonesien",
+        "Naturraum"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 13–14"
+    },
+    {
+      "id": "ek3-agrarhandel-k10",
+      "frage": "Welches Muster aus Indonesien lässt sich auf Soja in Brasilien übertragen, und wo ist Vorsicht nötig?",
+      "antwort": "Übertragbar ist die Kette: hohe Nachfrage, Monokultur für den Markt, Verlust von Natur und Konflikte um Land. Vorsicht gilt bei der Ursache: In Indonesien treibt auch der Verbrauch im eigenen Land die Rodung an. Regeln der EU allein reichen deshalb nicht, und ein Boykott verlagert das Problem nur auf andere Pflanzen.",
+      "tags": [
+        "Raumbeispiel",
+        "Übertragbarkeit"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 14"
+    }
+  ],
+  "aufgaben": []
+}

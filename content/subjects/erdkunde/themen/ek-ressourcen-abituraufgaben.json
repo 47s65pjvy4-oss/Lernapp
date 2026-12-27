@@ -1,0 +1,378 @@
+{
+  "id": "ek-ressourcen-abituraufgaben",
+  "titel": "Raumbeispiele im Abiturstil: Ressourcen",
+  "bereich": "Ressourcen",
+  "baustein": "pflicht",
+  "karten": [],
+  "aufgaben": [
+    {
+      "id": "ek-ressourcen-abituraufgaben-a01",
+      "titel": "Oldenburger Münsterland: Erfolgsmodell auf Kosten des Naturraums?",
+      "aufgabe": "Leitfrage: Ist die Veredelungswirtschaft im Oldenburger Münsterland ein Modell mit Zukunft?\n\nDer Raum: Das Oldenburger Münsterland umfasst die Landkreise Cloppenburg und Vechta im Westen Niedersachsens. Es liegt überwiegend auf der Geest mit sandigen Böden, das Klima ist humid (Niedersachsen: rund 770 mm Niederschlag im Jahr). Seit dem Bau der Eisenbahn im späten 19. Jahrhundert kamen Futter und Dünger von außen in die Region. Heute prägen Mastbetriebe, Schlachthöfe, Futtermittelwerke und Hersteller von Stalltechnik die Wirtschaft.\n\nMaterialien:\nM1: Strukturdaten\nM2: Stickstoff aus organischem Dünger im Landkreis Cloppenburg\nM3: Nitrat in Trinkwassergewinnungsgebieten\nM4: Geest und Lössbörde\nM5: Stimmen aus der Region (eigener Text, Positionen zugespitzt)\n\nM5\nEin Schweinehalter: „Von unseren Ställen leben hier ganze Dörfer, vom Tierarzt bis zum Stallbauer. Wir haben teure Lager und Abluftfilter gebaut. Wenn die Auflagen weiter steigen, kommt das Fleisch eben aus Ländern mit weniger Regeln.“\nEine Mitarbeiterin des Wasserversorgers: „Unsere tiefen Brunnen sind noch gut. Was heute oben im Boden ist, kommt aber erst in Jahrzehnten unten an. Dann zahlen es alle über die Wasserrechnung.“\n\nAufgaben:\n1 Beschreiben Sie die naturräumlichen Voraussetzungen und die wirtschaftliche Entwicklung des Oldenburger Münsterlandes (Einführung, M1). (8 BE)\n2 Erläutern Sie, wie aus einem natürlichen Ungunstraum ein Zentrum der Tierhaltung wurde und welche ökologischen Folgen das hat (M1, M4). (20 BE)\n3 Analysieren Sie mit M2 und M3, wie wirksam die Begrenzung des Stickstoffs bisher ist. Berücksichtigen Sie die Aussagekraft der Daten. (23 BE)\n4 Vergleichen Sie das Oldenburger Münsterland mit einer Lössbörde und beurteilen Sie anschließend, ob die Veredelungswirtschaft in ihrer heutigen Form zukunftsfähig ist (M1–M5). (25 BE)",
+      "schwierigkeit": 3,
+      "schritte": [
+        {
+          "titel": "1) Naturraum und Entwicklung (8 BE)",
+          "inhalt": "• Lage: Westen Niedersachsens, Kreise Cloppenburg und Vechta (1 BE). • Naturraum: Geest, sandige und nährstoffarme Böden, humides Klima, also ein natürlicher Ungunstraum für Ackerbau (3 BE). • Entwicklung: M1 zeigt ein Bevölkerungswachstum von 14,6 % (2000–2020), in Deutschland nur 1,1 %. Die Beschäftigung wuchs mit 46,0 % etwa doppelt so stark wie im Bundesgebiet (3 BE). • Sehr hoher Viehbesatz von fast 3 GVE je Hektar in Vechta (1 BE)."
+        },
+        {
+          "titel": "1) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: vom Naturraum zur Wirtschaft, jede Aussage mit Wert, Zeitraum und Vergleich belegen, noch nichts erklären. Fachbegriffe: Geest, Ungunstraum, humid, Großvieheinheit."
+        },
+        {
+          "titel": "2) Vom Ungunstraum zum Zentrum der Tierhaltung (12 BE)",
+          "inhalt": "• Ausgangspunkt: M4 zeigt Sand und oft Podsol. Wasser und Nährstoffe versickern, Ackerbau bringt wenig Ertrag (3 BE). • Anstoß: Die Eisenbahn senkt die Transportkosten für Futter und Dünger, Veredelung lohnt sich (3 BE). • Loslösung: Mit Futterimporten hängt die Tierzahl nicht mehr von der eigenen Fläche ab, das System wird offen (3 BE). • Selbstverstärkung: Zulieferer, Schlachtung und Technik siedeln sich an, ein Cluster entsteht. Das erklärt das Wachstum in M1 (3 BE)."
+        },
+        {
+          "titel": "2) Ökologische Folgen (8 BE)",
+          "inhalt": "• Mit dem Futter kommen Nährstoffe in den Raum, als Gülle bleiben sie dort. Bei fast 3 GVE je Hektar (M1) fällt mehr an, als die Felder brauchen (3 BE). • Sand hält Nitrat kaum zurück, humides Klima spült es ins Grundwasser. Phosphat gelangt in Gewässer, Folge ist Eutrophierung (3 BE). • Weitere Folgen: Ammoniak und Treibhausgase, Maisanbau mit wenig Artenvielfalt (2 BE)."
+        },
+        {
+          "titel": "2) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: eine durchgehende Wirkungskette, kein Nebeneinander von Punkten. Fachbegriffe: Veredelungswirtschaft, vertikale Integration, Cluster, offenes System, Nitratauswaschung, externe Kosten."
+        },
+        {
+          "titel": "3) Befund aus M2 und M3 (9 BE)",
+          "inhalt": "• M2 zeigt einen Rückgang von 197 auf 175 kg je Hektar in zwei Jahren, das sind rund 11 %. 2024/25 wird die Grenze von 170 kg im Mittel eingehalten (4 BE). • M3 zeigt: Der Mittelwert sank in 20 Jahren nur von 98 auf 82 mg/l, 2020 lagen noch 69 % der Messstellen über 50 mg/l (3 BE). • Das geförderte Rohwasser ist mit 3,2 mg/l dagegen kaum belastet (2 BE)."
+        },
+        {
+          "titel": "3) Erklärung (8 BE)",
+          "inhalt": "• Regeln wirken auf die Ausbringung schnell, auf das Grundwasser langsam, weil Nitrat Jahre bis Jahrzehnte für den Weg braucht (3 BE). • Die Brunnen fördern aus größerer Tiefe. Dort ist das Wasser älter, und Nitrat wird teilweise abgebaut. Diese Fähigkeit kann sich aber erschöpfen (3 BE). • Der Rückgang kann durch Abtransport der Gülle, bessere Technik oder weniger Tiere entstehen. Nur weniger Tiere setzen an der Ursache an (2 BE)."
+        },
+        {
+          "titel": "3) Aussagekraft der Daten (6 BE)",
+          "inhalt": "• M2 ist ein Kreismittel, einzelne Flächen können weit darüber liegen, und Mineraldünger fehlt (2 BE). • M2 und M3 betreffen verschiedene Jahre und Räume, ein direkter Beweis für die Wirkung der Regeln ist nicht möglich (2 BE). • M3 stammt aus Trinkwassergewinnungsgebieten und einer Zeitungsauswertung (2 BE). Zwischenfazit: Die Richtung stimmt, der Erfolg im Grundwasser ist noch nicht belegt."
+        },
+        {
+          "titel": "4) Vergleich mit der Lössbörde (10 BE)",
+          "inhalt": "• Boden: Schluff speichert Wasser und Nährstoffe, Sand nicht (M4) (3 BE). • Nutzung: In der Börde bestimmt der Boden bis heute den Anbau (Weizen, Zuckerrüben). Im Münsterland hat Kapital die Nutzung vom Boden gelöst (3 BE). • Risiken: dort Wassererosion und Verdichtung, hier Nitratauswaschung (2 BE). • Gemeinsam: Beide sind intensiv und spezialisiert und stehen unter dem Druck „Wachse oder weiche“ (2 BE)."
+        },
+        {
+          "titel": "4) Argumente für die Zukunftsfähigkeit (4 BE)",
+          "inhalt": "• Arbeitsplätze und Einwohnerzuwachs in einem ländlichen Raum (M1). • Wissen und Technik des Clusters lassen sich für bessere Verfahren nutzen. • M2 zeigt, dass Regeln eingehalten werden können. • Eine Verlagerung ins Ausland würde das Problem nur verschieben (M5)."
+        },
+        {
+          "titel": "4) Argumente dagegen (4 BE)",
+          "inhalt": "• Nitratbelastung und externe Kosten für Wasserkunden (M3, M5). • Abhängigkeit von Importfutter und Weltmarktpreisen, Flächenverbrauch im Ausland. • Gülleexport und Filter behandeln Symptome. • Einseitige Spezialisierung ist anfällig für Tierseuchen und sinkende Nachfrage."
+        },
+        {
+          "titel": "4) Kriterien und mögliches Fazit (7 BE)",
+          "inhalt": "Kriterien: Wirtschaftlichkeit, Schutz von Wasser und Klima, Lasten für künftige Generationen, Übertragbarkeit (3 BE). Mögliches Fazit: In der heutigen Form ist das Modell wirtschaftlich stark, aber nicht nachhaltig. Zukunftsfähig wird es, wenn Tierzahl und Fläche wieder zusammenpassen und Umweltleistungen bezahlt werden, zum Beispiel über höhere Preise oder die EU-Agrarpolitik (4 BE). Andere gut begründete Urteile sind auch richtig, etwa dass das Cluster den Umbau durch Technik schafft."
+        },
+        {
+          "titel": "Das unterscheidet eine sehr gute von einer guten Antwort",
+          "inhalt": "• Sie trennt die schnelle Wirkung auf die Düngung von der langsamen Wirkung im Grundwasser. • Sie prüft, was die Daten nicht zeigen, statt sie nur abzulesen. • Sie nennt im Urteil Bedingungen und Kriterien und bezieht beide Stimmen aus M5 ein."
+        }
+      ],
+      "ergebnis": "1) Ungunstraum mit überdurchschnittlichem Wachstum; 2) Futterimporte lösen die Tierzahl von der Fläche, Folge ist ein Nährstoffüberschuss; 3) Düngung sinkt schnell, Grundwasser reagiert langsam; 4) wirtschaftlich stark, ökologisch erst mit weniger Tieren je Fläche tragfähig (begründetes Urteil).",
+      "bild": "erdkunde/ek-a01-oldenburger-muensterland.svg",
+      "links": [
+        {
+          "titel": "Nährstoffbericht Niedersachsen 2023/24",
+          "url": "https://www.ml.niedersachsen.de/download/217655/Naehrstoffbericht_fuer_Niedersachsen_2023-2024.pdf"
+        },
+        {
+          "titel": "Uni Vechta: Konzentration der Nutztierhaltung",
+          "url": "https://www.uni-vechta.de/fileadmin/user_upload/ISPA/Publikationen/ISPA_Mitteilungen/ISPA_Mitteilungsheft_79.pdf"
+        }
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 3 und S. 5–9; Nährstoffberichte Niedersachsen 2021/22 bis 2024/25; Landwirtschaftszählung 2010 nach Uni Vechta (ISPA-Mitteilungen 79); Nordwest-Zeitung zu Nitrat 2020 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-ressourcen-abituraufgaben-a02",
+      "titel": "Indonesien: Kann Palmöl nachhaltig sein?",
+      "aufgabe": "Leitfrage: Kann der Anbau von Ölpalmen in Indonesien nachhaltig werden?\n\nDer Raum: Indonesien ist ein Inselstaat in Südostasien beiderseits des Äquators und liegt größtenteils in den immerfeuchten Tropen. Die Schwerpunkte des Palmölanbaus sind Sumatra und Kalimantan, der indonesische Teil Borneos. Später kamen Sulawesi und Papua hinzu. Das Land ist der größte Palmölproduzent der Welt. Neben großen Konzernen bauen auch viele Kleinbauern Ölpalmen an.\n\nMaterialien:\nM1: Fläche der Ölpalmplantagen\nM2: Rodung für Palmöl und Verbrauch im Inland\nM3: Naturraum auf Sumatra und Kalimantan\nM4: Vergleichsraum Brasilien\nM5: Zwei Positionen (eigener Text, zugespitzt)\n\nM5\nEin Vertreter der Palmölwirtschaft: „Keine andere Ölpflanze liefert so viel Öl je Hektar. Wer Palmöl boykottiert, braucht anderswo mehr Land. Unsere Exporte bezahlen Straßen und Schulen.“\nDie Sprecherin einer Dorfgemeinschaft in Kalimantan: „Unser Wald stand auf keiner Karte als unser Eigentum. Heute ist er eine Plantage. Ein Siegel in Europa gibt uns das Land nicht zurück.“\nHintergrund: Nach der EU-Entwaldungsverordnung darf Palmöl nur noch verkauft werden, wenn dafür nach 2020 kein Wald gerodet wurde. Sie gilt nach dem Stand vom Dezember 2026 ab dem 30.12.2026, für kleine Betriebe ab dem 30.6.2027.\n\nAufgaben:\n1 Beschreiben Sie die Entwicklung der Plantagenfläche (M1) und ordnen Sie den Raum klimatisch ein. (8 BE)\n2 Erläutern Sie, warum Sumatra und Kalimantan für Ölpalmen gut geeignet und zugleich ökologisch verwundbar sind (M3). (20 BE)\n3 Analysieren Sie, welche Kräfte die Rodung für Palmöl antreiben und wie sich ihre Bedeutung verändert hat (M1, M2, M5). (23 BE)\n4 Vergleichen Sie Palmöl in Indonesien mit Soja in Brasilien (M4) und erörtern Sie, ob Regeln der EU den Anbau nachhaltig machen können. (25 BE)",
+      "schwierigkeit": 3,
+      "schritte": [
+        {
+          "titel": "1) Entwicklung und Einordnung (8 BE)",
+          "inhalt": "• M1 zeigt einen durchgehenden Anstieg von 3,9 Mio. ha (1999) auf 16,0 Mio. ha (2024), also etwa das Vierfache (3 BE). • Bis 2009 kamen im Mittel rund 0,3 Mio. ha im Jahr dazu, danach rund 0,6 Mio. ha (2 BE). • Einschränkung: 1,7 Mio. ha gehen auf die neue Berechnung von 2019 zurück (1 BE). • Klima: immerfeuchte Tropen, ganzjährig um 26 °C, meist über 2 000 mm Regen (2 BE)."
+        },
+        {
+          "titel": "1) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Gesamttrend, Teilabschnitte, Besonderheit der Statistik, dann Klima. Fachbegriffe: immerfeuchte Tropen, Plantage, Dauerkultur."
+        },
+        {
+          "titel": "2) Eignung für die Ölpalme (6 BE)",
+          "inhalt": "• Wärme und Regen ohne Trockenzeit erlauben Wachstum und Ernte das ganze Jahr (3 BE). • Tief verwitterte Ferralsole sind gut durchwurzelbar, das Tiefland ist mit Maschinen nutzbar und liegt nah an Häfen (3 BE)."
+        },
+        {
+          "titel": "2) Verwundbarkeit (14 BE)",
+          "inhalt": "• Kurzgeschlossener Nährstoffkreislauf: M3 zeigt, dass die Nährstoffe in der Vegetation sitzen. Mit dem Wald verschwindet der Vorrat, die Asche düngt nur kurz (4 BE). • Ohne Kronendach und Streu trifft Starkregen den Boden, Auswaschung und Erosion folgen, Mineraldünger wird nötig und belastet Gewässer (4 BE). • Moore: Zum Anbau wird entwässert, der Torf zersetzt sich oder brennt. Sehr viel CO₂ wird frei, der Boden sackt ab (4 BE). • Lebensraum für viele Arten geht verloren (2 BE)."
+        },
+        {
+          "titel": "2) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: erst Gunst, dann Verwundbarkeit, am Ende der Schluss: Dieselben Naturfaktoren bewirken beides. Fachbegriffe: Ferralsol, kurzgeschlossener Nährstoffkreislauf, Erosion, Kohlenstoffsenke."
+        },
+        {
+          "titel": "3) Triebkräfte (13 BE)",
+          "inhalt": "• Weltmarkt: Palmöl ist ertragreich und vielseitig, der Export bringt Devisen (3 BE). • Inland: M2 zeigt, dass der Anteil des Inlandsverbrauchs von 32 % (2018) auf 44 % (2022) stieg, unter anderem durch Biodiesel, den der Staat fördert (4 BE). • Staat: Er vergibt Konzessionen und nimmt Steuern ein (3 BE). • Rechte: Dorfgemeinschaften ohne Urkunde können ihr Land schwer verteidigen (M5), das macht Land für Investoren billig (3 BE)."
+        },
+        {
+          "titel": "3) Veränderung und scheinbarer Widerspruch (10 BE)",
+          "inhalt": "• M2: 2018–2022 betrug die Rodung nur noch rund 18 % des Werts von 2008–2012, sie sank also stark (3 BE). • Die Fläche in M1 wächst trotzdem. Mögliche Gründe: Plantagen auf schon entwaldetem Land, neue Erfassung, Kleinbauern außerhalb der Daten zu industriellen Plantagen (4 BE). • Verlagerung: In Papua hat sich die Rodung von 2024 auf 2025 etwa verdoppelt, Druck wandert also in Räume mit viel Restwald (3 BE)."
+        },
+        {
+          "titel": "3) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Akteure und Interessen ordnen, dann die zeitliche Veränderung, dann den Widerspruch auflösen. Fachbegriffe: Konzession, informelle Landrechte, Cash Crop, Flächenkonkurrenz."
+        },
+        {
+          "titel": "4) Vergleich mit Soja in Brasilien (10 BE)",
+          "inhalt": "• Gemeinsam: starke Ausweitung für hohe Nachfrage, Monokultur, Druck auf Wald und andere Ökosysteme, Konflikte um Land (4 BE). • M4: Die Sojafläche ist mit rund 49 Mio. ha etwa dreimal so groß wie die der Ölpalmen (2 BE). • Unterschiede: Soja ist einjährig, stark mechanisiert und vor allem Tierfutter, Ölpalmen sind eine Dauerkultur mit viel Handarbeit (2 BE). • Bei Soja nimmt China mindestens 70 % der Exporte ab, bei Palmöl wächst der Verbrauch im Inland (2 BE)."
+        },
+        {
+          "titel": "4) Argumente für die Wirkung von EU-Regeln (4 BE)",
+          "inhalt": "• Der Nachweis der Herkunft macht Rodung für Exporteure zum Risiko. • Ein großer Markt kann Standards setzen, die Konzerne überall anwenden. • Verbraucher müssen nicht selbst zwischen Siegeln entscheiden. • Anders als ein Boykott lassen Regeln den ertragreichen Anbau auf alten Flächen zu."
+        },
+        {
+          "titel": "4) Argumente dagegen (4 BE)",
+          "inhalt": "• Inlandsverbrauch und andere Käufer sind nicht erfasst (M2, M4). Betriebe können die „saubere“ Ware nach Europa und den Rest anderswohin liefern. • Kleinbauern können die Nachweise schwer bezahlen. • Landrechte und Löhne werden nicht gelöst (M5). • Der Stichtag 2020 lässt frühere Rodungen unberührt."
+        },
+        {
+          "titel": "4) Kriterien und mögliches Fazit (7 BE)",
+          "inhalt": "Kriterien: Schutz des Waldes, soziale Gerechtigkeit, Wirtschaftlichkeit, Durchsetzbarkeit (3 BE). Mögliches Fazit: EU-Regeln sind ein nötiger, aber kein ausreichender Schritt. Nachhaltig wird Palmöl erst auf bereits entwaldeten Flächen, ohne Moore, mit gesicherten Landrechten und Kontrollen in Indonesien selbst (4 BE). Andere gut begründete Urteile sind auch richtig, etwa dass die EU ihren eigenen Verbrauch senken sollte."
+        },
+        {
+          "titel": "Das unterscheidet eine sehr gute von einer guten Antwort",
+          "inhalt": "• Sie erklärt, warum die Fläche wächst, obwohl weniger gerodet wird. • Sie erkennt, dass die Nachfrage nicht nur aus dem Ausland kommt. • Sie verlangt im Urteil mehr als Waldschutz und denkt Landrechte mit."
+        }
+      ],
+      "ergebnis": "1) Vervierfachung der Fläche 1999–2024 in den immerfeuchten Tropen; 2) gleiche Naturfaktoren begründen Eignung und Verwundbarkeit; 3) Weltmarkt, Inlandsverbrauch, Konzessionen und schwache Landrechte, Rodung gesunken, aber in Papua steigend; 4) EU-Regeln helfen, reichen allein aber nicht (begründetes Urteil).",
+      "bild": "erdkunde/ek-a02-indonesien.svg",
+      "links": [
+        {
+          "titel": "Trase: Entwaldung für Palmöl",
+          "url": "https://trase.earth/insights/indonesia-makes-progress-towards-zero-palm-oil-deforestation"
+        },
+        {
+          "titel": "SEI: Inlandsverbrauch und Entwaldung",
+          "url": "https://www.sei.org/about-sei/press-room/indonesia-palm-oil-domestic-demand/"
+        },
+        {
+          "titel": "EU-Kommission: Entwaldungsverordnung",
+          "url": "https://trade.ec.europa.eu/access-to-markets/en/news/delay-until-december-2026-and-other-developments-implementation-eudr-regulation"
+        }
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 13–14; Trase und SEI 2024 und 2026; BPS 2024; PwC und Katadata nach Generaldirektion Plantagen; USDA 2018; Conab 2026; Argus 2026; EU-Kommission zur Entwaldungsverordnung (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-ressourcen-abituraufgaben-a03",
+      "titel": "Chololo in Tansania: Ecofarming als Modell für Trockenräume?",
+      "aufgabe": "Leitfrage: Ist das Chololo Ecovillage ein übertragbares Modell für Landwirtschaft in Trockenräumen?\n\nDer Raum: Chololo ist ein Dorf in der Region Dodoma im Inneren Tansanias. Hier geht die Trockensavanne in die Dornsavanne über. Die Böden sind sandig-lehmig, haben wenig Humus und verkrusten leicht. Die meisten Familien leben von Regenfeldbau und Viehhaltung und kochen mit Feuerholz. Von 2011 bis 2014 förderte die EU hier mit 600 000 Euro ein Projekt mit dürrefester Hirse, Mischanbau, Sparöfen, Biogas, Aufforstung und einem Sanddamm.\n\nMaterialien:\nM1: Klima in Dodoma\nM2: Regen und Bevölkerung in der Region Dodoma\nM3: Ergebnisse des Projekts\nM4: Vergleichsraum Sahel\nM5: Zwei Stimmen (eigener Text, zugespitzt)\n\nM5\nEine Bäuerin: „Mit den neuen Sorten haben wir auch in einem schlechten Jahr etwas geerntet. Durch den Ofen muss ich seltener Holz holen. Aber Saatgut und Reparaturen müssen wir jetzt selbst bezahlen.“\nEin Agrarberater: „Kleine Projekte ernähren keine wachsenden Städte. Das Land braucht Bewässerung, Dünger und größere Betriebe.“\n\nAufgaben:\n1 Beschreiben Sie das Klima in Dodoma mit M1. (8 BE)\n2 Erläutern Sie, warum die Landwirtschaft in diesem Raum riskant ist und wie Desertifikation entstehen kann (M1, M2). (20 BE)\n3 Analysieren Sie, an welchen Stellen die Maßnahmen in Chololo ansetzen und wie erfolgreich sie nach M3 sind. Prüfen Sie dabei die Aussagekraft der Daten. (23 BE)\n4 Vergleichen Sie den Ansatz mit der Zaï-Methode im Sahel (M4) und beurteilen Sie, ob Chololo ein übertragbares Modell für Trockenräume ist (M2–M5). (25 BE)",
+      "schwierigkeit": 3,
+      "schritte": [
+        {
+          "titel": "1) Klima (8 BE)",
+          "inhalt": "• Temperatur: ganzjährig warm, 20 bis 25 °C, Mittel 23 °C, geringe Schwankung im Jahr (2 BE). • Niederschlag: 578 mm im Jahr, davon rund 86 % von Dezember bis März, fast kein Regen von Mai bis Oktober (3 BE). • M1 zeigt, dass die mögliche Verdunstung in jedem Monat über dem mittleren Niederschlag liegt, im Jahr etwa viermal so hoch (2 BE). • Einordnung: wechselfeuchte Tropen, semiarid (1 BE)."
+        },
+        {
+          "titel": "1) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Temperatur, Niederschlag, Wasserbilanz, Einordnung, jeweils mit Werten. Fachbegriffe: Regenzeit, Trockenzeit, semiarid, Tageszeitenklima."
+        },
+        {
+          "titel": "2) Risiko für den Anbau (9 BE)",
+          "inhalt": "• Kurze Vegetationsperiode von etwa vier Monaten, nur eine Ernte (2 BE). • M2 zeigt große Schwankungen: Im Mittel fallen 556 mm, in einem von fünf Jahren weniger als 410 mm. Regenfeldbau liegt damit nahe der agronomischen Trockengrenze (4 BE). • Der Boden speichert wenig Wasser, auf verkrusteter Oberfläche fließt Starkregen ab (3 BE)."
+        },
+        {
+          "titel": "2) Entstehung der Desertifikation (11 BE)",
+          "inhalt": "• M2: Die Bevölkerung wuchs von 2012 bis 2022 um rund 48 %. Der Bedarf an Nahrung, Weide und Feuerholz steigt (3 BE). • Bäume werden geschlagen, Brachen verkürzt, Weiden übernutzt, der Boden liegt frei (3 BE). • Starkregen und Wind tragen ihn ab, Humus und Wasserspeicherung nehmen ab, Ernten sinken (3 BE). • Darauf wird noch mehr Fläche genutzt: ein sich verstärkender Kreislauf (2 BE)."
+        },
+        {
+          "titel": "2) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: natürliches Risiko und menschliche Nutzung trennen, dann als Kreislauf verbinden. Fachbegriffe: Regenfeldbau, Variabilität, agronomische Trockengrenze, Desertifikation, Tragfähigkeit, Rückkopplung."
+        },
+        {
+          "titel": "3) Ansatzpunkte der Maßnahmen (10 BE)",
+          "inhalt": "• Dürrefeste Hirse passt den Bedarf an Wasser an die kurze Regenzeit an (2 BE). • Mischanbau mit Bohnen bedeckt den Boden, bindet Stickstoff und senkt das Risiko eines Totalausfalls (2 BE). • Der Sanddamm speichert Wasser im Sand, geschützt vor der hohen Verdunstung aus M1 (2 BE). • Sparofen, Biogas und Aufforstung mindern den Druck auf den Wald, Gärreste düngen (2 BE). • Entscheidend ist die Verbindung: Mehrere Glieder des Kreislaufs werden zugleich getroffen (2 BE)."
+        },
+        {
+          "titel": "3) Erfolg nach M3 (7 BE)",
+          "inhalt": "• Sorghum steigt um rund 42 %, Perlhirse um rund 56 % (3 BE). • Mais liegt nach Projektangabe fast beim Fünffachen (1 BE). • Der Holzverbrauch sinkt um rund 56 % und spart Zeit, meist für Frauen (2 BE). • Bei Sonnenblumen und Erdnüssen ist kein Erfolg gesichert (1 BE)."
+        },
+        {
+          "titel": "3) Aussagekraft (6 BE)",
+          "inhalt": "• Der Maiswert stammt vom Projekt selbst, das am Erfolg interessiert ist (2 BE). • Ein gutes Regenjahr kann den Ertrag erhöhen, Niederschläge und eine Vergleichsgruppe fehlen (2 BE). • Die Befragung erfolgte später und beruht auf Angaben der Bauern (1 BE). • Auch 1 210 kg/ha bleiben ein niedriger Ertrag (1 BE). Fachbegriffe: angepasste Technologie, Intercropping, Quellenkritik."
+        },
+        {
+          "titel": "4) Vergleich mit der Zaï-Methode (10 BE)",
+          "inhalt": "• Gemeinsam: Beide nutzen einfache, billige Technik, fangen Regen auf und verbessern den Boden mit organischem Material (4 BE). • M4 zeigt 400 bis 1 200 kg/ha Mehrertrag, in Chololo waren es bei Hirse rund 350 kg/ha (2 BE). • Unterschied: Zaï ist eine einzelne, traditionelle Methode mit über 300 Stunden Handarbeit je Hektar. Chololo ist ein Bündel, das auch Energie und Wasser einbezieht, aber Geld von außen brauchte (4 BE)."
+        },
+        {
+          "titel": "4) Argumente für die Übertragbarkeit (4 BE)",
+          "inhalt": "• Ähnliche Probleme in anderen semiariden Räumen: unsicherer Regen, arme Böden, Holzmangel. • Einfache Technik kann vor Ort gebaut und repariert werden. • Der Nutzen liegt in Ernährung, Umwelt und Alltag zugleich (M5, Bäuerin). • Die Risiken sind kleiner als bei teurer Bewässerung."
+        },
+        {
+          "titel": "4) Argumente dagegen (4 BE)",
+          "inhalt": "• Kosten für Saatgut und Reparaturen nach Projektende (M5). • Sanddämme brauchen passende Flussbetten, Biogas braucht Vieh und Wasser. • Bei schnellem Bevölkerungswachstum (M2) reichen die Zuwächse womöglich nicht. • Ein Dorf mit 600 000 Euro Förderung lässt sich nicht einfach vervielfachen."
+        },
+        {
+          "titel": "4) Kriterien und mögliches Fazit (7 BE)",
+          "inhalt": "Kriterien: Anpassung an den Naturraum, Bezahlbarkeit, Dauerhaftigkeit, Beitrag zur Ernährung (3 BE). Mögliches Fazit: Übertragbar ist das Prinzip, mehrere angepasste Maßnahmen zu verbinden, nicht das fertige Paket. Es sichert vor allem Kleinbauern ab und muss durch Beratung, Kredite und Marktzugang ergänzt werden. Für die Versorgung der Städte braucht es weitere Wege (4 BE). Andere gut begründete Urteile sind auch richtig."
+        },
+        {
+          "titel": "Das unterscheidet eine sehr gute von einer guten Antwort",
+          "inhalt": "• Sie ordnet jede Maßnahme einem Glied des Teufelskreises zu. • Sie nutzt die Schwankung des Regens und nicht nur den Mittelwert. • Sie unterscheidet zwischen der Übertragbarkeit des Prinzips und der einzelnen Technik."
+        }
+      ],
+      "ergebnis": "1) semiarides, wechselfeuchtes Klima mit Regen von Dezember bis März; 2) unsicherer Regen und wachsender Nutzungsdruck verstärken sich zur Desertifikation; 3) Maßnahmen setzen an mehreren Gliedern an, Hirseerträge steigen um rund 40 bis 55 %, Daten sind begrenzt aussagekräftig; 4) Prinzip übertragbar, Paket nicht (begründetes Urteil).",
+      "bild": "erdkunde/ek-a03-chololo.svg",
+      "links": [
+        {
+          "titel": "FAO: Bodenstudie Dodoma",
+          "url": "https://www.fao.org/4/as018e/as018e.pdf"
+        },
+        {
+          "titel": "IntechOpen: Ökodörfer in Tansania",
+          "url": "https://www.intechopen.com/chapters/77362"
+        },
+        {
+          "titel": "NBS: Region Dodoma, Volkszählung 2022",
+          "url": "https://sensa.nbs.go.tz/publication/Dodoma.pdf"
+        }
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 17–20; FAO, Bodenstudie Hauptstadtregion Dodoma (AS018E), Tabellen 1 und 2; Volkszählung Tansania 2022 (NBS); IntechOpen, Studie zu Chololo; Studien zu Zaï in Burkina Faso (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-ressourcen-abituraufgaben-a04",
+      "titel": "Australien: Rohstoffreichtum als Segen oder Fluch?",
+      "aufgabe": "Leitfrage: Macht Rohstoffreichtum ein Land dauerhaft wohlhabend?\n\nDer Raum: Australien ist etwa 7,7 Mio. km² groß und dünn besiedelt, die meisten Menschen leben an der Küste. Die Pilbara im Nordwesten ist heiß und trocken. In ihrer sehr alten Erdkruste liegen riesige Eisenerzlager. Lithium wird vor allem in Westaustralien abgebaut, Steinkohle im Osten. Viele Beschäftigte pendeln für einige Wochen in die abgelegenen Minen. Teile der Abbaugebiete sind traditionelles Land der Aborigines.\n\nMaterialien:\nM1: Bergwerksförderung von Lithium und Kobalt\nM2: Australiens Exporterlöse aus Eisenerz\nM3: Australien und die Demokratische Republik Kongo im Vergleich\nM4: Zwei Stimmen (eigener Text, zugespitzt)\n\nM4\nEine Managerin eines Bergbaukonzerns: „Unsere Steuern bezahlen Krankenhäuser, unsere Löhne gehören zu den höchsten im Land. Ohne unser Lithium gibt es keine Energiewende.“\nEin Vertreter der Aborigines: „2020 wurden für eine Mine Felshöhlen in der Juukan-Schlucht gesprengt, die für uns heilig waren. Wenn das Erz weg ist, zieht die Firma weiter. Wir bleiben mit dem Loch zurück.“\n\nAufgaben:\n1 Beschreiben Sie Australiens Stellung auf den Rohstoffmärkten und die erwartete Entwicklung der Eisenerzerlöse (M1, M2). (8 BE)\n2 Erläutern Sie Standortvorteile des Bergbaus in Australien und seine Folgen für Naturraum und Bevölkerung. Nutzen Sie dabei das Syndromkonzept. (20 BE)\n3 Analysieren Sie die wirtschaftliche Abhängigkeit Australiens vom Rohstoffexport (M1–M3). (23 BE)\n4 Vergleichen Sie Australien mit der Demokratischen Republik Kongo (M3) und beurteilen Sie, unter welchen Bedingungen Rohstoffe zum Segen werden. (25 BE)",
+      "schwierigkeit": 3,
+      "schritte": [
+        {
+          "titel": "1) Marktstellung und Entwicklung (8 BE)",
+          "inhalt": "• M1 zeigt Australien 2025 beim Lithium auf Platz 1 mit rund 32 % der Weltförderung, vor China und Chile (3 BE). • M2: Die Erlöse aus Eisenerz lagen 2025/26 bei 117 Mrd. A$ und sollen bis 2030/31 auf 77 Mrd. A$ fallen, etwa ein Drittel weniger (3 BE). • Einschränkung: Schätzung und Prognose, die späteren Werte sind inflationsbereinigt und nur grob mit dem ersten vergleichbar (2 BE)."
+        },
+        {
+          "titel": "1) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: erst Rang und Anteil, dann Trend, dann Einschränkung. Fachbegriffe: Weltmarkt, Bergwerksförderung, Prognose."
+        },
+        {
+          "titel": "2) Standortvorteile (8 BE)",
+          "inhalt": "• Große Lager in alter, stabiler Erdkruste, oft nah an der Oberfläche, daher billiger Tagebau (3 BE). • Dünne Besiedlung und viel Platz für große Maschinen (2 BE). • Stabile Politik, Kapital und Technik, Nähe zu den Märkten in Asien (2 BE). • Nachteil: teure Bahnen und Häfen, Fachkräfte müssen einpendeln (1 BE)."
+        },
+        {
+          "titel": "2) Folgen mit dem Syndromkonzept (12 BE)",
+          "inhalt": "• Kern: Bergbau zerstört Lebensräume, das entspricht dem Katanga-Syndrom (Abbau nicht erneuerbarer Rohstoffe) (3 BE). • Hydrosphäre: Grundwasser wird abgepumpt, in einem trockenen Raum besonders kritisch. Pedosphäre: Boden wird abgetragen (3 BE). • Bevölkerung: Verlust von Land und heiligen Stätten, Fernpendler statt fester Orte (3 BE). • Atmosphäre: Emissionen durch exportierte Kohle (1 BE). • Rückkopplung: Proteste führen zu strengeren Regeln und bremsen (2 BE)."
+        },
+        {
+          "titel": "2) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Vorteile als Ursache des Abbaus, dann Folgen nach Sphären geordnet und durch Pfeile verbunden. Fachbegriffe: Sphäre, Syndrom, Tagebau, Fernpendler, company town."
+        },
+        {
+          "titel": "3) Formen der Abhängigkeit (14 BE)",
+          "inhalt": "• Abhängig vom Produkt: Wenige Rohstoffe tragen den Export. Fällt der Preis, fallen Erlöse und Steuern (M2) (4 BE). • Abhängig vom Kunden: M3 zeigt, dass 84 % des Eisenerzes nach China gehen. Schwächere Bauwirtschaft oder politischer Streit treffen Australien direkt (4 BE). • Geringe Verarbeitung: Wertschöpfung und viele Arbeitsplätze entstehen im Ausland (3 BE). • Holländische Krankheit: Der Boom kann die Währung verteuern und andere Exporte erschweren (3 BE)."
+        },
+        {
+          "titel": "3) Einordnung (9 BE)",
+          "inhalt": "• Die Abhängigkeit ist wechselseitig, denn auch China braucht das Erz (3 BE). • Neue Konkurrenz, zum Beispiel Eisenerz aus Guinea, schwächt diese Stellung (2 BE). • Lithium kann einen Teil ausgleichen (M1), schwankt aber stark im Preis und schafft wieder eine Rohstoffabhängigkeit (2 BE). • M2 ist eine Prognose der Regierung, Preise und Wechselkurse können anders verlaufen (2 BE). Fachbegriffe: Wertschöpfung, Diversifizierung, Exportkonzentration."
+        },
+        {
+          "titel": "4) Vergleich mit der DR Kongo (10 BE)",
+          "inhalt": "• Gemeinsam: bei einem Zukunftsmetall führend, Kongo mit rund 74 % der Kobaltförderung (M1), einseitiger Export und wenig Verarbeitung im Land (4 BE). • Unterschied: M3 zeigt ein rund hundertmal so hohes BIP je Einwohner in Australien (2 BE). • Erklärung: In Australien sorgen Rechtsstaat, Steuern und andere Wirtschaftszweige für Verteilung. Im Kongo schwächen Korruption, koloniales Erbe und Konflikte den Staat, viele schürfen in Handarbeit ohne Schutz (4 BE)."
+        },
+        {
+          "titel": "4) Argumente für „Segen“ (4 BE)",
+          "inhalt": "• Einnahmen für Staat, Bildung und Infrastruktur. • Hohe Löhne in Australien. • Metalle für die Energiewende (M4). • Mit Rohstoffen lässt sich Verhandlungsmacht gewinnen, wenn wenige Länder sie anbieten."
+        },
+        {
+          "titel": "4) Argumente für „Fluch“ (4 BE)",
+          "inhalt": "• Preisschwankungen und Abhängigkeit von einem Kunden. • Schäden an Natur und Kultur bleiben, wenn die Mine schließt (M4). • Rohstoffe können Konflikte finanzieren und Korruption fördern. • Andere Zweige werden vernachlässigt."
+        },
+        {
+          "titel": "4) Kriterien und mögliches Fazit (7 BE)",
+          "inhalt": "Kriterien: Verteilung der Erlöse, Stabilität des Staates, Dauerhaftigkeit, Umwelt und Rechte der Bevölkerung (3 BE). Mögliches Fazit: Nicht der Rohstoff entscheidet, sondern der Umgang damit. Zum Segen wird er mit starken Institutionen, Investitionen in Bildung und Weiterverarbeitung, mehreren Kunden und Mitsprache der Betroffenen. Australien erfüllt das nur teilweise, der Kongo bisher kaum (4 BE). Andere gut begründete Urteile sind auch richtig."
+        },
+        {
+          "titel": "Das unterscheidet eine sehr gute von einer guten Antwort",
+          "inhalt": "• Sie erklärt den Unterschied der Länder mit Institutionen und Geschichte statt mit der Menge der Rohstoffe. • Sie unterscheidet Abhängigkeit vom Produkt und vom Kunden. • Sie sieht auch Australien kritisch und nicht nur als positives Gegenbild."
+        }
+      ],
+      "ergebnis": "1) führend beim Lithium, Eisenerzerlöse sollen um rund ein Drittel fallen; 2) günstige Lagerstätten, Folgen in mehreren Sphären (Katanga-Syndrom); 3) Abhängigkeit von wenigen Rohstoffen, China und fehlender Verarbeitung; 4) Institutionen und Verwendung der Erlöse entscheiden (begründetes Urteil).",
+      "bild": "erdkunde/ek-a04-australien.svg",
+      "links": [
+        {
+          "titel": "USGS: Mineral Commodity Summaries 2026",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+        },
+        {
+          "titel": "Resources and Energy Quarterly, Dezember 2026",
+          "url": "https://www.industry.gov.au/publications/resources-and-energy-quarterly-december-2026"
+        },
+        {
+          "titel": "Weltbank: DR Kongo",
+          "url": "https://data.worldbank.org/country/CD"
+        }
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 25–27; USGS, Mineral Commodity Summaries 2026; Resources and Energy Quarterly, Juni und Dezember 2026; Weltbank, BIP je Einwohner 2024; Minerals Council of Australia (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-ressourcen-abituraufgaben-a05",
+      "titel": "Nordsee: Grünes Kraftwerk Europas?",
+      "aufgabe": "Leitfrage: Kann die Nordsee zum „grünen Kraftwerk Europas“ werden?\n\nDer Raum: Die Nordsee ist ein flaches Schelfmeer zwischen Großbritannien, Norwegen, Dänemark, Deutschland, den Niederlanden und Belgien. Der Wind weht dort kräftiger und stetiger als an Land. An den Küsten liegen große Häfen und dicht besiedelte Industrieräume. Seit Jahrzehnten wird in der Nordsee Erdöl und Erdgas gefördert. Zugleich führen wichtige Schifffahrtswege hindurch, es wird gefischt, und mehrere Gebiete stehen unter Schutz.\n\nMaterialien:\nM1: Windenergie auf See in Deutschland\nM2: Gesetzliche Ausbauziele\nM3: Energienutzung in der Nordsee\nM4: Vergleichsraum Marokko\nM5: Zwei Stimmen (eigener Text, zugespitzt)\n\nM5\nEin Sprecher der Windbranche: „Auf See stört kein Windrad die Nachbarn. Jede neue Anlage ersetzt importiertes Gas. Was uns bremst, sind fehlende Leitungen und lange Verfahren.“\nEine Meeresbiologin: „Schweinswale orientieren sich mit dem Gehör, Rammlärm kann es schädigen. Seetaucher meiden Windparks weiträumig. Das Meer ist nicht leer, nur weil dort keine Menschen wohnen.“\n\nAufgaben:\n1 Beschreiben Sie die Entwicklung der Windenergie auf See in Deutschland (M1). (8 BE)\n2 Erläutern Sie, warum die Nordsee für Windenergie gut geeignet ist, für Gezeitenkraft an der deutschen Küste dagegen kaum, und welche Nutzungskonflikte entstehen (M3, M5). (20 BE)\n3 Analysieren Sie mit M1 und M2, wie realistisch die Ausbauziele sind und warum mehr Leistung nicht automatisch mehr Strom bedeutet. (23 BE)\n4 Vergleichen Sie die Voraussetzungen der Nordsee und Marokkos für die Versorgung Europas mit erneuerbarem Strom (M4) und erörtern Sie, ob die Nordsee zum „grünen Kraftwerk Europas“ werden kann. (25 BE)",
+      "schwierigkeit": 3,
+      "schritte": [
+        {
+          "titel": "1) Entwicklung (8 BE)",
+          "inhalt": "• Gesamttrend: M1 zeigt einen Anstieg der Leistung von fast null (2010) auf 9 733 MW (2025) (2 BE). • Phasen: langsamer Beginn bis 2014, starker Ausbau 2015 bis 2020 auf 7 874 MW, danach deutlich langsamer (3 BE). • Strom: Anstieg auf 27 306 GWh (2020), danach schwankend ohne weiteren Zuwachs, 2025 waren es 26 553 GWh (3 BE)."
+        },
+        {
+          "titel": "1) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Trend, Phasen mit Werten, Unterschied zwischen beiden Kurven benennen, aber noch nicht erklären. Fachbegriffe: installierte Leistung (GW), Stromerzeugung (GWh, TWh)."
+        },
+        {
+          "titel": "2) Naturräumliche Eignung (10 BE)",
+          "inhalt": "• Wind: Über dem Meer bremst kaum etwas den Wind, er weht kräftig und stetig (3 BE). • Schelfmeer: M3 zeigt, dass feste Fundamente bis etwa 40 m Wassertiefe möglich sind (2 BE). • Lage: Häfen und Verbraucher sind nah, Erfahrung aus der Öl- und Gasförderung ist vorhanden (2 BE). • Gezeiten: Rentabel erst ab etwa 6 m Tidenhub, an der deutschen Küste liegt er deutlich darunter. Dazu kämen Eingriffe in das Wattenmeer (3 BE)."
+        },
+        {
+          "titel": "2) Nutzungskonflikte (10 BE)",
+          "inhalt": "• Naturschutz: Rammlärm belastet Schweinswale, Seevögel verlieren Lebensraum (M5) (3 BE). • Schifffahrt und Militär brauchen freie Flächen (2 BE). • Fischerei: Sie verliert Fanggebiete, zugleich kann sich der Meeresboden ohne Schleppnetze erholen (3 BE). • Land: Stromtrassen nach Süden stoßen auf Widerstand (2 BE)."
+        },
+        {
+          "titel": "2) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Naturraum und Nutzung trennen, bei jedem Konflikt beide Interessen nennen. Fachbegriffe: Schelfmeer, Tidenhub, Nutzungskonflikt, Raumordnung."
+        },
+        {
+          "titel": "3) Wie realistisch sind die Ziele? (10 BE)",
+          "inhalt": "• M2 verlangt 30 GW bis 2030, M1 zeigt 9,7 GW Ende 2025. In fünf Jahren müssten gut 20 GW dazukommen, rund 4 GW im Jahr (4 BE). • Von 2020 bis 2025 waren es im Mittel nur rund 0,4 GW im Jahr, nötig wäre also etwa das Zehnfache (3 BE). • Folgerung: Das Ziel für 2030 wird voraussichtlich verfehlt, spätere Ziele hängen an Häfen, Schiffen, Fachkräften und Netzanschlüssen (3 BE)."
+        },
+        {
+          "titel": "3) Leistung ist nicht Strom (13 BE)",
+          "inhalt": "• Von 2020 bis 2025 stieg die Leistung um rund 24 %, die Strommenge sank um rund 3 % (3 BE). • Rechnerisch lief jede Anlage 2020 rund 3 470 Stunden unter Volllast, 2025 nur rund 2 730 (3 BE). • Mögliche Gründe: schwächere Windjahre, Abregelung bei vollem Netz, Windparks, die sich gegenseitig den Wind nehmen, und Anlagen, die erst am Jahresende ans Netz gehen (5 BE). • Welcher Grund überwiegt, zeigt M1 nicht, dafür bräuchte man Wind- und Netzdaten (2 BE). Fachbegriffe: Volllaststunden, Abregelung, Netzengpass."
+        },
+        {
+          "titel": "4) Vergleich mit Marokko (10 BE)",
+          "inhalt": "• Naturraum: Nordsee mit stetigem Wind, Marokko mit sehr viel Sonne und windreichen Küsten (3 BE). • Lage: Die Nordsee grenzt an die Verbraucher, zwischen Marokko und Mitteleuropa fehlen Leitungen (3 BE). • Eigenbedarf: M4 zeigt 59,3 % Kohlestrom. Grüner Strom würde zuerst in Marokko selbst gebraucht (2 BE). • Politik: Die Anrainer der Nordsee sind meist in der EU oder eng verbunden, bei Marokko entstünde eine neue Abhängigkeit von Importen (2 BE)."
+        },
+        {
+          "titel": "4) Argumente dafür (4 BE)",
+          "inhalt": "• Großes Windpotenzial und flaches Wasser. • Weniger Importe von Öl und Gas. • Neue Arbeit in Häfen, vorhandenes Wissen aus der Offshore-Förderung. • Gemeinsame Ziele der Anrainer und Verbindung ihrer Netze."
+        },
+        {
+          "titel": "4) Argumente dagegen (4 BE)",
+          "inhalt": "• Ausbau weit hinter dem Plan (M1, M2). • Belastung der Meeresnatur und Streit um Flächen (M5). • Wind schwankt, Speicher und Netze fehlen und kosten viel. • Ein einziges Meer kann den Bedarf Europas nicht allein decken."
+        },
+        {
+          "titel": "4) Kriterien und mögliches Fazit (7 BE)",
+          "inhalt": "Kriterien: Versorgungssicherheit, Kosten, Naturverträglichkeit, Umsetzbarkeit (3 BE). Mögliches Fazit: Die Nordsee kann eine tragende Säule werden, aber nicht das einzige Kraftwerk. Voraussetzung sind schnellerer Netzausbau, Speicher, Schutzgebiete ohne Windräder und Lärmschutz. Strom aus dem Süden kann ergänzen, wenn er Marokkos eigene Energiewende nicht bremst (4 BE). Andere gut begründete Urteile sind auch richtig, etwa ein Vorrang für den Naturschutz bei langsamerem Ausbau."
+        },
+        {
+          "titel": "Das unterscheidet eine sehr gute von einer guten Antwort",
+          "inhalt": "• Sie rechnet mit M1 und M2 den nötigen Zubau aus, statt nur „zu langsam“ zu schreiben. • Sie unterscheidet Leistung und Strommenge und nennt Gründe mit Vorbehalt. • Sie erkennt, dass auch Klimaschutz Natur belasten kann, und bezieht Marokkos eigene Interessen ein."
+        }
+      ],
+      "ergebnis": "1) starker Ausbau bis 2020, danach langsamer, Strommenge stagniert; 2) Wind und flaches Schelfmeer günstig, Tidenhub zu gering, Konflikte mit Natur, Fischerei und Schifffahrt; 3) rund 4 GW Zubau im Jahr nötig, zuletzt rund 0,4 GW; 4) wichtige Säule, aber nicht allein (begründetes Urteil).",
+      "bild": "erdkunde/ek-a05-nordsee.svg",
+      "links": [
+        {
+          "titel": "Umweltbundesamt: Erneuerbare Energien in Zahlen",
+          "url": "https://www.umweltbundesamt.de/themen/klima-energie/erneuerbare-energien/erneuerbare-energien-in-zahlen"
+        },
+        {
+          "titel": "BfN: Offshore-Windkraft und Meeresnaturschutz",
+          "url": "https://www.bfn.de/sites/default/files/2025-11/2025%2011%2003%20Hintergrund%20Meere_Offshore_fin_pac.pdf"
+        }
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 33–34; Umweltbundesamt, Zeitreihen erneuerbare Energien (September 2026); Bundesamt für Naturschutz, Hintergrund Offshore-Windkraft (3.11.2025); Stromdaten Marokko 2024 nach ONEE (Fachwissen ergänzt)"
+    }
+  ]
+}

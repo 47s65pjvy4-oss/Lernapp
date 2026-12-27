@@ -1,0 +1,110 @@
+{
+  "id": "ek6-metalle-syndrome",
+  "titel": "Metalle, Syndromkonzept und Rohstoffabhängigkeit",
+  "bereich": "Ressourcen",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek6-metalle-syndrome-k01",
+      "frage": "Die Energiewende macht unabhängiger von Öl. Warum entsteht dabei eine neue Abhängigkeit?",
+      "antwort": "Batterien, Leitungen und Windräder brauchen Lithium, Kupfer und seltene Erden. Deren Abbau und vor allem die Verarbeitung sind auf wenige Länder konzentriert, besonders auf China. Anders als Öl wird das Metall aber nicht verbrannt und kann recycelt werden.",
+      "tags": [
+        "Energiewende",
+        "Abhängigkeit"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 25"
+    },
+    {
+      "id": "ek6-metalle-syndrome-k02",
+      "frage": "Substitution, Recycling und neue Lagerstätten sollen Metallknappheit lösen. Warum genügt keiner dieser Wege allein?",
+      "antwort": "Recycling liefert nur so viel, wie an alten Produkten zurückkommt, und reicht bei wachsender Nachfrage nicht. Ersatzstoffe gibt es nicht für jeden Zweck, und sie können selbst knapp werden. Neue Lagerstätten bringen neue Umweltschäden und Konflikte.",
+      "tags": [
+        "Recycling",
+        "Substitution"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 22, S. 25–26"
+    },
+    {
+      "id": "ek6-metalle-syndrome-k03",
+      "frage": "Der Kongo und Australien sind beide reich an Metallen. Warum finanziert der Reichtum im Kongo Kriege, in Australien aber Wohlstand?",
+      "antwort": "Entscheidend ist nicht der Rohstoff, sondern wer ihn kontrolliert. Stabile Institutionen, Steuern und Rechte leiten in Australien einen Teil der Erlöse an Staat und Beschäftigte. Im Kongo nutzen bewaffnete Gruppen in einigen Gebieten den schwachen Staat und verkaufen Rohstoffe wie Coltan auf eigene Rechnung.",
+      "tags": [
+        "Konfliktrohstoffe",
+        "Vergleich"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 25, S. 27 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek6-metalle-syndrome-k04",
+      "frage": "Tiefseebergbau könnte Metalle für die Energiewende liefern. Warum ist er besonders schwer zu beurteilen?",
+      "antwort": "Der Nutzen ist absehbar: Kobalt, Nickel und Kupfer aus neuen Quellen. Die Folgen für die kaum erforschte Tiefsee lassen sich dagegen nicht abschätzen und wären wohl sehr lange nicht umkehrbar. Klimaschutz und Schutz der Meere geraten so in Konflikt, solange verbindliche Regeln fehlen.",
+      "tags": [
+        "Tiefsee",
+        "Zielkonflikt"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 26"
+    },
+    {
+      "id": "ek6-metalle-syndrome-k05",
+      "frage": "Warum liegen riesige Eisenerzlager gerade in sehr alter Erdkruste wie der Pilbara in Westaustralien?",
+      "antwort": "In den Urmeeren war Eisen gelöst. Als Lebewesen Sauerstoff erzeugten, fiel es als Eisenoxid aus und lagerte sich in Schichten ab. Erhalten blieb das nur, wo die Kruste seitdem stabil ist, spätere Verwitterung und Lösungen reicherten das Erz weiter an.",
+      "tags": [
+        "Eisenerz",
+        "Entstehung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 27 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek6-metalle-syndrome-k06",
+      "frage": "Lithium kommt aus Festgestein (Australien) oder aus Salzseen (Südamerika). Wie unterscheiden sich die Umweltprobleme?",
+      "antwort": "Festgestein wird im Tagebau abgebaut und mit viel Energie verarbeitet, es bleiben Gruben und Abraum. Aus Salzseen pumpt man Sole und lässt sie meist verdunsten, das braucht wenig Energie, aber viel Fläche. In den sehr trockenen Gebieten kann es den Wasserhaushalt stören und Konflikte mit Anwohnern auslösen.",
+      "tags": [
+        "Lithium",
+        "Vergleich"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 25, S. 27 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek6-metalle-syndrome-k07",
+      "frage": "Was leistet das Syndromkonzept bei der Analyse eines Umweltproblems, und was leistet es nicht?",
+      "antwort": "Es zeigt, wie Ursachen und Folgen in Natur, Wirtschaft und Gesellschaft zusammenhängen, und damit auch Ansatzpunkte für Lösungen. Es misst aber nicht, wie stark ein Pfeil wirkt. Besonderheiten des einzelnen Raums muss man selbst ergänzen.",
+      "bild": "erdkunde/ek6-syndrom-bergbau.svg",
+      "tags": [
+        "Syndromkonzept",
+        "Grenzen des Modells"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 26–27"
+    },
+    {
+      "id": "ek6-metalle-syndrome-k08",
+      "frage": "Regenwaldrodung in Indonesien, Bergbau in Australien, Bodenverlust in Tansania: Welche Syndrome passen, und worin unterscheiden sie sich?",
+      "antwort": "Raubbau-Syndrom: Ein natürliches Ökosystem wie der Regenwald wird übernutzt. Katanga-Syndrom: Der Abbau nicht erneuerbarer Rohstoffe zerstört die Umwelt. Sahel-Syndrom: Menschen übernutzen aus Armut empfindliche, ertragsarme Böden, die Ursache ist also Not und nicht das Gewinnstreben von Unternehmen.",
+      "tags": [
+        "Syndromkonzept",
+        "Vergleich"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 26 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek6-metalle-syndrome-k09",
+      "frage": "Australien: Segen oder Fluch der Rohstoffe? Was zeigt das Raumbeispiel?",
+      "antwort": "Bodenschätze bringen Exporterlöse, Steuern und hohe Löhne. Das Land hängt aber an wenigen Rohstoffen und einem Hauptkunden, und die Weiterverarbeitung findet in Asien statt. Dauerhaft wird der Segen erst, wenn Erlöse in andere Zweige fließen und Aborigines mitentscheiden.",
+      "tags": [
+        "Raumbeispiel",
+        "Australien"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 27"
+    },
+    {
+      "id": "ek6-metalle-syndrome-k10",
+      "frage": "Wie kann ein Rohstoffboom die übrige Industrie eines Landes schwächen, und gilt das für jedes Rohstoffland?",
+      "antwort": "Hohe Rohstoffexporte erhöhen die Nachfrage nach der Währung, sie wird teurer, und andere Exporte verkaufen sich schlechter (Holländische Krankheit). Außerdem zieht der Bergbau Arbeitskräfte und Kapital an. In Australien ist das nur ein Teil der Erklärung, billige Konkurrenz aus Asien kommt dazu, und eine kluge Anlage der Erlöse kann den Effekt mildern.",
+      "tags": [
+        "Holländische Krankheit",
+        "Übertragbarkeit"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 27 (Fachwissen ergänzt)"
+    }
+  ],
+  "aufgaben": []
+}

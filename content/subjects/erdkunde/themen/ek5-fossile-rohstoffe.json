@@ -1,0 +1,83 @@
+{
+  "id": "ek5-fossile-rohstoffe",
+  "titel": "Rohstoffe, Reserven und fossile Energieträger",
+  "bereich": "Ressourcen",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek5-fossile-rohstoffe-k01",
+      "frage": "Wie können die Reserven eines Rohstoffs wachsen, obwohl ständig davon gefördert wird?",
+      "antwort": "Reserven sind nur der Teil, der sich mit heutiger Technik und zum heutigen Preis lohnt. Steigt der Preis oder wird die Technik billiger, werden aus Ressourcen Reserven. Fällt der Preis, läuft es umgekehrt.",
+      "tags": [
+        "Reserven",
+        "Ressourcen"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 21"
+    },
+    {
+      "id": "ek5-fossile-rohstoffe-k02",
+      "frage": "Warum ist Bausand knapp, obwohl die Erde riesige Wüsten hat?",
+      "antwort": "Wüstensand ist vom Wind rund geschliffen und hält im Beton nicht gut zusammen. Gebraucht wird kantiger Sand aus Flüssen, Gruben und dem Meer. Knapp ist also nicht der Stoff an sich, sondern die geeignete Qualität, und das führt zu Importen, Schmuggel und abgetragenen Inseln.",
+      "tags": [
+        "Sand",
+        "Knappheit"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 21 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek5-fossile-rohstoffe-k03",
+      "frage": "Warum ist nach dem Hubbert-Modell das Fördermaximum wichtiger als das Ende der Förderung, und warum lag das Modell bei den USA falsch?",
+      "antwort": "Ab dem Maximum kann das Angebot einer steigenden Nachfrage nicht mehr folgen, die Preise steigen also lange vor dem letzten Tropfen. Das Modell nimmt aber eine feste Menge an und blendet Preis und Technik aus. In den USA ließ Fracking die Förderung nach dem Rückgang wieder stark wachsen.",
+      "tags": [
+        "Hubbert-Kurve",
+        "Grenzen des Modells"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 22"
+    },
+    {
+      "id": "ek5-fossile-rohstoffe-k04",
+      "frage": "Kohle und Erdöl entstehen beide unter Luftabschluss. Warum liegen sie trotzdem an verschiedenen Stellen und werden verschieden gefördert?",
+      "antwort": "Kohle entstand aus Pflanzen in Sumpfwäldern und bleibt als feste Schicht liegen, wo sie sich gebildet hat. Erdöl entstand aus Meeresorganismen und wandert, bis es sich unter einer undurchlässigen Schicht im Speichergestein sammelt. Kohle baut man deshalb ab, Öl bohrt man an.",
+      "tags": [
+        "Kohle",
+        "Erdöl",
+        "Vergleich"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 22–24"
+    },
+    {
+      "id": "ek5-fossile-rohstoffe-k05",
+      "frage": "Warum ist der Braunkohletagebau betriebswirtschaftlich günstig, gesellschaftlich aber teuer?",
+      "antwort": "Große Maschinen fördern flach liegende Kohle viel billiger als ein Bergwerk. Dafür verschwinden Dörfer und Landschaft, das Grundwasser wird abgesenkt, und beim Verbrennen entsteht viel CO₂. Diese Kosten tragen vor allem Anwohner und Allgemeinheit, daher die Proteste im Rheinischen Revier.",
+      "tags": [
+        "Tagebau",
+        "externe Kosten",
+        "Interessenkonflikt"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 23"
+    },
+    {
+      "id": "ek5-fossile-rohstoffe-k06",
+      "frage": "Warum begrenzt sich der Fracking-Boom über den Ölpreis selbst?",
+      "antwort": "Bei hohem Preis lohnt sich Fracking, das Angebot wächst, und dadurch sinkt der Preis. Dann geben teure Anbieter auf, wie 2015 in den USA. Das Angebot sinkt, der Preis kann wieder steigen: eine dämpfende Rückkopplung.",
+      "bild": "erdkunde/ek5-preisschalter.svg",
+      "tags": [
+        "Fracking",
+        "Rückkopplung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 21, S. 25"
+    },
+    {
+      "id": "ek5-fossile-rohstoffe-k07",
+      "frage": "Fracking im Schiefer ist in Deutschland verboten, wird seit dem Krieg in der Ukraine aber wieder diskutiert. Welche Interessen stehen sich gegenüber?",
+      "antwort": "Befürworter wollen weniger von Importen und verwundbaren Transportwegen abhängen. Gegner fürchten um das Trinkwasser und verweisen auf den geringen Beitrag zur Versorgung und wenige Arbeitsplätze. Für das Urteil zählt auch, ob das Geld in erneuerbaren Energien mehr bewirken würde.",
+      "tags": [
+        "Fracking",
+        "Versorgungssicherheit",
+        "Perspektiven"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 24–25"
+    }
+  ],
+  "aufgaben": []
+}

@@ -2,5 +2,14 @@
   "id": "erdkunde",
   "titel": "Erdkunde",
   "reihenfolge": 2,
-  "themen": []
+  "themen": [
+    "ek1-agrarstruktur",
+    "ek2-intensivierung",
+    "ek3-agrarhandel",
+    "ek4-zukunft-landwirtschaft",
+    "ek5-fossile-rohstoffe",
+    "ek6-metalle-syndrome",
+    "ek7-energie",
+    "ek-ressourcen-abituraufgaben"
+  ]
 }

@@ -1,0 +1,101 @@
+{
+  "id": "ek2-intensivierung",
+  "titel": "Agrarpolitik und Folgen der Intensivierung",
+  "bereich": "Ressourcen",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek2-intensivierung-k01",
+      "frage": "Warum führten die Garantiepreise der EU zu „Butterbergen“, und was änderte die Politik daraufhin?",
+      "antwort": "Bei festen Abnahmepreisen trugen die Landwirte kein Marktrisiko, also lohnte sich jede zusätzliche Menge. So entstanden Überschüsse. Die EU baute die Preisstützung ab, zahlte nach Fläche statt nach Menge und knüpfte das Geld später an Umweltauflagen.",
+      "tags": [
+        "GAP",
+        "Wirkungskette"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 6"
+    },
+    {
+      "id": "ek2-intensivierung-k02",
+      "frage": "Direktzahlungen nach Fläche sollen Bauern absichern. Warum können sie trotzdem den Strukturwandel verstärken?",
+      "antwort": "Wer viel Fläche hat, bekommt viel Geld, unabhängig vom Bedarf. Große Betriebe können damit weiter wachsen, kleine bleiben zurück. Das Ziel „Einkommen sichern“ gerät so in Konflikt mit dem Ziel „vielfältige ländliche Räume“.",
+      "tags": [
+        "GAP",
+        "Zielkonflikt"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 6"
+    },
+    {
+      "id": "ek2-intensivierung-k03",
+      "frage": "Die Grüne Revolution steigerte die Erträge stark. Warum profitierten kapitalstarke Betriebe trotzdem mehr als arme Kleinbauern?",
+      "antwort": "Hochertragssorten bringen ihren Ertrag nur im Paket mit Dünger, Pestiziden und Bewässerung. Dieses Paket muss man vorfinanzieren. Wer sich dafür verschulden muss oder kein Wasser hat, gewinnt wenig und wird von Betriebsmitteln abhängig.",
+      "tags": [
+        "Grüne Revolution",
+        "soziale Folgen"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 7 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek2-intensivierung-k04",
+      "frage": "Ein Feld bekommt mehr Gülle, als die Pflanzen aufnehmen. Welche zwei Umweltprobleme entstehen auf welchem Weg?",
+      "antwort": "Nitrat sickert ins Grundwasser und belastet das Trinkwasser. Phosphat gelangt vor allem in Flüsse und Seen und düngt dort Algen. Beim Abbau der Algen wird Sauerstoff verbraucht, bis Fische sterben (Eutrophierung).",
+      "tags": [
+        "Gülle",
+        "Eutrophierung",
+        "Wirkungskette"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 7"
+    },
+    {
+      "id": "ek2-intensivierung-k05",
+      "frage": "Warum löst der Markt die Umweltprobleme der Intensivierung nicht von allein?",
+      "antwort": "Schäden an Trinkwasser, Klima und Artenvielfalt sind externe Kosten: Sie stehen nicht im Preis, die Allgemeinheit zahlt sie. Gleichzeitig zwingen sinkende Erzeugerpreise die Betriebe zu noch mehr Menge. Erst Auflagen und Förderung können diesen Kreislauf bremsen.",
+      "bild": "erdkunde/ek2-rueckkopplungen.svg",
+      "tags": [
+        "externe Kosten",
+        "Rückkopplung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 7"
+    },
+    {
+      "id": "ek2-intensivierung-k06",
+      "frage": "Das Düngerecht begrenzt den Stickstoff je Hektar und ist in belasteten Gebieten strenger. Warum ist gerade das zwischen Landwirten und Wasserversorgern umstritten?",
+      "antwort": "Wasserversorger wollen Belastung an der Quelle verhindern, weil sie sonst die Aufbereitung bezahlen. Landwirte fürchten geringere Erträge und Kosten für den Abtransport der Gülle. Strittig ist auch die Abgrenzung der Gebiete, weil dort auch Betriebe betroffen sind, die sparsam düngen.",
+      "tags": [
+        "Düngerecht",
+        "Interessenkonflikt"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 7, S. 9 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek2-intensivierung-k07",
+      "frage": "Typischer Fehler: „Durch Antibiotika werden die Bakterien im Stall immun.“ Was passiert wirklich?",
+      "antwort": "Einzelne Bakterien sind durch zufällige Mutation oder übertragene Gene schon resistent. Das Antibiotikum tötet die anderen, die resistenten überleben und vermehren sich. Man nennt das Selektion, und je öfter Antibiotika eingesetzt werden, desto stärker wirkt sie.",
+      "tags": [
+        "Antibiotika-Resistenz",
+        "typischer Fehler"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 7–8 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek2-intensivierung-k08",
+      "frage": "Was zeigt das Oldenburger Münsterland über den Zusammenhang von Naturraum und Wirtschaft?",
+      "antwort": "Aus einem Ungunstraum mit armen Sandböden wurde durch Futterimporte und Veredelung ein wirtschaftlich starker Raum. Die Tierzahl löste sich dabei von der eigenen Fläche. Der Preis sind Gülleüberschüsse und Nitrat im Grundwasser.",
+      "tags": [
+        "Raumbeispiel",
+        "Oldenburger Münsterland"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 8–9"
+    },
+    {
+      "id": "ek2-intensivierung-k09",
+      "frage": "Was lässt sich vom Oldenburger Münsterland auf andere Intensivgebiete übertragen und was nicht?",
+      "antwort": "Übertragbar ist die Kette: Futterzukauf, hohe Viehdichte, Nährstoffüberschuss, belastetes Wasser. Auch die Folgerung gilt allgemein: Gülleexport und Biogas behandeln Symptome, erst weniger Tiere je Fläche setzen an der Ursache an. Nicht übertragbar sind der arme Boden als Auslöser und das über Jahrzehnte gewachsene Cluster.",
+      "tags": [
+        "Raumbeispiel",
+        "Übertragbarkeit"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 8–9"
+    }
+  ],
+  "aufgaben": []
+}

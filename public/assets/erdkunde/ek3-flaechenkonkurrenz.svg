@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 390" width="460" height="390" font-family="Arial, Helvetica, sans-serif"><rect width="460" height="390" fill="#fff"/>
+<text x="10" y="22" text-anchor="start" font-size="14" fill="#222" font-weight="bold">Flächenkonkurrenz: zwei Kreisläufe</text>
+<rect x="120" y="40" width="220" height="46" rx="7" fill="#e3f0fb" stroke="#1f6fb2" stroke-width="1.5"/>
+<text x="230.0" y="58.9" text-anchor="middle" font-size="12.5" fill="#222">weltweite Nachfrage nach Nahrung,</text>
+<text x="230.0" y="75.9" text-anchor="middle" font-size="12.5" fill="#222">Futter, Energie, Rohstoffen</text>
+<rect x="120" y="120" width="220" height="46" rx="7" fill="#fff6dc" stroke="#b26a00" stroke-width="1.5"/>
+<text x="230.0" y="139.2" text-anchor="middle" font-size="13.5" fill="#222" font-weight="bold">fruchtbares Land wird</text>
+<text x="230.0" y="156.2" text-anchor="middle" font-size="13.5" fill="#222" font-weight="bold">knapp und teuer</text>
+<rect x="40" y="210" width="180" height="46" rx="7" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+<text x="130.0" y="228.9" text-anchor="middle" font-size="12.5" fill="#222">Kleinbauern verlieren Land,</text>
+<text x="130.0" y="245.9" text-anchor="middle" font-size="12.5" fill="#222">weniger Food Crops</text>
+<rect x="240" y="210" width="180" height="46" rx="7" fill="#e6f4ea" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="330.0" y="229.2" text-anchor="middle" font-size="13.5" fill="#222">Rodung und</text>
+<text x="330.0" y="246.2" text-anchor="middle" font-size="13.5" fill="#222">Monokultur</text>
+<rect x="40" y="300" width="180" height="46" rx="7" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+<text x="130.0" y="319.2" text-anchor="middle" font-size="13.5" fill="#222">Nahrung wird importiert,</text>
+<text x="130.0" y="336.2" text-anchor="middle" font-size="13.5" fill="#222">Devisen nötig</text>
+<rect x="240" y="300" width="180" height="46" rx="7" fill="#e6f4ea" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="330.0" y="319.2" text-anchor="middle" font-size="13.5" fill="#222">Boden verarmt,</text>
+<text x="330.0" y="336.2" text-anchor="middle" font-size="13.5" fill="#222">Erträge sinken</text>
+<polyline points="230,86 230,120" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="230.0,120.0 225.0,111.0 235.0,111.0" fill="#444"/>
+<polyline points="160,166 130,210" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="130.0,210.0 130.9,199.7 139.2,205.4" fill="#444"/>
+<polyline points="300,166 330,210" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="330.0,210.0 320.8,205.4 329.1,199.7" fill="#444"/>
+<polyline points="130,256 130,300" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="130.0,300.0 125.0,291.0 135.0,291.0" fill="#444"/>
+<polyline points="330,256 330,300" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="330.0,300.0 325.0,291.0 335.0,291.0" fill="#444"/>
+<polyline points="40,323 18,323 18,143 120,143" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="120.0,143.0 111.0,148.0 111.0,138.0" fill="#444"/>
+<text x="24" y="136" text-anchor="start" font-size="12" fill="#444">mehr Cash Crops</text>
+<polyline points="420,323 442,323 442,143 340,143" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="340.0,143.0 349.0,138.0 349.0,148.0" fill="#444"/>
+<text x="438" y="136" text-anchor="end" font-size="12" fill="#444">neue Flächen</text>
+<text x="10" y="376" text-anchor="start" font-size="12" fill="#555">Pfeil = „führt zu“ oder „verstärkt“</text>
+</svg>

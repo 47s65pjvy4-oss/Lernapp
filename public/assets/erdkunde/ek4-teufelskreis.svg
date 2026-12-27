@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 390" width="460" height="390" font-family="Arial, Helvetica, sans-serif"><rect width="460" height="390" fill="#fff"/>
+<text x="10" y="22" text-anchor="start" font-size="14" fill="#222" font-weight="bold">Chololo: Teufelskreis (rot) und Eingriffe (grün)</text>
+<rect x="20" y="105" width="190" height="50" rx="7" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+<text x="115.0" y="126.2" text-anchor="middle" font-size="13.5" fill="#222">Feuerholz und Dürre:</text>
+<text x="115.0" y="143.2" text-anchor="middle" font-size="13.5" fill="#222">Druck auf die Fläche</text>
+<rect x="250" y="105" width="190" height="50" rx="7" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+<text x="345.0" y="126.2" text-anchor="middle" font-size="13.5" fill="#222">Wald verschwindet,</text>
+<text x="345.0" y="143.2" text-anchor="middle" font-size="13.5" fill="#222">Boden liegt frei</text>
+<rect x="250" y="235" width="190" height="50" rx="7" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+<text x="345.0" y="256.2" text-anchor="middle" font-size="13.5" fill="#222">Starkregen fließt ab</text>
+<text x="345.0" y="273.2" text-anchor="middle" font-size="13.5" fill="#222">und trägt Boden fort</text>
+<rect x="20" y="235" width="190" height="50" rx="7" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+<text x="115.0" y="256.2" text-anchor="middle" font-size="13.5" fill="#222">Boden verarmt,</text>
+<text x="115.0" y="273.2" text-anchor="middle" font-size="13.5" fill="#222">Ernten sinken</text>
+<polyline points="210,130 250,130" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="250.0,130.0 241.0,135.0 241.0,125.0" fill="#444"/>
+<polyline points="345,155 345,235" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="345.0,235.0 340.0,226.0 350.0,226.0" fill="#444"/>
+<polyline points="250,260 210,260" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="210.0,260.0 219.0,255.0 219.0,265.0" fill="#444"/>
+<polyline points="115,235 115,155" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="115.0,155.0 120.0,164.0 110.0,164.0" fill="#444"/>
+<text x="230" y="200" text-anchor="middle" font-size="14" fill="#222" font-weight="bold">Desertifikation</text>
+<rect x="20" y="40" width="190" height="38" rx="7" fill="#e6f4ea" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="115.0" y="63.7" text-anchor="middle" font-size="13.5" fill="#222">dürrefeste Hirse</text>
+<rect x="250" y="40" width="190" height="38" rx="7" fill="#e6f4ea" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="345.0" y="63.7" text-anchor="middle" font-size="13.5" fill="#222">Sparofen, Biogas</text>
+<rect x="250" y="315" width="190" height="38" rx="7" fill="#e6f4ea" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="345.0" y="338.7" text-anchor="middle" font-size="13.5" fill="#222">Sanddamm</text>
+<rect x="20" y="315" width="190" height="38" rx="7" fill="#e6f4ea" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="115.0" y="338.7" text-anchor="middle" font-size="13.5" fill="#222">Mischanbau, Gärreste</text>
+<polyline points="115,78 115,105" fill="none" stroke="#2e7d32" stroke-width="2"/>
+<polygon points="115.0,105.0 110.0,96.0 120.0,96.0" fill="#2e7d32"/>
+<polyline points="345,78 345,105" fill="none" stroke="#2e7d32" stroke-width="2"/>
+<polygon points="345.0,105.0 340.0,96.0 350.0,96.0" fill="#2e7d32"/>
+<polyline points="345,315 345,285" fill="none" stroke="#2e7d32" stroke-width="2"/>
+<polygon points="345.0,285.0 350.0,294.0 340.0,294.0" fill="#2e7d32"/>
+<polyline points="115,315 115,285" fill="none" stroke="#2e7d32" stroke-width="2"/>
+<polygon points="115.0,285.0 120.0,294.0 110.0,294.0" fill="#2e7d32"/>
+<text x="10" y="376" text-anchor="start" font-size="12" fill="#2e7d32">grüner Pfeil = schwächt ab</text>
+</svg>

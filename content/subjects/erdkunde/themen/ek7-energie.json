@@ -1,0 +1,112 @@
+{
+  "id": "ek7-energie",
+  "titel": "Energie und Energiewende",
+  "bereich": "Ressourcen",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek7-energie-k01",
+      "frage": "Warum spart eine eingesparte Kilowattstunde beim Verbraucher am Anfang der Energiekette viel mehr als eine Kilowattstunde?",
+      "antwort": "Von der Primär- bis zur Nutzenergie wird bei jeder Umwandlung ein Teil zu nicht nutzbarer Abwärme. Besonders groß ist er in fossilen Kraftwerken. Für eine Kilowattstunde Strom muss man dort deshalb ein Mehrfaches an Brennstoffenergie einsetzen.",
+      "tags": [
+        "Energiekette",
+        "Wirkungsgrad"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 29"
+    },
+    {
+      "id": "ek7-energie-k02",
+      "frage": "„Wächst die Wirtschaft, wächst auch der Energieverbrauch.“ Wo stimmt das, und wo stößt die Regel an Grenzen?",
+      "antwort": "In China stieg der Verbrauch 2010 bis 2020 um rund 39 %, dort wuchsen Industrie und Lebensstandard. In Deutschland sank er im selben Zeitraum um rund 12 %. Effizienz und Strukturwandel können beides entkoppeln, zum Teil wird energieintensive Produktion aber nur ins Ausland verlagert.",
+      "tags": [
+        "Energieverbrauch",
+        "Entkopplung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 30 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek7-energie-k03",
+      "frage": "Warum ist die Energiewende heute vor allem ein Problem von Transport, Speicherung und Akzeptanz?",
+      "antwort": "Fossile Träger kann man lagern und dorthin bringen, wo man sie braucht. Wind und Sonne liefern nur, wo und wann die Natur es zulässt, in Deutschland etwa viel Wind im Norden, Industrie aber im Süden. Neue Trassen lösen das, stoßen aber auf Proteste.",
+      "tags": [
+        "Energiewende",
+        "Hindernisse"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 31–32"
+    },
+    {
+      "id": "ek7-energie-k04",
+      "frage": "Erneuerbare deckten 2026 in Deutschland mehr als die Hälfte des Stromverbrauchs, aber nur gut ein Fünftel des Primärenergieverbrauchs. Wie passt das zusammen?",
+      "antwort": "Strom ist nur ein Teil der gesamten Energie. Verkehr und Heizung hängen noch stark an Öl und Gas. Die Energiewende gelingt deshalb nur, wenn auch diese Bereiche umgestellt werden, zum Beispiel mit Elektroautos und Wärmepumpen.",
+      "tags": [
+        "Energiewende",
+        "Diagramme deuten"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 31 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek7-energie-k05",
+      "frage": "Viel Wind senkt den Strompreis an der Börse. Warum wird der Strom für Haushalte trotzdem nicht im selben Maß billiger?",
+      "antwort": "An der Börse bestimmt das teuerste noch benötigte Kraftwerk den Preis, viel Windstrom verdrängt teure Gaskraftwerke. Haushalte zahlen aber auch Netzentgelte, Steuern und Abgaben. Der Ausbau und die Steuerung der Netze machen gerade diesen Teil teurer.",
+      "tags": [
+        "Strommarkt",
+        "Netzentgelte"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 31 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek7-energie-k06",
+      "frage": "Batterie oder Wasserstoff: Warum braucht ein Stromsystem mit viel Wind und Sonne beides?",
+      "antwort": "Batterien geben den Strom fast ohne Verlust zurück und passen gut für Stunden, etwa vom Mittag in den Abend. Für wochenlange Flauten im Winter wären sie zu teuer. Wasserstoff lässt sich in großen Mengen lange lagern, bei Elektrolyse und Rückverstromung geht aber mehr als die Hälfte der Energie als Abwärme weg.",
+      "tags": [
+        "Speicher",
+        "Wasserstoff",
+        "Vergleich"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 31–32 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek7-energie-k07",
+      "frage": "Frankreich setzt auf Kernkraft, Deutschland ist ausgestiegen. Mit welchen Argumenten lässt sich beides begründen?",
+      "antwort": "Für Kernkraft sprechen wenig CO₂ im Betrieb und Strom unabhängig vom Wetter. Dagegen sprechen hohe Baukosten, lange Bauzeiten, das Unfallrisiko und die ungelöste Endlagerung. Das Urteil hängt davon ab, ob man Versorgung und Klima oder Kosten und Risiken höher gewichtet.",
+      "tags": [
+        "Kernenergie",
+        "Perspektiven"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 30 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek7-energie-k08",
+      "frage": "Warum sind Solaranlagen ohne Netzanschluss in dünn besiedelten Regionen Afrikas oft sinnvoller als ein Ausbau des Stromnetzes?",
+      "antwort": "Lange Leitungen für wenige arme Kunden lohnen sich für Versorger nicht. Off-Grid-Anlagen erzeugen den Strom dort, wo er gebraucht wird, und nutzen die viele Sonne. Für große Verbraucher wie Industrie reichen kleine Anlagen aber meist nicht.",
+      "tags": [
+        "Energiearmut",
+        "Off-Grid"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 32 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek7-energie-k09",
+      "frage": "Was zeigt die Nordsee über Konflikte beim Ausbau erneuerbarer Energien?",
+      "antwort": "Auch klimafreundliche Energie braucht Raum und hat Folgen. Windparks konkurrieren mit Schifffahrt, Fischerei und Naturschutz, Baulärm belastet Schweinswale. Klimaschutz und Naturschutz müssen deshalb gegeneinander abgewogen und durch Auflagen verbunden werden.",
+      "bild": "erdkunde/ek7-nordsee.svg",
+      "tags": [
+        "Raumbeispiel",
+        "Nordsee",
+        "Nutzungskonflikt"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 33–34"
+    },
+    {
+      "id": "ek7-energie-k10",
+      "frage": "Die Nordsee gilt als „grünes Kraftwerk Europas“. Welche Voraussetzungen muss ein anderes Meeresgebiet erfüllen, damit das Modell übertragbar ist?",
+      "antwort": "Günstig sind stetiger Wind, flaches Wasser für feste Fundamente und große Verbraucher in erreichbarer Nähe. Dazu kommen Häfen, ein Stromnetz und Absprachen zwischen den Anrainern. Gezeitenkraft ist noch stärker an den Naturraum gebunden, weil sie einen sehr hohen Tidenhub braucht.",
+      "tags": [
+        "Raumbeispiel",
+        "Übertragbarkeit"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 33–34"
+    }
+  ],
+  "aufgaben": []
+}

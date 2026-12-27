@@ -1,0 +1,92 @@
+{
+  "id": "ek1-agrarstruktur",
+  "titel": "Landwirtschaft: Struktur, Formen, Thünen",
+  "bereich": "Ressourcen",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek1-agrarstruktur-k01",
+      "frage": "Viele Konsumenten wollen mehr Fleisch. Warum verändert das nicht nur die Tierhaltung, sondern das ganze Ernährungssystem?",
+      "antwort": "Alle Stufen sind verflochten: Mehr Tiere brauchen mehr Futterfläche, Wasser und Energie, und auch Verarbeitung und Handel richten sich um. Zugleich steigt die Belastung der Umwelt. Eine Änderung an einer Stelle wirkt deshalb auf alle anderen.",
+      "tags": [
+        "Ernährungssystem",
+        "Zusammenhang"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 2–3"
+    },
+    {
+      "id": "ek1-agrarstruktur-k02",
+      "frage": "Warum bekommt in dicht besiedelten Industrieländern der Ausgleich für Natur und Erholung mehr Gewicht, in vielen Entwicklungsländern dagegen die Ernährung?",
+      "antwort": "In Industrieländern ist die Versorgung gesichert, freie Fläche aber knapp. Deshalb zählen Grundwasser, Freiraum und Erholung stärker. In vielen Entwicklungsländern hängen Ernährung, Arbeitsplätze und ein großer Teil des BIP direkt am primären Sektor.",
+      "tags": [
+        "Funktionen der Landwirtschaft",
+        "Vergleich"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 3"
+    },
+    {
+      "id": "ek1-agrarstruktur-k03",
+      "frage": "Wie führt technischer Fortschritt zum Leitsatz „Wachse oder weiche“?",
+      "antwort": "Maschinen, Mineraldünger und Züchtung kosten viel Kapital und lohnen sich nur bei großen Mengen. Wer mithalten will, vergrößert und spezialisiert den Betrieb. Die anderen geben auf oder wirtschaften nur noch im Nebenerwerb.",
+      "bild": "erdkunde/ek1-strukturwandel.svg",
+      "tags": [
+        "Strukturwandel",
+        "Wirkungskette"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 3–4"
+    },
+    {
+      "id": "ek1-agrarstruktur-k04",
+      "frage": "Typischer Fehler: „Die Landwirtschaft hat nur einen winzigen Anteil an der Bruttowertschöpfung, also ist sie für Deutschland unwichtig.“ Was ist richtig?",
+      "antwort": "Der Anteil erfasst nur die Höfe selbst. Futtermittel-, Maschinen- und Ernährungsindustrie hängen aber von ihnen ab. Dazu kommen Leistungen ohne Marktpreis, zum Beispiel Versorgungssicherheit und Landschaftspflege.",
+      "tags": [
+        "Bedeutung",
+        "typischer Fehler"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 3–4"
+    },
+    {
+      "id": "ek1-agrarstruktur-k05",
+      "frage": "Dünger und Futterimporte machen auch die Geest ertragreich. Warum bleibt sie im Vergleich zur Lössbörde trotzdem ökologisch empfindlicher?",
+      "antwort": "Löss speichert Wasser und Nährstoffe gut, der Sand der Geest lässt beides schnell versickern. Dünger ersetzt die fehlende Fruchtbarkeit, aber nicht die Filterwirkung des Bodens. Überschüssiges Nitrat gelangt dort deshalb leichter ins Grundwasser.",
+      "tags": [
+        "Gunstraum",
+        "Boden",
+        "Vergleich"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 3"
+    },
+    {
+      "id": "ek1-agrarstruktur-k06",
+      "frage": "Im Thünen-Modell wächst Gemüse nah am Markt, Roggen weiter entfernt. Warum gewinnt nicht überall das Produkt mit dem höchsten Preis?",
+      "antwort": "Entscheidend ist die Lagerente, also was nach Abzug von Produktions- und Transportkosten bleibt. Gemüse bringt am Markt viel, seine Transportkosten steigen mit der Entfernung aber stark. Ab einer bestimmten Entfernung bringt deshalb ein billiger zu transportierendes Produkt mehr.",
+      "tags": [
+        "Thünen",
+        "Lagerente",
+        "Modell"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 4"
+    },
+    {
+      "id": "ek1-agrarstruktur-k07",
+      "frage": "Erdbeeren kommen im Supermarkt aus Spanien. Ist das Thünen-Modell damit wertlos?",
+      "antwort": "Nein, aber seine Voraussetzungen gelten kaum noch: Schneller, billiger Transport entwertet die Entfernung, und Boden, Klima und Politik fehlen im Modell. Der Grundgedanke bleibt nützlich. Er erklärt, warum um marktnahe Flächen konkurriert wird und warum sinkende Transportkosten Anbaugebiete nach außen verschieben.",
+      "tags": [
+        "Thünen",
+        "Grenzen des Modells"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 4–5"
+    },
+    {
+      "id": "ek1-agrarstruktur-k08",
+      "frage": "Warum entstehen in einem offenen Betriebssystem leichter Nährstoffüberschüsse als in einem geschlossenen?",
+      "antwort": "Zugekauftes Futter und zugekaufter Dünger bringen Nährstoffe von außen in den Betrieb. Die Tierzahl kann so über das hinauswachsen, was die eigene Fläche aufnimmt. Im geschlossenen Kreislauf begrenzt die Fläche die Tierzahl.",
+      "tags": [
+        "Stoffkreislauf",
+        "Ursache"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 5"
+    }
+  ],
+  "aufgaben": []
+}
