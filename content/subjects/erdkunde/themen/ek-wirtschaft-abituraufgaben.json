@@ -83,160 +83,6 @@
       "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 4–6, 8–9; Eurostat 2026; Wirtschaftsvereinigung Stahl 2026; thyssenkrupp Steel und Bundeswirtschaftsministerium 2023; Presseberichte 2025 und 2026 zu thyssenkrupp und Stegra (Fachwissen ergänzt)"
     },
     {
-      "id": "ek-wirtschaft-abituraufgaben-a02",
-      "titel": "Silicon Valley: Vorbild oder Opfer des eigenen Erfolgs?",
-      "aufgabe": "Leitfrage: Ist das Silicon Valley ein Modell, das sich auf andere Räume übertragen lässt?\n\nDer Raum: Das Silicon Valley liegt südlich von San Francisco in Kalifornien. Rund um die Universität Stanford entstanden ab den 1930er-Jahren Technologiefirmen, die auch von Aufträgen des Militärs lebten. Heute sitzen hier Konzerne wie Apple, Alphabet und Nvidia. Einige Firmen haben ihren Sitz in den letzten Jahren nach Texas verlegt, darunter Tesla und Hewlett Packard Enterprise. Oracle ging erst nach Texas und kündigte 2024 den Umzug nach Nashville an.\n\nMaterialien:\nM1: Leben im Silicon Valley\nM2: Innovation und soziale Lage\nM3: Ausgaben für Forschung und Entwicklung\nM4: Vergleichsraum Stuttgart\nM5: Zwei Positionen (eigener Text, zugespitzt)\n\nM5\nEine Gründerin: „Hier finde ich an einem Tag Geldgeber, Fachleute und den ersten Kunden. Wenn eine Idee scheitert, fange ich nebenan neu an.“\nEin Lehrer aus San José: „Ich unterrichte die Kinder der Programmierer, wohne aber zwei Stunden entfernt. Mit meinem Gehalt bekomme ich hier keine Wohnung.“\n\nAufgaben:\n1 Beschreiben Sie die Lebensverhältnisse im Silicon Valley im Vergleich mit den USA (M1). (8 BE)\n2 Erläutern Sie die Entstehung und Selbstverstärkung des Clusters mit dem Modell von Porter. (20 BE)\n3 Analysieren Sie, welche Probleme der Erfolg erzeugt und wen sie treffen. Prüfen Sie dabei die Aussagekraft der Durchschnittswerte (M1, M2, M5). (23 BE)\n4 Vergleichen Sie das Silicon Valley mit dem Raum Stuttgart (M3, M4) und erörtern Sie, ob sich ein Cluster dieser Art gezielt schaffen lässt. (25 BE)",
-      "schwierigkeit": 3,
-      "schritte": [
-        {
-          "titel": "1) Lebensverhältnisse beschreiben (8 BE)",
-          "inhalt": "• Das mittlere Haushaltseinkommen ist mit 164 281 US-Dollar gut doppelt so hoch wie in den USA (2 BE). • Auch die Miete ist mit 2 857 US-Dollar etwa doppelt so hoch (2 BE). • 56,5 % haben mindestens einen Bachelor, in den USA 35,7 %, das sind rund 21 Prozentpunkte mehr (2 BE). • Zusammenhang: hohe Qualifikation, hohe Einkommen, hohe Kosten (2 BE)."
-        },
-        {
-          "titel": "1) Aufbau und Fachbegriffe",
-          "inhalt": "Aufbau: Verhältnis statt nur Zahlen nennen, dann den Zusammenhang. Fachbegriffe: Median, Qualifikation, Disparität."
-        },
-        {
-          "titel": "2) Entstehung (8 BE)",
-          "inhalt": "• Stanford bildete Fachkräfte aus und förderte Gründungen, Hewlett-Packard entstand 1939 (3 BE). • Aufträge des Militärs sicherten früh den Absatz für neue Technik (2 BE). • Erfolgreiche Gründer und Banken gaben neues Geld als Risikokapital (3 BE)."
-        },
-        {
-          "titel": "2) Selbstverstärkung nach Porter (12 BE)",
-          "inhalt": "• Firmen, Zulieferer, Hochschulen und Geldgeber liegen nah beieinander und tauschen Wissen aus (3 BE). • Sie konkurrieren zugleich, das treibt Innovation und Produktivität (3 BE). • Der Erfolg zieht Fachkräfte und Kapital an, daraus entstehen Spin-offs und Start-ups (3 BE). • Die Ballung wächst weiter, M2 zeigt das am gestiegenen Patentanteil und an 92 Mrd. US-Dollar Risikokapital (3 BE)."
-        },
-        {
-          "titel": "2) Aufbau und Fachbegriffe",
-          "inhalt": "Aufbau: erst der historische Anfang, dann der Kreislauf. Fachbegriffe: Cluster, Spin-off, Risikokapital, Fühlungsvorteile, kreatives Milieu."
-        },
-        {
-          "titel": "3) Probleme und Betroffene (12 BE)",
-          "inhalt": "• Zuzug gut bezahlter Fachkräfte treibt Mieten und Bodenpreise (3 BE). • Menschen mit normalen Löhnen werden verdrängt oder pendeln weit (M5), der Verkehr ist überlastet (3 BE). • Ein Viertel der Haushalte kommt ohne Hilfe nicht aus (M2) (3 BE). • Firmen zahlen hohe Löhne und Mieten, einige verlegen ihren Sitz. Solche Agglomerationsnachteile bremsen das Cluster (3 BE)."
-        },
-        {
-          "titel": "3) Aussagekraft prüfen (11 BE)",
-          "inhalt": "• Miete und Einkommen sind beide etwa doppelt so hoch. Im Mittel kostet die Miete deshalb in beiden Räumen rund 21 % des Einkommens (3 BE). • Der Median verdeckt die Verteilung: Ein Haushalt mit dem mittleren US-Einkommen müsste hier rund 42 % für die mittlere Miete ausgeben (4 BE). • Die Hälfte der Haushalte liegt unter dem Median, Weggezogene tauchen gar nicht mehr auf (2 BE). • Eine Sitzverlegung heißt nicht, dass alle Stellen verschwinden, oft bleiben Entwicklungsabteilungen (2 BE)."
-        },
-        {
-          "titel": "3) Aufbau und Fachbegriffe",
-          "inhalt": "Aufbau: Problemkette, dann Betroffene, dann Kritik der Zahlen. Rechnung: 2 857 · 12 : 164 281 und 2 857 · 12 : 80 734. Fachbegriffe: Agglomerationsnachteile, Verdrängung, Median."
-        },
-        {
-          "titel": "4) Vergleich mit Stuttgart (10 BE)",
-          "inhalt": "• Gemeinsam: hohe Forschungsausgaben (7,3 % des BIP, mehr als doppelt so viel wie in Deutschland), überdurchschnittliche Wirtschaftskraft, enge Netze aus Firmen und Hochschulen (4 BE). • Branche: Stuttgart lebt vom Fahrzeug- und Maschinenbau mit großen Konzernen und Zulieferern, das Silicon Valley von Software, Chips und Start-ups (3 BE). • Risiko: Mit rund 220 500 Beschäftigten im Autocluster ist Stuttgart stark von einer Branche abhängig, die sich durch das Elektroauto wandelt (3 BE)."
-        },
-        {
-          "titel": "4) Argumente: Cluster lassen sich fördern (4 BE)",
-          "inhalt": "• Staatliche Forschung und Aufträge standen auch am Anfang des Silicon Valley. • Hochschulen, Technologieparks und Gründerkapital lassen sich gezielt aufbauen, wie in Dortmund. • Vorhandene Stärken einer Region können erweitert werden. • Gute Wohn- und Verkehrspolitik kann Nachteile früh begrenzen."
-        },
-        {
-          "titel": "4) Argumente dagegen (4 BE)",
-          "inhalt": "• Cluster entstehen meist über Jahrzehnte und durch Zufälle. • Vertrauen, Risikofreude und Netzwerke kann der Staat nicht verordnen. • Viele Regionen fördern dieselben Branchen, nicht alle können gewinnen. • Einseitige Spezialisierung kann in eine Monostruktur führen."
-        },
-        {
-          "titel": "4) Kriterien und mögliches Fazit (7 BE)",
-          "inhalt": "Kriterien: Innovationskraft, Dauer des Aufbaus, soziale Verteilung, Krisenfestigkeit (3 BE). Mögliches Fazit: Eine Kopie gelingt kaum, einzelne Bausteine wie Hochschulen, Gründerkapital und Offenheit für Zuzug sind aber übertragbar. Sinnvoll ist es, vorhandene Stärken zu fördern und bezahlbaren Wohnraum mitzuplanen (4 BE). Auch das Urteil, dass der soziale Preis das Modell als Vorbild ausschließt, ist gut begründbar."
-        },
-        {
-          "titel": "Das unterscheidet eine sehr gute von einer guten Antwort",
-          "inhalt": "• Sie rechnet mit den Werten aus M1 und zeigt, dass der Median die Verdrängung verdeckt. • Sie vergleicht Abschlüsse in Stuttgart und im Silicon Valley nicht direkt, weil Altersgruppe und Definition verschieden sind. • Sie trennt zwischen Förderung und Planbarkeit."
-        }
-      ],
-      "ergebnis": "1) Einkommen und Mieten etwa doppelt so hoch wie in den USA, deutlich mehr Hochschulabschlüsse; 2) Stanford, Militäraufträge und Kapital starteten einen Kreislauf aus Austausch, Konkurrenz und Gründungen; 3) Agglomerationsnachteile treffen Normalverdiener, der Median verdeckt das; 4) einzelne Bausteine sind übertragbar, das ganze Modell kaum (begründetes Urteil).",
-      "bild": "erdkunde/ek-w02-silicon-valley.svg",
-      "links": [
-        {
-          "titel": "US-Zensusbehörde: Santa Clara County",
-          "url": "https://www.census.gov/quickfacts/fact/table/santaclaracountycalifornia/INC110219"
-        },
-        {
-          "titel": "Silicon Valley Index 2026",
-          "url": "https://jointventure.org/download-the-2026-index"
-        },
-        {
-          "titel": "Region Stuttgart: Zahlen und Fakten",
-          "url": "https://www.region-stuttgart.de/wirtschaftsstandort/zahlen-daten-fakten/"
-        }
-      ],
-      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 12–13; US-Zensusbehörde QuickFacts 2020–2024; Silicon Valley Index 2026; Eurostat 2026; Strukturbericht Region Stuttgart 2025; Presseberichte zu Sitzverlegungen (Fachwissen ergänzt)"
-    },
-    {
-      "id": "ek-wirtschaft-abituraufgaben-a03",
-      "titel": "Vereinigtes Königreich: Reicher, aber ungleicher durch Dienstleistungen?",
-      "aufgabe": "Leitfrage: Hat die Tertiärisierung das Vereinigte Königreich reicher, aber auch ungleicher gemacht?\n\nDer Raum: Das Vereinigte Königreich gilt als Mutterland der Industrie. In Nordengland, Wales und Schottland entstanden früh Zentren für Kohle, Stahl, Textilien und Schiffbau. Seit den 1970er-Jahren gingen dort sehr viele Industriestellen verloren. Die Regierung Thatcher privatisierte ab 1979 Staatsbetriebe und lockerte Regeln, besonders für die Finanzbranche. London wurde zu einem führenden Finanzplatz der Welt. 2016 stimmte eine knappe Mehrheit für den Austritt aus der EU, 2020 trat das Land aus.\n\nMaterialien:\nM1: Wirtschaftskraft britischer Regionen\nM2: Wandel zur Dienstleistungswirtschaft\nM3: Schätzungen zu den Folgen des Brexits\nM4: Finanzplätze und ihre Umgebung\nM5: Zwei Positionen (eigener Text, zugespitzt)\n\nM5\nEin Banker aus London: „Die City zahlt einen großen Teil der Steuern. Von diesem Geld leben auch Schulen und Krankenhäuser im Norden.“\nEine Stadträtin aus Nordostengland: „Man hat unsere Werften geschlossen und uns gesagt, der Markt werde es richten. Gekommen sind Callcenter mit niedrigen Löhnen.“\n\nAufgaben:\n1 Beschreiben Sie die regionalen Unterschiede und ihre Entwicklung (M1). (8 BE)\n2 Erläutern Sie, warum aus dem „Mutterland der Industrie“ eine Dienstleistungswirtschaft wurde und warum sich hochwertige Dienste in London ballen (M2). (20 BE)\n3 Analysieren Sie Gewinner, Verlierer und Risiken dieses Wandels. Beurteilen Sie dabei auch, wie sicher die Zahlen zum Brexit sind (M1–M3, M5). (23 BE)\n4 Vergleichen Sie London mit Frankfurt am Main (M4) und erörtern Sie, ob ein Land auf ein starkes Finanzzentrum setzen sollte. (25 BE)",
-      "schwierigkeit": 3,
-      "schritte": [
-        {
-          "titel": "1) Unterschiede und Entwicklung (8 BE)",
-          "inhalt": "• London lag 2024 bei 173, also 73 % über dem Landesdurchschnitt, Nordostengland bei 72 (2 BE). • Von 1998 bis 2024 zog London von 162 auf 173 davon, Nordostengland fiel von 75 auf 72 (3 BE). • Nordwestengland holte leicht auf (86 auf 89), Wales blieb fast gleich, Südostengland fiel von 111 auf 104 (2 BE). • Gesamtbild: Der Abstand zwischen Spitze und Schluss wuchs (1 BE)."
-        },
-        {
-          "titel": "1) Aufbau und Fachbegriffe",
-          "inhalt": "Aufbau: Rangfolge, dann Veränderung, dann Ausnahme. Wichtig: Ein sinkender Index heißt nicht, dass die Region ärmer wurde, sie wuchs nur langsamer. Fachbegriffe: regionale Disparitäten, Index."
-        },
-        {
-          "titel": "2) Von der Industrie zu Diensten (10 BE)",
-          "inhalt": "• Alte Industrien waren gegenüber neuen Anbietern zu teuer und veraltet (3 BE). • Die Politik ab 1979 stützte sie nicht weiter und öffnete die Finanzmärkte (3 BE). • Einkommen und Nachfrage der Unternehmen nach Beratung und Logistik wuchsen (2 BE). • M2: rund 12 Mio. Stellen kamen bei Diensten dazu, über 4 Mio. in der Industrie fielen weg (2 BE)."
-        },
-        {
-          "titel": "2) Ballung in London (10 BE)",
-          "inhalt": "• Localisation Economies: Banken, Kanzleien und Berater sitzen nah beieinander und teilen Fachkräfte (3 BE). • Urbanisation Economies: Flughäfen, Hochschulen und internationale Kontakte (3 BE). • Vertrauliche Geschäfte brauchen persönliche Treffen, das Internet ersetzt sie nicht (2 BE). • Der Vorsprung verstärkt sich selbst, Londons Anteil stieg von 19,2 auf 23,8 % (2 BE)."
-        },
-        {
-          "titel": "2) Aufbau und Fachbegriffe",
-          "inhalt": "Aufbau: zuerst der Wandel im ganzen Land, dann der Raum London. Fachbegriffe: Deindustrialisierung, neoliberale Reformen, Global City, Face-to-Face-Kontakt."
-        },
-        {
-          "titel": "3) Gewinner und Verlierer (12 BE)",
-          "inhalt": "• Gewinner: Hochqualifizierte, Finanzfirmen, Hauseigentümer in London, der Staat durch Steuern (M5) (3 BE). • Verlierer: frühere Industriearbeiter und ihre Städte, weil neue Stellen woanders oder schlechter bezahlt sind (3 BE). • Auch in London leiden Menschen mit normalen Löhnen unter hohen Mieten (3 BE). • M5 ist zugespitzt: Steuern aus London fließen in den Norden, ersetzen dort aber keine eigene Wirtschaftskraft (3 BE)."
-        },
-        {
-          "titel": "3) Risiken und Sicherheit der Zahlen (11 BE)",
-          "inhalt": "• Das Land hängt stark von London und der Finanzbranche ab, der schwierigere Zugang zum EU-Markt verstärkt das Risiko (3 BE). • M3: Alle Quellen nennen Verluste, aber verschieden hohe (2 BE). • Sie messen Verschiedenes: Produktivität auf lange Sicht oder das BIP bis 2025, deshalb darf man sie nicht einfach vergleichen (3 BE). • Der Verlauf ohne Brexit ist nicht beobachtbar, Corona und Energiepreise wirkten zur selben Zeit (3 BE)."
-        },
-        {
-          "titel": "3) Aufbau und Fachbegriffe",
-          "inhalt": "Aufbau: Gruppen, dann Risiken, dann Kritik an M3. Fachbegriffe: Disparitäten, Abhängigkeit, Modellrechnung."
-        },
-        {
-          "titel": "4) Vergleich mit Frankfurt (10 BE)",
-          "inhalt": "• Gemeinsam: Cluster aus Banken, Beratern und Flughafen, hohe Mieten, Pendler (3 BE). • M4: Frankfurt liegt bei 238, die Region London bei 173. Das ist kein Beweis für mehr Wohlstand, denn Pendler erwirtschaften BIP, zählen aber nicht als Einwohner. Das zeigt der Extremwert 2 325 für Westminster und City (4 BE). • Deutschland hat mehrere starke Zentren wie Stuttgart, München und Hamburg, das Königreich ist stärker auf London ausgerichtet. Trotzdem liegen Sachsen-Anhalt und Nordostengland beide bei 72 (3 BE)."
-        },
-        {
-          "titel": "4) Argumente dafür (4 BE)",
-          "inhalt": "• Finanzdienste bringen hohe Einkommen und Steuern. • Sie ziehen Beratung, IT und internationale Firmen an. • Ein bestehender Vorsprung bei Wissen und Vertrauen ist schwer zu kopieren. • Der Brexit bietet anderen Plätzen wie Frankfurt eine Chance, über 60 Banken kamen neu oder bauten aus."
-        },
-        {
-          "titel": "4) Argumente dagegen (4 BE)",
-          "inhalt": "• Finanzkrisen treffen ein spezialisiertes Land besonders hart. • Hohe Löhne ballen sich, während andere Regionen zurückbleiben. • Bankstellen fallen durch Software und künstliche Intelligenz weg. • Mieten steigen, Normalverdiener werden verdrängt."
-        },
-        {
-          "titel": "4) Kriterien und mögliches Fazit (7 BE)",
-          "inhalt": "Kriterien: Wohlstand, regionale Gerechtigkeit, Krisenfestigkeit, Steuereinnahmen (3 BE). Mögliches Fazit: Die Tertiärisierung machte das Land reicher, ihr Nutzen kam aber räumlich ungleich an. Ein Finanzzentrum ist sinnvoll, wenn daneben andere Branchen und Regionen gestärkt werden (4 BE). Man kann auch urteilen, dass die Unterschiede eher aus der alten Industrie stammen, denn der Abstand war schon 1998 groß."
-        },
-        {
-          "titel": "Das unterscheidet eine sehr gute von einer guten Antwort",
-          "inhalt": "• Sie erkennt die Verzerrung durch Pendler. • Sie wechselt die Maßstabsebene: Stadtteil, Stadt, Region, Land. • Sie sagt, dass M1 erst 1998 beginnt und den großen Umbruch der 1980er-Jahre nicht zeigt."
-        }
-      ],
-      "ergebnis": "1) London zog von 162 auf 173 davon, Nordostengland fiel auf 72; 2) schwache Industrie, Reformen und Agglomerationsvorteile machten London zum Zentrum; 3) Gewinner sind Hochqualifizierte und London, die Brexit-Zahlen sind Modellrechnungen; 4) Finanzzentrum nur zusammen mit starken anderen Regionen sinnvoll (begründetes Urteil).",
-      "bild": "erdkunde/ek-w03-koenigreich.svg",
-      "links": [
-        {
-          "titel": "ONS: BIP der britischen Regionen",
-          "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/regionaleconomicactivitybygrossdomesticproductuk/latest"
-        },
-        {
-          "titel": "OBR: Brexit-Analyse",
-          "url": "https://obr.uk/forecasts-in-depth/the-economy-forecast/brexit-analysis/"
-        },
-        {
-          "titel": "NBER: Studie zu den Folgen des Brexits",
-          "url": "https://www.nber.org/system/files/working_papers/w34459/w34459.pdf"
-        }
-      ],
-      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 16–17, 19–20; ONS 2026; Eurostat 2026; OBR; NBER 2025 (Fachwissen ergänzt)"
-    },
-    {
       "id": "ek-wirtschaft-abituraufgaben-a04",
       "titel": "Kanarische Inseln: Wie viel Tourismus ist genug?",
       "aufgabe": "Leitfrage: Sollten die Kanarischen Inseln die Zahl ihrer Gäste begrenzen?\n\nDer Raum: Die Kanarischen Inseln gehören zu Spanien, liegen aber vor der Küste Nordwestafrikas. Das Klima ist das ganze Jahr über mild, auf den östlichen Inseln ist es sehr trocken. Trinkwasser stammt dort zum großen Teil aus Meerwasser. Seit den 1970er-Jahren prägt der Badetourismus die Küsten, vor allem im Süden Teneriffas und Gran Canarias. Seit 2024 demonstrieren immer wieder Tausende gegen die Folgen des Massentourismus.\n\nMaterialien:\nM1: Übernachtungen je Monat\nM2: Tourismus und Lebensverhältnisse\nM3: Abhängigkeit der Kanaren vom Tourismus\nM4: Politische Antworten\nM5: Drei Positionen (eigener Text, zugespitzt)\n\nM5\nEin Hotelbesitzer: „Ohne Gäste gäbe es hier keine Flughäfen, keine Jobs und keine Zukunft.“\nEine Kellnerin: „Ich arbeite das ganze Jahr im Tourismus und finde trotzdem keine Wohnung, die ich bezahlen kann.“\nEine Umweltschützerin: „Jedes neue Hotel braucht Wasser, Strom und Küste. Davon haben wir nur einmal genug.“\n\nAufgaben:\n1 Beschreiben Sie den Jahresverlauf der Übernachtungen auf den Kanaren und den Balearen (M1). (8 BE)\n2 Erläutern Sie die Standortvorteile der Kanaren für den Tourismus und die Folgen für Natur und Gesellschaft. (20 BE)\n3 Analysieren Sie, warum hohe Gästezahlen nicht zu entsprechend hohem Wohlstand führen, und ordnen Sie die Inseln in das Modell von Butler ein (M2, M3, M5). (23 BE)\n4 Vergleichen Sie die Kanaren mit den Balearen (M1, M2, M4) und beurteilen Sie, ob eine Obergrenze für Gäste sinnvoll ist. (25 BE)",
@@ -389,6 +235,160 @@
         }
       ],
       "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 25–28; Weltbank, Dezember 2026; Exportbehörde EPB 2025 nach Presse; Presseberichte zu Mindestlohn und LDC-Status 2026; IHK 2026 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-wirtschaft-abituraufgaben-a02",
+      "titel": "Silicon Valley: Vorbild oder Opfer des eigenen Erfolgs?",
+      "aufgabe": "Leitfrage: Ist das Silicon Valley ein Modell, das sich auf andere Räume übertragen lässt?\n\nDer Raum: Das Silicon Valley liegt südlich von San Francisco in Kalifornien. Rund um die Universität Stanford entstanden ab den 1930er-Jahren Technologiefirmen, die auch von Aufträgen des Militärs lebten. Heute sitzen hier Konzerne wie Apple, Alphabet und Nvidia. Einige Firmen haben ihren Sitz in den letzten Jahren nach Texas verlegt, darunter Tesla und Hewlett Packard Enterprise. Oracle ging erst nach Texas und kündigte 2024 den Umzug nach Nashville an.\n\nMaterialien:\nM1: Leben im Silicon Valley\nM2: Innovation und soziale Lage\nM3: Ausgaben für Forschung und Entwicklung\nM4: Vergleichsraum Stuttgart\nM5: Zwei Positionen (eigener Text, zugespitzt)\n\nM5\nEine Gründerin: „Hier finde ich an einem Tag Geldgeber, Fachleute und den ersten Kunden. Wenn eine Idee scheitert, fange ich nebenan neu an.“\nEin Lehrer aus San José: „Ich unterrichte die Kinder der Programmierer, wohne aber zwei Stunden entfernt. Mit meinem Gehalt bekomme ich hier keine Wohnung.“\n\nAufgaben:\n1 Beschreiben Sie die Lebensverhältnisse im Silicon Valley im Vergleich mit den USA (M1). (8 BE)\n2 Erläutern Sie die Entstehung und Selbstverstärkung des Clusters mit dem Modell von Porter. (20 BE)\n3 Analysieren Sie, welche Probleme der Erfolg erzeugt und wen sie treffen. Prüfen Sie dabei die Aussagekraft der Durchschnittswerte (M1, M2, M5). (23 BE)\n4 Vergleichen Sie das Silicon Valley mit dem Raum Stuttgart (M3, M4) und erörtern Sie, ob sich ein Cluster dieser Art gezielt schaffen lässt. (25 BE)",
+      "schwierigkeit": 3,
+      "schritte": [
+        {
+          "titel": "1) Lebensverhältnisse beschreiben (8 BE)",
+          "inhalt": "• Das mittlere Haushaltseinkommen ist mit 164 281 US-Dollar gut doppelt so hoch wie in den USA (2 BE). • Auch die Miete ist mit 2 857 US-Dollar etwa doppelt so hoch (2 BE). • 56,5 % haben mindestens einen Bachelor, in den USA 35,7 %, das sind rund 21 Prozentpunkte mehr (2 BE). • Zusammenhang: hohe Qualifikation, hohe Einkommen, hohe Kosten (2 BE)."
+        },
+        {
+          "titel": "1) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Verhältnis statt nur Zahlen nennen, dann den Zusammenhang. Fachbegriffe: Median, Qualifikation, Disparität."
+        },
+        {
+          "titel": "2) Entstehung (8 BE)",
+          "inhalt": "• Stanford bildete Fachkräfte aus und förderte Gründungen, Hewlett-Packard entstand 1939 (3 BE). • Aufträge des Militärs sicherten früh den Absatz für neue Technik (2 BE). • Erfolgreiche Gründer und Banken gaben neues Geld als Risikokapital (3 BE)."
+        },
+        {
+          "titel": "2) Selbstverstärkung nach Porter (12 BE)",
+          "inhalt": "• Firmen, Zulieferer, Hochschulen und Geldgeber liegen nah beieinander und tauschen Wissen aus (3 BE). • Sie konkurrieren zugleich, das treibt Innovation und Produktivität (3 BE). • Der Erfolg zieht Fachkräfte und Kapital an, daraus entstehen Spin-offs und Start-ups (3 BE). • Die Ballung wächst weiter, M2 zeigt das am gestiegenen Patentanteil und an 92 Mrd. US-Dollar Risikokapital (3 BE)."
+        },
+        {
+          "titel": "2) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: erst der historische Anfang, dann der Kreislauf. Fachbegriffe: Cluster, Spin-off, Risikokapital, Fühlungsvorteile, kreatives Milieu."
+        },
+        {
+          "titel": "3) Probleme und Betroffene (12 BE)",
+          "inhalt": "• Zuzug gut bezahlter Fachkräfte treibt Mieten und Bodenpreise (3 BE). • Menschen mit normalen Löhnen werden verdrängt oder pendeln weit (M5), der Verkehr ist überlastet (3 BE). • Ein Viertel der Haushalte kommt ohne Hilfe nicht aus (M2) (3 BE). • Firmen zahlen hohe Löhne und Mieten, einige verlegen ihren Sitz. Solche Agglomerationsnachteile bremsen das Cluster (3 BE)."
+        },
+        {
+          "titel": "3) Aussagekraft prüfen (11 BE)",
+          "inhalt": "• Miete und Einkommen sind beide etwa doppelt so hoch. Im Mittel kostet die Miete deshalb in beiden Räumen rund 21 % des Einkommens (3 BE). • Der Median verdeckt die Verteilung: Ein Haushalt mit dem mittleren US-Einkommen müsste hier rund 42 % für die mittlere Miete ausgeben (4 BE). • Die Hälfte der Haushalte liegt unter dem Median, Weggezogene tauchen gar nicht mehr auf (2 BE). • Eine Sitzverlegung heißt nicht, dass alle Stellen verschwinden, oft bleiben Entwicklungsabteilungen (2 BE)."
+        },
+        {
+          "titel": "3) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Problemkette, dann Betroffene, dann Kritik der Zahlen. Rechnung: 2 857 · 12 : 164 281 und 2 857 · 12 : 80 734. Fachbegriffe: Agglomerationsnachteile, Verdrängung, Median."
+        },
+        {
+          "titel": "4) Vergleich mit Stuttgart (10 BE)",
+          "inhalt": "• Gemeinsam: hohe Forschungsausgaben (7,3 % des BIP, mehr als doppelt so viel wie in Deutschland), überdurchschnittliche Wirtschaftskraft, enge Netze aus Firmen und Hochschulen (4 BE). • Branche: Stuttgart lebt vom Fahrzeug- und Maschinenbau mit großen Konzernen und Zulieferern, das Silicon Valley von Software, Chips und Start-ups (3 BE). • Risiko: Mit rund 220 500 Beschäftigten im Autocluster ist Stuttgart stark von einer Branche abhängig, die sich durch das Elektroauto wandelt (3 BE)."
+        },
+        {
+          "titel": "4) Argumente: Cluster lassen sich fördern (4 BE)",
+          "inhalt": "• Staatliche Forschung und Aufträge standen auch am Anfang des Silicon Valley. • Hochschulen, Technologieparks und Gründerkapital lassen sich gezielt aufbauen, wie in Dortmund. • Vorhandene Stärken einer Region können erweitert werden. • Gute Wohn- und Verkehrspolitik kann Nachteile früh begrenzen."
+        },
+        {
+          "titel": "4) Argumente dagegen (4 BE)",
+          "inhalt": "• Cluster entstehen meist über Jahrzehnte und durch Zufälle. • Vertrauen, Risikofreude und Netzwerke kann der Staat nicht verordnen. • Viele Regionen fördern dieselben Branchen, nicht alle können gewinnen. • Einseitige Spezialisierung kann in eine Monostruktur führen."
+        },
+        {
+          "titel": "4) Kriterien und mögliches Fazit (7 BE)",
+          "inhalt": "Kriterien: Innovationskraft, Dauer des Aufbaus, soziale Verteilung, Krisenfestigkeit (3 BE). Mögliches Fazit: Eine Kopie gelingt kaum, einzelne Bausteine wie Hochschulen, Gründerkapital und Offenheit für Zuzug sind aber übertragbar. Sinnvoll ist es, vorhandene Stärken zu fördern und bezahlbaren Wohnraum mitzuplanen (4 BE). Auch das Urteil, dass der soziale Preis das Modell als Vorbild ausschließt, ist gut begründbar."
+        },
+        {
+          "titel": "Das unterscheidet eine sehr gute von einer guten Antwort",
+          "inhalt": "• Sie rechnet mit den Werten aus M1 und zeigt, dass der Median die Verdrängung verdeckt. • Sie vergleicht Abschlüsse in Stuttgart und im Silicon Valley nicht direkt, weil Altersgruppe und Definition verschieden sind. • Sie trennt zwischen Förderung und Planbarkeit."
+        }
+      ],
+      "ergebnis": "1) Einkommen und Mieten etwa doppelt so hoch wie in den USA, deutlich mehr Hochschulabschlüsse; 2) Stanford, Militäraufträge und Kapital starteten einen Kreislauf aus Austausch, Konkurrenz und Gründungen; 3) Agglomerationsnachteile treffen Normalverdiener, der Median verdeckt das; 4) einzelne Bausteine sind übertragbar, das ganze Modell kaum (begründetes Urteil).",
+      "bild": "erdkunde/ek-w02-silicon-valley.svg",
+      "links": [
+        {
+          "titel": "US-Zensusbehörde: Santa Clara County",
+          "url": "https://www.census.gov/quickfacts/fact/table/santaclaracountycalifornia/INC110219"
+        },
+        {
+          "titel": "Silicon Valley Index 2026",
+          "url": "https://jointventure.org/download-the-2026-index"
+        },
+        {
+          "titel": "Region Stuttgart: Zahlen und Fakten",
+          "url": "https://www.region-stuttgart.de/wirtschaftsstandort/zahlen-daten-fakten/"
+        }
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 12–13; US-Zensusbehörde QuickFacts 2020–2024; Silicon Valley Index 2026; Eurostat 2026; Strukturbericht Region Stuttgart 2025; Presseberichte zu Sitzverlegungen (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-wirtschaft-abituraufgaben-a03",
+      "titel": "Vereinigtes Königreich: Reicher, aber ungleicher durch Dienstleistungen?",
+      "aufgabe": "Leitfrage: Hat die Tertiärisierung das Vereinigte Königreich reicher, aber auch ungleicher gemacht?\n\nDer Raum: Das Vereinigte Königreich gilt als Mutterland der Industrie. In Nordengland, Wales und Schottland entstanden früh Zentren für Kohle, Stahl, Textilien und Schiffbau. Seit den 1970er-Jahren gingen dort sehr viele Industriestellen verloren. Die Regierung Thatcher privatisierte ab 1979 Staatsbetriebe und lockerte Regeln, besonders für die Finanzbranche. London wurde zu einem führenden Finanzplatz der Welt. 2016 stimmte eine knappe Mehrheit für den Austritt aus der EU, 2020 trat das Land aus.\n\nMaterialien:\nM1: Wirtschaftskraft britischer Regionen\nM2: Wandel zur Dienstleistungswirtschaft\nM3: Schätzungen zu den Folgen des Brexits\nM4: Finanzplätze und ihre Umgebung\nM5: Zwei Positionen (eigener Text, zugespitzt)\n\nM5\nEin Banker aus London: „Die City zahlt einen großen Teil der Steuern. Von diesem Geld leben auch Schulen und Krankenhäuser im Norden.“\nEine Stadträtin aus Nordostengland: „Man hat unsere Werften geschlossen und uns gesagt, der Markt werde es richten. Gekommen sind Callcenter mit niedrigen Löhnen.“\n\nAufgaben:\n1 Beschreiben Sie die regionalen Unterschiede und ihre Entwicklung (M1). (8 BE)\n2 Erläutern Sie, warum aus dem „Mutterland der Industrie“ eine Dienstleistungswirtschaft wurde und warum sich hochwertige Dienste in London ballen (M2). (20 BE)\n3 Analysieren Sie Gewinner, Verlierer und Risiken dieses Wandels. Beurteilen Sie dabei auch, wie sicher die Zahlen zum Brexit sind (M1–M3, M5). (23 BE)\n4 Vergleichen Sie London mit Frankfurt am Main (M4) und erörtern Sie, ob ein Land auf ein starkes Finanzzentrum setzen sollte. (25 BE)",
+      "schwierigkeit": 3,
+      "schritte": [
+        {
+          "titel": "1) Unterschiede und Entwicklung (8 BE)",
+          "inhalt": "• London lag 2024 bei 173, also 73 % über dem Landesdurchschnitt, Nordostengland bei 72 (2 BE). • Von 1998 bis 2024 zog London von 162 auf 173 davon, Nordostengland fiel von 75 auf 72 (3 BE). • Nordwestengland holte leicht auf (86 auf 89), Wales blieb fast gleich, Südostengland fiel von 111 auf 104 (2 BE). • Gesamtbild: Der Abstand zwischen Spitze und Schluss wuchs (1 BE)."
+        },
+        {
+          "titel": "1) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Rangfolge, dann Veränderung, dann Ausnahme. Wichtig: Ein sinkender Index heißt nicht, dass die Region ärmer wurde, sie wuchs nur langsamer. Fachbegriffe: regionale Disparitäten, Index."
+        },
+        {
+          "titel": "2) Von der Industrie zu Diensten (10 BE)",
+          "inhalt": "• Alte Industrien waren gegenüber neuen Anbietern zu teuer und veraltet (3 BE). • Die Politik ab 1979 stützte sie nicht weiter und öffnete die Finanzmärkte (3 BE). • Einkommen und Nachfrage der Unternehmen nach Beratung und Logistik wuchsen (2 BE). • M2: rund 12 Mio. Stellen kamen bei Diensten dazu, über 4 Mio. in der Industrie fielen weg (2 BE)."
+        },
+        {
+          "titel": "2) Ballung in London (10 BE)",
+          "inhalt": "• Localisation Economies: Banken, Kanzleien und Berater sitzen nah beieinander und teilen Fachkräfte (3 BE). • Urbanisation Economies: Flughäfen, Hochschulen und internationale Kontakte (3 BE). • Vertrauliche Geschäfte brauchen persönliche Treffen, das Internet ersetzt sie nicht (2 BE). • Der Vorsprung verstärkt sich selbst, Londons Anteil stieg von 19,2 auf 23,8 % (2 BE)."
+        },
+        {
+          "titel": "2) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: zuerst der Wandel im ganzen Land, dann der Raum London. Fachbegriffe: Deindustrialisierung, neoliberale Reformen, Global City, Face-to-Face-Kontakt."
+        },
+        {
+          "titel": "3) Gewinner und Verlierer (12 BE)",
+          "inhalt": "• Gewinner: Hochqualifizierte, Finanzfirmen, Hauseigentümer in London, der Staat durch Steuern (M5) (3 BE). • Verlierer: frühere Industriearbeiter und ihre Städte, weil neue Stellen woanders oder schlechter bezahlt sind (3 BE). • Auch in London leiden Menschen mit normalen Löhnen unter hohen Mieten (3 BE). • M5 ist zugespitzt: Steuern aus London fließen in den Norden, ersetzen dort aber keine eigene Wirtschaftskraft (3 BE)."
+        },
+        {
+          "titel": "3) Risiken und Sicherheit der Zahlen (11 BE)",
+          "inhalt": "• Das Land hängt stark von London und der Finanzbranche ab, der schwierigere Zugang zum EU-Markt verstärkt das Risiko (3 BE). • M3: Alle Quellen nennen Verluste, aber verschieden hohe (2 BE). • Sie messen Verschiedenes: Produktivität auf lange Sicht oder das BIP bis 2025, deshalb darf man sie nicht einfach vergleichen (3 BE). • Der Verlauf ohne Brexit ist nicht beobachtbar, Corona und Energiepreise wirkten zur selben Zeit (3 BE)."
+        },
+        {
+          "titel": "3) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Gruppen, dann Risiken, dann Kritik an M3. Fachbegriffe: Disparitäten, Abhängigkeit, Modellrechnung."
+        },
+        {
+          "titel": "4) Vergleich mit Frankfurt (10 BE)",
+          "inhalt": "• Gemeinsam: Cluster aus Banken, Beratern und Flughafen, hohe Mieten, Pendler (3 BE). • M4: Frankfurt liegt bei 238, die Region London bei 173. Das ist kein Beweis für mehr Wohlstand, denn Pendler erwirtschaften BIP, zählen aber nicht als Einwohner. Das zeigt der Extremwert 2 325 für Westminster und City (4 BE). • Deutschland hat mehrere starke Zentren wie Stuttgart, München und Hamburg, das Königreich ist stärker auf London ausgerichtet. Trotzdem liegen Sachsen-Anhalt und Nordostengland beide bei 72 (3 BE)."
+        },
+        {
+          "titel": "4) Argumente dafür (4 BE)",
+          "inhalt": "• Finanzdienste bringen hohe Einkommen und Steuern. • Sie ziehen Beratung, IT und internationale Firmen an. • Ein bestehender Vorsprung bei Wissen und Vertrauen ist schwer zu kopieren. • Der Brexit bietet anderen Plätzen wie Frankfurt eine Chance, über 60 Banken kamen neu oder bauten aus."
+        },
+        {
+          "titel": "4) Argumente dagegen (4 BE)",
+          "inhalt": "• Finanzkrisen treffen ein spezialisiertes Land besonders hart. • Hohe Löhne ballen sich, während andere Regionen zurückbleiben. • Bankstellen fallen durch Software und künstliche Intelligenz weg. • Mieten steigen, Normalverdiener werden verdrängt."
+        },
+        {
+          "titel": "4) Kriterien und mögliches Fazit (7 BE)",
+          "inhalt": "Kriterien: Wohlstand, regionale Gerechtigkeit, Krisenfestigkeit, Steuereinnahmen (3 BE). Mögliches Fazit: Die Tertiärisierung machte das Land reicher, ihr Nutzen kam aber räumlich ungleich an. Ein Finanzzentrum ist sinnvoll, wenn daneben andere Branchen und Regionen gestärkt werden (4 BE). Man kann auch urteilen, dass die Unterschiede eher aus der alten Industrie stammen, denn der Abstand war schon 1998 groß."
+        },
+        {
+          "titel": "Das unterscheidet eine sehr gute von einer guten Antwort",
+          "inhalt": "• Sie erkennt die Verzerrung durch Pendler. • Sie wechselt die Maßstabsebene: Stadtteil, Stadt, Region, Land. • Sie sagt, dass M1 erst 1998 beginnt und den großen Umbruch der 1980er-Jahre nicht zeigt."
+        }
+      ],
+      "ergebnis": "1) London zog von 162 auf 173 davon, Nordostengland fiel auf 72; 2) schwache Industrie, Reformen und Agglomerationsvorteile machten London zum Zentrum; 3) Gewinner sind Hochqualifizierte und London, die Brexit-Zahlen sind Modellrechnungen; 4) Finanzzentrum nur zusammen mit starken anderen Regionen sinnvoll (begründetes Urteil).",
+      "bild": "erdkunde/ek-w03-koenigreich.svg",
+      "links": [
+        {
+          "titel": "ONS: BIP der britischen Regionen",
+          "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/regionaleconomicactivitybygrossdomesticproductuk/latest"
+        },
+        {
+          "titel": "OBR: Brexit-Analyse",
+          "url": "https://obr.uk/forecasts-in-depth/the-economy-forecast/brexit-analysis/"
+        },
+        {
+          "titel": "NBER: Studie zu den Folgen des Brexits",
+          "url": "https://www.nber.org/system/files/working_papers/w34459/w34459.pdf"
+        }
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 16–17, 19–20; ONS 2026; Eurostat 2026; OBR; NBER 2025 (Fachwissen ergänzt)"
     }
   ]
 }
