@@ -51,7 +51,7 @@
       "frage": "to shed one’s identity",
       "antwort": "seine Identität ablegen\n\nHe tries to shed his old identity along with his name.\n\nNote: figurative, good for interpretations",
       "umgekehrt": {
-        "frage": "seine Identität ablegen\n\nHe tries to ____ ____ ____ ____ along with his name.",
+        "frage": "seine Identität ablegen\n\nHe tries to ____ ____ old ____ along with his name.",
         "antwort": "to shed one’s identity\n\nHe tries to shed his old identity along with his name."
       },
       "tags": [
@@ -79,7 +79,7 @@
       "frage": "to be alienated from",
       "antwort": "entfremdet sein von\n\nShe has become alienated from the country she once admired.\n\nNote: noun: alienation",
       "umgekehrt": {
-        "frage": "entfremdet sein von\n\nShe has ____ ____ ____ the country she once admired.",
+        "frage": "entfremdet sein von\n\nShe has become ____ ____ the country she once admired.",
         "antwort": "to be alienated from\n\nShe has become alienated from the country she once admired."
       },
       "tags": [

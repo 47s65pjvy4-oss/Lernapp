@@ -149,7 +149,7 @@
       "frage": "to pay a price",
       "antwort": "einen Preis zahlen\n\nActivists pay a high price for their courage.\n\nNote: also: a personal price, a heavy price",
       "umgekehrt": {
-        "frage": "einen Preis zahlen\n\nActivists ____ ____ ____ ____ for their courage.",
+        "frage": "einen Preis zahlen\n\nActivists ____ ____ high ____ for their courage.",
         "antwort": "to pay a price\n\nActivists pay a high price for their courage."
       },
       "tags": [
