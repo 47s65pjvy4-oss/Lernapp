@@ -304,6 +304,75 @@
         }
       ],
       "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 25–27; USGS, Mineral Commodity Summaries 2026; Resources and Energy Quarterly, Juni und Dezember 2026; Weltbank, BIP je Einwohner 2024; Minerals Council of Australia (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-ressourcen-abituraufgaben-a05",
+      "titel": "Nordsee: Grünes Kraftwerk Europas?",
+      "aufgabe": "Leitfrage: Kann die Nordsee zum „grünen Kraftwerk Europas“ werden?\n\nDer Raum: Die Nordsee ist ein flaches Schelfmeer zwischen Großbritannien, Norwegen, Dänemark, Deutschland, den Niederlanden und Belgien. Der Wind weht dort kräftiger und stetiger als an Land. An den Küsten liegen große Häfen und dicht besiedelte Industrieräume. Seit Jahrzehnten wird in der Nordsee Erdöl und Erdgas gefördert. Zugleich führen wichtige Schifffahrtswege hindurch, es wird gefischt, und mehrere Gebiete stehen unter Schutz.\n\nMaterialien:\nM1: Windenergie auf See in Deutschland\nM2: Gesetzliche Ausbauziele\nM3: Energienutzung in der Nordsee\nM4: Vergleichsraum Marokko\nM5: Zwei Stimmen (eigener Text, zugespitzt)\n\nM5\nEin Sprecher der Windbranche: „Auf See stört kein Windrad die Nachbarn. Jede neue Anlage ersetzt importiertes Gas. Was uns bremst, sind fehlende Leitungen und lange Verfahren.“\nEine Meeresbiologin: „Schweinswale orientieren sich mit dem Gehör, Rammlärm kann es schädigen. Seetaucher meiden Windparks weiträumig. Das Meer ist nicht leer, nur weil dort keine Menschen wohnen.“\n\nAufgaben:\n1 Beschreiben Sie die Entwicklung der Windenergie auf See in Deutschland (M1). (8 BE)\n2 Erläutern Sie, warum die Nordsee für Windenergie gut geeignet ist, für Gezeitenkraft an der deutschen Küste dagegen kaum, und welche Nutzungskonflikte entstehen (M3, M5). (20 BE)\n3 Analysieren Sie mit M1 und M2, wie realistisch die Ausbauziele sind und warum mehr Leistung nicht automatisch mehr Strom bedeutet. (23 BE)\n4 Vergleichen Sie die Voraussetzungen der Nordsee und Marokkos für die Versorgung Europas mit erneuerbarem Strom (M4) und erörtern Sie, ob die Nordsee zum „grünen Kraftwerk Europas“ werden kann. (25 BE)",
+      "schwierigkeit": 3,
+      "schritte": [
+        {
+          "titel": "1) Entwicklung (8 BE)",
+          "inhalt": "• Gesamttrend: M1 zeigt einen Anstieg der Leistung von fast null (2010) auf 9 733 MW (2025) (2 BE). • Phasen: langsamer Beginn bis 2014, starker Ausbau 2015 bis 2020 auf 7 874 MW, danach deutlich langsamer (3 BE). • Strom: Anstieg auf 27 306 GWh (2020), danach schwankend ohne weiteren Zuwachs, 2025 waren es 26 553 GWh (3 BE)."
+        },
+        {
+          "titel": "1) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Trend, Phasen mit Werten, Unterschied zwischen beiden Kurven benennen, aber noch nicht erklären. Fachbegriffe: installierte Leistung (GW), Stromerzeugung (GWh, TWh)."
+        },
+        {
+          "titel": "2) Naturräumliche Eignung (10 BE)",
+          "inhalt": "• Wind: Über dem Meer bremst kaum etwas den Wind, er weht kräftig und stetig (3 BE). • Schelfmeer: M3 zeigt, dass feste Fundamente bis etwa 40 m Wassertiefe möglich sind (2 BE). • Lage: Häfen und Verbraucher sind nah, Erfahrung aus der Öl- und Gasförderung ist vorhanden (2 BE). • Gezeiten: Rentabel erst ab etwa 6 m Tidenhub, an der deutschen Küste liegt er deutlich darunter. Dazu kämen Eingriffe in das Wattenmeer (3 BE)."
+        },
+        {
+          "titel": "2) Nutzungskonflikte (10 BE)",
+          "inhalt": "• Naturschutz: Rammlärm belastet Schweinswale, Seevögel verlieren Lebensraum (M5) (3 BE). • Schifffahrt und Militär brauchen freie Flächen (2 BE). • Fischerei: Sie verliert Fanggebiete, zugleich kann sich der Meeresboden ohne Schleppnetze erholen (3 BE). • Land: Stromtrassen nach Süden stoßen auf Widerstand (2 BE)."
+        },
+        {
+          "titel": "2) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Naturraum und Nutzung trennen, bei jedem Konflikt beide Interessen nennen. Fachbegriffe: Schelfmeer, Tidenhub, Nutzungskonflikt, Raumordnung."
+        },
+        {
+          "titel": "3) Wie realistisch sind die Ziele? (10 BE)",
+          "inhalt": "• M2 verlangt 30 GW bis 2030, M1 zeigt 9,7 GW Ende 2025. In fünf Jahren müssten gut 20 GW dazukommen, rund 4 GW im Jahr (4 BE). • Von 2020 bis 2025 waren es im Mittel nur rund 0,4 GW im Jahr, nötig wäre also etwa das Zehnfache (3 BE). • Folgerung: Das Ziel für 2030 wird voraussichtlich verfehlt, spätere Ziele hängen an Häfen, Schiffen, Fachkräften und Netzanschlüssen (3 BE)."
+        },
+        {
+          "titel": "3) Leistung ist nicht Strom (13 BE)",
+          "inhalt": "• Von 2020 bis 2025 stieg die Leistung um rund 24 %, die Strommenge sank um rund 3 % (3 BE). • Rechnerisch lief jede Anlage 2020 rund 3 470 Stunden unter Volllast, 2025 nur rund 2 730 (3 BE). • Mögliche Gründe: schwächere Windjahre, Abregelung bei vollem Netz, Windparks, die sich gegenseitig den Wind nehmen, und Anlagen, die erst am Jahresende ans Netz gehen (5 BE). • Welcher Grund überwiegt, zeigt M1 nicht, dafür bräuchte man Wind- und Netzdaten (2 BE). Fachbegriffe: Volllaststunden, Abregelung, Netzengpass."
+        },
+        {
+          "titel": "4) Vergleich mit Marokko (10 BE)",
+          "inhalt": "• Naturraum: Nordsee mit stetigem Wind, Marokko mit sehr viel Sonne und windreichen Küsten (3 BE). • Lage: Die Nordsee grenzt an die Verbraucher, zwischen Marokko und Mitteleuropa fehlen Leitungen (3 BE). • Eigenbedarf: M4 zeigt 59,3 % Kohlestrom. Grüner Strom würde zuerst in Marokko selbst gebraucht (2 BE). • Politik: Die Anrainer der Nordsee sind meist in der EU oder eng verbunden, bei Marokko entstünde eine neue Abhängigkeit von Importen (2 BE)."
+        },
+        {
+          "titel": "4) Argumente dafür (4 BE)",
+          "inhalt": "• Großes Windpotenzial und flaches Wasser. • Weniger Importe von Öl und Gas. • Neue Arbeit in Häfen, vorhandenes Wissen aus der Offshore-Förderung. • Gemeinsame Ziele der Anrainer und Verbindung ihrer Netze."
+        },
+        {
+          "titel": "4) Argumente dagegen (4 BE)",
+          "inhalt": "• Ausbau weit hinter dem Plan (M1, M2). • Belastung der Meeresnatur und Streit um Flächen (M5). • Wind schwankt, Speicher und Netze fehlen und kosten viel. • Ein einziges Meer kann den Bedarf Europas nicht allein decken."
+        },
+        {
+          "titel": "4) Kriterien und mögliches Fazit (7 BE)",
+          "inhalt": "Kriterien: Versorgungssicherheit, Kosten, Naturverträglichkeit, Umsetzbarkeit (3 BE). Mögliches Fazit: Die Nordsee kann eine tragende Säule werden, aber nicht das einzige Kraftwerk. Voraussetzung sind schnellerer Netzausbau, Speicher, Schutzgebiete ohne Windräder und Lärmschutz. Strom aus dem Süden kann ergänzen, wenn er Marokkos eigene Energiewende nicht bremst (4 BE). Andere gut begründete Urteile sind auch richtig, etwa ein Vorrang für den Naturschutz bei langsamerem Ausbau."
+        },
+        {
+          "titel": "Das unterscheidet eine sehr gute von einer guten Antwort",
+          "inhalt": "• Sie rechnet mit M1 und M2 den nötigen Zubau aus, statt nur „zu langsam“ zu schreiben. • Sie unterscheidet Leistung und Strommenge und nennt Gründe mit Vorbehalt. • Sie erkennt, dass auch Klimaschutz Natur belasten kann, und bezieht Marokkos eigene Interessen ein."
+        }
+      ],
+      "ergebnis": "1) starker Ausbau bis 2020, danach langsamer, Strommenge stagniert; 2) Wind und flaches Schelfmeer günstig, Tidenhub zu gering, Konflikte mit Natur, Fischerei und Schifffahrt; 3) rund 4 GW Zubau im Jahr nötig, zuletzt rund 0,4 GW; 4) wichtige Säule, aber nicht allein (begründetes Urteil).",
+      "bild": "erdkunde/ek-a05-nordsee.svg",
+      "links": [
+        {
+          "titel": "Umweltbundesamt: Erneuerbare Energien in Zahlen",
+          "url": "https://www.umweltbundesamt.de/themen/klima-energie/erneuerbare-energien/erneuerbare-energien-in-zahlen"
+        },
+        {
+          "titel": "BfN: Offshore-Windkraft und Meeresnaturschutz",
+          "url": "https://www.bfn.de/sites/default/files/2025-11/2025%2011%2003%20Hintergrund%20Meere_Offshore_fin_pac.pdf"
+        }
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 33–34; Umweltbundesamt, Zeitreihen erneuerbare Energien (September 2026); Bundesamt für Naturschutz, Hintergrund Offshore-Windkraft (3.11.2025); Stromdaten Marokko 2024 nach ONEE (Fachwissen ergänzt)"
     }
   ]
 }

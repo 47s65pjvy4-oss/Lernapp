@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 813" width="460" height="813" font-family="Arial, Helvetica, sans-serif"><rect width="460" height="813" fill="#fff"/>
+<text x="10" y="24" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M1  Windenergie auf See in Deutschland (Nord- und Ostsee)</text>
+<rect x="10.0" y="38.0" width="12.0" height="10.0" fill="#1f6fb2"/>
+<text x="27" y="47" text-anchor="start" font-size="12" fill="#222">Leistung (GW, links)</text>
+<line x1="235" y1="43" x2="257" y2="43" stroke="#d9822b" stroke-width="3"/>
+<text x="262" y="47" text-anchor="start" font-size="12" fill="#222">Strom (TWh, rechts)</text>
+<line x1="40" y1="231" x2="420" y2="231" stroke="#ddd" stroke-width="1"/>
+<text x="35" y="235" text-anchor="end" font-size="11.5" fill="#222">0</text>
+<text x="425" y="235" text-anchor="start" font-size="11.5" fill="#d9822b">0</text>
+<line x1="40" y1="156" x2="420" y2="156" stroke="#ddd" stroke-width="1"/>
+<text x="35" y="160" text-anchor="end" font-size="11.5" fill="#222">5</text>
+<text x="425" y="160" text-anchor="start" font-size="11.5" fill="#d9822b">15</text>
+<line x1="40" y1="81" x2="420" y2="81" stroke="#ddd" stroke-width="1"/>
+<text x="35" y="85" text-anchor="end" font-size="11.5" fill="#222">10</text>
+<text x="425" y="85" text-anchor="start" font-size="11.5" fill="#d9822b">30</text>
+<rect x="45.0" y="229.8" width="15.0" height="1.2" fill="#1f6fb2"/>
+<text x="52.5" y="247" text-anchor="middle" font-size="12" fill="#222">2010</text>
+<rect x="68.4" y="228.2" width="15.0" height="2.8" fill="#1f6fb2"/>
+<rect x="91.8" y="227.0" width="15.0" height="4.0" fill="#1f6fb2"/>
+<rect x="115.2" y="223.4" width="15.0" height="7.6" fill="#1f6fb2"/>
+<rect x="138.6" y="216.1" width="15.0" height="14.9" fill="#1f6fb2"/>
+<rect x="162.0" y="181.8" width="15.0" height="49.2" fill="#1f6fb2"/>
+<text x="169.5" y="247" text-anchor="middle" font-size="12" fill="#222">2015</text>
+<rect x="185.4" y="168.7" width="15.0" height="62.3" fill="#1f6fb2"/>
+<rect x="208.8" y="149.9" width="15.0" height="81.1" fill="#1f6fb2"/>
+<rect x="232.2" y="135.1" width="15.0" height="95.9" fill="#1f6fb2"/>
+<rect x="255.6" y="117.7" width="15.0" height="113.3" fill="#1f6fb2"/>
+<rect x="279.0" y="112.9" width="15.0" height="118.1" fill="#1f6fb2"/>
+<text x="286.5" y="247" text-anchor="middle" font-size="12" fill="#222">2020</text>
+<rect x="302.4" y="112.9" width="15.0" height="118.1" fill="#1f6fb2"/>
+<rect x="325.8" y="107.8" width="15.0" height="123.2" fill="#1f6fb2"/>
+<rect x="349.2" y="103.9" width="15.0" height="127.1" fill="#1f6fb2"/>
+<rect x="372.6" y="92.8" width="15.0" height="138.2" fill="#1f6fb2"/>
+<rect x="396.0" y="85.0" width="15.0" height="146.0" fill="#1f6fb2"/>
+<text x="403.5" y="247" text-anchor="middle" font-size="12" fill="#222">2025</text>
+<polyline fill="none" stroke="#d9822b" stroke-width="2.5" points="52.5,230.1 75.9,228.1 99.3,227.3 122.7,226.4 146.1,223.6 169.5,189.6 192.9,169.6 216.3,142.6 239.7,133.7 263.1,107.3 286.5,94.5 309.9,109.1 333.3,105.4 356.7,111.6 380.1,100.7 403.5,98.2"/>
+<rect x="10.0" y="259.0" width="440.0" height="24.0" fill="#e8eef4"/>
+<text x="14" y="275" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold"></text>
+<text x="185" y="275" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">2015</text>
+<text x="265" y="275" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">2020</text>
+<text x="355" y="275" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">2024</text>
+<text x="446" y="275" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">2025</text>
+<line x1="10" y1="283" x2="450" y2="283" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="299" text-anchor="start" font-size="12.5" fill="#222">Leistung (MW)</text>
+<text x="185" y="299" text-anchor="end" font-size="12.5" fill="#222">3 283</text>
+<text x="265" y="299" text-anchor="end" font-size="12.5" fill="#222">7 874</text>
+<text x="355" y="299" text-anchor="end" font-size="12.5" fill="#222">9 215</text>
+<text x="446" y="299" text-anchor="end" font-size="12.5" fill="#222">9 733</text>
+<line x1="10" y1="307" x2="450" y2="307" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="323" text-anchor="start" font-size="12.5" fill="#222">Strom (GWh)</text>
+<text x="185" y="323" text-anchor="end" font-size="12.5" fill="#222">8 284</text>
+<text x="265" y="323" text-anchor="end" font-size="12.5" fill="#222">27 306</text>
+<text x="355" y="323" text-anchor="end" font-size="12.5" fill="#222">26 064</text>
+<text x="446" y="323" text-anchor="end" font-size="12.5" fill="#222">26 553</text>
+<line x1="10" y1="331" x2="450" y2="331" stroke="#bbb" stroke-width="1"/>
+<text x="10" y="347" text-anchor="start" font-size="11" fill="#555">Leistung am Jahresende mit Netzanschluss, Bruttostromerzeugung.</text>
+<text x="10" y="361" text-anchor="start" font-size="11" fill="#555">Quelle: Umweltbundesamt, Zeitreihen erneuerbare Energien, Stand September 2026</text>
+<text x="10" y="399" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M2  Gesetzliche Ausbauziele für Deutschland</text>
+<rect x="10.0" y="411.0" width="440.0" height="24.0" fill="#e8eef4"/>
+<text x="14" y="427" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">Jahr</text>
+<text x="250" y="427" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">2030</text>
+<text x="350" y="427" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">2035</text>
+<text x="446" y="427" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">2045</text>
+<line x1="10" y1="435" x2="450" y2="435" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="451" text-anchor="start" font-size="12.5" fill="#222">Leistung mindestens</text>
+<text x="250" y="451" text-anchor="end" font-size="12.5" fill="#222">30 GW</text>
+<text x="350" y="451" text-anchor="end" font-size="12.5" fill="#222">40 GW</text>
+<text x="446" y="451" text-anchor="end" font-size="12.5" fill="#222">70 GW</text>
+<line x1="10" y1="459" x2="450" y2="459" stroke="#bbb" stroke-width="1"/>
+<text x="10" y="475" text-anchor="start" font-size="11" fill="#555">Quelle: Windenergie-auf-See-Gesetz, nach Bundesamt für Naturschutz 2025</text>
+<text x="10" y="513" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M3  Energienutzung in der Nordsee</text>
+<rect x="10.0" y="525.0" width="440.0" height="24.0" fill="#e8eef4"/>
+<text x="14" y="541" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">Nutzung</text>
+<text x="446" y="541" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">Merkmale</text>
+<line x1="10" y1="549" x2="450" y2="549" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="565" text-anchor="start" font-size="12.5" fill="#222">Erdöl und Erdgas</text>
+<text x="446" y="565" text-anchor="end" font-size="12.5" fill="#222">über 450 Plattformen, vorhandene Leitungen</text>
+<line x1="10" y1="573" x2="450" y2="573" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="589" text-anchor="start" font-size="12.5" fill="#222">Gezeiten</text>
+<text x="446" y="589" text-anchor="end" font-size="12.5" fill="#222">rentabel erst ab etwa 6 m Tidenhub</text>
+<line x1="10" y1="597" x2="450" y2="597" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="613" text-anchor="start" font-size="12.5" fill="#222">Offshore-Wind</text>
+<text x="446" y="613" text-anchor="end" font-size="12.5" fill="#222">feste Fundamente bis etwa 40 m Wassertiefe</text>
+<line x1="10" y1="621" x2="450" y2="621" stroke="#bbb" stroke-width="1"/>
+<text x="10" y="637" text-anchor="start" font-size="11" fill="#555">Quelle: Lernzettel S. 33–34</text>
+<text x="10" y="675" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M4  Vergleichsraum Marokko: Stromerzeugung 2024</text>
+<rect x="10.0" y="693.0" width="260.9" height="34.0" fill="#4b5563"/>
+<rect x="270.9" y="693.0" width="93.3" height="34.0" fill="#1f6fb2"/>
+<rect x="364.2" y="693.0" width="44.4" height="34.0" fill="#a78b6d"/>
+<rect x="408.6" y="693.0" width="15.8" height="34.0" fill="#e3a008"/>
+<rect x="424.5" y="693.0" width="25.5" height="34.0" fill="#c4c9d1"/>
+<rect x="10.0" y="737.0" width="10.0" height="10.0" fill="#4b5563"/>
+<text x="24" y="746" text-anchor="start" font-size="12" fill="#222">Kohle</text>
+<text x="24" y="761" text-anchor="start" font-size="12" fill="#222" font-weight="bold">59,3 %</text>
+<rect x="98.0" y="737.0" width="10.0" height="10.0" fill="#1f6fb2"/>
+<text x="112" y="746" text-anchor="start" font-size="12" fill="#222">Wind</text>
+<text x="112" y="761" text-anchor="start" font-size="12" fill="#222" font-weight="bold">21,2 %</text>
+<rect x="186.0" y="737.0" width="10.0" height="10.0" fill="#a78b6d"/>
+<text x="200" y="746" text-anchor="start" font-size="12" fill="#222">Gas</text>
+<text x="200" y="761" text-anchor="start" font-size="12" fill="#222" font-weight="bold">10,1 %</text>
+<rect x="274.0" y="737.0" width="10.0" height="10.0" fill="#e3a008"/>
+<text x="288" y="746" text-anchor="start" font-size="12" fill="#222">Solar</text>
+<text x="288" y="761" text-anchor="start" font-size="12" fill="#222" font-weight="bold">3,6 %</text>
+<rect x="362.0" y="737.0" width="10.0" height="10.0" fill="#c4c9d1"/>
+<text x="376" y="746" text-anchor="start" font-size="12" fill="#222">übrige</text>
+<text x="376" y="761" text-anchor="start" font-size="12" fill="#222" font-weight="bold">5,8 %</text>
+<text x="10" y="785" text-anchor="start" font-size="11" fill="#555">Zusammen 46,4 TWh. Für den Export nach Europa fehlen noch Leitungen.</text>
+<text x="10" y="799" text-anchor="start" font-size="11" fill="#555">Quellen: Stromversorger ONEE, nach einer Auswertung von 2025; Lernzettel S. 33</text>
+</svg>
