@@ -1,0 +1,83 @@
+{
+  "id": "ek12-dienstleistungen",
+  "titel": "Tertiärisierung, Digitalisierung, Standorte",
+  "bereich": "Wirtschaft",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek12-dienstleistungen-k01",
+      "frage": "Warum ersetzt der tertiäre Sektor die Industrie nicht einfach, sondern hängt auch von ihr ab?",
+      "antwort": "Unternehmensorientierte Dienste wie Beratung, Logistik und Forschung wuchsen besonders stark. Ihre Kunden sind oft Industriebetriebe. Bricht die Industrie ein, verlieren deshalb auch viele Dienstleister Aufträge.",
+      "tags": [
+        "Tertiärisierung",
+        "Abhängigkeit"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 14"
+    },
+    {
+      "id": "ek12-dienstleistungen-k02",
+      "frage": "Warum wächst der tertiäre Sektor zum Teil nur auf dem Papier?",
+      "antwort": "Gibt ein Autowerk die Reinigung an eine Fremdfirma ab, zählt dieselbe Arbeit plötzlich als Dienstleistung. Umgekehrt zählen Büros und Entwickler im Industriebetrieb zum sekundären Sektor. Die Statistik ordnet nach dem Betrieb, nicht nach der Tätigkeit.",
+      "tags": [
+        "Kennzahl",
+        "Outsourcing",
+        "Grenzen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 2, 14"
+    },
+    {
+      "id": "ek12-dienstleistungen-k03",
+      "frage": "Das Grundstücks- und Wohnungswesen brachte 2019 in Deutschland 15,2 % der Wertschöpfung der Dienstleistungen, aber nur 1,5 % der Arbeitsplätze. Warum?",
+      "antwort": "Die Wertschöpfung besteht vor allem aus Mieten, und dafür arbeitet kaum jemand. Auch selbst genutzte Wohnungen werden mit einer gedachten Miete eingerechnet. Ein hoher Anteil an der Wertschöpfung bedeutet also nicht viele Arbeitsplätze.",
+      "tags": [
+        "Kennzahl",
+        "Wertschöpfung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 14 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek12-dienstleistungen-k04",
+      "frage": "Fourastié hielt Dienste für kaum rationalisierbar. Wo hat die Digitalisierung ihn widerlegt, wo behält er recht?",
+      "antwort": "Bei Banken, Buchungen und Büroarbeit ersetzt Software viele Routineaufgaben. Bei Pflege, Erziehung oder beim Friseur lässt sich Zeit mit Menschen kaum einsparen. Seine Annahme gilt also nur noch für einen Teil der Dienste.",
+      "tags": [
+        "Fourastié",
+        "Digitalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 15 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek12-dienstleistungen-k05",
+      "frage": "Informationen sind überall verfügbar. Warum ballen sich hochwertige Dienste trotzdem in Großstädten?",
+      "antwort": "Vertrauen und neue Ideen entstehen vor allem im persönlichen, oft zufälligen Kontakt. In der Großstadt sind Kunden, Fachkräfte und Firmen derselben Branche nah. Verlagert werden dagegen Routinearbeiten, etwa in Callcenter in Indien.",
+      "bild": "erdkunde/ek12-digitalisierung.svg",
+      "tags": [
+        "Face-to-Face",
+        "Agglomerationsvorteile"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 15–16"
+    },
+    {
+      "id": "ek12-dienstleistungen-k06",
+      "frage": "Bäckerei, Boutique, Möbelhaus: Warum suchen sie so verschiedene Standorte?",
+      "antwort": "Brot kauft man oft, deshalb liegen Bäckereien verstreut nah bei den Wohnungen. Die Boutique lebt von Passanten und zahlt dafür hohe Mieten in der City. Das Möbelhaus wird selten besucht und braucht viel Fläche, deshalb liegt es an der Autobahn am Stadtrand.",
+      "tags": [
+        "Einzugsbereich",
+        "Bodenpreis",
+        "Vergleich"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 15"
+    },
+    {
+      "id": "ek12-dienstleistungen-k07",
+      "frage": "Was zeigt das Vereinigte Königreich über Gewinner und Verlierer der Tertiärisierung?",
+      "antwort": "Die Reformen ab 1979 förderten Finanzen und Dienste, während alte Industrien schrumpften. London gewann durch Banken, Zentralen und Verkehrsanbindung, viele frühere Industrieregionen im Norden kaum. Das Land wurde reicher, aber räumlich ungleicher und abhängiger vom Finanzsektor.",
+      "tags": [
+        "Raumbeispiel",
+        "Vereinigtes Königreich",
+        "Disparitäten"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 16–17"
+    }
+  ],
+  "aufgaben": []
+}
