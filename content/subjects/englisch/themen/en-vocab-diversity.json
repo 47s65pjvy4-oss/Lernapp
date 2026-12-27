@@ -1,0 +1,163 @@
+{
+  "id": "en-vocab-diversity",
+  "titel": "Vocabulary: Diversity",
+  "bereich": "Vocabulary",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "en-vocab-diversity-k01",
+      "frage": "to level the playing field",
+      "antwort": "gleiche Bedingungen schaffen\n\nScholarships help to level the playing field.\n\nNote: idiomatic, good for the comment",
+      "umgekehrt": {
+        "frage": "gleiche Bedingungen schaffen\n\nScholarships help ____ ____ ____ ____ ____.",
+        "antwort": "to level the playing field\n\nScholarships help to level the playing field."
+      },
+      "tags": [
+        "Vocabulary",
+        "Diversity"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 8"
+    },
+    {
+      "id": "en-vocab-diversity-k02",
+      "frage": "to be underrepresented in",
+      "antwort": "unterrepräsentiert sein in\n\nWomen are still underrepresented in politics.\n\nNote: use it with evidence",
+      "umgekehrt": {
+        "frage": "unterrepräsentiert sein in\n\nWomen ____ still ____ ____ politics.",
+        "antwort": "to be underrepresented in\n\nWomen are still underrepresented in politics."
+      },
+      "tags": [
+        "Vocabulary",
+        "Diversity"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 8"
+    },
+    {
+      "id": "en-vocab-diversity-k03",
+      "frage": "to marginalise",
+      "antwort": "an den Rand drängen\n\nThe play gives a voice to marginalised groups.\n\nNote: also: marginalised communities",
+      "umgekehrt": {
+        "frage": "an den Rand drängen\n\nThe play gives a voice to ____ groups.",
+        "antwort": "to marginalise\n\nThe play gives a voice to marginalised groups."
+      },
+      "tags": [
+        "Vocabulary",
+        "Diversity"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 8"
+    },
+    {
+      "id": "en-vocab-diversity-k04",
+      "frage": "to perpetuate stereotypes",
+      "antwort": "Klischees fortschreiben\n\nThe advert perpetuates outdated stereotypes.\n\nNote: useful for criticism of the media",
+      "umgekehrt": {
+        "frage": "Klischees fortschreiben\n\nThe advert ____ outdated ____.",
+        "antwort": "to perpetuate stereotypes\n\nThe advert perpetuates outdated stereotypes."
+      },
+      "tags": [
+        "Vocabulary",
+        "Diversity"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 8"
+    },
+    {
+      "id": "en-vocab-diversity-k05",
+      "frage": "to challenge prejudice",
+      "antwort": "Vorurteile infrage stellen\n\nThe novel challenges the prejudice of its readers.\n\nNote: useful to describe the author’s intention",
+      "umgekehrt": {
+        "frage": "Vorurteile infrage stellen\n\nThe novel ____ ____ ____ of its readers.",
+        "antwort": "to challenge prejudice\n\nThe novel challenges the prejudice of its readers."
+      },
+      "tags": [
+        "Vocabulary",
+        "Diversity"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 8"
+    },
+    {
+      "id": "en-vocab-diversity-k06",
+      "frage": "to pay lip service to",
+      "antwort": "nur ein Lippenbekenntnis abgeben zu\n\nMany firms merely pay lip service to diversity.\n\nNote: exposes insincerity, good for the comment",
+      "umgekehrt": {
+        "frage": "nur ein Lippenbekenntnis abgeben zu\n\nMany firms merely ____ ____ ____ ____ diversity.",
+        "antwort": "to pay lip service to\n\nMany firms merely pay lip service to diversity."
+      },
+      "tags": [
+        "Vocabulary",
+        "Diversity"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 8"
+    },
+    {
+      "id": "en-vocab-diversity-k07",
+      "frage": "to embrace diversity",
+      "antwort": "Vielfalt annehmen\n\nThe school claims to embrace diversity.\n\nNote: the verb “claims” creates distance",
+      "umgekehrt": {
+        "frage": "Vielfalt annehmen\n\nThe school claims to ____ ____.",
+        "antwort": "to embrace diversity\n\nThe school claims to embrace diversity."
+      },
+      "tags": [
+        "Vocabulary",
+        "Diversity"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 8"
+    },
+    {
+      "id": "en-vocab-diversity-k08",
+      "frage": "social cohesion",
+      "antwort": "gesellschaftlicher Zusammenhalt\n\nShared rules are vital for social cohesion.\n\nNote: often used with foster, threaten",
+      "umgekehrt": {
+        "frage": "gesellschaftlicher Zusammenhalt\n\nShared rules are vital for ____ ____.",
+        "antwort": "social cohesion\n\nShared rules are vital for social cohesion."
+      },
+      "tags": [
+        "Vocabulary",
+        "Diversity"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 8"
+    },
+    {
+      "id": "en-vocab-diversity-k09",
+      "frage": "to be at a disadvantage",
+      "antwort": "benachteiligt sein\n\nChildren from poor families are at a disadvantage.\n\nNote: also a verb: to disadvantage sb.",
+      "umgekehrt": {
+        "frage": "benachteiligt sein\n\nChildren from poor families ____ ____ ____ ____.",
+        "antwort": "to be at a disadvantage\n\nChildren from poor families are at a disadvantage."
+      },
+      "tags": [
+        "Vocabulary",
+        "Diversity"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 8"
+    },
+    {
+      "id": "en-vocab-diversity-k10",
+      "frage": "to take sth. for granted",
+      "antwort": "etwas als selbstverständlich ansehen\n\nHe takes his privileges for granted.\n\nNote: good for describing characters",
+      "umgekehrt": {
+        "frage": "etwas als selbstverständlich ansehen\n\nHe ____ his privileges ____ ____.",
+        "antwort": "to take sth. for granted\n\nHe takes his privileges for granted."
+      },
+      "tags": [
+        "Vocabulary",
+        "Diversity"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 8"
+    },
+    {
+      "id": "en-vocab-diversity-k11",
+      "frage": "a double standard",
+      "antwort": "Doppelmoral\n\nThe scene exposes a double standard.\n\nNote: often used with expose, reveal",
+      "umgekehrt": {
+        "frage": "Doppelmoral\n\nThe scene exposes a ____ ____.",
+        "antwort": "a double standard\n\nThe scene exposes a double standard."
+      },
+      "tags": [
+        "Vocabulary",
+        "Diversity"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 8"
+    }
+  ],
+  "aufgaben": []
+}

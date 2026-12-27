@@ -1,0 +1,163 @@
+{
+  "id": "en-vocab-identity",
+  "titel": "Vocabulary: Identity",
+  "bereich": "Vocabulary",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "en-vocab-identity-k01",
+      "frage": "a sense of belonging",
+      "antwort": "Zugehörigkeitsgefühl\n\nHer accent undermines her sense of belonging.\n\nNote: often used with develop, lack, foster",
+      "umgekehrt": {
+        "frage": "Zugehörigkeitsgefühl\n\nHer accent undermines her ____ ____ ____.",
+        "antwort": "a sense of belonging\n\nHer accent undermines her sense of belonging."
+      },
+      "tags": [
+        "Vocabulary",
+        "Identity"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 5"
+    },
+    {
+      "id": "en-vocab-identity-k02",
+      "frage": "to be torn between A and B",
+      "antwort": "zerrissen sein zwischen A und B\n\nHe is torn between loyalty and ambition.\n\nNote: useful in the analysis to describe an inner conflict",
+      "umgekehrt": {
+        "frage": "zerrissen sein zwischen A und B\n\nHe ____ ____ ____ loyalty and ambition.",
+        "antwort": "to be torn between A and B\n\nHe is torn between loyalty and ambition."
+      },
+      "tags": [
+        "Vocabulary",
+        "Identity"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 5"
+    },
+    {
+      "id": "en-vocab-identity-k03",
+      "frage": "to conform to expectations",
+      "antwort": "Erwartungen entsprechen\n\nShe conforms to her family’s expectations at a high price.\n\nNote: opposite: to defy expectations",
+      "umgekehrt": {
+        "frage": "Erwartungen entsprechen\n\nShe ____ ____ her family’s ____ at a high price.",
+        "antwort": "to conform to expectations\n\nShe conforms to her family’s expectations at a high price."
+      },
+      "tags": [
+        "Vocabulary",
+        "Identity"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 5"
+    },
+    {
+      "id": "en-vocab-identity-k04",
+      "frage": "to shed one’s identity",
+      "antwort": "seine Identität ablegen\n\nHe tries to shed his old identity along with his name.\n\nNote: figurative, good for interpretations",
+      "umgekehrt": {
+        "frage": "seine Identität ablegen\n\nHe tries to ____ ____ ____ ____ along with his name.",
+        "antwort": "to shed one’s identity\n\nHe tries to shed his old identity along with his name."
+      },
+      "tags": [
+        "Vocabulary",
+        "Identity"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 5"
+    },
+    {
+      "id": "en-vocab-identity-k05",
+      "frage": "self-perception",
+      "antwort": "Selbstwahrnehmung\n\nThere is a gap between his self-perception and the way others see him.\n\nNote: ideal for a characterisation",
+      "umgekehrt": {
+        "frage": "Selbstwahrnehmung\n\nThere is a gap between his ____ and the way others see him.",
+        "antwort": "self-perception\n\nThere is a gap between his self-perception and the way others see him."
+      },
+      "tags": [
+        "Vocabulary",
+        "Identity"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 5"
+    },
+    {
+      "id": "en-vocab-identity-k06",
+      "frage": "to be alienated from",
+      "antwort": "entfremdet sein von\n\nShe has become alienated from the country she once admired.\n\nNote: noun: alienation",
+      "umgekehrt": {
+        "frage": "entfremdet sein von\n\nShe has ____ ____ ____ the country she once admired.",
+        "antwort": "to be alienated from\n\nShe has become alienated from the country she once admired."
+      },
+      "tags": [
+        "Vocabulary",
+        "Identity"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 5"
+    },
+    {
+      "id": "en-vocab-identity-k07",
+      "frage": "to assert oneself",
+      "antwort": "sich behaupten\n\nBy refusing to answer, she asserts herself for the first time.\n\nNote: describes a character’s turning point",
+      "umgekehrt": {
+        "frage": "sich behaupten\n\nBy refusing to answer, she ____ ____ for the first time.",
+        "antwort": "to assert oneself\n\nBy refusing to answer, she asserts herself for the first time."
+      },
+      "tags": [
+        "Vocabulary",
+        "Identity"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 5"
+    },
+    {
+      "id": "en-vocab-identity-k08",
+      "frage": "to come to terms with",
+      "antwort": "sich abfinden mit, verarbeiten\n\nHe finally comes to terms with his past.\n\nNote: describes a character’s development at the end",
+      "umgekehrt": {
+        "frage": "sich abfinden mit, verarbeiten\n\nHe finally ____ ____ ____ ____ his past.",
+        "antwort": "to come to terms with\n\nHe finally comes to terms with his past."
+      },
+      "tags": [
+        "Vocabulary",
+        "Identity"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 5"
+    },
+    {
+      "id": "en-vocab-identity-k09",
+      "frage": "to internalise prejudice",
+      "antwort": "Vorurteile verinnerlichen\n\nThe girl has internalised the prejudice of her classmates.\n\nNote: a strong claim that needs solid evidence",
+      "umgekehrt": {
+        "frage": "Vorurteile verinnerlichen\n\nThe girl ____ ____ ____ ____ of her classmates.",
+        "antwort": "to internalise prejudice\n\nThe girl has internalised the prejudice of her classmates."
+      },
+      "tags": [
+        "Vocabulary",
+        "Identity"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 5"
+    },
+    {
+      "id": "en-vocab-identity-k10",
+      "frage": "to keep up a façade",
+      "antwort": "eine Fassade wahren\n\nHe keeps up a façade of confidence.\n\nNote: a façade can also crumble or crack",
+      "umgekehrt": {
+        "frage": "eine Fassade wahren\n\nHe ____ ____ ____ ____ of confidence.",
+        "antwort": "to keep up a façade\n\nHe keeps up a façade of confidence."
+      },
+      "tags": [
+        "Vocabulary",
+        "Identity"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 5"
+    },
+    {
+      "id": "en-vocab-identity-k11",
+      "frage": "upbringing",
+      "antwort": "Erziehung, Herkunft\n\nHer strict upbringing shapes her sense of duty.\n\nNote: not “education” (= Schulbildung)",
+      "umgekehrt": {
+        "frage": "Erziehung, Herkunft\n\nHer strict ____ shapes her sense of duty.",
+        "antwort": "upbringing\n\nHer strict upbringing shapes her sense of duty."
+      },
+      "tags": [
+        "Vocabulary",
+        "Identity"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 5"
+    }
+  ],
+  "aufgaben": []
+}

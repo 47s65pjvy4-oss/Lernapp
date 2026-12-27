@@ -1,0 +1,163 @@
+{
+  "id": "en-vocab-activism",
+  "titel": "Vocabulary: Activism",
+  "bereich": "Vocabulary",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "en-vocab-activism-k01",
+      "frage": "to take to the streets",
+      "antwort": "auf die Straße gehen\n\nThousands took to the streets.\n\nNote: not “go on the street”",
+      "umgekehrt": {
+        "frage": "auf die Straße gehen\n\nThousands ____ ____ ____ ____.",
+        "antwort": "to take to the streets\n\nThousands took to the streets."
+      },
+      "tags": [
+        "Vocabulary",
+        "Activism"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 23"
+    },
+    {
+      "id": "en-vocab-activism-k02",
+      "frage": "to stand up for",
+      "antwort": "eintreten für\n\nShe stands up for her beliefs.\n\nNote: useful for a characterisation",
+      "umgekehrt": {
+        "frage": "eintreten für\n\nShe ____ ____ ____ her beliefs.",
+        "antwort": "to stand up for\n\nShe stands up for her beliefs."
+      },
+      "tags": [
+        "Vocabulary",
+        "Activism"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 23"
+    },
+    {
+      "id": "en-vocab-activism-k03",
+      "frage": "civil disobedience",
+      "antwort": "ziviler Ungehorsam\n\nCivil disobedience has a long tradition.\n\nNote: uncountable",
+      "umgekehrt": {
+        "frage": "ziviler Ungehorsam\n\n____ ____ has a long tradition.",
+        "antwort": "civil disobedience\n\nCivil disobedience has a long tradition."
+      },
+      "tags": [
+        "Vocabulary",
+        "Activism"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 23"
+    },
+    {
+      "id": "en-vocab-activism-k04",
+      "frage": "to bring about change",
+      "antwort": "Wandel herbeiführen\n\nProtest alone rarely brings about change.\n\nNote: better than “make a change”",
+      "umgekehrt": {
+        "frage": "Wandel herbeiführen\n\nProtest alone rarely ____ ____ ____.",
+        "antwort": "to bring about change\n\nProtest alone rarely brings about change."
+      },
+      "tags": [
+        "Vocabulary",
+        "Activism"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 23"
+    },
+    {
+      "id": "en-vocab-activism-k05",
+      "frage": "to defy authority",
+      "antwort": "sich der Autorität widersetzen\n\nThe students defy authority.\n\nNote: strong for describing characters",
+      "umgekehrt": {
+        "frage": "sich der Autorität widersetzen\n\nThe students ____ ____.",
+        "antwort": "to defy authority\n\nThe students defy authority."
+      },
+      "tags": [
+        "Vocabulary",
+        "Activism"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 23"
+    },
+    {
+      "id": "en-vocab-activism-k06",
+      "frage": "to rally support for",
+      "antwort": "Unterstützung mobilisieren für\n\nThe speaker rallies support for the strike.\n\nNote: useful for analysing speeches",
+      "umgekehrt": {
+        "frage": "Unterstützung mobilisieren für\n\nThe speaker ____ ____ ____ the strike.",
+        "antwort": "to rally support for\n\nThe speaker rallies support for the strike."
+      },
+      "tags": [
+        "Vocabulary",
+        "Activism"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 23"
+    },
+    {
+      "id": "en-vocab-activism-k07",
+      "frage": "a grassroots movement",
+      "antwort": "eine Basisbewegung\n\nIt began as a grassroots movement.\n\nNote: “grassroots” is used as an adjective",
+      "umgekehrt": {
+        "frage": "eine Basisbewegung\n\nIt began as a ____ ____.",
+        "antwort": "a grassroots movement\n\nIt began as a grassroots movement."
+      },
+      "tags": [
+        "Vocabulary",
+        "Activism"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 23"
+    },
+    {
+      "id": "en-vocab-activism-k08",
+      "frage": "to alienate potential supporters",
+      "antwort": "mögliche Anhänger verprellen\n\nBlocking roads may alienate potential supporters.\n\nNote: a good argument against disruptive protest",
+      "umgekehrt": {
+        "frage": "mögliche Anhänger verprellen\n\nBlocking roads may ____ ____ ____.",
+        "antwort": "to alienate potential supporters\n\nBlocking roads may alienate potential supporters."
+      },
+      "tags": [
+        "Vocabulary",
+        "Activism"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 23"
+    },
+    {
+      "id": "en-vocab-activism-k09",
+      "frage": "the end justifies the means",
+      "antwort": "der Zweck heiligt die Mittel\n\nHe believes that the end justifies the means.\n\nNote: “end” is in the singular",
+      "umgekehrt": {
+        "frage": "der Zweck heiligt die Mittel\n\nHe believes that ____ ____ ____ ____ ____.",
+        "antwort": "the end justifies the means\n\nHe believes that the end justifies the means."
+      },
+      "tags": [
+        "Vocabulary",
+        "Activism"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 23"
+    },
+    {
+      "id": "en-vocab-activism-k10",
+      "frage": "to be complacent",
+      "antwort": "selbstzufrieden, untätig sein\n\nThe speech attacks a complacent majority.\n\nNote: noun: complacency",
+      "umgekehrt": {
+        "frage": "selbstzufrieden, untätig sein\n\nThe speech attacks a ____ majority.",
+        "antwort": "to be complacent\n\nThe speech attacks a complacent majority."
+      },
+      "tags": [
+        "Vocabulary",
+        "Activism"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 23"
+    },
+    {
+      "id": "en-vocab-activism-k11",
+      "frage": "to pay a price",
+      "antwort": "einen Preis zahlen\n\nActivists pay a high price for their courage.\n\nNote: also: a personal price, a heavy price",
+      "umgekehrt": {
+        "frage": "einen Preis zahlen\n\nActivists ____ ____ ____ ____ for their courage.",
+        "antwort": "to pay a price\n\nActivists pay a high price for their courage."
+      },
+      "tags": [
+        "Vocabulary",
+        "Activism"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 23"
+    }
+  ],
+  "aufgaben": []
+}
