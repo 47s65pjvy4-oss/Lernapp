@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 400" width="460" height="400" font-family="Arial, Helvetica, sans-serif"><rect width="460" height="400" fill="#fff"/>
+<text x="10" y="22" text-anchor="start" font-size="14" fill="#222" font-weight="bold">Push und Pull mit Hindernissen (nach Lee)</text>
+<rect x="10.0" y="44.0" width="135.0" height="176.0" fill="#fbf3e6" rx="10" stroke="#b26a00" stroke-width="1.5"/>
+<rect x="315.0" y="44.0" width="135.0" height="176.0" fill="#e3f0fb" rx="10" stroke="#1f6fb2" stroke-width="1.5"/>
+<text x="77" y="64" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">Herkunftsort</text>
+<text x="382" y="64" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">Zielort</text>
+<text x="20" y="92" text-anchor="start" font-size="16" fill="#c0392b" font-weight="bold">−</text>
+<text x="36" y="92" text-anchor="start" font-size="12.5" fill="#222">wenig Arbeit</text>
+<text x="20" y="118" text-anchor="start" font-size="16" fill="#c0392b" font-weight="bold">−</text>
+<text x="36" y="118" text-anchor="start" font-size="12.5" fill="#222">Dürre, Gewalt</text>
+<text x="20" y="144" text-anchor="start" font-size="16" fill="#2e7d32" font-weight="bold">+</text>
+<text x="36" y="144" text-anchor="start" font-size="12.5" fill="#222">Familie, Freunde</text>
+<text x="20" y="170" text-anchor="start" font-size="16" fill="#2e7d32" font-weight="bold">+</text>
+<text x="36" y="170" text-anchor="start" font-size="12.5" fill="#222">eigenes Haus</text>
+<text x="20" y="196" text-anchor="start" font-size="16" fill="#666" font-weight="bold">0</text>
+<text x="36" y="196" text-anchor="start" font-size="12.5" fill="#222">gleiche Religion</text>
+<text x="325" y="92" text-anchor="start" font-size="16" fill="#2e7d32" font-weight="bold">+</text>
+<text x="341" y="92" text-anchor="start" font-size="12.5" fill="#222">höherer Lohn</text>
+<text x="325" y="118" text-anchor="start" font-size="16" fill="#2e7d32" font-weight="bold">+</text>
+<text x="341" y="118" text-anchor="start" font-size="12.5" fill="#222">Verwandte dort</text>
+<text x="325" y="144" text-anchor="start" font-size="16" fill="#c0392b" font-weight="bold">−</text>
+<text x="341" y="144" text-anchor="start" font-size="12.5" fill="#222">teure Wohnung</text>
+<text x="325" y="170" text-anchor="start" font-size="16" fill="#c0392b" font-weight="bold">−</text>
+<text x="341" y="170" text-anchor="start" font-size="12.5" fill="#222">Diskriminierung</text>
+<text x="325" y="196" text-anchor="start" font-size="16" fill="#666" font-weight="bold">0</text>
+<text x="341" y="196" text-anchor="start" font-size="12.5" fill="#222">ähnliches Klima</text>
+<path d="M162,176 L184,118 L206,176 Z" fill="#e9e6ee" stroke="#8a8496" stroke-width="1.2" />
+<text x="184" y="192" text-anchor="middle" font-size="11" fill="#222">Kosten</text>
+<text x="184" y="205" text-anchor="middle" font-size="11" fill="#222">des Wegs</text>
+<path d="M209,176 L231,118 L253,176 Z" fill="#e9e6ee" stroke="#8a8496" stroke-width="1.2" />
+<text x="231" y="192" text-anchor="middle" font-size="11" fill="#222">Grenze,</text>
+<text x="231" y="205" text-anchor="middle" font-size="11" fill="#222">Visum</text>
+<path d="M256,176 L278,118 L300,176 Z" fill="#e9e6ee" stroke="#8a8496" stroke-width="1.2" />
+<text x="278" y="192" text-anchor="middle" font-size="11" fill="#222">Sprache,</text>
+<text x="278" y="205" text-anchor="middle" font-size="11" fill="#222">Risiko</text>
+<text x="230" y="84" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">Hindernisse</text>
+<path d="M148,150 C170,84 290,84 306,142" fill="none" stroke="#6d4bb5" stroke-width="2.5" stroke-dasharray="6 4"/>
+<line x1="300" y1="128" x2="308.317" y2="144.633" stroke="#6d4bb5" stroke-width="2"/>
+<polygon points="311,150 310.9,140.0 303.1,143.9" fill="#6d4bb5"/>
+<rect x="80.0" y="250.0" width="300.0" height="62.0" fill="#efeafa" rx="7" stroke="#6d4bb5" stroke-width="1.5"/>
+<text x="230" y="269.3" text-anchor="middle" font-size="12.5" fill="#222" font-weight="bold">Persönliche Bewertung</text>
+<text x="230" y="285.3" text-anchor="middle" font-size="12.5" fill="#222">Alter, Bildung, Geld, Information</text>
+<text x="230" y="301.3" text-anchor="middle" font-size="12.5" fill="#222">und Kontakte gewichten alle Punkte</text>
+<line x1="77" y1="220" x2="124.778" y2="247.044" stroke="#444" stroke-width="2"/>
+<polygon points="130,250 124.3,241.8 120.0,249.3" fill="#444"/>
+<line x1="382" y1="220" x2="335.197" y2="247.002" stroke="#444" stroke-width="2"/>
+<polygon points="330,250 340.0,249.3 335.6,241.7" fill="#444"/>
+<line x1="230" y1="210" x2="230" y2="244" stroke="#444" stroke-width="2"/>
+<polygon points="230,250 234.3,241.0 225.7,241.0" fill="#444"/>
+<line x1="160" y1="312" x2="124.915" y2="336.559" stroke="#444" stroke-width="2"/>
+<polygon points="120,340 129.9,338.4 124.9,331.3" fill="#444"/>
+<line x1="300" y1="312" x2="335.085" y2="336.559" stroke="#444" stroke-width="2"/>
+<polygon points="340,340 335.1,331.3 330.1,338.4" fill="#444"/>
+<text x="110" y="356" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">gehen</text>
+<text x="350" y="356" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">bleiben oder anderes Ziel</text>
+<text x="10" y="388" text-anchor="start" font-size="11" fill="#555">+ zieht an oder hält fest, − stößt ab, 0 spielt keine Rolle</text>
+</svg>

@@ -28,6 +28,7 @@ import {
   Plane,
   Pyramid,
   Recycle,
+  Route,
   Scale,
   Scissors,
   Ship,
@@ -108,6 +109,7 @@ const OPTIK: Record<string, [Sachgebiet, LucideIcon]> = {
   'ek16-demographischer-uebergang': [BEV, ChartLine],
   'ek17-altersstruktur': [BEV, Pyramid],
   'ek18-tragfaehigkeit': [BEV, Scale],
+  'ek19-migration-ursachen': [BEV, Route],
 }
 
 export function themenOptik(id: string, bereich: string): { sachgebiet: Sachgebiet; Icon: LucideIcon } {

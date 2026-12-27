@@ -1,0 +1,103 @@
+{
+  "id": "ek19-migration-ursachen",
+  "titel": "Migration: Formen und Ursachen",
+  "bereich": "Bevölkerung",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek19-migration-ursachen-k01",
+      "frage": "Zwei Nachbarn im selben Dorf sind arm, nur einer wandert aus. Wie erklärt das Push-Pull-Modell nach Lee den Unterschied?",
+      "antwort": "Beide sehen ähnliche Vor- und Nachteile, bewerten sie aber nach Alter, Familie, Geld und Information verschieden. Dazwischen liegen Hindernisse wie Kosten, Grenzen und Sprache, die nicht jeder überwinden kann. Das Modell erklärt so auch, warum viele bleiben.",
+      "bild": "erdkunde/ek19-push-pull.svg",
+      "tags": [
+        "Push-Pull-Modell",
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek19-migration-ursachen-k02",
+      "frage": "Der Lohnabstand zwischen zwei Ländern schrumpft, trotzdem wandern weiter Menschen. Was übersieht das einfache Push-Pull-Modell?",
+      "antwort": "Wer schon dort ist, hilft bei Wohnung, Arbeit und Papieren, das senkt Kosten und Risiko für die Nächsten. Solche Netzwerke halten Migration am Laufen, auch wenn der erste Anlass schwächer wird. Auch bei plötzlicher Flucht passt das Bild vom ruhigen Abwägen nicht.",
+      "tags": [
+        "Push-Pull-Modell",
+        "Grenzen",
+        "Netzwerke"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 6–7"
+    },
+    {
+      "id": "ek19-migration-ursachen-k03",
+      "frage": "Warum wandern die Ärmsten der Welt selten in ferne Länder?",
+      "antwort": "Reise, Papiere und Vermittler kosten Geld, und Kontakte im Ausland fehlen. International wandern deshalb eher junge und besser ausgebildete Menschen mit etwas Vermögen. Steigen die Einkommen in einem sehr armen Land, kann die Auswanderung darum zunächst zunehmen.",
+      "tags": [
+        "Selektive Migration",
+        "Typischer Fehler"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 7 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek19-migration-ursachen-k04",
+      "frage": "Warum wandern oft Menschen aus Ländern mit junger Bevölkerung in Länder mit alternder Bevölkerung?",
+      "antwort": "In Phase II und III kommen mehr Junge auf den Arbeitsmarkt, als Stellen entstehen. In alternden Ländern fehlen dagegen Arbeitskräfte, etwa in Pflege und Bau. Aus der Altersstruktur werden so Push- und Pull-Faktoren, wenn Lohngefälle und Einreiseregeln es zulassen.",
+      "tags": [
+        "Altersstruktur",
+        "Migration",
+        "Verbindung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 3, 6, 8"
+    },
+    {
+      "id": "ek19-migration-ursachen-k05",
+      "frage": "„Die halbe Welt ist auf Wanderschaft in den Norden.“ Was zeigen die Zahlen?",
+      "antwort": "2024 lebten rund 304 Mio. Menschen außerhalb ihres Geburtslandes, das sind nur 3,7 % der Weltbevölkerung. Viele davon blieben in ihrer Weltregion, und die Binnenmigration ist noch viel größer. Die Zahl steigt, ihr Anteil wächst aber nur langsam.",
+      "tags": [
+        "Internationale Migration",
+        "Typischer Fehler"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek19-migration-ursachen-k06",
+      "frage": "Eine Familie verlässt ihre Insel, weil das Meer den Boden versalzt. Warum gilt sie nach der Genfer Konvention meist nicht als Flüchtling?",
+      "antwort": "Die Konvention schützt Menschen, die wegen Religion, Herkunft oder politischer Überzeugung verfolgt werden. Klimaschäden sind keine Verfolgung, obwohl die Familie kaum eine Wahl hat. Das zeigt, wie fließend der Übergang zwischen freiwilliger und erzwungener Migration ist.",
+      "tags": [
+        "Flucht",
+        "Klimawandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek19-migration-ursachen-k07",
+      "frage": "Eine polnische Pflegekraft arbeitet abwechselnd drei Monate in Mainz und drei Monate zu Hause. Welcher Migrationstyp passt, und wann würde er sich ändern?",
+      "antwort": "Das ist transnationale Migration, denn sie gehört dauerhaft zu beiden Orten. Holt sie die Familie nach und bricht die Bindungen ab, wird daraus Immigration. War von Anfang an nur ein befristeter Aufenthalt mit Rückkehr geplant, spricht man von Remigration.",
+      "tags": [
+        "Migrationstypen",
+        "Anwendung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek19-migration-ursachen-k08",
+      "frage": "Familien leben über zwei Länder verteilt, mit Haus im Dorf und Arbeit in der Stadt. Warum ist die Frage „Wo sind sie integriert?“ zu einfach?",
+      "antwort": "Im translokalen Alltag fließen Geld, Wissen und Besuche ständig zwischen den Orten. Man kann im Zielland arbeiten und Freunde haben und trotzdem im Herkunftsort investieren. Voraussetzung sind billige Kommunikation, Geld und offene Grenzen, deshalb leben nicht alle Migranten so.",
+      "tags": [
+        "Translokaler Alltag",
+        "Integration"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek19-migration-ursachen-k09",
+      "frage": "Warum wanderten im 19. Jahrhundert so viele Europäer in die USA aus, und was hat das mit dem demographischen Übergang zu tun?",
+      "antwort": "In Europa sank die Sterberate, die Geburtenrate blieb noch hoch, und viele junge Menschen fanden weder Land noch Arbeit. Die USA boten beides, und Briefe der ersten Auswanderer zogen Verwandte nach. Der Übergang schuf also den Druck, Krisen und Netzwerke lösten die Wanderung aus.",
+      "tags": [
+        "Raumbeispiel",
+        "USA",
+        "Demographischer Übergang"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 8"
+    }
+  ],
+  "aufgaben": []
+}
