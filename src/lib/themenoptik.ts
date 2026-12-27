@@ -23,6 +23,7 @@ import {
   GitFork,
   Globe,
   HandCoins,
+  KeyRound,
   Layers,
   LayoutGrid,
   MapPin,
@@ -121,6 +122,7 @@ const OPTIK: Record<string, [Sachgebiet, LucideIcon]> = {
   'ek21-verstaedterung': [STL, Building2],
   'ek22-stadtentwicklung': [STL, TrainFront],
   'ek23-stadtmodelle': [STL, LayoutGrid],
+  'ek24-segregation-gentrifizierung': [STL, KeyRound],
 }
 
 export function themenOptik(id: string, bereich: string): { sachgebiet: Sachgebiet; Icon: LucideIcon } {
