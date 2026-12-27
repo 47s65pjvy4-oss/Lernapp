@@ -28,6 +28,7 @@ import {
   TreeDeciduous,
   Users,
   Wheat,
+  Wind,
   Zap,
   type LucideIcon,
 } from 'lucide-react'
@@ -79,6 +80,7 @@ const OPTIK: Record<string, [Sachgebiet, LucideIcon]> = {
   'ek4-zukunft-landwirtschaft': [RES, Sprout],
   'ek5-fossile-rohstoffe': [RES, Fuel],
   'ek6-metalle-syndrome': [RES, Pickaxe],
+  'ek7-energie': [RES, Wind],
 }
 
 export function themenOptik(id: string, bereich: string): { sachgebiet: Sachgebiet; Icon: LucideIcon } {

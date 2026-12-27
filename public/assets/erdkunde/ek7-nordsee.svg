@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 390" width="460" height="390" font-family="Arial, Helvetica, sans-serif"><rect width="460" height="390" fill="#fff"/>
+<text x="10" y="22" text-anchor="start" font-size="14" fill="#222" font-weight="bold">Offshore-Wind in der Nordsee: Interessen im Konflikt</text>
+<rect x="140" y="45" width="180" height="46" rx="7" fill="#e3f0fb" stroke="#1f6fb2" stroke-width="1.5"/>
+<text x="230.0" y="64.2" text-anchor="middle" font-size="13.5" fill="#222" font-weight="bold">Ausbau der</text>
+<text x="230.0" y="81.2" text-anchor="middle" font-size="13.5" fill="#222" font-weight="bold">Offshore-Windparks</text>
+<rect x="10" y="135" width="135" height="60" rx="7" fill="#e6f4ea" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="77.5" y="152.4" text-anchor="middle" font-size="12.5" fill="#222">mehr Strom ohne</text>
+<text x="77.5" y="169.4" text-anchor="middle" font-size="12.5" fill="#222">Brennstoff-</text>
+<text x="77.5" y="186.4" text-anchor="middle" font-size="12.5" fill="#222">importe</text>
+<rect x="162" y="135" width="136" height="60" rx="7" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+<text x="230.0" y="152.4" text-anchor="middle" font-size="12.5" fill="#222">Rammlärm,</text>
+<text x="230.0" y="169.4" text-anchor="middle" font-size="12.5" fill="#222">Verdrängung von</text>
+<text x="230.0" y="186.4" text-anchor="middle" font-size="12.5" fill="#222">Seevögeln</text>
+<rect x="315" y="135" width="135" height="60" rx="7" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+<text x="382.5" y="152.4" text-anchor="middle" font-size="12.5" fill="#222">weniger Platz</text>
+<text x="382.5" y="169.4" text-anchor="middle" font-size="12.5" fill="#222">für Fischerei und</text>
+<text x="382.5" y="186.4" text-anchor="middle" font-size="12.5" fill="#222">Schifffahrt</text>
+<rect x="10" y="235" width="135" height="60" rx="7" fill="#fff6dc" stroke="#b26a00" stroke-width="1.5"/>
+<text x="77.5" y="252.4" text-anchor="middle" font-size="12.5" fill="#222">Strom muss nach</text>
+<text x="77.5" y="269.4" text-anchor="middle" font-size="12.5" fill="#222">Süden: neue</text>
+<text x="77.5" y="286.4" text-anchor="middle" font-size="12.5" fill="#222">Trassen nötig</text>
+<rect x="162" y="235" width="288" height="60" rx="7" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<text x="306.0" y="260.9" text-anchor="middle" font-size="12.5" fill="#222">Auflagen: Schallschutz, Schutzgebiete,</text>
+<text x="306.0" y="277.9" text-anchor="middle" font-size="12.5" fill="#222">Regeln für die Nutzung des Meeres</text>
+<rect x="120" y="335" width="220" height="42" rx="7" fill="#fff6dc" stroke="#b26a00" stroke-width="1.5"/>
+<text x="230.0" y="360.7" text-anchor="middle" font-size="13.5" fill="#222">höhere Kosten, längere Planung</text>
+<polyline points="170,91 80,135" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="80.0,135.0 85.9,126.6 90.3,135.5" fill="#444"/>
+<polyline points="230,91 230,135" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="230.0,135.0 225.0,126.0 235.0,126.0" fill="#444"/>
+<polyline points="290,91 380,135" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="380.0,135.0 369.7,135.5 374.1,126.6" fill="#444"/>
+<polyline points="77,195 77,235" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="77.0,235.0 72.0,226.0 82.0,226.0" fill="#444"/>
+<polyline points="230,195 230,235" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="230.0,235.0 225.0,226.0 235.0,226.0" fill="#444"/>
+<polyline points="382,195 382,235" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="382.0,235.0 377.0,226.0 387.0,226.0" fill="#444"/>
+<polyline points="77,295 160,335" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="160.0,335.0 149.7,335.6 154.1,326.6" fill="#444"/>
+<polyline points="306,295 270,335" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="270.0,335.0 272.3,325.0 279.7,331.7" fill="#444"/>
+<polyline points="340,356 456,356 456,68 320,68" fill="none" stroke="#c0392b" stroke-width="2"/>
+<polygon points="320.0,68.0 329.0,63.0 329.0,73.0" fill="#c0392b"/>
+<text x="398" y="374" text-anchor="middle" font-size="12.5" fill="#c0392b">bremst (−)</text>
+</svg>
