@@ -21,7 +21,7 @@
 
 ## Umfang und Arbeitsweise
 
-- Höchstens 20 Karten pro Thema und etwa 165 pro Fach. Vokabelkarten extra, höchstens 25 pro Thema.
+- Höchstens 20 Karten pro Thema und etwa 205 pro Fach. Vokabelkarten extra, höchstens 25 pro Thema.
 - Aufgaben kommen in ein eigenes Thema "Aufgaben im Abiturstil" pro Baustein.
 - Noch offen: Bausteine, Pflichtthemen und Prüfungsformat, sie kommen aus meinen Unterlagen.
 - Sparsam arbeiten: nur die angegebenen Seiten lesen, keine Unteragenten, build einmal pro Thema,
@@ -136,3 +136,47 @@ Korrekturen gegenüber dem Lernzettel:
   (Proposition 187) wurden gerichtlich gestoppt und galten größtenteils nie.
 - Nicht verwendet: Zahl der Vertriebenen Ende 2025 (S. 6, nicht nachgeprüft), konstante UN-Variante (S. 1),
   Fußabdruck von Nigeria (S. 5, ohne Zahl), Beginn des Rückgangs der Arbeitskräfte in China (S. 3).
+
+## Baustein "Stadt und Land"
+
+- `bereich` ist bei allen Themen genau `Stadt und Land`. Grundlage: `Stadt_und_Land_komplett.pdf` (Buchkapitel 7).
+  Seitenangaben meinen die PDF-Seiten 1–44, sie stimmen mit den Fußzeilen überein.
+- Höchstens 10 Karten pro Unterthema, zusammen etwa 40. Schwerpunkt sind Prozesse und Modelle: Auslöser, Verstärkung,
+  Gewinner und Verlierer, Grenzen. Stadt und Land gelten als verbundenes System.
+
+| Thema | Seiten | Raumbeispiel |
+|---|---|---|
+| `ek21-verstaedterung` | 2–7 | São Paulo |
+| `ek22-stadtentwicklung` | 14–16, 23, 30–31 | Bremen (keine eigene Aufgabe) |
+| `ek23-stadtmodelle` | 17–22 | Marrakesch (keine eigene Aufgabe) |
+| `ek24-segregation-gentrifizierung` | 24–29, 33 | Chicago |
+| `ek25-laendlicher-raum` | 11–13, 30, 34 | Kreis Euskirchen |
+| `ek26-nachhaltige-stadt` | 35–44 | Stuttgart |
+| `ek-stadt-land-abituraufgaben` | alle | `a01` São Paulo, `a02` Kreis Euskirchen, `a03` Chicago, `a04` Stuttgart |
+
+- Aufgaben: vier Teilaufgaben mit 8, 20, 23 und 25 Punkten (zusammen 76). `a01` verknüpft mit "Ressourcen",
+  `a02` mit "Bevölkerung", `a03` mit "Wirtschaft". Stimmen von Beteiligten sind als fiktiv gekennzeichnet.
+- Einwohnerzahlen immer mit Bezugsraum (Stadtgebiet, Region, Agglomeration). Stand der Recherche: Dezember 2026.
+- Ergänztes Fachwissen und recherchierte Daten: `quelle` endet auf "(Fachwissen ergänzt)".
+- Fehlt im Lernzettel, deshalb kein Thema: System der zentralen Orte (Christaller) und Raumplanung, außerdem die klassischen
+  Stadtmodelle (Burgess, Hoyt, Harris/Ullman) und die Leitbilder Charta von Athen und autogerechte Stadt.
+
+Korrekturen gegenüber dem Lernzettel:
+
+- S. 4: Die Prognose von 43 Megastädten für 2030 ist überholt. Die UN zählten 2025 nach neuer, einheitlicher Abgrenzung 33
+  und erwarten 37 für 2050. Mit der alten Reihe ist das nicht vergleichbar.
+- S. 8: 12,4 und 22,0 Mio. (2021) waren Schätzungen. Der Zensus 2022 zählte in São Paulo 11,5 Mio. (Stadtgebiet) und 20,7 Mio.
+  (Metropolregion). Das Umland wuchs seit 1991 um rund 60 % (nicht 66 %), die Kernstadt um rund 19 % (nicht 29 %).
+- S. 13: Neuere Vorausberechnungen für den Kreis Euskirchen: +4,0 % (Basis 2021) und +0,9 % (Basis 2023) bis 2050.
+- S. 15: "K" kann im römischen Grundriss nicht allgemein für Kolosseum stehen, das gibt es nur in Rom.
+- S. 19: Der Maßstab im Modell der Kolonialstadt (M11) muss Meter heißen, nicht Kilometer.
+- S. 32–33: Die Planungsbehörde heißt CMAP, nicht CMPA. Der Englewood Line Trail heißt heute Englewood Nature Trail,
+  zum Baubeginn gibt es Angaben von 2026 bis nach 2027.
+- S. 36: Die Werte der 16. BImSchV sind Grenzwerte, gelten aber nur beim Bau oder wesentlichen Ausbau von Straßen und Schienen.
+- S. 37: Grenzwerte für die Luft an Straßen stehen in der 39. BImSchV, die TA Luft gilt für Anlagen. Ab 2030 gelten in der EU
+  20 µg/m³ im Jahresmittel für NO₂ und PM10.
+- S. 39: 60–80 % passt zum Energieverbrauch der Städte, nicht zu allen natürlichen Ressourcen.
+- S. 43: Die unterste Klasse der Thermalkarte muss "< 7,3" heißen, nicht "> 7,3".
+- S. 44: Neuere Werte am Neckartor: 31 (2024) und 34 µg/m³ NO₂ (2025). Die Station ist wegen Bauarbeiten umgezogen.
+- Nicht verwendet: Immobilienpreise in Altstadt-Lehel (S. 24, unplausibel niedrig für diese Lage), Einwohner im Perlflussdelta (S. 4),
+  Abflusskurven (S. 35), Projektion für Köln (S. 38, ohne Ausgangswert), Ressourcenanteil der Städte (S. 39).
