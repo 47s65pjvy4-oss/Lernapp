@@ -1,0 +1,100 @@
+{
+  "id": "en11-shakespeare",
+  "titel": "Learning from the Past: Shakespeare",
+  "bereich": "Topics",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "en11-shakespeare-k01",
+      "frage": "Why is it not quite correct to call Macbeth an Elizabethan play?",
+      "antwort": "The Elizabethan Age is the reign of Elizabeth I from 1558 to 1603. Macbeth was written around 1606 under James I, so it is strictly speaking a Jacobean play.",
+      "tags": [
+        "Key terms",
+        "Typical mistake"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 2, 35"
+    },
+    {
+      "id": "en11-shakespeare-k02",
+      "frage": "What is the difference between blank verse and prose in Shakespeare’s plays, and why does it matter?",
+      "antwort": "Blank verse is unrhymed iambic pentameter with five stresses per line and sounds dignified, so it often marks high-ranking characters. Prose has no metre and often indicates low status, comedy or madness. A change from one to the other can therefore reveal something about a character’s state.",
+      "tags": [
+        "Key terms",
+        "Language"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 36"
+    },
+    {
+      "id": "en11-shakespeare-k03",
+      "frage": "What is the difference between a soliloquy and an aside?",
+      "antwort": "In a soliloquy, a character speaks alone on stage and gives the audience direct access to his or her thoughts. An aside is a short remark to the audience, which creates complicity and dramatic irony.",
+      "tags": [
+        "Key terms",
+        "Language"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 36"
+    },
+    {
+      "id": "en11-shakespeare-k04",
+      "frage": "Signal in the text:\n“On the night they forced out the old chairman, the wind tore the company’s flag from the roof.”\n\nWhich background knowledge fits, and how could you phrase it?",
+      "antwort": "Knowledge: the Great Chain of Being, the idea that violating the order plunges both the state and nature into chaos.\n\nPhrase: “As in Shakespeare’s time, the storm mirrors the disruption of the moral order. The torn flag symbolises the loss of legitimate leadership.”",
+      "tags": [
+        "Signal in the text",
+        "Great Chain of Being"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 35, 38"
+    },
+    {
+      "id": "en11-shakespeare-k05",
+      "frage": "Signal in the text:\n“‘We shall all miss you terribly,’ said Mr Crane. He had already measured her office.”\n\nWhich background knowledge fits, and how could you phrase it?",
+      "antwort": "Knowledge: the contrast between appearance and reality (“Fair is foul, and foul is fair”, Macbeth 1.1).\n\nPhrase: “The gap between Mr Crane’s words and his actions echoes the theme of appearance and reality in Macbeth. The laconic second sentence unmasks his regret as pretence.”",
+      "tags": [
+        "Signal in the text",
+        "Appearance and reality"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 36–37"
+    },
+    {
+      "id": "en11-shakespeare-k06",
+      "frage": "Macbeth (William Shakespeare, c. 1606)\nSituation: The nobleman Macbeth murders King Duncan in order to become king himself. Out of fear of losing his power, he has further people killed and finally falls.\n\nExtract: A manager owes her promotion to a forged report. Every evening, she checks three times whether her office is locked.\n\nCompare the two: similarity, difference, insight.",
+      "antwort": "Similarity: Like Macbeth, the manager gains power by unfair means and no longer feels safe.\n\nDifference: Whereas Macbeth silences others, she turns her fear against herself.\n\nInsight: The comparison shows that power gained through wrongdoing brings no security, whether in a kingdom or in an office.",
+      "tags": [
+        "Work",
+        "Macbeth"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 36, 38 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "en11-shakespeare-k07",
+      "frage": "Comment: Which historical fact about the theatre contradicts the idea that Shakespeare is only for an educated elite?",
+      "antwort": "In Shakespeare’s time, the theatre was entertainment for all classes, from the nobility to the groundlings, who had to stand. The Globe Theatre, which opened in 1599, was therefore not an elite venue. Shakespeare was popular culture before he became compulsory reading.",
+      "tags": [
+        "Real example",
+        "Theatre"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 35"
+    },
+    {
+      "id": "en11-shakespeare-k08",
+      "frage": "Comment: Should Shakespeare still be taught at school?\n\nWhat is the strongest argument in favour? Support it with evidence.",
+      "antwort": "Timeless conflicts sharpen our judgement of today’s conflicts. In “The strangers’ case”, a speech attributed to Shakespeare, a hostile crowd is asked to show compassion towards immigrants, which could hardly be more topical. We can recognise such human patterns without ignoring the differences between then and now.",
+      "tags": [
+        "Comment",
+        "Argument",
+        "extra"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 35, 37"
+    },
+    {
+      "id": "en11-shakespeare-k09",
+      "frage": "Comment: Should Shakespeare still be taught at school?\n\nYour view: Yes, he should.\n\nWhich counterargument should you address, and how can you refute it?",
+      "antwort": "Critics argue that the difficult language puts students off and that the portrayal of women needs a lot of context. These problematic passages, however, open up debates about what has changed since then. The solution is to read selected scenes alongside new voices, not to abandon Shakespeare.",
+      "tags": [
+        "Comment",
+        "Counterargument"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 37"
+    }
+  ],
+  "aufgaben": []
+}

@@ -1,0 +1,177 @@
+{
+  "id": "en-vocab-shakespeare",
+  "titel": "Vocabulary: Shakespeare",
+  "bereich": "Vocabulary",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "en-vocab-shakespeare-k01",
+      "frage": "tragic flaw",
+      "antwort": "tragischer Charakterfehler\n\nAmbition is Macbeth’s tragic flaw.\n\nNote: also: hamartia",
+      "umgekehrt": {
+        "frage": "tragischer Charakterfehler\n\nAmbition is Macbeth’s ____ ____.",
+        "antwort": "tragic flaw\n\nAmbition is Macbeth’s tragic flaw."
+      },
+      "tags": [
+        "Vocabulary",
+        "Shakespeare"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 37"
+    },
+    {
+      "id": "en-vocab-shakespeare-k02",
+      "frage": "to usurp the throne",
+      "antwort": "den Thron an sich reißen\n\nMacbeth usurps the throne.\n\nNote: noun: usurper",
+      "umgekehrt": {
+        "frage": "den Thron an sich reißen\n\nMacbeth ____ ____ ____.",
+        "antwort": "to usurp the throne\n\nMacbeth usurps the throne."
+      },
+      "tags": [
+        "Vocabulary",
+        "Shakespeare"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 37"
+    },
+    {
+      "id": "en-vocab-shakespeare-k03",
+      "frage": "the rightful heir",
+      "antwort": "der rechtmäßige Erbe\n\nMalcolm is the rightful heir.\n\nNote: silent h: an heir (Malcolm: King Duncan’s son in Macbeth)",
+      "umgekehrt": {
+        "frage": "der rechtmäßige Erbe\n\nMalcolm is ____ ____ ____.",
+        "antwort": "the rightful heir\n\nMalcolm is the rightful heir."
+      },
+      "tags": [
+        "Vocabulary",
+        "Shakespeare"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 37"
+    },
+    {
+      "id": "en-vocab-shakespeare-k04",
+      "frage": "to restore order",
+      "antwort": "die Ordnung wiederherstellen\n\nOrder is restored at the end of the play.\n\nNote: typical of the end of a tragedy",
+      "umgekehrt": {
+        "frage": "die Ordnung wiederherstellen\n\n____ ____ ____ at the end of the play.",
+        "antwort": "to restore order\n\nOrder is restored at the end of the play."
+      },
+      "tags": [
+        "Vocabulary",
+        "Shakespeare"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 37"
+    },
+    {
+      "id": "en-vocab-shakespeare-k05",
+      "frage": "appearance and reality",
+      "antwort": "Schein und Sein\n\nThe play explores the gap between appearance and reality.\n\nNote: not “seem and be”",
+      "umgekehrt": {
+        "frage": "Schein und Sein\n\nThe play explores the gap between ____ ____ ____.",
+        "antwort": "appearance and reality\n\nThe play explores the gap between appearance and reality."
+      },
+      "tags": [
+        "Vocabulary",
+        "Shakespeare"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 37"
+    },
+    {
+      "id": "en-vocab-shakespeare-k06",
+      "frage": "to be consumed by guilt",
+      "antwort": "von Schuld zerfressen sein\n\nLady Macbeth is consumed by guilt.\n\nNote: also: by ambition, by jealousy",
+      "umgekehrt": {
+        "frage": "von Schuld zerfressen sein\n\nLady Macbeth ____ ____ ____ ____.",
+        "antwort": "to be consumed by guilt\n\nLady Macbeth is consumed by guilt."
+      },
+      "tags": [
+        "Vocabulary",
+        "Shakespeare"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 37"
+    },
+    {
+      "id": "en-vocab-shakespeare-k07",
+      "frage": "to deceive",
+      "antwort": "täuschen\n\nThe impostor deceives everyone around him.\n\nNote: nouns: deceit, deception",
+      "umgekehrt": {
+        "frage": "täuschen\n\nThe impostor ____ everyone around him.",
+        "antwort": "to deceive\n\nThe impostor deceives everyone around him."
+      },
+      "tags": [
+        "Vocabulary",
+        "Shakespeare"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 37"
+    },
+    {
+      "id": "en-vocab-shakespeare-k08",
+      "frage": "downfall",
+      "antwort": "Untergang\n\nHis pride leads to his downfall.\n\nNote: often used with lead to, bring about",
+      "umgekehrt": {
+        "frage": "Untergang\n\nHis pride leads to his ____.",
+        "antwort": "downfall\n\nHis pride leads to his downfall."
+      },
+      "tags": [
+        "Vocabulary",
+        "Shakespeare"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 37"
+    },
+    {
+      "id": "en-vocab-shakespeare-k09",
+      "frage": "timeless",
+      "antwort": "zeitlos\n\nThe conflict is timeless.\n\nNote: always give reasons for this claim",
+      "umgekehrt": {
+        "frage": "zeitlos\n\nThe conflict is ____.",
+        "antwort": "timeless\n\nThe conflict is timeless."
+      },
+      "tags": [
+        "Vocabulary",
+        "Shakespeare"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 37"
+    },
+    {
+      "id": "en-vocab-shakespeare-k10",
+      "frage": "to hold a mirror up to",
+      "antwort": "einen Spiegel vorhalten\n\nThe play holds a mirror up to society.\n\nNote: goes back to a famous line by Shakespeare",
+      "umgekehrt": {
+        "frage": "einen Spiegel vorhalten\n\nThe play ____ ____ ____ ____ ____ society.",
+        "antwort": "to hold a mirror up to\n\nThe play holds a mirror up to society."
+      },
+      "tags": [
+        "Vocabulary",
+        "Shakespeare"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 37"
+    },
+    {
+      "id": "en-vocab-shakespeare-k11",
+      "frage": "to repeat the mistakes of the past",
+      "antwort": "die Fehler der Vergangenheit wiederholen\n\nWe risk repeating the mistakes of the past.\n\nNote: structure: to risk doing sth.",
+      "umgekehrt": {
+        "frage": "die Fehler der Vergangenheit wiederholen\n\nWe risk ____ ____ ____ ____ ____ ____.",
+        "antwort": "to repeat the mistakes of the past\n\nWe risk repeating the mistakes of the past."
+      },
+      "tags": [
+        "Vocabulary",
+        "Shakespeare"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 37"
+    },
+    {
+      "id": "en-vocab-shakespeare-k12",
+      "frage": "hindsight",
+      "antwort": "Rückblick, nachträgliche Einsicht\n\nWith hindsight, the warning signs were obvious.\n\nNote: with hindsight or in hindsight",
+      "umgekehrt": {
+        "frage": "Rückblick, nachträgliche Einsicht\n\nWith ____, the warning signs were obvious.",
+        "antwort": "hindsight\n\nWith hindsight, the warning signs were obvious."
+      },
+      "tags": [
+        "Vocabulary",
+        "Shakespeare"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 37"
+    }
+  ],
+  "aufgaben": []
+}

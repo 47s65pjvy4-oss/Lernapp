@@ -1,0 +1,99 @@
+{
+  "id": "en8-us-political-system",
+  "titel": "US Political System",
+  "bereich": "Topics",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "en8-us-political-system-k01",
+      "frage": "What is the difference between the separation of powers and checks and balances?",
+      "antwort": "The separation of powers divides the state into a legislative branch (Congress), an executive branch (the President) and a judicial branch (the Supreme Court). Checks and balances means that each branch also controls the others: the President can veto bills, for example, and the Supreme Court can strike down laws.",
+      "tags": [
+        "Key terms"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 25"
+    },
+    {
+      "id": "en8-us-political-system-k02",
+      "frage": "How do the House of Representatives and the Senate differ?",
+      "antwort": "The House has 435 seats, which are based on population, and its members serve two-year terms. The Senate has 100 seats, two per state, with six-year terms. Small states therefore carry far more weight in the Senate.",
+      "tags": [
+        "Key terms",
+        "Congress"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 25"
+    },
+    {
+      "id": "en8-us-political-system-k03",
+      "frage": "How can a US presidential candidate win with fewer votes nationwide?",
+      "antwort": "The President is chosen by the Electoral College, where 270 of 538 electors are needed to win. In almost every state, the winner takes all the electors, no matter how narrow the result is. This is why candidates with fewer votes nationwide won in 2000 and 2016.",
+      "tags": [
+        "Key terms",
+        "Electoral College"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 25"
+    },
+    {
+      "id": "en8-us-political-system-k04",
+      "frage": "Signal in the text:\n“‘We, the people of this valley,’ she began, ‘have been patient for long enough.’”\n\nWhich background knowledge fits, and how could you phrase it?",
+      "antwort": "Knowledge: the Preamble to the US Constitution (“We the people”).\n\nPhrase: “The allusion to the Constitution lends the speech historical weight. It presents a local demand as the continuation of a founding promise.”",
+      "tags": [
+        "Signal in the text",
+        "Allusion"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 27–28"
+    },
+    {
+      "id": "en8-us-political-system-k05",
+      "frage": "Signal in the text:\n“‘My grandmother cleaned offices like this one,’ said the candidate. ‘Tonight, I am asking you for the key.’”\n\nWhich background knowledge fits, and how could you phrase it?",
+      "antwort": "Knowledge: the American Dream.\n\nPhrase: “By contrasting her grandmother’s work with her own ambition, the speaker appeals to a belief shared across party lines: that hard work leads to success. The ‘key’ symbolises both opportunity and political power.”",
+      "tags": [
+        "Signal in the text",
+        "American Dream"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 27"
+    },
+    {
+      "id": "en8-us-political-system-k06",
+      "frage": "“Franchise” (Isaac Asimov, 1955)\nSituation: The computer Multivac chooses a single citizen, Norman Muller. It asks him questions and calculates the result of the entire election from his answers.\n\nExtract: In a state that one party has won for decades, a man puts his ballot into the box without having looked at it.\n\nCompare the two: similarity, difference, insight.",
+      "antwort": "Similarity: Like Norman Muller, the man takes part in an election without having a say.\n\nDifference: Norman is treated as the most important man in the country, whereas nobody seems to need this voter.\n\nInsight: In both cases, the ritual of democracy survives while its meaning is lost.",
+      "tags": [
+        "Work",
+        "Franchise"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 26–28 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "en8-us-political-system-k07",
+      "frage": "Comment: How can the 2026 midterm elections illustrate checks and balances?",
+      "antwort": "In the midterms of 3 November 2026, the Democrats won the House by 260 to 175 and the Senate by 56 to 44, including two independents (Congress Countdown). Since the President at the time, Donald Trump, was a Republican, the new Congress convening in January 2027 meant a divided government. A veto can only be overridden by two thirds of both chambers, so neither side can simply push its laws through against the other.",
+      "tags": [
+        "Real example",
+        "Divided government",
+        "extra"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 26"
+    },
+    {
+      "id": "en8-us-political-system-k08",
+      "frage": "Comment: Should the Electoral College be abolished?\n\nWhat is the strongest argument in favour of abolishing it? Support it with evidence.",
+      "antwort": "In a democracy, every vote should count equally. In 2000 and 2016, however, the candidate with fewer votes nationwide became President. Winning without a majority weakens the legitimacy of the office, and campaigns focus on a few swing states.",
+      "tags": [
+        "Comment",
+        "Argument"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 25–26"
+    },
+    {
+      "id": "en8-us-political-system-k09",
+      "frage": "Comment: Should the Electoral College be abolished?\n\nYour view: Yes, it should be abolished.\n\nWhich counterargument should you address, and how can you refute it?",
+      "antwort": "Supporters of the Electoral College argue that it protects the influence of small states and forces candidates to seek support in several regions. Small states, however, are already protected by the Senate, where each state has two seats regardless of its population. It must be admitted, though, that the system is part of the federal compromise and very hard to change.",
+      "tags": [
+        "Comment",
+        "Counterargument"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 25–26"
+    }
+  ],
+  "aufgaben": []
+}

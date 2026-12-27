@@ -1,0 +1,249 @@
+{
+  "id": "en-exam-skills",
+  "titel": "Exam Skills",
+  "bereich": "Exam Practice",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "en-exam-skills-k01",
+      "frage": "Background knowledge in the exam: what is the three-question test?",
+      "antwort": "Only include background knowledge if you can answer “yes” to all three questions. Is there a specific signal in the text that it connects to? Does it help the reader understand the passage better, and does it fit into one or two sentences before you return to the text?",
+      "tags": [
+        "Three-question test"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 2"
+    },
+    {
+      "id": "en-exam-skills-k02",
+      "frage": "What different roles does background knowledge play in the analysis and in the comment?",
+      "antwort": "In the analysis, it only supports an interpretation that you have already backed up with evidence from the text. In the comment, it is your evidence. This is why a current figure is helpful in the comment but usually distracting in the analysis.",
+      "tags": [
+        "Background knowledge"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 2"
+    },
+    {
+      "id": "en-exam-skills-k03",
+      "frage": "What is the comparison formula, and which part makes a comparison valuable?",
+      "antwort": "The formula is similarity, difference, insight. It is the difference that makes a comparison valuable, because it shows what is special about the text at hand.",
+      "tags": [
+        "Comparison formula"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 3"
+    },
+    {
+      "id": "en-exam-skills-k04",
+      "frage": "The task is: “Analyse the way the protagonist is characterised.” How many comparisons with other works should you include?",
+      "antwort": "One comparison at most, because the task clearly focuses on the text alone. It usually belongs at the end of a paragraph or in the conclusion.",
+      "tags": [
+        "Comparison formula",
+        "Typical mistake"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 3"
+    },
+    {
+      "id": "en-exam-skills-k05",
+      "frage": "Helpful or distracting? An analysis of a speech contains (a) the history of the civil rights movement since 1619, (b) a historical term that explains an allusion.",
+      "antwort": "(b) is helpful, because it starts from a signal in the text and explains it. (a) is distracting, because it replaces the analysis with a history lesson. Background knowledge is a tool, not a topic.",
+      "tags": [
+        "Helpful or distracting"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 2"
+    },
+    {
+      "id": "en-exam-skills-k06",
+      "frage": "Which phrases introduce a parallel?",
+      "antwort": "“Much like …, the protagonist …”, “This is reminiscent of …” or “A striking parallel can be drawn to …”",
+      "tags": [
+        "Phrases"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 3"
+    },
+    {
+      "id": "en-exam-skills-k07",
+      "frage": "Which phrases introduce a contrast?",
+      "antwort": "“Unlike …, however, …” or “Whereas … rebels, … merely …”",
+      "tags": [
+        "Phrases"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 3"
+    },
+    {
+      "id": "en-exam-skills-k08",
+      "frage": "How can you phrase (a) an allusion and (b) the historical or social context of a passage?",
+      "antwort": "(a) “The phrase alludes to …” or “This echoes …”\n(b) “Read against the background of …, the scene …” or “This must be seen in the context of …”",
+      "tags": [
+        "Phrases"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 3"
+    },
+    {
+      "id": "en-exam-skills-k09",
+      "frage": "Which phrases introduce evidence in a comment?",
+      "antwort": "“A case in point is …”, “This is borne out by …” or “Recent developments seem to confirm this: …”",
+      "tags": [
+        "Phrases"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 3"
+    },
+    {
+      "id": "en-exam-skills-k10",
+      "frage": "After a comparison, which phrase leads back to the text, and why do you need it?",
+      "antwort": "“In the extract at hand, this means that …” The phrase makes sure that the comparison ends with an insight into the text instead of standing on its own.",
+      "tags": [
+        "Phrases"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 3"
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "en-exam-skills-a01",
+      "titel": "Analysis: turn a list of similarities into a comparison",
+      "aufgabe": "Extract (invented): “When the lift doors opened, Mr Bell straightened his tie, although the corridor was empty. There was always a camera somewhere.”\n\nA student compares Mr Bell to Norman Muller. All you need to know: in Isaac Asimov’s short story “Franchise”, a computer chooses Norman as the only voter in the country. He is nervous at first and proud in the end.\n\nWeak paragraph:\n“Mr Bell is like Norman Muller in ‘Franchise’. Both live in a world with a lot of technology. Both are controlled. ‘Franchise’ was written by Isaac Asimov in 1955 and it is about a computer which chooses one voter. So the two characters are very similar.”\n\nImprove the paragraph. Use the comparison formula (similarity, difference, insight) and begin and end with the extract.",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "Find the weaknesses",
+          "inhalt": "• There is no evidence from the extract. • The similarity (“a lot of technology”) is so general that it fits almost any science fiction text. • The plot summary does not help the reader. • The difference and the insight are missing, so the comparison leads nowhere."
+        },
+        {
+          "titel": "Improved paragraph",
+          "inhalt": "Mr Bell “straightened his tie, although the corridor was empty”, which shows that he behaves as if he were being watched at all times. Much like Norman Muller in Asimov’s “Franchise”, he adapts to a system that he cannot influence. Unlike Norman, however, who is proud of the state’s attention in the end, Mr Bell merely seems to fear it. In the extract at hand, this means that control no longer needs a reward: the mere possibility of a camera is enough."
+        },
+        {
+          "titel": "Change 1: start with the text",
+          "inhalt": "The first sentence now contains a quotation and an interpretation. The comparison only supports what has already been shown."
+        },
+        {
+          "titel": "Change 2: one precise similarity",
+          "inhalt": "“A lot of technology” becomes “adapts to a system that he cannot influence”. One trait is compared, not two whole stories. The year and the plot summary are left out."
+        },
+        {
+          "titel": "Change 3: difference and insight",
+          "inhalt": "“Unlike Norman, however” introduces the difference (pride and fear). “In the extract at hand, this means that” leads to the insight. The empty final sentence (“very similar”) is no longer needed."
+        },
+        {
+          "titel": "Sprachhinweis",
+          "inhalt": "„like“ allein klingt schnell umgangssprachlich und ungenau. Besser: „much like“ am Satzanfang oder „resembles“. Nach „Unlike Norman“ folgt ein Komma."
+        }
+      ],
+      "ergebnis": "Similarity, difference, insight: a comparison is only worth including if it tells us something new about the extract.",
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 2–3 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "en-exam-skills-a02",
+      "titel": "Analysis: cut background knowledge that does not help",
+      "aufgabe": "Extract (invented, from a speech by a mayor): “We, the people of Millbrook, did not build this library to watch it close.”\n\nWeak paragraph:\n“The mayor says ‘We, the people’. This is from the American Constitution. The USA has three branches: Congress, the President and the Supreme Court. Congress has 435 seats in the House and 100 in the Senate. The Bill of Rights is from 1791. The mayor knows a lot about history.”\n\nImprove the paragraph. Apply the three-question test to every piece of background knowledge first.",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "Apply the three-question test",
+          "inhalt": "• “We, the people”: yes to all three questions. There is a signal in the text, the allusion explains the effect, and one sentence is enough. • Three branches, number of seats, Bill of Rights: no signal in the text, no help for the reader. These facts have to go."
+        },
+        {
+          "titel": "Improved paragraph",
+          "inhalt": "The mayor opens with the words “We, the people of Millbrook”, which allude to the Preamble to the US Constitution. The allusion turns the closure of a local library into a question of democratic principle. At the same time, the pronoun “We” unites the speaker with the audience and presents the library as something that belongs to everyone. The mayor thus makes resistance appear to be a civic duty."
+        },
+        {
+          "titel": "Change 1: precise verb instead of “says”",
+          "inhalt": "“Allude to” names the device. It shows that you have recognised the quotation and are not just repeating the text."
+        },
+        {
+          "titel": "Change 2: effect instead of facts",
+          "inhalt": "Three facts about the political system have been replaced by one sentence on the effect of the allusion. The knowledge remains visible, but it serves the interpretation."
+        },
+        {
+          "titel": "Change 3: conclusion about the intention",
+          "inhalt": "“The mayor knows a lot about history” is a guess about the person. The new final sentence describes the intention of the speech instead."
+        },
+        {
+          "titel": "Sprachhinweis",
+          "inhalt": "„This is from …“ besser durch „This alludes to …“ ersetzen. „The USA“ steht mit einem Verb im Singular: „The USA has …“ war also richtig."
+        }
+      ],
+      "ergebnis": "One allusion that is explained well is worth more than five correct facts.",
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 2–3, 27–28"
+    },
+    {
+      "id": "en-exam-skills-a03",
+      "titel": "Comment: from claim to complete argument (artificial intelligence)",
+      "aufgabe": "Question: Should artificial intelligence be allowed to mark exams?\n\nWeak paragraph:\n“In my opinion, AI should not mark exams. It is unfair and I think it is also dangerous. Many people have informations about this. Teachers are better. So AI is not good.”\n\nImprove the paragraph. Develop one argument in four steps: claim, reason, example, link back to the question.",
+      "schwierigkeit": 2,
+      "schritte": [
+        {
+          "titel": "Find the weaknesses",
+          "inhalt": "• There are four claims (unfair, dangerous, many people, teachers are better) but not a single reason. • No example makes the claims concrete. • The final sentence judges AI in general and not the question about exams."
+        },
+        {
+          "titel": "Improved paragraph: claim and reason",
+          "inhalt": "Artificial intelligence should not be allowed to mark exams on its own, because it may treat pupils unfairly while appearing neutral. An AI system learns from data, and if this data is biased, its results will be biased as well."
+        },
+        {
+          "titel": "Improved paragraph: example and link",
+          "inhalt": "A program that has been trained on essays by native speakers, for instance, might mark down an original idea simply because it is expressed in an unusual way. A teacher can recognise such a case and can be held accountable for the mark. AI may therefore help to prepare the marking of exams, but the final decision must remain with a human being."
+        },
+        {
+          "titel": "Change 1: one claim instead of four",
+          "inhalt": "The paragraph now develops only “unfair”. The other points could become separate paragraphs. One developed argument is more convincing than four statements."
+        },
+        {
+          "titel": "Change 2: a reason and an example",
+          "inhalt": "“Because” forces you to give a reason (algorithmic bias). “For instance” introduces a concrete case that proves the reason. Mark invented cases as a possibility with “might”."
+        },
+        {
+          "titel": "Change 3: link back to the question",
+          "inhalt": "The final sentence takes up the key words “mark exams” and gives a differentiated answer. “AI is not good” would have missed the question."
+        },
+        {
+          "titel": "Sprachhinweis",
+          "inhalt": "„Informations“ gibt es nicht: „information“ ist unzählbar („some information“, „a piece of information“). „In my opinion“ und „I think“ zusammen sind doppelt, meist reicht die Behauptung selbst."
+        }
+      ],
+      "ergebnis": "Claim (what?), reason (why?), example (for instance?), link (so what does this mean for the question?).",
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 2–3, 32–34 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "en-exam-skills-a04",
+      "titel": "Comment: refute a counterargument (protest)",
+      "aufgabe": "Question: Should pupils be allowed to miss lessons in order to protest?\n\nWeak paragraph:\n“Some people say pupils should stay at school. But this is wrong. For example, the suffragettes in Britain protested too. They had the motto ‘Deeds not words’. Protest is a very actual topic. Everybody should protest.”\n\nImprove the paragraph. State the counterargument fairly, refute it with a reason and an example, and return to the question.",
+      "schwierigkeit": 3,
+      "schritte": [
+        {
+          "titel": "Find the weaknesses",
+          "inhalt": "• The counterargument has no reason, so it sounds foolish. • “This is wrong” is not a refutation. • The example is not explained: what do the suffragettes have to do with missing lessons? • The final sentence goes much further than the question."
+        },
+        {
+          "titel": "Improved paragraph: counterargument and reason",
+          "inhalt": "Opponents rightly point out that compulsory education applies to everyone and that missed lessons mainly harm the pupils themselves. However, this is precisely what gives the protest its force: those who accept a disadvantage show that they are serious."
+        },
+        {
+          "titel": "Improved paragraph: example and link",
+          "inhalt": "A case in point is the suffragettes, who turned to action because words had been ignored: their motto was “Deeds not words”, and some of them even went on hunger strike. A missed lesson is a far smaller price, but it follows the same logic. Pupils should therefore be allowed to miss individual lessons for a protest, provided that they catch up on the work."
+        },
+        {
+          "titel": "Change 1: a fair counterargument",
+          "inhalt": "“Rightly point out” concedes that the other side has a point. A strong counterargument makes your refutation more convincing."
+        },
+        {
+          "titel": "Change 2: refutation with a reason",
+          "inhalt": "“However, this is precisely what …” picks up the objection and turns it round instead of simply rejecting it."
+        },
+        {
+          "titel": "Change 3: explain the example",
+          "inhalt": "The example now states the similarity (accepting a disadvantage) and the difference (“a far smaller price”). The comparison formula also works in a comment."
+        },
+        {
+          "titel": "Change 4: link and limit",
+          "inhalt": "The final sentence answers exactly the question that was asked. “Provided that” sets a condition and makes the position more differentiated."
+        },
+        {
+          "titel": "Sprachhinweis",
+          "inhalt": "„Actual“ heißt „tatsächlich“. Für „aktuell“: „current“ oder „topical“."
+        }
+      ],
+      "ergebnis": "Counterargument with a reason, refutation, explained example, precise answer to the question.",
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 2–3, 22–24 (Fachwissen ergänzt)"
+    }
+  ]
+}

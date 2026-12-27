@@ -1,0 +1,163 @@
+{
+  "id": "en-vocab-black-lives-matter",
+  "titel": "Vocabulary: Black Lives Matter",
+  "bereich": "Vocabulary",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "en-vocab-black-lives-matter-k01",
+      "frage": "systemic / institutional racism",
+      "antwort": "struktureller Rassismus\n\nThe author argues that racism is systemic rather than individual.\n\nNote: not “systematic” (= done according to a plan)",
+      "umgekehrt": {
+        "frage": "struktureller Rassismus\n\nThe author argues that ____ ____ ____ rather than individual.",
+        "antwort": "systemic / institutional racism\n\nThe author argues that racism is systemic rather than individual."
+      },
+      "tags": [
+        "Vocabulary",
+        "Black Lives Matter"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 11–12"
+    },
+    {
+      "id": "en-vocab-black-lives-matter-k02",
+      "frage": "racial profiling",
+      "antwort": "Kontrollen nach Hautfarbe\n\nHe becomes a victim of racial profiling.\n\nNote: verb: to be racially profiled",
+      "umgekehrt": {
+        "frage": "Kontrollen nach Hautfarbe\n\nHe becomes a victim of ____ ____.",
+        "antwort": "racial profiling\n\nHe becomes a victim of racial profiling."
+      },
+      "tags": [
+        "Vocabulary",
+        "Black Lives Matter"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 11–12"
+    },
+    {
+      "id": "en-vocab-black-lives-matter-k03",
+      "frage": "police brutality",
+      "antwort": "Polizeigewalt\n\nThe video sparked outrage over police brutality.\n\nNote: also: acts of police brutality",
+      "umgekehrt": {
+        "frage": "Polizeigewalt\n\nThe video sparked outrage over ____ ____.",
+        "antwort": "police brutality\n\nThe video sparked outrage over police brutality."
+      },
+      "tags": [
+        "Vocabulary",
+        "Black Lives Matter"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 11–12"
+    },
+    {
+      "id": "en-vocab-black-lives-matter-k04",
+      "frage": "to hold sb. accountable",
+      "antwort": "jemanden zur Rechenschaft ziehen\n\nOfficers must be held accountable for their actions.\n\nNote: a key term for the comment",
+      "umgekehrt": {
+        "frage": "jemanden zur Rechenschaft ziehen\n\nOfficers must be ____ ____ for their actions.",
+        "antwort": "to hold sb. accountable\n\nOfficers must be held accountable for their actions."
+      },
+      "tags": [
+        "Vocabulary",
+        "Black Lives Matter"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 11–12"
+    },
+    {
+      "id": "en-vocab-black-lives-matter-k05",
+      "frage": "to spark outrage",
+      "antwort": "Empörung auslösen\n\nThe verdict sparked outrage across the country.\n\nNote: you can also spark protests or a debate",
+      "umgekehrt": {
+        "frage": "Empörung auslösen\n\nThe verdict ____ ____ across the country.",
+        "antwort": "to spark outrage\n\nThe verdict sparked outrage across the country."
+      },
+      "tags": [
+        "Vocabulary",
+        "Black Lives Matter"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 11–12"
+    },
+    {
+      "id": "en-vocab-black-lives-matter-k06",
+      "frage": "to speak out against",
+      "antwort": "sich aussprechen gegen\n\nStarr finds the courage to speak out against injustice.\n\nNote: describes a character’s development (Starr: The Hate U Give)",
+      "umgekehrt": {
+        "frage": "sich aussprechen gegen\n\nStarr finds the courage to ____ ____ ____ injustice.",
+        "antwort": "to speak out against\n\nStarr finds the courage to speak out against injustice."
+      },
+      "tags": [
+        "Vocabulary",
+        "Black Lives Matter"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 11–12"
+    },
+    {
+      "id": "en-vocab-black-lives-matter-k07",
+      "frage": "deep-seated / deep-rooted",
+      "antwort": "tief verwurzelt\n\nThe incident reveals deep-seated prejudice.\n\nNote: collocates with prejudice, fear",
+      "umgekehrt": {
+        "frage": "tief verwurzelt\n\nThe incident reveals ____ prejudice.",
+        "antwort": "deep-seated / deep-rooted\n\nThe incident reveals deep-seated prejudice."
+      },
+      "tags": [
+        "Vocabulary",
+        "Black Lives Matter"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 11–12"
+    },
+    {
+      "id": "en-vocab-black-lives-matter-k08",
+      "frage": "to acquit sb. of",
+      "antwort": "jemanden freisprechen von\n\nThe officer was acquitted of all charges.\n\nNote: opposite: to convict sb. of",
+      "umgekehrt": {
+        "frage": "jemanden freisprechen von\n\nThe officer ____ ____ ____ all charges.",
+        "antwort": "to acquit sb. of\n\nThe officer was acquitted of all charges."
+      },
+      "tags": [
+        "Vocabulary",
+        "Black Lives Matter"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 11–12"
+    },
+    {
+      "id": "en-vocab-black-lives-matter-k09",
+      "frage": "to turn a blind eye to",
+      "antwort": "die Augen verschließen vor\n\nSociety has long turned a blind eye to this problem.\n\nNote: idiomatic",
+      "umgekehrt": {
+        "frage": "die Augen verschließen vor\n\nSociety has long ____ ____ ____ ____ ____ this problem.",
+        "antwort": "to turn a blind eye to\n\nSociety has long turned a blind eye to this problem."
+      },
+      "tags": [
+        "Vocabulary",
+        "Black Lives Matter"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 11–12"
+    },
+    {
+      "id": "en-vocab-black-lives-matter-k10",
+      "frage": "disproportionately affected",
+      "antwort": "überproportional betroffen\n\nBlack communities are disproportionately affected.\n\nNote: precise when you use data",
+      "umgekehrt": {
+        "frage": "überproportional betroffen\n\nBlack communities are ____ ____.",
+        "antwort": "disproportionately affected\n\nBlack communities are disproportionately affected."
+      },
+      "tags": [
+        "Vocabulary",
+        "Black Lives Matter"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 11–12"
+    },
+    {
+      "id": "en-vocab-black-lives-matter-k11",
+      "frage": "to give voice to",
+      "antwort": "eine Stimme geben, zum Ausdruck bringen\n\nThe poem gives voice to collective grief.\n\nNote: useful to describe the intention of a text",
+      "umgekehrt": {
+        "frage": "eine Stimme geben, zum Ausdruck bringen\n\nThe poem ____ ____ ____ collective grief.",
+        "antwort": "to give voice to\n\nThe poem gives voice to collective grief."
+      },
+      "tags": [
+        "Vocabulary",
+        "Black Lives Matter"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 11–12"
+    }
+  ],
+  "aufgaben": []
+}

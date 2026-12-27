@@ -1,0 +1,96 @@
+{
+  "id": "en4-migration",
+  "titel": "Migration",
+  "bereich": "Topics",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "en4-migration-k01",
+      "frage": "Migrant, refugee, asylum seeker: how do the three terms differ?",
+      "antwort": "“Migrant” is the umbrella term. A refugee flees persecution or war and is protected by the 1951 Refugee Convention, while an asylum seeker’s application is still pending.",
+      "tags": [
+        "Key terms"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 13"
+    },
+    {
+      "id": "en4-migration-k02",
+      "frage": "What is the difference between integration and assimilation?",
+      "antwort": "Integration means taking part in a society while keeping one’s own character, whereas assimilation means being absorbed into the majority. The distinction helps you to examine who has to adapt to whom in a text.",
+      "tags": [
+        "Key terms"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 13"
+    },
+    {
+      "id": "en4-migration-k03",
+      "frage": "What is the difference between push factors and pull factors?",
+      "antwort": "Push factors such as war, persecution, poverty or climate change drive people away from their home. Pull factors such as jobs, safety, education or family attract them to a particular country.",
+      "tags": [
+        "Key terms"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 13"
+    },
+    {
+      "id": "en4-migration-k04",
+      "frage": "Signal in the text:\n“‘They are pouring in,’ the councillor warned, ‘and our little town is about to drown.’”\n\nWhich background knowledge fits, and how could you phrase it?",
+      "antwort": "Knowledge: dehumanisation through metaphors.\n\nPhrase: “The water metaphors present people as a natural disaster. They dehumanise the newcomers and make rejection appear to be self-defence.”",
+      "tags": [
+        "Signal in the text",
+        "Metaphor"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 14–15"
+    },
+    {
+      "id": "en4-migration-k05",
+      "frage": "Signal in the text:\n“‘In this house we speak our language,’ said her mother. ‘Which one is ours?’ asked Leila, in English.”\n\nWhich background knowledge fits, and how could you phrase it?",
+      "antwort": "Knowledge: the generational conflict in immigrant families.\n\nPhrase: “The quarrel reflects a conflict typical of second-generation immigrants. While the mother wants to preserve her culture, Leila’s question reveals that she is caught between two worlds.”",
+      "tags": [
+        "Signal in the text",
+        "Second generation"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 13, 15"
+    },
+    {
+      "id": "en4-migration-k06",
+      "frage": "“The strangers’ case” (speech attributed to Shakespeare, from the play Sir Thomas More)\nSituation: A London crowd wants to drive out foreigners. Thomas More asks the rioters to imagine that they themselves had been banished and were looking for shelter abroad.\n\nExtract: A mayor faces an angry crowd outside a hostel for asylum seekers. She calmly lists costs, rules and dates.\n\nCompare the two: similarity, difference, insight.",
+      "antwort": "Similarity: Like More, the mayor addresses a hostile crowd in order to protect strangers.\n\nDifference: Whereas More reverses the roles and appeals to compassion, she relies on facts alone.\n\nInsight: The comparison suggests that figures can inform people but do not make them see newcomers as fellow human beings.",
+      "tags": [
+        "Work",
+        "The strangers’ case"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 35 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "en4-migration-k07",
+      "frage": "Comment: Which figures show the scale of forced displacement, and what do they reveal?",
+      "antwort": "At the end of 2025, there were 41.6 million refugees worldwide and 68.7 million people displaced within their own countries (UNHCR, June 2026). More people had thus fled within their own country than across a border. This puts the impression into perspective that most displaced people head for rich countries.",
+      "tags": [
+        "Real example",
+        "Data"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 13"
+    },
+    {
+      "id": "en4-migration-k08",
+      "frage": "Comment: Should rich countries accept more migrants?\n\nWhat is the strongest argument in favour? Support it with evidence.",
+      "antwort": "Rich countries have humanitarian and legal obligations towards refugees, who are protected by the 1951 Refugee Convention. In addition, ageing societies need workers, for example in care homes and hospitals. Refugees and labour migrants must be kept apart here, because protection does not depend on usefulness.",
+      "tags": [
+        "Comment",
+        "Argument"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 13–15"
+    },
+    {
+      "id": "en4-migration-k09",
+      "frage": "Comment: Should rich countries accept more migrants?\n\nYour view: Yes, provided that migration is managed.\n\nWhich counterargument should you address, and how can you refute it?",
+      "antwort": "Opponents point out that housing, schools and public services have limited capacity. This concern is legitimate, yet it calls for planning rather than closed doors. Labour migration can be organised according to demand, whereas refugees are entitled to protection.",
+      "tags": [
+        "Comment",
+        "Counterargument"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 14–15"
+    }
+  ],
+  "aufgaben": []
+}

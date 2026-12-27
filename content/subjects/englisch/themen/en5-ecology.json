@@ -1,0 +1,87 @@
+{
+  "id": "en5-ecology",
+  "titel": "Ecology",
+  "bereich": "Topics",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "en5-ecology-k01",
+      "frage": "What is the difference between anthropocentrism and ecocentrism?",
+      "antwort": "From an anthropocentric point of view, nature matters because it is useful to humans. From an ecocentric point of view, it has a value of its own. The two terms allow you to classify a character’s attitude to nature.",
+      "tags": [
+        "Key terms"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 16"
+    },
+    {
+      "id": "en5-ecology-k02",
+      "frage": "How can you tell sustainability from greenwashing?",
+      "antwort": "Sustainability means meeting today’s needs without putting the future of others at risk. Greenwashing means that a company presents itself as greener than it is. What counts is therefore what a company does, not what its advertising says.",
+      "tags": [
+        "Key terms"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 16"
+    },
+    {
+      "id": "en5-ecology-k03",
+      "frage": "Signal in the text:\n“For two hundred years the river had been patient with the town. That spring, it ran out of patience.”\n\nWhich background knowledge fits, and how could you phrase it?",
+      "antwort": "Knowledge: ecocentrism.\n\nPhrase: “The personification grants the river a dignity and a will of its own. The people of the town no longer appear as masters of nature but as guests who have outstayed their welcome.”",
+      "tags": [
+        "Signal in the text",
+        "Personification"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 16, 18"
+    },
+    {
+      "id": "en5-ecology-k04",
+      "frage": "Signal in the text:\n“‘Eight hundred trunks, two buyers, one signature,’ said Mr Dunne and closed the folder on the forest.”\n\nWhich background knowledge fits, and how could you phrase it?",
+      "antwort": "Knowledge: anthropocentrism.\n\nPhrase: “The language of accounting reduces the forest to its market value. When Mr Dunne closes the folder ‘on the forest’, a living ecosystem becomes a finished piece of business.”",
+      "tags": [
+        "Signal in the text",
+        "Diction"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 16, 18"
+    },
+    {
+      "id": "en5-ecology-k05",
+      "frage": "“There Will Come Soft Rains” (Ray Bradbury, 1950)\nSituation: After a nuclear disaster, an automated house goes on cooking and cleaning for a family that is no longer alive. In the end, the house burns down.\n\nExtract: Ivy grows through the roof of an abandoned shopping centre, while a screen still promises “Everything must go”.\n\nCompare the two: similarity, difference, insight.",
+      "antwort": "Similarity: As in Bradbury’s story, technology carries on although the people it was made for have disappeared.\n\nDifference: Whereas the house in the story fights the fire until it is destroyed, the plants here take over without any struggle.\n\nInsight: Both texts imply that nature can do without humans, but not the other way round.",
+      "tags": [
+        "Work",
+        "There Will Come Soft Rains"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 16 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "en5-ecology-k06",
+      "frage": "Comment: Which figure on biodiversity loss can you use as evidence?",
+      "antwort": "Around one million species are threatened with extinction, according to IPBES, the UN-backed panel on biodiversity (2019). The main cause it names is land use, followed by direct exploitation such as overfishing, and only then climate change. This suggests that protecting the climate alone will not save nature.",
+      "tags": [
+        "Real example",
+        "Data"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 16"
+    },
+    {
+      "id": "en5-ecology-k07",
+      "frage": "Comment: Is it up to the individual to protect the environment?\n\nWhat is the strongest argument in favour of individual responsibility? Support it with evidence.",
+      "antwort": "Demand shapes supply: if enough customers refuse a product, companies have to react. Moreover, role models change social norms, and those who act themselves are more credible when they call for political change. Someone who cycles to work, for instance, can demand safer cycle paths with greater authority.",
+      "tags": [
+        "Comment",
+        "Argument"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 17"
+    },
+    {
+      "id": "en5-ecology-k08",
+      "frage": "Comment: Is it up to the individual to protect the environment?\n\nYour view: Individuals should do their part.\n\nWhich counterargument should you address, and how can you refute it?",
+      "antwort": "It is often argued that corporations and laws have far more leverage and that not everyone can afford a sustainable lifestyle. It is true that a consumer can refuse a plastic bag, while only a law can remove it from every shop. Personal effort should therefore be the beginning of political pressure, not a substitute for it.",
+      "tags": [
+        "Comment",
+        "Counterargument"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 17–18"
+    }
+  ],
+  "aufgaben": []
+}

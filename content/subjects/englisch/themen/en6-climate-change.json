@@ -1,0 +1,98 @@
+{
+  "id": "en6-climate-change",
+  "titel": "Climate Change",
+  "bereich": "Topics",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "en6-climate-change-k01",
+      "frage": "What is the difference between mitigation and adaptation?",
+      "antwort": "Mitigation tackles the causes of climate change, for example by cutting emissions from fossil fuels. Adaptation means adjusting to its effects, for example by building higher dykes.",
+      "tags": [
+        "Key terms"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 19"
+    },
+    {
+      "id": "en6-climate-change-k02",
+      "frage": "What does climate justice mean?",
+      "antwort": "Those who have contributed least to climate change often suffer most from it. This imbalance exists both between poor and rich countries and between generations.",
+      "tags": [
+        "Key terms"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 19"
+    },
+    {
+      "id": "en6-climate-change-k03",
+      "frage": "Green growth or degrowth: what do the two sides claim?",
+      "antwort": "Supporters of green growth claim that climate protection and economic growth are compatible, whereas supporters of degrowth deny this. In a comment, it is therefore worth asking whether the two really exclude each other.",
+      "tags": [
+        "Key terms",
+        "Comparison"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 20"
+    },
+    {
+      "id": "en6-climate-change-k04",
+      "frage": "Signal in the text:\n“‘We are in for a rather lively autumn,’ said the minister, as the water reached the second step.”\n\nWhich background knowledge fits, and how could you phrase it?",
+      "antwort": "Knowledge: euphemism and the downplaying of risks.\n\nPhrase: “The euphemism ‘a rather lively autumn’ conceals the scale of the disaster. The rising water contradicts the minister’s words and exposes them as an attempt to downplay the risk.”",
+      "tags": [
+        "Signal in the text",
+        "Euphemism"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 21"
+    },
+    {
+      "id": "en6-climate-change-k05",
+      "frage": "Signal in the text:\n“‘You had the reports,’ said Maya. ‘We have the weather.’”\n\nWhich background knowledge fits, and how could you phrase it?",
+      "antwort": "Knowledge: climate justice between the generations.\n\nPhrase: “The antithesis of ‘you’ and ‘we’ turns the dialogue into an accusation. The parallel structure suggests that the older generation knew about the danger and left the consequences to the young.”",
+      "tags": [
+        "Signal in the text",
+        "Antithesis"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 19, 21"
+    },
+    {
+      "id": "en6-climate-change-k06",
+      "frage": "Don’t Look Up (film, 2021)\nSituation: Two astronomers discover a comet that is going to destroy the Earth. Politicians and the media treat their warning as a question of image and entertainment.\n\nExtract: An engineer warns the town council that the dam is unsafe. A councillor advises her to smile more in interviews.\n\nCompare the two: similarity, difference, insight.",
+      "antwort": "Similarity: As in the film, an expert’s warning is judged by its presentation, not by its content.\n\nDifference: While the film exaggerates the danger for satirical effect, the threat in the extract is local and believable.\n\nInsight: This makes it clear that people do not lack information but the willingness to listen.",
+      "tags": [
+        "Work",
+        "Don’t Look Up"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 19, 21 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "en6-climate-change-k07",
+      "frage": "Comment: Which figures on global warming can you use as evidence?",
+      "antwort": "At around 1.55 °C above the pre-industrial level, 2024 was the warmest year on record at the time, and the years from 2015 to 2025 were the eleven warmest (WMO, figures up to 2025). The Paris Agreement of 2015 aims to keep global warming well below 2 °C, ideally at 1.5 °C. The figures show how little room for delay is left.",
+      "tags": [
+        "Real example",
+        "Data"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 19"
+    },
+    {
+      "id": "en6-climate-change-k08",
+      "frage": "Comment: Should climate protection take priority over economic growth?\n\nWhat is the strongest argument in favour? Support it with evidence.",
+      "antwort": "Doing nothing is not free: later damage will cost more than protection today. Crop failure and extreme weather, for example, destroy the very prosperity that growth is supposed to create. Climate protection is thus a precondition for a stable economy rather than its enemy.",
+      "tags": [
+        "Comment",
+        "Argument"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 19–20"
+    },
+    {
+      "id": "en6-climate-change-k09",
+      "frage": "Comment: Should climate protection take priority over economic growth?\n\nYour view: Yes, it should.\n\nOpponents say that a single country can achieve little if major emitters opt out. How can you refute this?",
+      "antwort": "It is true that no country can save the climate on its own, yet this is no excuse for doing nothing. The COP31 summit in Antalya, which ended in November 2026 without a final pact (UN News), showed how slowly the world moves when everyone waits for everyone else. Countries that combine prosperity with climate protection may convince others more effectively than another declaration.",
+      "tags": [
+        "Comment",
+        "Counterargument",
+        "extra"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 19–21"
+    }
+  ],
+  "aufgaben": []
+}

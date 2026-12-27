@@ -1,0 +1,177 @@
+{
+  "id": "en-vocab-technology",
+  "titel": "Vocabulary: Technological Development",
+  "bereich": "Vocabulary",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "en-vocab-technology-k01",
+      "frage": "to pose a threat to",
+      "antwort": "eine Bedrohung darstellen für\n\nDeepfakes pose a threat to democracy.\n\nNote: also: to pose a risk, a challenge",
+      "umgekehrt": {
+        "frage": "eine Bedrohung darstellen für\n\nDeepfakes ____ ____ ____ ____ democracy.",
+        "antwort": "to pose a threat to\n\nDeepfakes pose a threat to democracy."
+      },
+      "tags": [
+        "Vocabulary",
+        "Technological Development"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 33–34"
+    },
+    {
+      "id": "en-vocab-technology-k02",
+      "frage": "a double-edged sword",
+      "antwort": "ein zweischneidiges Schwert\n\nTechnology is a double-edged sword.\n\nNote: use it sparingly, then explain it",
+      "umgekehrt": {
+        "frage": "ein zweischneidiges Schwert\n\nTechnology is a ____ ____.",
+        "antwort": "a double-edged sword\n\nTechnology is a double-edged sword."
+      },
+      "tags": [
+        "Vocabulary",
+        "Technological Development"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 33–34"
+    },
+    {
+      "id": "en-vocab-technology-k03",
+      "frage": "to invade sb.’s privacy",
+      "antwort": "in jemandes Privatsphäre eindringen\n\nThe app invades our privacy.\n\nNote: noun: invasion of privacy",
+      "umgekehrt": {
+        "frage": "in jemandes Privatsphäre eindringen\n\nThe app ____ ____ ____.",
+        "antwort": "to invade sb.’s privacy\n\nThe app invades our privacy."
+      },
+      "tags": [
+        "Vocabulary",
+        "Technological Development"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 33–34"
+    },
+    {
+      "id": "en-vocab-technology-k04",
+      "frage": "to harness",
+      "antwort": "nutzbar machen\n\nWe should harness AI to detect diseases.\n\nNote: positive, formal",
+      "umgekehrt": {
+        "frage": "nutzbar machen\n\nWe should ____ AI to detect diseases.",
+        "antwort": "to harness\n\nWe should harness AI to detect diseases."
+      },
+      "tags": [
+        "Vocabulary",
+        "Technological Development"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 33–34"
+    },
+    {
+      "id": "en-vocab-technology-k05",
+      "frage": "to render sth. obsolete",
+      "antwort": "etwas überflüssig machen\n\nAutomation may render some jobs obsolete.\n\nNote: structure: render + object + adjective",
+      "umgekehrt": {
+        "frage": "etwas überflüssig machen\n\nAutomation may ____ some jobs ____.",
+        "antwort": "to render sth. obsolete\n\nAutomation may render some jobs obsolete."
+      },
+      "tags": [
+        "Vocabulary",
+        "Technological Development"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 33–34"
+    },
+    {
+      "id": "en-vocab-technology-k06",
+      "frage": "to be at the mercy of",
+      "antwort": "ausgeliefert sein\n\nUsers are at the mercy of algorithms.\n\nNote: describes a balance of power",
+      "umgekehrt": {
+        "frage": "ausgeliefert sein\n\nUsers ____ ____ ____ ____ ____ algorithms.",
+        "antwort": "to be at the mercy of\n\nUsers are at the mercy of algorithms."
+      },
+      "tags": [
+        "Vocabulary",
+        "Technological Development"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 33–34"
+    },
+    {
+      "id": "en-vocab-technology-k07",
+      "frage": "to spread misinformation",
+      "antwort": "Falschinformation verbreiten\n\nBots spread misinformation within minutes.\n\nNote: “misinformation” is uncountable",
+      "umgekehrt": {
+        "frage": "Falschinformation verbreiten\n\nBots ____ ____ within minutes.",
+        "antwort": "to spread misinformation\n\nBots spread misinformation within minutes."
+      },
+      "tags": [
+        "Vocabulary",
+        "Technological Development"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 33–34"
+    },
+    {
+      "id": "en-vocab-technology-k08",
+      "frage": "human oversight",
+      "antwort": "menschliche Aufsicht\n\nSuch systems require human oversight.\n\nNote: an oversight (countable) = a careless mistake",
+      "umgekehrt": {
+        "frage": "menschliche Aufsicht\n\nSuch systems require ____ ____.",
+        "antwort": "human oversight\n\nSuch systems require human oversight."
+      },
+      "tags": [
+        "Vocabulary",
+        "Technological Development"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 33–34"
+    },
+    {
+      "id": "en-vocab-technology-k09",
+      "frage": "to tamper with",
+      "antwort": "manipulieren\n\nSomebody has tampered with the recording.\n\nNote: also: to tamper with evidence",
+      "umgekehrt": {
+        "frage": "manipulieren\n\nSomebody ____ ____ ____ the recording.",
+        "antwort": "to tamper with\n\nSomebody has tampered with the recording."
+      },
+      "tags": [
+        "Vocabulary",
+        "Technological Development"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 33–34"
+    },
+    {
+      "id": "en-vocab-technology-k10",
+      "frage": "cutting-edge technology",
+      "antwort": "modernste Technik\n\nThe clinic uses cutting-edge technology.\n\nNote: typical of articles and advertising",
+      "umgekehrt": {
+        "frage": "modernste Technik\n\nThe clinic uses ____ ____.",
+        "antwort": "cutting-edge technology\n\nThe clinic uses cutting-edge technology."
+      },
+      "tags": [
+        "Vocabulary",
+        "Technological Development"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 33–34"
+    },
+    {
+      "id": "en-vocab-technology-k11",
+      "frage": "to outweigh",
+      "antwort": "überwiegen\n\nThe benefits outweigh the risks.\n\nNote: a key sentence for your verdict",
+      "umgekehrt": {
+        "frage": "überwiegen\n\nThe benefits ____ the risks.",
+        "antwort": "to outweigh\n\nThe benefits outweigh the risks."
+      },
+      "tags": [
+        "Vocabulary",
+        "Technological Development"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 33–34"
+    },
+    {
+      "id": "en-vocab-technology-k12",
+      "frage": "to keep pace with",
+      "antwort": "Schritt halten mit\n\nLaws fail to keep pace with innovation.\n\nNote: often used with fail to, struggle to",
+      "umgekehrt": {
+        "frage": "Schritt halten mit\n\nLaws fail to ____ ____ ____ innovation.",
+        "antwort": "to keep pace with\n\nLaws fail to keep pace with innovation."
+      },
+      "tags": [
+        "Vocabulary",
+        "Technological Development"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 33–34"
+    }
+  ],
+  "aufgaben": []
+}

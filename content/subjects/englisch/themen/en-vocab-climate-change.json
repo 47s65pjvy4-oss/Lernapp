@@ -1,0 +1,163 @@
+{
+  "id": "en-vocab-climate-change",
+  "titel": "Vocabulary: Climate Change",
+  "bereich": "Vocabulary",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "en-vocab-climate-change-k01",
+      "frage": "to curb emissions",
+      "antwort": "Emissionen eindämmen\n\nGovernments must curb emissions.\n\nNote: stronger than “reduce”",
+      "umgekehrt": {
+        "frage": "Emissionen eindämmen\n\nGovernments must ____ ____.",
+        "antwort": "to curb emissions\n\nGovernments must curb emissions."
+      },
+      "tags": [
+        "Vocabulary",
+        "Climate Change"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 20"
+    },
+    {
+      "id": "en-vocab-climate-change-k02",
+      "frage": "to phase out",
+      "antwort": "schrittweise beenden\n\nThe country plans to phase out coal.\n\nNote: noun: phase-out",
+      "umgekehrt": {
+        "frage": "schrittweise beenden\n\nThe country plans to ____ ____ coal.",
+        "antwort": "to phase out\n\nThe country plans to phase out coal."
+      },
+      "tags": [
+        "Vocabulary",
+        "Climate Change"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 20"
+    },
+    {
+      "id": "en-vocab-climate-change-k03",
+      "frage": "to exacerbate",
+      "antwort": "verschärfen\n\nDrought exacerbates poverty.\n\nNote: formal, very useful",
+      "umgekehrt": {
+        "frage": "verschärfen\n\nDrought ____ poverty.",
+        "antwort": "to exacerbate\n\nDrought exacerbates poverty."
+      },
+      "tags": [
+        "Vocabulary",
+        "Climate Change"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 20"
+    },
+    {
+      "id": "en-vocab-climate-change-k04",
+      "frage": "to mitigate the effects of",
+      "antwort": "die Folgen abmildern von\n\nTrees mitigate the effects of heat.\n\nNote: noun: mitigation",
+      "umgekehrt": {
+        "frage": "die Folgen abmildern von\n\nTrees ____ ____ ____ ____ heat.",
+        "antwort": "to mitigate the effects of\n\nTrees mitigate the effects of heat."
+      },
+      "tags": [
+        "Vocabulary",
+        "Climate Change"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 20"
+    },
+    {
+      "id": "en-vocab-climate-change-k05",
+      "frage": "to bear the brunt of",
+      "antwort": "am stärksten getroffen werden von\n\nPoor countries bear the brunt of the crisis.\n\nNote: good for the comment, climate justice",
+      "umgekehrt": {
+        "frage": "am stärksten getroffen werden von\n\nPoor countries ____ ____ ____ ____ the crisis.",
+        "antwort": "to bear the brunt of\n\nPoor countries bear the brunt of the crisis."
+      },
+      "tags": [
+        "Vocabulary",
+        "Climate Change"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 20"
+    },
+    {
+      "id": "en-vocab-climate-change-k06",
+      "frage": "future generations",
+      "antwort": "kommende Generationen\n\nWe owe it to future generations to act.\n\nNote: also: at the expense of future generations",
+      "umgekehrt": {
+        "frage": "kommende Generationen\n\nWe owe it to ____ ____ to act.",
+        "antwort": "future generations\n\nWe owe it to future generations to act."
+      },
+      "tags": [
+        "Vocabulary",
+        "Climate Change"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 20"
+    },
+    {
+      "id": "en-vocab-climate-change-k07",
+      "frage": "vested interests",
+      "antwort": "Eigeninteressen\n\nVested interests slow down reform.\n\nNote: used in the plural",
+      "umgekehrt": {
+        "frage": "Eigeninteressen\n\n____ ____ slow down reform.",
+        "antwort": "vested interests\n\nVested interests slow down reform."
+      },
+      "tags": [
+        "Vocabulary",
+        "Climate Change"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 20"
+    },
+    {
+      "id": "en-vocab-climate-change-k08",
+      "frage": "to shift the blame onto",
+      "antwort": "die Schuld abwälzen auf\n\nPoliticians shift the blame onto consumers.\n\nNote: good for both analysis and comment",
+      "umgekehrt": {
+        "frage": "die Schuld abwälzen auf\n\nPoliticians ____ ____ ____ ____ consumers.",
+        "antwort": "to shift the blame onto\n\nPoliticians shift the blame onto consumers."
+      },
+      "tags": [
+        "Vocabulary",
+        "Climate Change"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 20"
+    },
+    {
+      "id": "en-vocab-climate-change-k09",
+      "frage": "to downplay the risk",
+      "antwort": "das Risiko verharmlosen\n\nThe minister downplays the risk.\n\nNote: describes a speaker’s attitude",
+      "umgekehrt": {
+        "frage": "das Risiko verharmlosen\n\nThe minister ____ ____ ____.",
+        "antwort": "to downplay the risk\n\nThe minister downplays the risk."
+      },
+      "tags": [
+        "Vocabulary",
+        "Climate Change"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 20"
+    },
+    {
+      "id": "en-vocab-climate-change-k10",
+      "frage": "at an alarming rate",
+      "antwort": "in alarmierendem Tempo\n\nGlaciers are melting at an alarming rate.\n\nNote: judgemental",
+      "umgekehrt": {
+        "frage": "in alarmierendem Tempo\n\nGlaciers are melting ____ ____ ____ ____.",
+        "antwort": "at an alarming rate\n\nGlaciers are melting at an alarming rate."
+      },
+      "tags": [
+        "Vocabulary",
+        "Climate Change"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 20"
+    },
+    {
+      "id": "en-vocab-climate-change-k11",
+      "frage": "a binding target",
+      "antwort": "ein verbindliches Ziel\n\nWithout binding targets, promises remain empty.\n\nNote: you can set, meet or miss a target",
+      "umgekehrt": {
+        "frage": "ein verbindliches Ziel\n\nWithout ____ ____, promises remain empty.",
+        "antwort": "a binding target\n\nWithout binding targets, promises remain empty."
+      },
+      "tags": [
+        "Vocabulary",
+        "Climate Change"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 20"
+    }
+  ],
+  "aufgaben": []
+}

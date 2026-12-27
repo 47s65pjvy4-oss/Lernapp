@@ -1,0 +1,177 @@
+{
+  "id": "en-vocab-migration",
+  "titel": "Vocabulary: Migration",
+  "bereich": "Vocabulary",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "en-vocab-migration-k01",
+      "frage": "to flee persecution",
+      "antwort": "vor Verfolgung fliehen\n\nMillions have fled persecution and war.\n\nNote: flee, fled, fled; possible without “from”",
+      "umgekehrt": {
+        "frage": "vor Verfolgung fliehen\n\nMillions ____ ____ ____ and war.",
+        "antwort": "to flee persecution\n\nMillions have fled persecution and war."
+      },
+      "tags": [
+        "Vocabulary",
+        "Migration"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 14–15"
+    },
+    {
+      "id": "en-vocab-migration-k02",
+      "frage": "to seek asylum",
+      "antwort": "Asyl suchen\n\nShe seeks asylum in Britain.\n\nNote: seek, sought, sought",
+      "umgekehrt": {
+        "frage": "Asyl suchen\n\nShe ____ ____ in Britain.",
+        "antwort": "to seek asylum\n\nShe seeks asylum in Britain."
+      },
+      "tags": [
+        "Vocabulary",
+        "Migration"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 14–15"
+    },
+    {
+      "id": "en-vocab-migration-k03",
+      "frage": "host country / host society",
+      "antwort": "Aufnahmeland / Aufnahmegesellschaft\n\nIntegration also demands effort from the host society.\n\nNote: opposite: country of origin",
+      "umgekehrt": {
+        "frage": "Aufnahmeland / Aufnahmegesellschaft\n\nIntegration also demands effort from the ____ ____.",
+        "antwort": "host country / host society\n\nIntegration also demands effort from the host society."
+      },
+      "tags": [
+        "Vocabulary",
+        "Migration"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 14–15"
+    },
+    {
+      "id": "en-vocab-migration-k04",
+      "frage": "to uproot",
+      "antwort": "entwurzeln\n\nThe war has uprooted entire families.\n\nNote: to feel uprooted is useful for characters",
+      "umgekehrt": {
+        "frage": "entwurzeln\n\nThe war ____ ____ entire families.",
+        "antwort": "to uproot\n\nThe war has uprooted entire families."
+      },
+      "tags": [
+        "Vocabulary",
+        "Migration"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 14–15"
+    },
+    {
+      "id": "en-vocab-migration-k05",
+      "frage": "to make a living",
+      "antwort": "seinen Lebensunterhalt verdienen\n\nMany newcomers struggle to make a living.\n\nNote: often used with struggle",
+      "umgekehrt": {
+        "frage": "seinen Lebensunterhalt verdienen\n\nMany newcomers struggle to ____ ____ ____.",
+        "antwort": "to make a living\n\nMany newcomers struggle to make a living."
+      },
+      "tags": [
+        "Vocabulary",
+        "Migration"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 14–15"
+    },
+    {
+      "id": "en-vocab-migration-k06",
+      "frage": "to be met with hostility",
+      "antwort": "auf Feindseligkeit stoßen\n\nThe newcomers are met with hostility.\n\nNote: also: with suspicion, with indifference",
+      "umgekehrt": {
+        "frage": "auf Feindseligkeit stoßen\n\nThe newcomers ____ ____ ____ ____.",
+        "antwort": "to be met with hostility\n\nThe newcomers are met with hostility."
+      },
+      "tags": [
+        "Vocabulary",
+        "Migration"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 14–15"
+    },
+    {
+      "id": "en-vocab-migration-k07",
+      "frage": "to scapegoat sb.",
+      "antwort": "jemanden zum Sündenbock machen\n\nMigrants are often scapegoated for economic problems.\n\nNote: noun: a scapegoat",
+      "umgekehrt": {
+        "frage": "jemanden zum Sündenbock machen\n\nMigrants ____ often ____ for economic problems.",
+        "antwort": "to scapegoat sb.\n\nMigrants are often scapegoated for economic problems."
+      },
+      "tags": [
+        "Vocabulary",
+        "Migration"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 14–15"
+    },
+    {
+      "id": "en-vocab-migration-k08",
+      "frage": "an influx of",
+      "antwort": "ein Zustrom von\n\nThe town experienced an influx of workers.\n\nNote: fairly neutral, whereas “flood” and “wave” are judgemental",
+      "umgekehrt": {
+        "frage": "ein Zustrom von\n\nThe town experienced ____ ____ ____ workers.",
+        "antwort": "an influx of\n\nThe town experienced an influx of workers."
+      },
+      "tags": [
+        "Vocabulary",
+        "Migration"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 14–15"
+    },
+    {
+      "id": "en-vocab-migration-k09",
+      "frage": "to dehumanise",
+      "antwort": "entmenschlichen\n\nThe water metaphors dehumanise the refugees.\n\nNote: useful for analysing speeches",
+      "umgekehrt": {
+        "frage": "entmenschlichen\n\nThe water metaphors ____ the refugees.",
+        "antwort": "to dehumanise\n\nThe water metaphors dehumanise the refugees."
+      },
+      "tags": [
+        "Vocabulary",
+        "Migration"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 14–15"
+    },
+    {
+      "id": "en-vocab-migration-k10",
+      "frage": "to bridge the gap between",
+      "antwort": "die Kluft überbrücken zwischen\n\nShe bridges the gap between two cultures.\n\nNote: describes a positive development",
+      "umgekehrt": {
+        "frage": "die Kluft überbrücken zwischen\n\nShe ____ ____ ____ ____ two cultures.",
+        "antwort": "to bridge the gap between\n\nShe bridges the gap between two cultures."
+      },
+      "tags": [
+        "Vocabulary",
+        "Migration"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 14–15"
+    },
+    {
+      "id": "en-vocab-migration-k11",
+      "frage": "a one-sided effort",
+      "antwort": "eine einseitige Anstrengung\n\nIntegration must not remain a one-sided effort.\n\nNote: good for the comment",
+      "umgekehrt": {
+        "frage": "eine einseitige Anstrengung\n\nIntegration must not remain ____ ____ ____.",
+        "antwort": "a one-sided effort\n\nIntegration must not remain a one-sided effort."
+      },
+      "tags": [
+        "Vocabulary",
+        "Migration"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 14–15"
+    },
+    {
+      "id": "en-vocab-migration-k12",
+      "frage": "undocumented immigrant",
+      "antwort": "Einwanderer ohne Papiere\n\nAs an undocumented immigrant, he avoids hospitals.\n\nNote: more neutral than “illegal immigrant”",
+      "umgekehrt": {
+        "frage": "Einwanderer ohne Papiere\n\nAs an ____ ____, he avoids hospitals.",
+        "antwort": "undocumented immigrant\n\nAs an undocumented immigrant, he avoids hospitals."
+      },
+      "tags": [
+        "Vocabulary",
+        "Migration"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 14–15"
+    }
+  ],
+  "aufgaben": []
+}

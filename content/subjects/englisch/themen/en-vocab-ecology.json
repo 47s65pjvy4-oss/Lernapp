@@ -1,0 +1,163 @@
+{
+  "id": "en-vocab-ecology",
+  "titel": "Vocabulary: Ecology",
+  "bereich": "Vocabulary",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "en-vocab-ecology-k01",
+      "frage": "to deplete natural resources",
+      "antwort": "natürliche Ressourcen erschöpfen\n\nOverfishing depletes natural resources.\n\nNote: noun: depletion",
+      "umgekehrt": {
+        "frage": "natürliche Ressourcen erschöpfen\n\nOverfishing ____ ____ ____.",
+        "antwort": "to deplete natural resources\n\nOverfishing depletes natural resources."
+      },
+      "tags": [
+        "Vocabulary",
+        "Ecology"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 17"
+    },
+    {
+      "id": "en-vocab-ecology-k02",
+      "frage": "to upset the balance",
+      "antwort": "aus dem Gleichgewicht bringen\n\nPesticides upset the delicate balance of nature.\n\nNote: the balance is often described as delicate or fragile",
+      "umgekehrt": {
+        "frage": "aus dem Gleichgewicht bringen\n\nPesticides ____ ____ delicate ____ of nature.",
+        "antwort": "to upset the balance\n\nPesticides upset the delicate balance of nature."
+      },
+      "tags": [
+        "Vocabulary",
+        "Ecology"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 17"
+    },
+    {
+      "id": "en-vocab-ecology-k03",
+      "frage": "irreversible damage",
+      "antwort": "unumkehrbarer Schaden\n\nMining causes irreversible damage.\n\nNote: often used with cause, inflict",
+      "umgekehrt": {
+        "frage": "unumkehrbarer Schaden\n\nMining causes ____ ____.",
+        "antwort": "irreversible damage\n\nMining causes irreversible damage."
+      },
+      "tags": [
+        "Vocabulary",
+        "Ecology"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 17"
+    },
+    {
+      "id": "en-vocab-ecology-k04",
+      "frage": "to exploit",
+      "antwort": "ausbeuten\n\nHe sees the forest as something to be exploited.\n\nNote: reveals a character’s attitude",
+      "umgekehrt": {
+        "frage": "ausbeuten\n\nHe sees the forest as something to be ____.",
+        "antwort": "to exploit\n\nHe sees the forest as something to be exploited."
+      },
+      "tags": [
+        "Vocabulary",
+        "Ecology"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 17"
+    },
+    {
+      "id": "en-vocab-ecology-k05",
+      "frage": "to live in harmony with",
+      "antwort": "im Einklang leben mit\n\nThe community lives in harmony with nature.\n\nNote: often a contrast to life in the city",
+      "umgekehrt": {
+        "frage": "im Einklang leben mit\n\nThe community ____ ____ ____ ____ nature.",
+        "antwort": "to live in harmony with\n\nThe community lives in harmony with nature."
+      },
+      "tags": [
+        "Vocabulary",
+        "Ecology"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 17"
+    },
+    {
+      "id": "en-vocab-ecology-k06",
+      "frage": "pristine",
+      "antwort": "unberührt\n\nThe narrator describes a pristine landscape.\n\nNote: useful for the analysis of the setting",
+      "umgekehrt": {
+        "frage": "unberührt\n\nThe narrator describes a ____ landscape.",
+        "antwort": "pristine\n\nThe narrator describes a pristine landscape."
+      },
+      "tags": [
+        "Vocabulary",
+        "Ecology"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 17"
+    },
+    {
+      "id": "en-vocab-ecology-k07",
+      "frage": "to encroach on",
+      "antwort": "vordringen in\n\nThe city encroaches on the wilderness.\n\nNote: strong for conflicts between nature and civilisation",
+      "umgekehrt": {
+        "frage": "vordringen in\n\nThe city ____ ____ the wilderness.",
+        "antwort": "to encroach on\n\nThe city encroaches on the wilderness."
+      },
+      "tags": [
+        "Vocabulary",
+        "Ecology"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 17"
+    },
+    {
+      "id": "en-vocab-ecology-k08",
+      "frage": "short-sighted",
+      "antwort": "kurzsichtig\n\nThe decision is short-sighted.\n\nNote: judgemental, good for the comment",
+      "umgekehrt": {
+        "frage": "kurzsichtig\n\nThe decision is ____.",
+        "antwort": "short-sighted\n\nThe decision is short-sighted."
+      },
+      "tags": [
+        "Vocabulary",
+        "Ecology"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 17"
+    },
+    {
+      "id": "en-vocab-ecology-k09",
+      "frage": "to raise awareness of",
+      "antwort": "Bewusstsein schaffen für\n\nThe article raises awareness of plastic pollution.\n\nNote: “awareness” has no plural",
+      "umgekehrt": {
+        "frage": "Bewusstsein schaffen für\n\nThe article ____ ____ ____ plastic pollution.",
+        "antwort": "to raise awareness of\n\nThe article raises awareness of plastic pollution."
+      },
+      "tags": [
+        "Vocabulary",
+        "Ecology"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 17"
+    },
+    {
+      "id": "en-vocab-ecology-k10",
+      "frage": "to reap the benefits",
+      "antwort": "die Vorteile ernten\n\nCompanies reap the benefits while others bear the costs.\n\nNote: often contrasted with “to bear the costs”",
+      "umgekehrt": {
+        "frage": "die Vorteile ernten\n\nCompanies ____ ____ ____ while others bear the costs.",
+        "antwort": "to reap the benefits\n\nCompanies reap the benefits while others bear the costs."
+      },
+      "tags": [
+        "Vocabulary",
+        "Ecology"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 17"
+    },
+    {
+      "id": "en-vocab-ecology-k11",
+      "frage": "a wake-up call",
+      "antwort": "ein Weckruf\n\nThe disaster should serve as a wake-up call.\n\nNote: typical verb: to serve as a wake-up call",
+      "umgekehrt": {
+        "frage": "ein Weckruf\n\nThe disaster should serve as a ____ ____.",
+        "antwort": "a wake-up call\n\nThe disaster should serve as a wake-up call."
+      },
+      "tags": [
+        "Vocabulary",
+        "Ecology"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 17"
+    }
+  ],
+  "aufgaben": []
+}

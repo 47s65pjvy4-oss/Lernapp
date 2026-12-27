@@ -1,0 +1,177 @@
+{
+  "id": "en-vocab-us-political-system",
+  "titel": "Vocabulary: US Political System",
+  "bereich": "Vocabulary",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "en-vocab-us-political-system-k01",
+      "frage": "to cast a vote / ballot",
+      "antwort": "eine Stimme abgeben\n\nNorman Muller never actually casts a vote.\n\nNote: cast, cast, cast (Norman Muller: “Franchise”)",
+      "umgekehrt": {
+        "frage": "eine Stimme abgeben\n\nNorman Muller never actually ____ ____ ____.",
+        "antwort": "to cast a vote / ballot\n\nNorman Muller never actually casts a vote."
+      },
+      "tags": [
+        "Vocabulary",
+        "US Political System"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 27"
+    },
+    {
+      "id": "en-vocab-us-political-system-k02",
+      "frage": "voter turnout",
+      "antwort": "Wahlbeteiligung\n\nVoter turnout is often low in midterm elections.\n\nNote: high or low, not “big”",
+      "umgekehrt": {
+        "frage": "Wahlbeteiligung\n\n____ ____ is often low in midterm elections.",
+        "antwort": "voter turnout\n\nVoter turnout is often low in midterm elections."
+      },
+      "tags": [
+        "Vocabulary",
+        "US Political System"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 27"
+    },
+    {
+      "id": "en-vocab-us-political-system-k03",
+      "frage": "to abuse one’s power",
+      "antwort": "seine Macht missbrauchen\n\nChecks and balances prevent leaders from abusing their power.\n\nNote: structure: to prevent sb. from doing sth.",
+      "umgekehrt": {
+        "frage": "seine Macht missbrauchen\n\nChecks and balances prevent leaders from ____ ____ ____.",
+        "antwort": "to abuse one’s power\n\nChecks and balances prevent leaders from abusing their power."
+      },
+      "tags": [
+        "Vocabulary",
+        "US Political System"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 27"
+    },
+    {
+      "id": "en-vocab-us-political-system-k04",
+      "frage": "to erode public trust",
+      "antwort": "das Vertrauen der Öffentlichkeit untergraben\n\nScandals erode public trust.\n\nNote: also: to undermine public trust",
+      "umgekehrt": {
+        "frage": "das Vertrauen der Öffentlichkeit untergraben\n\nScandals ____ ____ ____.",
+        "antwort": "to erode public trust\n\nScandals erode public trust."
+      },
+      "tags": [
+        "Vocabulary",
+        "US Political System"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 27"
+    },
+    {
+      "id": "en-vocab-us-political-system-k05",
+      "frage": "to run for office",
+      "antwort": "kandidieren\n\nShe runs for office at the age of thirty.\n\nNote: British English also: to stand for office",
+      "umgekehrt": {
+        "frage": "kandidieren\n\nShe ____ ____ ____ at the age of thirty.",
+        "antwort": "to run for office\n\nShe runs for office at the age of thirty."
+      },
+      "tags": [
+        "Vocabulary",
+        "US Political System"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 27"
+    },
+    {
+      "id": "en-vocab-us-political-system-k06",
+      "frage": "a deeply divided nation",
+      "antwort": "eine tief gespaltene Nation\n\nThe speaker addresses a deeply divided nation.\n\nNote: also: polarised",
+      "umgekehrt": {
+        "frage": "eine tief gespaltene Nation\n\nThe speaker addresses a ____ ____ ____.",
+        "antwort": "a deeply divided nation\n\nThe speaker addresses a deeply divided nation."
+      },
+      "tags": [
+        "Vocabulary",
+        "US Political System"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 27"
+    },
+    {
+      "id": "en-vocab-us-political-system-k07",
+      "frage": "to pass a bill",
+      "antwort": "ein Gesetz verabschieden\n\nCongress passed the bill.\n\nNote: a bill is a draft, a law or act has been passed",
+      "umgekehrt": {
+        "frage": "ein Gesetz verabschieden\n\nCongress ____ ____ ____.",
+        "antwort": "to pass a bill\n\nCongress passed the bill."
+      },
+      "tags": [
+        "Vocabulary",
+        "US Political System"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 27"
+    },
+    {
+      "id": "en-vocab-us-political-system-k08",
+      "frage": "to override a veto",
+      "antwort": "ein Veto überstimmen\n\nCongress can override a veto.\n\nNote: this requires a two-thirds majority",
+      "umgekehrt": {
+        "frage": "ein Veto überstimmen\n\nCongress can ____ ____ ____.",
+        "antwort": "to override a veto\n\nCongress can override a veto."
+      },
+      "tags": [
+        "Vocabulary",
+        "US Political System"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 27"
+    },
+    {
+      "id": "en-vocab-us-political-system-k09",
+      "frage": "the incumbent",
+      "antwort": "der Amtsinhaber / die Amtsinhaberin\n\nThe incumbent lost by a narrow margin.\n\nNote: also an adjective",
+      "umgekehrt": {
+        "frage": "der Amtsinhaber / die Amtsinhaberin\n\nThe ____ lost by a narrow margin.",
+        "antwort": "the incumbent\n\nThe incumbent lost by a narrow margin."
+      },
+      "tags": [
+        "Vocabulary",
+        "US Political System"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 27"
+    },
+    {
+      "id": "en-vocab-us-political-system-k10",
+      "frage": "to be entitled to",
+      "antwort": "Anspruch haben auf\n\nCitizens are entitled to a fair trial.\n\nNote: to + noun",
+      "umgekehrt": {
+        "frage": "Anspruch haben auf\n\nCitizens ____ ____ ____ a fair trial.",
+        "antwort": "to be entitled to\n\nCitizens are entitled to a fair trial."
+      },
+      "tags": [
+        "Vocabulary",
+        "US Political System"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 27"
+    },
+    {
+      "id": "en-vocab-us-political-system-k11",
+      "frage": "to uphold the constitution",
+      "antwort": "die Verfassung wahren\n\nThe court upholds the constitution.\n\nNote: opposite: to violate",
+      "umgekehrt": {
+        "frage": "die Verfassung wahren\n\nThe court ____ ____ ____.",
+        "antwort": "to uphold the constitution\n\nThe court upholds the constitution."
+      },
+      "tags": [
+        "Vocabulary",
+        "US Political System"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 27"
+    },
+    {
+      "id": "en-vocab-us-political-system-k12",
+      "frage": "to sway voters",
+      "antwort": "Wähler beeinflussen\n\nEmotional images are meant to sway voters.\n\nNote: useful for analysing speeches",
+      "umgekehrt": {
+        "frage": "Wähler beeinflussen\n\nEmotional images are meant to ____ ____.",
+        "antwort": "to sway voters\n\nEmotional images are meant to sway voters."
+      },
+      "tags": [
+        "Vocabulary",
+        "US Political System"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 27"
+    }
+  ],
+  "aufgaben": []
+}

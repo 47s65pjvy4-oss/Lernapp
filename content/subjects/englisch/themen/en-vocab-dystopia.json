@@ -1,0 +1,177 @@
+{
+  "id": "en-vocab-dystopia",
+  "titel": "Vocabulary: Dystopia",
+  "bereich": "Vocabulary",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "en-vocab-dystopia-k01",
+      "frage": "to be under constant surveillance",
+      "antwort": "ständig überwacht werden\n\nThe citizens are under constant surveillance.\n\nNote: “surveillance” is uncountable",
+      "umgekehrt": {
+        "frage": "ständig überwacht werden\n\nThe citizens ____ ____ ____ ____.",
+        "antwort": "to be under constant surveillance\n\nThe citizens are under constant surveillance."
+      },
+      "tags": [
+        "Vocabulary",
+        "Dystopia"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 30"
+    },
+    {
+      "id": "en-vocab-dystopia-k02",
+      "frage": "an oppressive regime",
+      "antwort": "ein unterdrückerisches Regime\n\nShe lives under an oppressive regime.\n\nNote: preposition: to live under a regime",
+      "umgekehrt": {
+        "frage": "ein unterdrückerisches Regime\n\nShe lives under an ____ ____.",
+        "antwort": "an oppressive regime\n\nShe lives under an oppressive regime."
+      },
+      "tags": [
+        "Vocabulary",
+        "Dystopia"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 30"
+    },
+    {
+      "id": "en-vocab-dystopia-k03",
+      "frage": "to indoctrinate",
+      "antwort": "indoktrinieren\n\nChildren are indoctrinated from an early age.\n\nNote: noun: indoctrination",
+      "umgekehrt": {
+        "frage": "indoktrinieren\n\nChildren ____ ____ from an early age.",
+        "antwort": "to indoctrinate\n\nChildren are indoctrinated from an early age."
+      },
+      "tags": [
+        "Vocabulary",
+        "Dystopia"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 30"
+    },
+    {
+      "id": "en-vocab-dystopia-k04",
+      "frage": "to suppress dissent",
+      "antwort": "Widerspruch unterdrücken\n\nThe government suppresses any form of dissent.\n\nNote: dissent = disagreement with official opinion",
+      "umgekehrt": {
+        "frage": "Widerspruch unterdrücken\n\nThe government ____ any form of ____.",
+        "antwort": "to suppress dissent\n\nThe government suppresses any form of dissent."
+      },
+      "tags": [
+        "Vocabulary",
+        "Dystopia"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 30"
+    },
+    {
+      "id": "en-vocab-dystopia-k05",
+      "frage": "to comply with",
+      "antwort": "sich fügen, einhalten\n\nHe complies with the rules out of fear.\n\nNote: noun: compliance",
+      "umgekehrt": {
+        "frage": "sich fügen, einhalten\n\nHe ____ ____ the rules out of fear.",
+        "antwort": "to comply with\n\nHe complies with the rules out of fear."
+      },
+      "tags": [
+        "Vocabulary",
+        "Dystopia"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 30"
+    },
+    {
+      "id": "en-vocab-dystopia-k06",
+      "frage": "to strip sb. of their individuality",
+      "antwort": "jemanden der Individualität berauben\n\nUniforms strip them of their individuality.\n\nNote: structure: to strip sb. of sth.",
+      "umgekehrt": {
+        "frage": "jemanden der Individualität berauben\n\nUniforms ____ them ____ ____ ____.",
+        "antwort": "to strip sb. of their individuality\n\nUniforms strip them of their individuality."
+      },
+      "tags": [
+        "Vocabulary",
+        "Dystopia"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 30"
+    },
+    {
+      "id": "en-vocab-dystopia-k07",
+      "frage": "to live in the shadow of",
+      "antwort": "im Schatten von … leben\n\nThey live in the shadow of the prison towers.\n\nNote: creates atmosphere",
+      "umgekehrt": {
+        "frage": "im Schatten von … leben\n\nThey ____ ____ ____ ____ ____ the prison towers.",
+        "antwort": "to live in the shadow of\n\nThey live in the shadow of the prison towers."
+      },
+      "tags": [
+        "Vocabulary",
+        "Dystopia"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 30"
+    },
+    {
+      "id": "en-vocab-dystopia-k08",
+      "frage": "to question authority",
+      "antwort": "Autorität hinterfragen\n\nHe begins to question authority.\n\nNote: often marks the beginning of the rebellion",
+      "umgekehrt": {
+        "frage": "Autorität hinterfragen\n\nHe begins to ____ ____.",
+        "antwort": "to question authority\n\nHe begins to question authority."
+      },
+      "tags": [
+        "Vocabulary",
+        "Dystopia"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 30"
+    },
+    {
+      "id": "en-vocab-dystopia-k09",
+      "frage": "to distort the truth",
+      "antwort": "die Wahrheit verzerren\n\nThe slogans distort the truth.\n\nNote: also: to distort facts, reality",
+      "umgekehrt": {
+        "frage": "die Wahrheit verzerren\n\nThe slogans ____ ____ ____.",
+        "antwort": "to distort the truth\n\nThe slogans distort the truth."
+      },
+      "tags": [
+        "Vocabulary",
+        "Dystopia"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 30"
+    },
+    {
+      "id": "en-vocab-dystopia-k10",
+      "frage": "a cautionary tale",
+      "antwort": "eine warnende Geschichte\n\nThe novel can be read as a cautionary tale.\n\nNote: ideal for the conclusion",
+      "umgekehrt": {
+        "frage": "eine warnende Geschichte\n\nThe novel can be read as a ____ ____.",
+        "antwort": "a cautionary tale\n\nThe novel can be read as a cautionary tale."
+      },
+      "tags": [
+        "Vocabulary",
+        "Dystopia"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 30"
+    },
+    {
+      "id": "en-vocab-dystopia-k11",
+      "frage": "to trade freedom for security",
+      "antwort": "Freiheit gegen Sicherheit tauschen\n\nCitizens trade freedom for security.\n\nNote: a key claim for the comment",
+      "umgekehrt": {
+        "frage": "Freiheit gegen Sicherheit tauschen\n\nCitizens ____ ____ ____ ____.",
+        "antwort": "to trade freedom for security\n\nCitizens trade freedom for security."
+      },
+      "tags": [
+        "Vocabulary",
+        "Dystopia"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 30"
+    },
+    {
+      "id": "en-vocab-dystopia-k12",
+      "frage": "a false sense of security",
+      "antwort": "trügerische Sicherheit\n\nThe music creates a false sense of security.\n\nNote: describes an effect",
+      "umgekehrt": {
+        "frage": "trügerische Sicherheit\n\nThe music creates a ____ ____ ____ ____.",
+        "antwort": "a false sense of security\n\nThe music creates a false sense of security."
+      },
+      "tags": [
+        "Vocabulary",
+        "Dystopia"
+      ],
+      "quelle": "English_LK_Topics_and_Vocabulary.pdf, S. 30"
+    }
+  ],
+  "aufgaben": []
+}

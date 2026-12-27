@@ -2,5 +2,30 @@
   "id": "englisch",
   "titel": "Englisch",
   "reihenfolge": 3,
-  "themen": []
+  "themen": [
+    "en1-identity",
+    "en2-diversity",
+    "en3-black-lives-matter",
+    "en4-migration",
+    "en5-ecology",
+    "en6-climate-change",
+    "en7-activism",
+    "en8-us-political-system",
+    "en9-dystopia",
+    "en10-technology",
+    "en11-shakespeare",
+    "en-vocab-identity",
+    "en-vocab-diversity",
+    "en-vocab-black-lives-matter",
+    "en-vocab-migration",
+    "en-vocab-ecology",
+    "en-vocab-climate-change",
+    "en-vocab-activism",
+    "en-vocab-us-political-system",
+    "en-vocab-dystopia",
+    "en-vocab-technology",
+    "en-vocab-shakespeare",
+    "en-exam-skills",
+    "en-exam-tasks"
+  ]
 }
