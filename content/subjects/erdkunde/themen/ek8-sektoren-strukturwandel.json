@@ -1,0 +1,96 @@
+{
+  "id": "ek8-sektoren-strukturwandel",
+  "titel": "Sektoren, Strukturwandel, informelle Wirtschaft",
+  "bereich": "Wirtschaft",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek8-sektoren-strukturwandel-k01",
+      "frage": "Warum wandern nach Fourastié Arbeitskräfte in den tertiären Sektor?",
+      "antwort": "Maschinen steigern die Produktivität in Landwirtschaft und Industrie, dort werden Arbeitskräfte frei. Zugleich steigt mit dem Einkommen die Nachfrage nach Diensten. Der tertiäre Sektor nimmt die Menschen auf, weil seine Produktivität laut Modell kaum wächst.",
+      "tags": [
+        "Fourastié",
+        "Modell",
+        "Wirkungskette"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek8-sektoren-strukturwandel-k02",
+      "frage": "Von welchen Annahmen lebt das Modell von Fourastié, und wo passen sie nicht zur Realität?",
+      "antwort": "Es nimmt an, dass alle Länder dieselbe Abfolge durchlaufen, der technische Fortschritt nur bei Diensten kaum wirkt und der Außenhandel keine Rolle spielt. Tatsächlich rationalisiert die Digitalisierung auch Banken, und Industrie wird ins Ausland verlagert. In vielen Ländern des Globalen Südens blieb die Industriephase schwach.",
+      "tags": [
+        "Fourastié",
+        "Annahmen",
+        "Grenzen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 1 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek8-sektoren-strukturwandel-k03",
+      "frage": "Woran erkennst du, ob eine Region in einer Konjunkturkrise oder im Strukturwandel steckt?",
+      "antwort": "Eine Konjunkturkrise ist kurzfristig, nach dem Abschwung kommen die Aufträge zurück. Im Strukturwandel verschieben sich die Anteile der Branchen dauerhaft, verlorene Stellen kehren nicht zurück. Deshalb helfen dort Umschulung und neue Betriebe mehr als eine Überbrückung.",
+      "tags": [
+        "Strukturwandel",
+        "Konjunktur",
+        "Vergleich"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 2–3"
+    },
+    {
+      "id": "ek8-sektoren-strukturwandel-k04",
+      "frage": "Warum bringt derselbe sektorale Strukturwandel einer Region Aufschwung und einer anderen eine Krise?",
+      "antwort": "Dienstleistungen entstehen oft nicht dort, wo alte Industrien schrumpfen. Außerdem passen die neuen Stellen häufig nicht zur Qualifikation der Entlassenen. Er gelingt nur, wenn rechtzeitig passende Arbeit in derselben Region entsteht.",
+      "bild": "erdkunde/ek8-strukturwandel.svg",
+      "tags": [
+        "Strukturwandel",
+        "Region",
+        "Wirkungskette"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 2–3"
+    },
+    {
+      "id": "ek8-sektoren-strukturwandel-k05",
+      "frage": "Ein Autowerk vergibt seine EDV an eine Firma im Ausland. Warum ist das Outsourcing und Offshoring zugleich?",
+      "antwort": "Outsourcing heißt, dass eine andere Firma die Leistung übernimmt. Offshoring heißt, dass sie in ein anderes Land verlagert wird. Beides kann auch einzeln vorkommen, zum Beispiel bei einem eigenen Werk im Ausland.",
+      "tags": [
+        "Outsourcing",
+        "Offshoring",
+        "typischer Fehler"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 2 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek8-sektoren-strukturwandel-k06",
+      "frage": "Der Anteil eines Sektors am BIP ist viel kleiner als sein Anteil an den Beschäftigten. Was sagt das aus?",
+      "antwort": "Die Arbeitsproduktivität liegt in diesem Sektor unter dem Landesdurchschnitt. Das ist typisch für eine kleinbäuerliche Landwirtschaft mit wenig Maschinen. Ist der BIP-Anteil größer, ist der Sektor überdurchschnittlich produktiv.",
+      "tags": [
+        "Kennzahl",
+        "Arbeitsproduktivität"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 2–3"
+    },
+    {
+      "id": "ek8-sektoren-strukturwandel-k07",
+      "frage": "Typischer Fehler: „Ein hohes BIP und ein großer tertiärer Sektor beweisen Wohlstand für alle.“ Was verschweigen diese Zahlen?",
+      "antwort": "Das BIP sagt nichts über Verteilung, Kaufkraft und Umweltschäden, und informelle Arbeit ist nur unvollständig geschätzt. Ein großer tertiärer Sektor kann auch aus Straßenhandel und anderen Notlösungen bestehen. Südafrika hat eine ähnliche Sektorstruktur wie Deutschland, ist aber deutlich ärmer.",
+      "tags": [
+        "BIP",
+        "Kennzahl",
+        "typischer Fehler"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 2–3 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek8-sektoren-strukturwandel-k08",
+      "frage": "Warum wäre es im Globalen Süden meist falsch, informelle Arbeit einfach zu verbieten?",
+      "antwort": "Viele Menschen ziehen in die Städte, finden dort aber keine Industriearbeit und haben keine soziale Absicherung. Für sie ist informelle Arbeit die Lebensgrundlage, ein Verbot nähme ihnen das Einkommen. Sinnvoller ist eine schrittweise Formalisierung, denn auch Steuern, Schutz und Absicherung fehlen heute.",
+      "tags": [
+        "informelle Wirtschaft",
+        "Perspektiven"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 3"
+    }
+  ],
+  "aufgaben": []
+}

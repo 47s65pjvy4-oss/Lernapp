@@ -1,0 +1,85 @@
+{
+  "id": "ek10-altindustrie",
+  "titel": "Altindustrieräume, Stahl und Textil",
+  "bereich": "Wirtschaft",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek10-altindustrie-k01",
+      "frage": "Im 19. Jahrhundert zog die Stahlindustrie zur Kohle, im 20. Jahrhundert ans Wasser. Warum?",
+      "antwort": "Anfangs brauchte man mehr Kohle als Erz, deshalb war es billiger, das Erz zur Kohle zu bringen. Später wurden importierte Kohle und Erze billiger als heimische. Hüttenwerke an Küste oder Fluss sparten nun Transportkosten, zum Beispiel in Bremen und Duisburg.",
+      "tags": [
+        "Stahl",
+        "Standortwandel",
+        "Wirkungskette"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 5–6"
+    },
+    {
+      "id": "ek10-altindustrie-k02",
+      "frage": "Warum wurde aus dem Vorteil der Verbundwirtschaft im Ruhrgebiet später ein Nachteil?",
+      "antwort": "Kohle, Hütten und Stahlwerke an einem Ort senkten die Kosten. Dadurch hing die ganze Region an einer einzigen Branche. Als Kohle und Stahl in die Krise gerieten, traf es auch Zulieferer, Läden und Stadtkassen.",
+      "tags": [
+        "Monostruktur",
+        "Verbundwirtschaft"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek10-altindustrie-k03",
+      "frage": "Kohlekrise und Stahlkrise trafen dieselben Regionen. Worin unterscheiden sich die Ursachen?",
+      "antwort": "Die Kohle wurde ab 1957 ersetzt, durch Erdöl und Erdgas und durch billigere Importkohle. Beim Stahl gab es ab 1974 weltweit zu viel Angebot, dazu kamen neue Anbieter aus Schwellenländern und Ersatzstoffe wie Kunststoff. In beiden Fällen verstärkte die Monostruktur die Folgen.",
+      "bild": "erdkunde/ek10-montankrise.svg",
+      "tags": [
+        "Kohlekrise",
+        "Stahlkrise",
+        "Vergleich"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek10-altindustrie-k04",
+      "frage": "Typischer Fehler: „Die Stahljobs in Deutschland sind nur nach Asien abgewandert.“ Was zeigen die Zahlen?",
+      "antwort": "Westdeutschland erzeugte 1980 rund 44 Mio. t Rohstahl mit 288 000 Beschäftigten, Deutschland 2020 noch 36 Mio. t mit 83 000. Die Menge sank also viel weniger als die Beschäftigung. Der größte Teil der Stellen fiel durch höhere Produktivität weg.",
+      "tags": [
+        "Stahl",
+        "Produktivität",
+        "typischer Fehler"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 6 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek10-altindustrie-k05",
+      "frage": "Warum wanderte das Nähen von Kleidung stärker ab als die Herstellung technischer Textilien?",
+      "antwort": "Nähen ist schwer zu automatisierende Handarbeit, deshalb entscheidet der Lohn. Technische Textilien wie Filter oder Airbags brauchen Wissen, Maschinen und Nähe zu Industriekunden. Rückverlagerung bleibt schwierig: C&A schloss seine automatisierte Jeansfabrik in Mönchengladbach 2025 nach rund drei Jahren.",
+      "tags": [
+        "Textil",
+        "Bekleidung",
+        "Vergleich"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 6 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek10-altindustrie-k06",
+      "frage": "Der Staat hält Zechen mit Subventionen am Leben. Was spricht dafür, was dagegen?",
+      "antwort": "Dafür spricht, dass Beschäftigte Zeit gewinnen und Massenentlassungen ausbleiben. Dagegen spricht, dass Geld in einer schrumpfenden Branche gebunden wird und der Wandel später kommt. Die Förderung von Bildung und neuen Betrieben wirkt länger, hilft aber älteren Bergleuten kaum sofort.",
+      "tags": [
+        "Subventionen",
+        "Zielkonflikt"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 6 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek10-altindustrie-k07",
+      "frage": "Was lässt sich vom Wandel in Dortmund auf andere Altindustrieräume übertragen, und was nicht?",
+      "antwort": "Übertragbar ist die Kette: Hochschulen, Technologiepark und Förderung ziehen neue Firmen an, die weitere Firmen anziehen. Das gelingt aber nur mit Forschung, Fachkräften und viel öffentlichem Geld. Auch im Ruhrgebiet passten neue Stellen oft nicht zu früheren Bergleuten.",
+      "tags": [
+        "Raumbeispiel",
+        "Ruhrgebiet",
+        "Übertragbarkeit"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 8–9"
+    }
+  ],
+  "aufgaben": []
+}

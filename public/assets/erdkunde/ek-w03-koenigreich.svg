@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 932" width="460" height="932" font-family="Arial, Helvetica, sans-serif"><rect width="460" height="932" fill="#fff"/>
+<text x="10" y="24" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M1  Wirtschaftskraft britischer Regionen</text>
+<text x="10" y="44" text-anchor="start" font-size="11" fill="#555">BIP je Einwohner, Vereinigtes Königreich = 100</text>
+<rect x="250.0" y="54.0" width="12.0" height="12.0" fill="#9dc3e6"/>
+<text x="267" y="64" text-anchor="start" font-size="12" fill="#222">1998</text>
+<rect x="320.0" y="54.0" width="12.0" height="12.0" fill="#1f6fb2"/>
+<text x="337" y="64" text-anchor="start" font-size="12" fill="#222">2024</text>
+<text x="122" y="95" text-anchor="end" font-size="12.5" fill="#222">London</text>
+<rect x="130.0" y="76.0" width="259.2" height="13.0" fill="#9dc3e6"/>
+<text x="395.2" y="87" text-anchor="start" font-size="12" fill="#222">162</text>
+<rect x="130.0" y="90.0" width="276.8" height="13.0" fill="#1f6fb2"/>
+<text x="412.8" y="102" text-anchor="start" font-size="12" fill="#222" font-weight="bold">173</text>
+<text x="122" y="133" text-anchor="end" font-size="12.5" fill="#222">Südostengland</text>
+<rect x="130.0" y="114.0" width="177.6" height="13.0" fill="#9dc3e6"/>
+<text x="313.6" y="125" text-anchor="start" font-size="12" fill="#222">111</text>
+<rect x="130.0" y="128.0" width="166.4" height="13.0" fill="#1f6fb2"/>
+<text x="302.4" y="140" text-anchor="start" font-size="12" fill="#222" font-weight="bold">104</text>
+<text x="122" y="171" text-anchor="end" font-size="12.5" fill="#222">Nordwestengland</text>
+<rect x="130.0" y="152.0" width="137.6" height="13.0" fill="#9dc3e6"/>
+<text x="273.6" y="163" text-anchor="start" font-size="12" fill="#222">86</text>
+<rect x="130.0" y="166.0" width="142.4" height="13.0" fill="#1f6fb2"/>
+<text x="268.4" y="177" text-anchor="end" font-size="12" fill="#fff" font-weight="bold">89</text>
+<text x="122" y="209" text-anchor="end" font-size="12.5" fill="#222">Wales</text>
+<rect x="130.0" y="190.0" width="120.0" height="13.0" fill="#9dc3e6"/>
+<text x="256.0" y="201" text-anchor="start" font-size="12" fill="#222">75</text>
+<rect x="130.0" y="204.0" width="121.6" height="13.0" fill="#1f6fb2"/>
+<text x="257.6" y="216" text-anchor="start" font-size="12" fill="#222" font-weight="bold">76</text>
+<text x="122" y="247" text-anchor="end" font-size="12.5" fill="#222">Nordostengland</text>
+<rect x="130.0" y="228.0" width="120.0" height="13.0" fill="#9dc3e6"/>
+<text x="256.0" y="239" text-anchor="start" font-size="12" fill="#222">75</text>
+<rect x="130.0" y="242.0" width="115.2" height="13.0" fill="#1f6fb2"/>
+<text x="251.2" y="254" text-anchor="start" font-size="12" fill="#222" font-weight="bold">72</text>
+<line x1="290" y1="72" x2="290" y2="264" stroke="#b26a00" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="10" y="282" text-anchor="start" font-size="11" fill="#555">Gestrichelt: Landesdurchschnitt. Quelle: ONS 2026, laufende Preise, Index berechnet</text>
+<text x="10" y="322" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M2  Wandel zur Dienstleistungswirtschaft</text>
+<rect x="10.0" y="334.0" width="440.0" height="24.0" fill="#e8eef4"/>
+<text x="14" y="350" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">Merkmal</text>
+<text x="446" y="350" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">Wert</text>
+<line x1="10" y1="358" x2="450" y2="358" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="374" text-anchor="start" font-size="12.5" fill="#222">Stellen im tertiären Sektor 1978–2016</text>
+<text x="446" y="374" text-anchor="end" font-size="12.5" fill="#222">rund +12 Mio.</text>
+<line x1="10" y1="382" x2="450" y2="382" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="398" text-anchor="start" font-size="12.5" fill="#222">Stellen im sekundären Sektor 1978–2016</text>
+<text x="446" y="398" text-anchor="end" font-size="12.5" fill="#222">über −4 Mio.</text>
+<line x1="10" y1="406" x2="450" y2="406" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="422" text-anchor="start" font-size="12.5" fill="#222">Londons Anteil an der Wertschöpfung 1998 / 2017</text>
+<text x="446" y="422" text-anchor="end" font-size="12.5" fill="#222">19,2 % / 23,8 %</text>
+<line x1="10" y1="430" x2="450" y2="430" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="446" text-anchor="start" font-size="12.5" fill="#222">Menschen, die täglich nach London pendeln</text>
+<text x="446" y="446" text-anchor="end" font-size="12.5" fill="#222">rund 800 000</text>
+<line x1="10" y1="454" x2="450" y2="454" stroke="#bbb" stroke-width="1"/>
+<text x="10" y="470" text-anchor="start" font-size="11" fill="#555">Quelle: Lernzettel S. 16–17</text>
+<text x="10" y="510" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M3  Schätzungen zu den Folgen des Brexits</text>
+<rect x="10.0" y="522.0" width="440.0" height="24.0" fill="#e8eef4"/>
+<text x="14" y="538" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">Quelle</text>
+<text x="446" y="538" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">Ergebnis</text>
+<line x1="10" y1="546" x2="450" y2="546" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="562" text-anchor="start" font-size="12.5" fill="#222">Haushaltsbehörde OBR (langfristig)</text>
+<text x="446" y="562" text-anchor="end" font-size="12.5" fill="#222">Produktivität −4 %</text>
+<line x1="10" y1="570" x2="450" y2="570" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="586" text-anchor="start" font-size="12.5" fill="#222">Studie im NBER, Stand 2025</text>
+<text x="446" y="586" text-anchor="end" font-size="12.5" fill="#222">BIP −6 bis −8 %</text>
+<line x1="10" y1="594" x2="450" y2="594" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="610" text-anchor="start" font-size="12.5" fill="#222">Schätzung von 2026 nach Helaba</text>
+<text x="446" y="610" text-anchor="end" font-size="12.5" fill="#222">BIP −3 bis −4 %</text>
+<line x1="10" y1="618" x2="450" y2="618" stroke="#bbb" stroke-width="1"/>
+<text x="10" y="634" text-anchor="start" font-size="11" fill="#555">Jeweils verglichen mit einem gedachten Verbleib in der EU.</text>
+<text x="10" y="648" text-anchor="start" font-size="11" fill="#555">Quellen: OBR; NBER 2025; Lernzettel S. 17 (Helaba 2026)</text>
+<text x="10" y="688" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M4  Finanzplätze und ihre Umgebung 2023</text>
+<text x="10" y="706" text-anchor="start" font-size="11" fill="#555">BIP je Einwohner, jeweiliges Land = 100</text>
+<rect x="10.0" y="716.0" width="440.0" height="24.0" fill="#e8eef4"/>
+<text x="14" y="732" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">Raum</text>
+<text x="446" y="732" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">Index</text>
+<line x1="10" y1="740" x2="450" y2="740" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="756" text-anchor="start" font-size="12.5" fill="#222">London (gesamte Region)</text>
+<text x="446" y="756" text-anchor="end" font-size="12.5" fill="#222">173</text>
+<line x1="10" y1="764" x2="450" y2="764" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="780" text-anchor="start" font-size="12.5" fill="#222">nur Westminster und City of London</text>
+<text x="446" y="780" text-anchor="end" font-size="12.5" fill="#222">2 325</text>
+<line x1="10" y1="788" x2="450" y2="788" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="804" text-anchor="start" font-size="12.5" fill="#222">Nordostengland</text>
+<text x="446" y="804" text-anchor="end" font-size="12.5" fill="#222">72</text>
+<line x1="10" y1="812" x2="450" y2="812" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="828" text-anchor="start" font-size="12.5" fill="#222">Stadt Frankfurt am Main</text>
+<text x="446" y="828" text-anchor="end" font-size="12.5" fill="#222">238</text>
+<line x1="10" y1="836" x2="450" y2="836" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="852" text-anchor="start" font-size="12.5" fill="#222">Regierungsbezirk Darmstadt (mit Frankfurt)</text>
+<text x="446" y="852" text-anchor="end" font-size="12.5" fill="#222">126</text>
+<line x1="10" y1="860" x2="450" y2="860" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="876" text-anchor="start" font-size="12.5" fill="#222">Sachsen-Anhalt</text>
+<text x="446" y="876" text-anchor="end" font-size="12.5" fill="#222">72</text>
+<line x1="10" y1="884" x2="450" y2="884" stroke="#bbb" stroke-width="1"/>
+<text x="10" y="900" text-anchor="start" font-size="11" fill="#555">Quellen: ONS 2026; Eurostat 2026, Index berechnet.</text>
+<text x="10" y="914" text-anchor="start" font-size="11" fill="#555">Das BIP zählt am Arbeitsort, die Einwohner am Wohnort.</text>
+</svg>

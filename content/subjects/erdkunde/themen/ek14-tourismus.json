@@ -1,0 +1,84 @@
+{
+  "id": "ek14-tourismus",
+  "titel": "Tourismus: Wirtschaftsfaktor und Folgen",
+  "bereich": "Wirtschaft",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek14-tourismus-k01",
+      "frage": "Zwei Menschen machen Badeurlaub, einer im Flugpauschalpaket, einer mit Fahrrad und Zelt. Warum belasten sie die Region verschieden?",
+      "antwort": "Die Tourismusart ist gleich, denn das Motiv ist in beiden Fällen Baden. Die Tourismusform unterscheidet sich bei Verkehrsmittel, Unterkunft und Organisation. Sie bestimmt, wie viel Fläche, Wasser und Infrastruktur nötig sind.",
+      "tags": [
+        "Tourismusart",
+        "Tourismusform",
+        "Vergleich"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 21"
+    },
+    {
+      "id": "ek14-tourismus-k02",
+      "frage": "Warum traf Corona den Tourismus viel härter als frühere Krisen einzelner Reiseländer?",
+      "antwort": "Bei Terror oder Naturkatastrophen weichen viele Gäste auf andere Ziele aus, die Branche insgesamt wächst weiter. 2020 waren alle Regionen zugleich betroffen, die Ankünfte sanken weltweit um rund drei Viertel. Besonders verwundbar sind Orte, die fast nur vom Tourismus leben.",
+      "tags": [
+        "Krise",
+        "Monostruktur"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 22"
+    },
+    {
+      "id": "ek14-tourismus-k03",
+      "frage": "Der Tourismus steht für rund 10 % des Welt-BIP (WTTC 2025: 9,8 %). Warum muss man diese Zahl vorsichtig lesen?",
+      "antwort": "Sie zählt nicht nur Hotels und Flüge, sondern auch Zulieferer und die Ausgaben der Beschäftigten. Außerdem stammt sie vom Branchenverband, der die Bedeutung betonen will. Sie sagt auch nicht, in welchem Land das Geld bleibt.",
+      "tags": [
+        "Kennzahl",
+        "indirekte Effekte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 22–23 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek14-tourismus-k04",
+      "frage": "Warum bleibt in einem armen Reiseland oft nur ein Teil der Tourismuseinnahmen?",
+      "antwort": "Hotelketten, Fluggesellschaften und Veranstalter kommen oft aus dem Ausland, auch Lebensmittel werden importiert. Gewinne und Zahlungen fließen wieder ab, das nennt man Sickerrate. Senken lässt sie sich mit heimischen Betrieben, Produkten und ausgebildetem Personal.",
+      "tags": [
+        "Sickerrate",
+        "Wirkungskette"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 22"
+    },
+    {
+      "id": "ek14-tourismus-k05",
+      "frage": "Warum gefährdet nach dem Modell von Butler gerade der Erfolg einen Ferienort?",
+      "antwort": "Auf wenige Pioniere folgen Investoren und Massen. Wird die Tragfähigkeit überschritten, leiden Natur, Einheimische und damit auch der Reiz des Ortes. Danach entscheidet sich, ob er sich erneuert oder verfällt.",
+      "bild": "erdkunde/ek14-tourismus.svg",
+      "tags": [
+        "Butler",
+        "Modell",
+        "Tragfähigkeit"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 23"
+    },
+    {
+      "id": "ek14-tourismus-k06",
+      "frage": "Welche Annahmen stecken im Modell von Butler, und wo stößt es an Grenzen?",
+      "antwort": "Es nimmt an, dass jeder Ort dieselben Phasen durchläuft und eine feste Belastungsgrenze hat. In Wirklichkeit hängt die Grenze vom Verhalten der Gäste und von der Planung ab, und Krisen kommen nicht vor. Ein Ort kann mit Obergrenzen früh gegensteuern und die Stagnation vermeiden.",
+      "tags": [
+        "Butler",
+        "Annahmen",
+        "Grenzen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 23 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek14-tourismus-k07",
+      "frage": "Die Kanaren haben Millionen Gäste und trotzdem soziale Probleme. Was zeigt das Beispiel?",
+      "antwort": "Hohe Gästezahlen bedeuten nicht automatisch Wohlstand für alle. Viele Stellen sind schlecht bezahlt, und Ferienwohnungen machen Wohnraum knapp und teuer. Die einseitige Wirtschaft ist zudem riskant wie einst die Monostruktur im Ruhrgebiet.",
+      "tags": [
+        "Raumbeispiel",
+        "Kanarische Inseln",
+        "Monostruktur"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 23"
+    }
+  ],
+  "aufgaben": []
+}

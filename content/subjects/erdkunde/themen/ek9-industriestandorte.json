@@ -1,0 +1,84 @@
+{
+  "id": "ek9-industriestandorte",
+  "titel": "Standortfaktoren, Weber, Produktlebenszyklus",
+  "bereich": "Wirtschaft",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek9-industriestandorte-k01",
+      "frage": "Warum werden weiche Standortfaktoren gerade für wissensintensive Firmen wichtig, obwohl man sie kaum in Euro messen kann?",
+      "antwort": "Diese Firmen hängen von knappen Fachkräften ab, die sich ihren Wohnort aussuchen können. Wohnqualität, Schulen und Kultur entscheiden dann mit, ob sie kommen. So wirkt ein weicher Faktor indirekt auf Kosten und Erfolg.",
+      "tags": [
+        "Standortfaktoren",
+        "Wirkungskette"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek9-industriestandorte-k02",
+      "frage": "Warum steht ein Hüttenwerk nach Weber nahe am Rohstoff, eine Getränkefabrik aber nahe am Markt?",
+      "antwort": "Bei Stahl geht nur ein Teil von Erz und Kohle ins Produkt ein, deshalb spart Rohstoffnähe Transportgewicht. Bei Getränken kommt Wasser dazu, das es fast überall gibt (Ubiquität). Dieses Gewicht soll erst nahe beim Kunden entstehen.",
+      "tags": [
+        "Weber",
+        "Modell",
+        "Transportkosten"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 7–8"
+    },
+    {
+      "id": "ek9-industriestandorte-k03",
+      "frage": "Welche Annahmen macht Weber, und warum erklärt er heutige Standorte nur noch teilweise?",
+      "antwort": "Er nimmt an, dass Rohstoffe, Märkte und Löhne an festen Orten vorgegeben sind, Transportkosten mit Gewicht und Entfernung steigen und Firmen nur Kosten senken. Heute ist Transport billig, viele Güter sind leicht, und Politik, Wissen und weiche Faktoren zählen mit. Für schwere Massengüter wie Zement bleibt das Modell brauchbar.",
+      "tags": [
+        "Weber",
+        "Annahmen",
+        "Grenzen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 8 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek9-industriestandorte-k04",
+      "frage": "Warum wandert die Produktion nach dem Modell des Produktlebenszyklus aus dem Ballungsraum in Niedriglohnländer?",
+      "antwort": "Am Anfang braucht ein Produkt Forschung und Fachkräfte, die es im Ballungsraum gibt. Später ist die Technik bekannt, und es wird in großen Mengen hergestellt. Dann entscheiden die Kosten, vor allem Löhne und Flächen.",
+      "bild": "erdkunde/ek9-standortwandel.svg",
+      "tags": [
+        "Produktlebenszyklus",
+        "Modell",
+        "Wirkungskette"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 8"
+    },
+    {
+      "id": "ek9-industriestandorte-k05",
+      "frage": "Warum bleiben viele Betriebe an ihrem Standort, obwohl der Produktlebenszyklus eine Verlagerung erwarten lässt?",
+      "antwort": "Anlagen sind teuer, und erfahrene Fachkräfte ziehen nicht einfach mit, das nennt man Persistenz. Außerdem lässt sich die Phase vorher schwer bestimmen, und manche Produkte altern kaum oder werden erneuert. Andere Firmen produzieren von Beginn an weltweit.",
+      "tags": [
+        "Produktlebenszyklus",
+        "Persistenz",
+        "Grenzen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 8"
+    },
+    {
+      "id": "ek9-industriestandorte-k06",
+      "frage": "Wie kann Automatisierung den Lohnvorteil eines Niedriglohnlandes verkleinern?",
+      "antwort": "Sie macht aus einem arbeitsintensiven Schritt einen kapitalintensiven. Der Lohn ist dann nur noch ein kleiner Teil der Kosten, Energie, Fachkräfte und Kundennähe zählen mehr. Eine Rückverlagerung wird möglich, bringt aber nur wenige Arbeitsplätze zurück.",
+      "tags": [
+        "Automatisierung",
+        "Kapitalintensität"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 4 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek9-industriestandorte-k07",
+      "frage": "Gemeinden locken Firmen mit niedrigen Steuern und billigem Bauland. Wer gewinnt, wer verliert?",
+      "antwort": "Die Firma spart Kosten, und die erfolgreiche Gemeinde gewinnt Arbeitsplätze. Unterbieten sich aber viele Orte, fehlen ihnen Einnahmen für Schulen und Straßen. Verlierer sind auch Nachbarorte, wenn der Betrieb nur umzieht statt neu zu entstehen.",
+      "tags": [
+        "Standortpolitik",
+        "Perspektiven"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 7 (Fachwissen ergänzt)"
+    }
+  ],
+  "aufgaben": []
+}

@@ -1,0 +1,394 @@
+{
+  "id": "ek-wirtschaft-abituraufgaben",
+  "titel": "Raumbeispiele im Abiturstil: Wirtschaft",
+  "bereich": "Wirtschaft",
+  "baustein": "pflicht",
+  "karten": [],
+  "aufgaben": [
+    {
+      "id": "ek-wirtschaft-abituraufgaben-a01",
+      "titel": "Ruhrgebiet: Neustart mit grünem Stahl?",
+      "aufgabe": "Leitfrage: Kann grüner Stahl den Strukturwandel im Ruhrgebiet voranbringen?\n\nDer Raum: Das Ruhrgebiet in Nordrhein-Westfalen war über hundert Jahre lang ein führendes Montanrevier. Ende 2018 schloss das letzte Steinkohlebergwerk. In Dortmund endete die Stahlerzeugung, dort entstanden Technologiefirmen neben der Universität. Duisburg am Rhein ist bis heute ein großer Stahlstandort. Thyssenkrupp Steel will bis 2030 rund 11 000 seiner 27 000 Stellen abbauen oder auslagern und baut zugleich eine Anlage, die Eisen ohne Kokskohle herstellen soll.\n\nMaterialien:\nM1: Stahlindustrie in Deutschland\nM2: Erwerbstätige nach Sektoren\nM3: Direktreduktionsanlage in Duisburg\nM4: Vergleichsraum Schweden\nM5: Vergleichsprojekt und zwei Positionen (eigener Text, Positionen zugespitzt)\n\nM5\nVergleichsprojekt: In Boden in Nordschweden baut die Firma Stegra ein neues Stahlwerk mit eigener Wasserstofferzeugung. In der dünn besiedelten Region gibt es Wasserkraft, Windkraft und Eisenerzbergbau. Im Juni 2026 sicherte eine Finanzierung über 1,4 Mrd. Euro den Weiterbau. Im November 2026 meldete die Presse, dass erneut viel Geld fehlt.\nEin Betriebsrat aus Duisburg: „Ohne eigenen Stahl hängen Autobau und Maschinenbau vom Ausland ab. Hier gibt es Fachleute, Hafen und Kunden. Das darf man nicht aufgeben.“\nEine Wirtschaftsforscherin: „Der Staat soll keine Branche retten, der hier die billige Energie fehlt. Das Geld wäre in Hochschulen und neuen Firmen besser angelegt.“\n\nAufgaben:\n1 Beschreiben Sie die Entwicklung der Stahlindustrie (M1) und der Erwerbstätigkeit in Dortmund und Duisburg (M2). (8 BE)\n2 Erläutern Sie, wie das Ruhrgebiet zum Montanrevier aufstieg und warum die Krise die Region so hart traf. (20 BE)\n3 Analysieren Sie, wie sich die Standortfaktoren durch die Umstellung auf Wasserstoff verändern und welche neuen Abhängigkeiten entstehen (M3, M4). (23 BE)\n4 Vergleichen Sie Duisburg mit Nordschweden (M4, M5) und beurteilen Sie, ob die Förderung von grünem Stahl den Strukturwandel im Ruhrgebiet voranbringt. (25 BE)",
+      "schwierigkeit": 3,
+      "schritte": [
+        {
+          "titel": "1) Entwicklung beschreiben (8 BE)",
+          "inhalt": "• M1: Die Produktion sank von 43,8 Mio. t (1980) auf 35,7 Mio. t (2020) und 34,1 Mio. t (2025), also bis 2020 um knapp ein Fünftel (2 BE). • Die Beschäftigung fiel von 288 000 auf 83 000, also um gut 70 % (2 BE). • M2: In Dortmund wuchs die Erwerbstätigkeit um rund 23 %, die Dienste erreichen 85,7 % (2 BE). • Duisburg wuchs nur um rund 4 % und hat mit 21,7 % noch mehr produzierendes Gewerbe (2 BE)."
+        },
+        {
+          "titel": "1) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: erst Deutschland, dann beide Städte im Vergleich mit dem Land. Hinweis: Der Wert von 1980 gilt nur für Westdeutschland. Fachbegriffe: Tertiärisierung, sektoraler Strukturwandel."
+        },
+        {
+          "titel": "2) Aufstieg (8 BE)",
+          "inhalt": "• Kohle lag vor Ort, und weil man mehr Kohle als Erz brauchte, kam das Erz zur Kohle (3 BE). • Rhein und Kanäle machten den Transport billig (2 BE). • Verbundwirtschaft sparte Energie und Wege, Zulieferer und Arbeitskräfte kamen dazu (3 BE)."
+        },
+        {
+          "titel": "2) Krise und ihre Härte (12 BE)",
+          "inhalt": "• Ab 1957 verdrängten Erdöl, Erdgas und Importkohle die teure Kohle aus dem Untertagebau (3 BE). • Ab 1974 drückten Überkapazitäten, neue Anbieter und Ersatzstoffe den Stahlpreis (3 BE). • Monostruktur: Bricht die Leitbranche ein, verlieren auch Zulieferer, Handel und Stadtkassen (3 BE). • Es fehlten Mittelstand und lange auch Hochschulen, Subventionen verzögerten den Wandel zusätzlich (3 BE)."
+        },
+        {
+          "titel": "2) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Kette vom Standortvorteil zum Nachteil. Fachbegriffe: Montanindustrie, Verbundwirtschaft, Monostruktur, Substitution, Deindustrialisierung."
+        },
+        {
+          "titel": "3) Veränderte Standortfaktoren (12 BE)",
+          "inhalt": "• Bei der Direktreduktion ersetzt Wasserstoff die Kokskohle, die alte Bindung an die Kohle entfällt (3 BE). • Wichtig wird billiger erneuerbarer Strom, denn Wasserstoff aus Elektrolyse braucht sehr viel davon (3 BE). • M4: Große Betriebe zahlten in Deutschland Anfang 2026 rund 13,8 ct/kWh, in Schweden 9,0 ct/kWh, der Abstand ist aber kleiner geworden (3 BE). • Es bleiben Hafen, Fachkräfte, Werke zur Weiterverarbeitung und nahe Kunden, das spricht für Persistenz (3 BE)."
+        },
+        {
+          "titel": "3) Neue Abhängigkeiten (11 BE)",
+          "inhalt": "• M3: Die Ausschreibung deckt mit 20 000–40 000 t nur etwa 14 bis 28 % des späteren Bedarfs von rund 143 000 t (3 BE). • Bis dahin läuft die Anlage mit mehr Erdgas, das importiert wird und CO₂ verursacht (3 BE). • Wasserstoff wird wohl über Pipelines und Schiffe kommen, damit wechselt die Abhängigkeit von Kohle zu Energieimporten (2 BE). • Eisenerz muss weiter importiert werden, für die Direktreduktion eignen sich besonders hochwertige Erze. Hier hilft das Wissen aus dem Baustein „Ressourcen“ zu Eisenerz, Erdgas und Energiewende (3 BE)."
+        },
+        {
+          "titel": "3) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Was verliert, was gewinnt, was bleibt? Danach die Abhängigkeiten. Fachbegriffe: Direktreduktion, Elektrolyse, Persistenz, Standortfaktor, Rohstoffabhängigkeit."
+        },
+        {
+          "titel": "4) Vergleich mit Nordschweden (10 BE)",
+          "inhalt": "• Energie: Schweden hat günstigeren Strom, in Boden soll der Wasserstoff am Werk entstehen (3 BE). • Rohstoff: Erz liegt in der Region, Duisburg importiert es (2 BE). • Markt und Arbeit: Duisburg hat Kunden, Hafen und erfahrene Beschäftigte, in Nordschweden sind Arbeitskräfte knapp und die Kunden weit weg (3 BE). • Gemeinsam: Beide Projekte sind teuer, verspätet und auf Geldgeber angewiesen (2 BE)."
+        },
+        {
+          "titel": "4) Argumente für die Förderung (4 BE)",
+          "inhalt": "• Sie sichert Industriearbeit und Wissen für Autobau und Maschinenbau. • Bis zu 3,5 Mio. t CO₂ je Jahr lassen sich vermeiden, wenn wirklich genug Wasserstoff da ist. • Eigene Stahlerzeugung macht weniger abhängig vom Weltmarkt. • Der Umbau an einem bestehenden Standort nutzt Hafen, Flächen und Fachkräfte."
+        },
+        {
+          "titel": "4) Argumente dagegen (4 BE)",
+          "inhalt": "• Die Anlage braucht viel Geld, während trotzdem Tausende Stellen wegfallen. • Bleibt Energie teuer, werden Dauersubventionen nötig. • Eine einzelne Branche zu stützen, kann die alte Monostruktur in Duisburg verlängern. • Dortmund zeigt, dass Hochschulen und neue Firmen mehr Beschäftigung bringen können (M2)."
+        },
+        {
+          "titel": "4) Kriterien und mögliches Fazit (7 BE)",
+          "inhalt": "Kriterien: Arbeitsplätze, Klimaschutz, Kosten für den Staat, Unabhängigkeit, Dauerhaftigkeit (3 BE). Mögliches Fazit: Grüner Stahl kann einen Teil der Industrie erhalten, ist aber kein Ersatz für Diversifizierung. Sinnvoll ist die Förderung, wenn sie an Fortschritte beim Wasserstoff gebunden ist und zugleich Bildung und neue Betriebe gestärkt werden (4 BE). Auch ein ablehnendes Urteil ist möglich, zum Beispiel, wenn Roheisen aus Ländern mit billigem Strom importiert und nur in Duisburg weiterverarbeitet wird."
+        },
+        {
+          "titel": "Das unterscheidet eine sehr gute von einer guten Antwort",
+          "inhalt": "• Sie erkennt, dass die meisten Stahljobs durch Produktivität wegfielen, eine neue Anlage bringt sie nicht zurück. • Sie vergleicht den ausgeschriebenen Wasserstoff mit dem Bedarf. • Sie unterscheidet zwischen dem Erhalt einer Branche und dem Wandel einer Region."
+        }
+      ],
+      "ergebnis": "1) Produktion bis 2020 um ein Fünftel, Beschäftigung um gut 70 % gesunken, Dortmund stärker tertiärisiert als Duisburg; 2) Kohle, Wasserwege und Verbund brachten den Aufstieg, die Monostruktur die Härte der Krise; 3) Energie ersetzt Kohle als wichtigsten Standortfaktor, neue Abhängigkeit von Wasserstoff und Erdgas; 4) Förderung kann helfen, ersetzt aber keine Diversifizierung (begründetes Urteil).",
+      "bild": "erdkunde/ek-w01-ruhrgebiet.svg",
+      "links": [
+        {
+          "titel": "Bundeswirtschaftsministerium: Förderung der Anlage in Duisburg",
+          "url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2023/07/20230720-europaeische-kommission-genehmigt-bislang-groesstes-dekarbonisierungsprojekt-in-deutschland.html"
+        },
+        {
+          "titel": "Rheinpfalz: Start der Anlage verzögert sich",
+          "url": "https://www.rheinpfalz.de/wirtschaft_artikel,-start-einer-produktionsanlage-f%C3%BCr-gr%C3%BCnstahl-verz%C3%B6gert-sich-_arid,5946144.html"
+        },
+        {
+          "titel": "ESG Today: Finanzierung von Stegra",
+          "url": "https://www.esgtoday.com/stegra-completes-1-6-billion-capital-raise-to-build-largest-green-steel-plant-in-europe/"
+        }
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 4–6, 8–9; Eurostat 2026; Wirtschaftsvereinigung Stahl 2026; thyssenkrupp Steel und Bundeswirtschaftsministerium 2023; Presseberichte 2025 und 2026 zu thyssenkrupp und Stegra (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-wirtschaft-abituraufgaben-a04",
+      "titel": "Kanarische Inseln: Wie viel Tourismus ist genug?",
+      "aufgabe": "Leitfrage: Sollten die Kanarischen Inseln die Zahl ihrer Gäste begrenzen?\n\nDer Raum: Die Kanarischen Inseln gehören zu Spanien, liegen aber vor der Küste Nordwestafrikas. Das Klima ist das ganze Jahr über mild, auf den östlichen Inseln ist es sehr trocken. Trinkwasser stammt dort zum großen Teil aus Meerwasser. Seit den 1970er-Jahren prägt der Badetourismus die Küsten, vor allem im Süden Teneriffas und Gran Canarias. Seit 2024 demonstrieren immer wieder Tausende gegen die Folgen des Massentourismus.\n\nMaterialien:\nM1: Übernachtungen je Monat\nM2: Tourismus und Lebensverhältnisse\nM3: Abhängigkeit der Kanaren vom Tourismus\nM4: Politische Antworten\nM5: Drei Positionen (eigener Text, zugespitzt)\n\nM5\nEin Hotelbesitzer: „Ohne Gäste gäbe es hier keine Flughäfen, keine Jobs und keine Zukunft.“\nEine Kellnerin: „Ich arbeite das ganze Jahr im Tourismus und finde trotzdem keine Wohnung, die ich bezahlen kann.“\nEine Umweltschützerin: „Jedes neue Hotel braucht Wasser, Strom und Küste. Davon haben wir nur einmal genug.“\n\nAufgaben:\n1 Beschreiben Sie den Jahresverlauf der Übernachtungen auf den Kanaren und den Balearen (M1). (8 BE)\n2 Erläutern Sie die Standortvorteile der Kanaren für den Tourismus und die Folgen für Natur und Gesellschaft. (20 BE)\n3 Analysieren Sie, warum hohe Gästezahlen nicht zu entsprechend hohem Wohlstand führen, und ordnen Sie die Inseln in das Modell von Butler ein (M2, M3, M5). (23 BE)\n4 Vergleichen Sie die Kanaren mit den Balearen (M1, M2, M4) und beurteilen Sie, ob eine Obergrenze für Gäste sinnvoll ist. (25 BE)",
+      "schwierigkeit": 3,
+      "schritte": [
+        {
+          "titel": "1) Jahresverlauf beschreiben (8 BE)",
+          "inhalt": "• Kanaren: das ganze Jahr zwischen 7,4 Mio. (Mai) und 9,9 Mio. (August), also fast gleichmäßig (3 BE). • Balearen: von 0,3 Mio. (Januar) auf 13,4 Mio. (August), etwa das 46-Fache (3 BE). • Im Sommer liegen die Balearen vorn, im Winter die Kanaren weit darüber (2 BE)."
+        },
+        {
+          "titel": "1) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: jede Kurve mit Höchst- und Tiefstwert, dann der Vergleich. Fachbegriffe: Saison, Saisonalität."
+        },
+        {
+          "titel": "2) Standortvorteile (8 BE)",
+          "inhalt": "• Mildes Klima ohne kalten Winter, deshalb kaum Nebensaison (3 BE). • Strände, Vulkanlandschaften und Meer (2 BE). • Direkte Flüge aus vielen Ländern Europas und eine ausgebaute Infrastruktur, dazu EU und Euro (3 BE)."
+        },
+        {
+          "titel": "2) Folgen (12 BE)",
+          "inhalt": "• Natur: Die Küste ist auf langen Strecken bebaut, Lebensräume gehen verloren (3 BE). • Wasser: Auf den trockenen Inseln wird Meerwasser entsalzt, das braucht viel Energie (3 BE). • Gesellschaft: Ferienwohnungen verknappen Wohnraum, Mieten steigen (3 BE). • Chancen: Arbeitsplätze, Steuern und Verkehrsanbindung, von denen auch Einheimische profitieren (3 BE)."
+        },
+        {
+          "titel": "2) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Gunst des Raumes, dann ökologische und soziale Folgen, auch die positiven. Fachbegriffe: Massentourismus, Flächenverbrauch, Meerwasserentsalzung."
+        },
+        {
+          "titel": "3) Viele Gäste, wenig Wohlstand (13 BE)",
+          "inhalt": "• M2: 45 Übernachtungen je Einwohner, mehr als viermal so viel wie in Spanien, trotzdem 13,5 % Arbeitslosigkeit gegen 10,5 % (3 BE). • Das BIP je Einwohner fiel im Vergleich zur EU von 91 auf 72 (2 BE). • Gründe: Viele Stellen sind einfach und schlecht bezahlt, die Produktivität ist niedrig (3 BE). • Gewinne ausländischer Ketten und Veranstalter sowie Importe von Lebensmitteln fließen ab (Sickerrate) (3 BE). • Die Bevölkerung wuchs, deshalb verteilt sich die Leistung auf mehr Menschen (2 BE)."
+        },
+        {
+          "titel": "3) Abhängigkeit und Butler-Modell (10 BE)",
+          "inhalt": "• M3: 2020 halbierte sich fast der BIP-Anteil, die Übernachtungen fielen um rund 70 %, das zeigt eine touristische Monostruktur (3 BE). • Butler: Boom seit den 1970er-Jahren (Entwicklung), heute hohes Niveau mit deutlichen Konflikten, also Konsolidierung bis Stagnation (4 BE). • Einschränkung: Die Übernachtungen steigen noch (102,3 Mio. 2025), Phasen sind erst im Rückblick sicher. Die einzelnen Inseln stehen an verschiedenen Punkten (3 BE)."
+        },
+        {
+          "titel": "3) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Widerspruch benennen, Gründe ordnen, dann das Modell anwenden und prüfen. Fachbegriffe: Sickerrate, Monostruktur, Tragfähigkeit, Konsolidierung."
+        },
+        {
+          "titel": "4) Vergleich mit den Balearen (10 BE)",
+          "inhalt": "• Belastung: Die Balearen haben mit 59 noch mehr Übernachtungen je Einwohner, sie ballen sich aber im Sommer (3 BE). • Wohlstand: Die Balearen erreichen 101 und nur 8,8 % Arbeitslosigkeit, gemessen an der EU fielen auch sie zurück (von 122) (3 BE). • Folge der Saison: Auf den Balearen fehlt im Winter Arbeit, auf den Kanaren gibt es kaum eine Erholungspause für Natur und Bewohner (2 BE). • Politik: Beide begrenzen vor allem Ferienwohnungen und Betten, nicht direkt die Zahl der Gäste (2 BE)."
+        },
+        {
+          "titel": "4) Argumente für eine Obergrenze (4 BE)",
+          "inhalt": "• Wasser, Fläche und Wohnraum sind auf Inseln begrenzt. • Weniger, aber zahlungskräftigere Gäste können gleich viel Einkommen bringen. • Wird die Tragfähigkeit überschritten, verliert das Ziel seinen Reiz. • Klare Grenzen geben Gemeinden und Investoren Sicherheit."
+        },
+        {
+          "titel": "4) Argumente dagegen (4 BE)",
+          "inhalt": "• Bei hoher Arbeitslosigkeit gefährdet jeder Rückgang Einkommen. • Gäste weichen auf andere Ziele aus, das Problem wandert mit. • Höhere Preise schließen ärmere Urlauber aus. • Eine feste Zahl ist schwer festzulegen und zu kontrollieren, die Verteilung auf Orte zählt mehr."
+        },
+        {
+          "titel": "4) Kriterien und mögliches Fazit (7 BE)",
+          "inhalt": "Kriterien: Einkommen, Wohnraum, Umwelt, Gerechtigkeit, Durchsetzbarkeit (3 BE). Mögliches Fazit: Sinnvoller als eine feste Gästezahl sind Grenzen für Betten und Ferienwohnungen, verbunden mit höheren Löhnen, regionalen Produkten und neuen Wirtschaftszweigen (4 BE). Wer Wasser und Fläche am höchsten gewichtet, kann auch eine echte Obergrenze fordern."
+        },
+        {
+          "titel": "Das unterscheidet eine sehr gute von einer guten Antwort",
+          "inhalt": "• Sie erklärt, warum sinkende Werte beim BIP nicht heißen, dass die Inseln ärmer wurden, sie wuchsen langsamer als die EU. • Sie merkt an, dass private Ferienwohnungen in M1 und M2 nur teilweise enthalten sind. • Sie führt den Rückgang der Plattform-Angebote nicht allein auf das Gesetz zurück, denn das Vergleichsdatum liegt davor."
+        }
+      ],
+      "ergebnis": "1) Kanaren ganzjährig 7,4–9,9 Mio., Balearen stark saisonal 0,3–13,4 Mio.; 2) Klima, Strände und Flüge ziehen Gäste an, Fläche, Wasser und Wohnraum werden knapp; 3) niedrige Löhne, Sickerrate und Monostruktur begrenzen den Wohlstand, nach Butler Konsolidierung bis Stagnation; 4) Grenzen für Betten und Ferienwohnungen sind eher umsetzbar als eine feste Gästezahl (begründetes Urteil).",
+      "bild": "erdkunde/ek-w04-kanaren.svg",
+      "links": [
+        {
+          "titel": "Gesetz 6/2025 der Kanaren im spanischen Amtsblatt",
+          "url": "https://www.boe.es/boe/dias/2025/12/23/pdfs/BOE-A-2025-26358.pdf"
+        },
+        {
+          "titel": "Regierung der Balearen: Begrenzung des Tourismus",
+          "url": "https://www.caib.es/sites/contencioturistica/es/introduccion"
+        },
+        {
+          "titel": "Eurostat: Datenbank",
+          "url": "https://ec.europa.eu/eurostat/data/database"
+        }
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 22–23; Eurostat 2026; spanisches Amtsblatt BOE 2025; ISTAC nach Presseberichten 2026; Regierung der Balearen 2025 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-wirtschaft-abituraufgaben-a05",
+      "titel": "Bangladesch: Entwicklung durch Kleidung?",
+      "aufgabe": "Leitfrage: Führt die Textilindustrie Bangladesch in die Entwicklung oder in eine Sackgasse?\n\nDer Raum: Bangladesch liegt in Südasien im Delta von Ganges und Brahmaputra. Auf einer Fläche von weniger als der Hälfte Deutschlands leben rund 176 Mio. Menschen (2025). Seit den 1980er-Jahren entstanden vor allem um Dhaka und Chattogram Tausende Kleiderfabriken, heute gehört das Land zu den größten Exporteuren von Kleidung. 2013 stürzte das Fabrikgebäude Rana Plaza ein, über 1 100 Menschen starben. Danach wurden viele Fabriken sicherer.\n\nMaterialien:\nM1: BIP je Einwohner\nM2: Wirtschaftsstruktur\nM3: Armut\nM4: Bekleidung in Bangladesch und Regeln\nM5: Drei Positionen (eigener Text, zugespitzt)\n\nM5\nEine Näherin: „Ich verdiene mein eigenes Geld und entscheide selbst. Aber ohne Überstunden reicht der Lohn nicht bis zum Monatsende.“\nEin Fabrikbesitzer: „Die Löhne steigen um 36 %. Zahlen die Marken nicht mehr, lasse ich Maschinen nähen oder schließe.“\nEine Einkäuferin einer Modekette: „Wir achten auf Standards. Wenn der Preis nicht stimmt, gibt es aber auch andere Länder.“\n\nAufgaben:\n1 Beschreiben Sie die Entwicklung des BIP je Einwohner in Bangladesch und Vietnam (M1). (8 BE)\n2 Erläutern Sie, warum sich die Bekleidungsindustrie in Bangladesch ansiedelte und welche Stellung das Land in der Warenkette hat. (20 BE)\n3 Analysieren Sie Chancen und Risiken dieser Spezialisierung für Beschäftigte, Unternehmen und Staat (M2–M5). (23 BE)\n4 Vergleichen Sie den Weg Bangladeschs mit dem Vietnams (M1–M3) und beurteilen Sie, wie Bangladesch aus der Abhängigkeit herauskommen kann. (25 BE)",
+      "schwierigkeit": 3,
+      "schritte": [
+        {
+          "titel": "1) Entwicklung beschreiben (8 BE)",
+          "inhalt": "• 1995 lagen beide Länder bei rund 300 US-Dollar, Bangladesch sogar knapp vorn (2 BE). • Bis 2025 stieg der Wert in Bangladesch auf 2 597, etwa das 8-Fache, in Vietnam auf 5 066, etwa das 18-Fache (3 BE). • Die Schere öffnet sich seit 2005, 2025 hat Vietnam fast das Doppelte (2 BE). • Einschränkung: laufende Preise, also mit Inflation und Wechselkursen (1 BE)."
+        },
+        {
+          "titel": "1) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: gleicher Start, unterschiedliches Tempo, Abstand heute. Fachbegriffe: BIP je Einwohner, nominal, Wachstum."
+        },
+        {
+          "titel": "2) Standortgründe (10 BE)",
+          "inhalt": "• Nähen ist arbeitsintensiv, deshalb zählen sehr niedrige Löhne (3 BE). • Es gibt viele junge Arbeitskräfte, Frauen fanden hier oft die erste bezahlte Stelle (2 BE). • Als LDC liefert das Land zollfrei in die EU (3 BE). • Nach Ricardo liegt der komparative Vorteil bei einfacher Arbeit, das Produkt ist ausgereift und passt in die späte Phase des Produktlebenszyklus (2 BE)."
+        },
+        {
+          "titel": "2) Stellung in der Warenkette (10 BE)",
+          "inhalt": "• Käuferdominierte Kette: Marken bestimmen Design, Preis und Lieferzeit (3 BE). • Fabriken sind austauschbar und tragen das Risiko, wenn Aufträge ausfallen (3 BE). • Der größte Teil des Verkaufspreises bleibt bei Marke und Handel (2 BE). • Folge kann ein Wettlauf nach unten bei Lohn und Sicherheit sein (2 BE)."
+        },
+        {
+          "titel": "2) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Warum hier? Wer hat die Macht? Fachbegriffe: komparativer Kostenvorteil, Lead Firm, race to the bottom, LDC."
+        },
+        {
+          "titel": "3) Chancen (9 BE)",
+          "inhalt": "• Beschäftigte: eigenes Einkommen, besonders für Frauen mehr Unabhängigkeit (3 BE). • Staat: Devisen für Importe. M3: Der Anteil der Armen sank von 52,1 % auf 20,5 %, die Branche ist ein Grund unter mehreren, zum Beispiel neben Landwirtschaft und Geld von Ausgewanderten (3 BE). • Unternehmen: Erfahrung und Größe, die neue Aufträge anziehen (3 BE)."
+        },
+        {
+          "titel": "3) Risiken (14 BE)",
+          "inhalt": "• Monostruktur: Rund 81 % des Warenexports sind Kleidung, eine Modekrise trifft das ganze Land (3 BE). • Lohndilemma: 17 000 Taka sind 36 % mehr, liegen aber weit unter der Forderung. Zugleich lohnen sich Maschinen eher, und Käufer drohen mit Abwanderung (M5) (4 BE). • Zollvorteile: Mit dem Ende des LDC-Status fallen sie später weg (3 BE). • M2: Direktinvestitionen (0,4 % des BIP) und Hochtechnik (0,5 %) sind sehr gering, neue Branchen fehlen (2 BE). • Umwelt: Färbereien belasten Flüsse (2 BE)."
+        },
+        {
+          "titel": "3) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: nach Akteuren ordnen, dann kurz- und langfristig trennen. Fachbegriffe: Monostruktur, Devisen, Direktinvestitionen, Automatisierung."
+        },
+        {
+          "titel": "4) Vergleich mit Vietnam (10 BE)",
+          "inhalt": "• Vietnam begann ebenfalls mit Kleidung und Schuhen, zog aber viele ausländische Firmen an und stellt heute vor allem Elektronik her (3 BE). • M2: Hochtechnik machte 2018 40,8 % der Industrieexporte aus, in Bangladesch 0,5 % (2 BE). • Mehr Frauen sind erwerbstätig (69 gegen 39 %), Häfen und Handelsabkommen halfen (2 BE). • Grenze: Exporte von 98 % des BIP enthalten viele importierte Teile, sie sind keine Wertschöpfung im Land. Vietnam hängt zudem von ausländischen Konzernen ab (3 BE)."
+        },
+        {
+          "titel": "4) Mögliche Wege (4 BE)",
+          "inhalt": "• Aufwertung: Stoffe, Design und technische Textilien selbst herstellen. • Neue Branchen wie Medikamente, Schuhe oder IT fördern. • Bildung, Häfen und Stromnetz ausbauen, um Investoren anzuziehen. • Mit der EU rechtzeitig über Zölle nach 2029 verhandeln."
+        },
+        {
+          "titel": "4) Hindernisse und Einwände (4 BE)",
+          "inhalt": "• Neue Branchen brauchen Kapital und Fachkräfte, die knapp sind. • Vietnams Weg ist nicht einfach kopierbar, viele Länder werben um dieselben Firmen. • Höhere Standards allein ändern die Macht der Marken nicht. • Ein Boykott träfe zuerst die Näherinnen."
+        },
+        {
+          "titel": "4) Kriterien und mögliches Fazit (7 BE)",
+          "inhalt": "Kriterien: Armut, Arbeitsbedingungen, Unabhängigkeit, Umwelt, Dauerhaftigkeit (3 BE). Mögliches Fazit: Die Kleidung war ein wichtiger Einstieg, sie reicht aber nicht. Dauerhaft hilft nur eine breitere Wirtschaft, dazu verbindliche Regeln in Käuferländern und Preise, die höhere Löhne tragen (4 BE). Wer die gesunkene Armut stärker gewichtet, kann die Branche auch überwiegend als Erfolg beurteilen."
+        },
+        {
+          "titel": "Das unterscheidet eine sehr gute von einer guten Antwort",
+          "inhalt": "• Sie erkennt, dass Exporte von fast 100 % des BIP nicht bedeuten, dass das ganze BIP exportiert wird. • Sie behauptet nicht, dass die Textilindustrie allein die Armut gesenkt hat. • Sie bewertet die Regeln: Lieferkettengesetze erfassen nur große Firmen."
+        }
+      ],
+      "ergebnis": "1) gleicher Start 1995, Vietnam hat 2025 fast das doppelte BIP je Einwohner; 2) niedrige Löhne und Zollvorteile zogen die Branche an, die Macht liegt bei den Marken; 3) Einkommen und weniger Armut stehen gegen Monostruktur, Lohndruck und das Ende der Zollvorteile; 4) guter Einstieg, aber nur mit Aufwertung und neuen Branchen dauerhaft (begründetes Urteil).",
+      "bild": "erdkunde/ek-w05-bangladesch.svg",
+      "links": [
+        {
+          "titel": "Weltbank: Daten zu Bangladesch",
+          "url": "https://data.worldbank.org/country/bangladesh"
+        },
+        {
+          "titel": "Prothom Alo: LDC-Status bis November 2029",
+          "url": "https://en.prothomalo.com/bangladesh/addcsizr3s"
+        },
+        {
+          "titel": "IHK Stuttgart: Lieferkettengesetz und EU-Richtlinie",
+          "url": "https://www.ihk.de/stuttgart/fuer-unternehmen/international/internationales-wirtschaftsrecht/lksg-csddd-omnibus-6537978"
+        }
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 25–28; Weltbank, Dezember 2026; Exportbehörde EPB 2025 nach Presse; Presseberichte zu Mindestlohn und LDC-Status 2026; IHK 2026 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-wirtschaft-abituraufgaben-a02",
+      "titel": "Silicon Valley: Vorbild oder Opfer des eigenen Erfolgs?",
+      "aufgabe": "Leitfrage: Ist das Silicon Valley ein Modell, das sich auf andere Räume übertragen lässt?\n\nDer Raum: Das Silicon Valley liegt südlich von San Francisco in Kalifornien. Rund um die Universität Stanford entstanden ab den 1930er-Jahren Technologiefirmen, die auch von Aufträgen des Militärs lebten. Heute sitzen hier Konzerne wie Apple, Alphabet und Nvidia. Einige Firmen haben ihren Sitz in den letzten Jahren nach Texas verlegt, darunter Tesla und Hewlett Packard Enterprise. Oracle ging erst nach Texas und kündigte 2024 den Umzug nach Nashville an.\n\nMaterialien:\nM1: Leben im Silicon Valley\nM2: Innovation und soziale Lage\nM3: Ausgaben für Forschung und Entwicklung\nM4: Vergleichsraum Stuttgart\nM5: Zwei Positionen (eigener Text, zugespitzt)\n\nM5\nEine Gründerin: „Hier finde ich an einem Tag Geldgeber, Fachleute und den ersten Kunden. Wenn eine Idee scheitert, fange ich nebenan neu an.“\nEin Lehrer aus San José: „Ich unterrichte die Kinder der Programmierer, wohne aber zwei Stunden entfernt. Mit meinem Gehalt bekomme ich hier keine Wohnung.“\n\nAufgaben:\n1 Beschreiben Sie die Lebensverhältnisse im Silicon Valley im Vergleich mit den USA (M1). (8 BE)\n2 Erläutern Sie die Entstehung und Selbstverstärkung des Clusters mit dem Modell von Porter. (20 BE)\n3 Analysieren Sie, welche Probleme der Erfolg erzeugt und wen sie treffen. Prüfen Sie dabei die Aussagekraft der Durchschnittswerte (M1, M2, M5). (23 BE)\n4 Vergleichen Sie das Silicon Valley mit dem Raum Stuttgart (M3, M4) und erörtern Sie, ob sich ein Cluster dieser Art gezielt schaffen lässt. (25 BE)",
+      "schwierigkeit": 3,
+      "schritte": [
+        {
+          "titel": "1) Lebensverhältnisse beschreiben (8 BE)",
+          "inhalt": "• Das mittlere Haushaltseinkommen ist mit 164 281 US-Dollar gut doppelt so hoch wie in den USA (2 BE). • Auch die Miete ist mit 2 857 US-Dollar etwa doppelt so hoch (2 BE). • 56,5 % haben mindestens einen Bachelor, in den USA 35,7 %, das sind rund 21 Prozentpunkte mehr (2 BE). • Zusammenhang: hohe Qualifikation, hohe Einkommen, hohe Kosten (2 BE)."
+        },
+        {
+          "titel": "1) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Verhältnis statt nur Zahlen nennen, dann den Zusammenhang. Fachbegriffe: Median, Qualifikation, Disparität."
+        },
+        {
+          "titel": "2) Entstehung (8 BE)",
+          "inhalt": "• Stanford bildete Fachkräfte aus und förderte Gründungen, Hewlett-Packard entstand 1939 (3 BE). • Aufträge des Militärs sicherten früh den Absatz für neue Technik (2 BE). • Erfolgreiche Gründer und Banken gaben neues Geld als Risikokapital (3 BE)."
+        },
+        {
+          "titel": "2) Selbstverstärkung nach Porter (12 BE)",
+          "inhalt": "• Firmen, Zulieferer, Hochschulen und Geldgeber liegen nah beieinander und tauschen Wissen aus (3 BE). • Sie konkurrieren zugleich, das treibt Innovation und Produktivität (3 BE). • Der Erfolg zieht Fachkräfte und Kapital an, daraus entstehen Spin-offs und Start-ups (3 BE). • Die Ballung wächst weiter, M2 zeigt das am gestiegenen Patentanteil und an 92 Mrd. US-Dollar Risikokapital (3 BE)."
+        },
+        {
+          "titel": "2) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: erst der historische Anfang, dann der Kreislauf. Fachbegriffe: Cluster, Spin-off, Risikokapital, Fühlungsvorteile, kreatives Milieu."
+        },
+        {
+          "titel": "3) Probleme und Betroffene (12 BE)",
+          "inhalt": "• Zuzug gut bezahlter Fachkräfte treibt Mieten und Bodenpreise (3 BE). • Menschen mit normalen Löhnen werden verdrängt oder pendeln weit (M5), der Verkehr ist überlastet (3 BE). • Ein Viertel der Haushalte kommt ohne Hilfe nicht aus (M2) (3 BE). • Firmen zahlen hohe Löhne und Mieten, einige verlegen ihren Sitz. Solche Agglomerationsnachteile bremsen das Cluster (3 BE)."
+        },
+        {
+          "titel": "3) Aussagekraft prüfen (11 BE)",
+          "inhalt": "• Miete und Einkommen sind beide etwa doppelt so hoch. Im Mittel kostet die Miete deshalb in beiden Räumen rund 21 % des Einkommens (3 BE). • Der Median verdeckt die Verteilung: Ein Haushalt mit dem mittleren US-Einkommen müsste hier rund 42 % für die mittlere Miete ausgeben (4 BE). • Die Hälfte der Haushalte liegt unter dem Median, Weggezogene tauchen gar nicht mehr auf (2 BE). • Eine Sitzverlegung heißt nicht, dass alle Stellen verschwinden, oft bleiben Entwicklungsabteilungen (2 BE)."
+        },
+        {
+          "titel": "3) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Problemkette, dann Betroffene, dann Kritik der Zahlen. Rechnung: 2 857 · 12 : 164 281 und 2 857 · 12 : 80 734. Fachbegriffe: Agglomerationsnachteile, Verdrängung, Median."
+        },
+        {
+          "titel": "4) Vergleich mit Stuttgart (10 BE)",
+          "inhalt": "• Gemeinsam: hohe Forschungsausgaben (7,3 % des BIP, mehr als doppelt so viel wie in Deutschland), überdurchschnittliche Wirtschaftskraft, enge Netze aus Firmen und Hochschulen (4 BE). • Branche: Stuttgart lebt vom Fahrzeug- und Maschinenbau mit großen Konzernen und Zulieferern, das Silicon Valley von Software, Chips und Start-ups (3 BE). • Risiko: Mit rund 220 500 Beschäftigten im Autocluster ist Stuttgart stark von einer Branche abhängig, die sich durch das Elektroauto wandelt (3 BE)."
+        },
+        {
+          "titel": "4) Argumente: Cluster lassen sich fördern (4 BE)",
+          "inhalt": "• Staatliche Forschung und Aufträge standen auch am Anfang des Silicon Valley. • Hochschulen, Technologieparks und Gründerkapital lassen sich gezielt aufbauen, wie in Dortmund. • Vorhandene Stärken einer Region können erweitert werden. • Gute Wohn- und Verkehrspolitik kann Nachteile früh begrenzen."
+        },
+        {
+          "titel": "4) Argumente dagegen (4 BE)",
+          "inhalt": "• Cluster entstehen meist über Jahrzehnte und durch Zufälle. • Vertrauen, Risikofreude und Netzwerke kann der Staat nicht verordnen. • Viele Regionen fördern dieselben Branchen, nicht alle können gewinnen. • Einseitige Spezialisierung kann in eine Monostruktur führen."
+        },
+        {
+          "titel": "4) Kriterien und mögliches Fazit (7 BE)",
+          "inhalt": "Kriterien: Innovationskraft, Dauer des Aufbaus, soziale Verteilung, Krisenfestigkeit (3 BE). Mögliches Fazit: Eine Kopie gelingt kaum, einzelne Bausteine wie Hochschulen, Gründerkapital und Offenheit für Zuzug sind aber übertragbar. Sinnvoll ist es, vorhandene Stärken zu fördern und bezahlbaren Wohnraum mitzuplanen (4 BE). Auch das Urteil, dass der soziale Preis das Modell als Vorbild ausschließt, ist gut begründbar."
+        },
+        {
+          "titel": "Das unterscheidet eine sehr gute von einer guten Antwort",
+          "inhalt": "• Sie rechnet mit den Werten aus M1 und zeigt, dass der Median die Verdrängung verdeckt. • Sie vergleicht Abschlüsse in Stuttgart und im Silicon Valley nicht direkt, weil Altersgruppe und Definition verschieden sind. • Sie trennt zwischen Förderung und Planbarkeit."
+        }
+      ],
+      "ergebnis": "1) Einkommen und Mieten etwa doppelt so hoch wie in den USA, deutlich mehr Hochschulabschlüsse; 2) Stanford, Militäraufträge und Kapital starteten einen Kreislauf aus Austausch, Konkurrenz und Gründungen; 3) Agglomerationsnachteile treffen Normalverdiener, der Median verdeckt das; 4) einzelne Bausteine sind übertragbar, das ganze Modell kaum (begründetes Urteil).",
+      "bild": "erdkunde/ek-w02-silicon-valley.svg",
+      "links": [
+        {
+          "titel": "US-Zensusbehörde: Santa Clara County",
+          "url": "https://www.census.gov/quickfacts/fact/table/santaclaracountycalifornia/INC110219"
+        },
+        {
+          "titel": "Silicon Valley Index 2026",
+          "url": "https://jointventure.org/download-the-2026-index"
+        },
+        {
+          "titel": "Region Stuttgart: Zahlen und Fakten",
+          "url": "https://www.region-stuttgart.de/wirtschaftsstandort/zahlen-daten-fakten/"
+        }
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 12–13; US-Zensusbehörde QuickFacts 2020–2024; Silicon Valley Index 2026; Eurostat 2026; Strukturbericht Region Stuttgart 2025; Presseberichte zu Sitzverlegungen (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-wirtschaft-abituraufgaben-a03",
+      "titel": "Vereinigtes Königreich: Reicher, aber ungleicher durch Dienstleistungen?",
+      "aufgabe": "Leitfrage: Hat die Tertiärisierung das Vereinigte Königreich reicher, aber auch ungleicher gemacht?\n\nDer Raum: Das Vereinigte Königreich gilt als Mutterland der Industrie. In Nordengland, Wales und Schottland entstanden früh Zentren für Kohle, Stahl, Textilien und Schiffbau. Seit den 1970er-Jahren gingen dort sehr viele Industriestellen verloren. Die Regierung Thatcher privatisierte ab 1979 Staatsbetriebe und lockerte Regeln, besonders für die Finanzbranche. London wurde zu einem führenden Finanzplatz der Welt. 2016 stimmte eine knappe Mehrheit für den Austritt aus der EU, 2020 trat das Land aus.\n\nMaterialien:\nM1: Wirtschaftskraft britischer Regionen\nM2: Wandel zur Dienstleistungswirtschaft\nM3: Schätzungen zu den Folgen des Brexits\nM4: Finanzplätze und ihre Umgebung\nM5: Zwei Positionen (eigener Text, zugespitzt)\n\nM5\nEin Banker aus London: „Die City zahlt einen großen Teil der Steuern. Von diesem Geld leben auch Schulen und Krankenhäuser im Norden.“\nEine Stadträtin aus Nordostengland: „Man hat unsere Werften geschlossen und uns gesagt, der Markt werde es richten. Gekommen sind Callcenter mit niedrigen Löhnen.“\n\nAufgaben:\n1 Beschreiben Sie die regionalen Unterschiede und ihre Entwicklung (M1). (8 BE)\n2 Erläutern Sie, warum aus dem „Mutterland der Industrie“ eine Dienstleistungswirtschaft wurde und warum sich hochwertige Dienste in London ballen (M2). (20 BE)\n3 Analysieren Sie Gewinner, Verlierer und Risiken dieses Wandels. Beurteilen Sie dabei auch, wie sicher die Zahlen zum Brexit sind (M1–M3, M5). (23 BE)\n4 Vergleichen Sie London mit Frankfurt am Main (M4) und erörtern Sie, ob ein Land auf ein starkes Finanzzentrum setzen sollte. (25 BE)",
+      "schwierigkeit": 3,
+      "schritte": [
+        {
+          "titel": "1) Unterschiede und Entwicklung (8 BE)",
+          "inhalt": "• London lag 2024 bei 173, also 73 % über dem Landesdurchschnitt, Nordostengland bei 72 (2 BE). • Von 1998 bis 2024 zog London von 162 auf 173 davon, Nordostengland fiel von 75 auf 72 (3 BE). • Nordwestengland holte leicht auf (86 auf 89), Wales blieb fast gleich, Südostengland fiel von 111 auf 104 (2 BE). • Gesamtbild: Der Abstand zwischen Spitze und Schluss wuchs (1 BE)."
+        },
+        {
+          "titel": "1) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Rangfolge, dann Veränderung, dann Ausnahme. Wichtig: Ein sinkender Index heißt nicht, dass die Region ärmer wurde, sie wuchs nur langsamer. Fachbegriffe: regionale Disparitäten, Index."
+        },
+        {
+          "titel": "2) Von der Industrie zu Diensten (10 BE)",
+          "inhalt": "• Alte Industrien waren gegenüber neuen Anbietern zu teuer und veraltet (3 BE). • Die Politik ab 1979 stützte sie nicht weiter und öffnete die Finanzmärkte (3 BE). • Einkommen und Nachfrage der Unternehmen nach Beratung und Logistik wuchsen (2 BE). • M2: rund 12 Mio. Stellen kamen bei Diensten dazu, über 4 Mio. in der Industrie fielen weg (2 BE)."
+        },
+        {
+          "titel": "2) Ballung in London (10 BE)",
+          "inhalt": "• Localisation Economies: Banken, Kanzleien und Berater sitzen nah beieinander und teilen Fachkräfte (3 BE). • Urbanisation Economies: Flughäfen, Hochschulen und internationale Kontakte (3 BE). • Vertrauliche Geschäfte brauchen persönliche Treffen, das Internet ersetzt sie nicht (2 BE). • Der Vorsprung verstärkt sich selbst, Londons Anteil stieg von 19,2 auf 23,8 % (2 BE)."
+        },
+        {
+          "titel": "2) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: zuerst der Wandel im ganzen Land, dann der Raum London. Fachbegriffe: Deindustrialisierung, neoliberale Reformen, Global City, Face-to-Face-Kontakt."
+        },
+        {
+          "titel": "3) Gewinner und Verlierer (12 BE)",
+          "inhalt": "• Gewinner: Hochqualifizierte, Finanzfirmen, Hauseigentümer in London, der Staat durch Steuern (M5) (3 BE). • Verlierer: frühere Industriearbeiter und ihre Städte, weil neue Stellen woanders oder schlechter bezahlt sind (3 BE). • Auch in London leiden Menschen mit normalen Löhnen unter hohen Mieten (3 BE). • M5 ist zugespitzt: Steuern aus London fließen in den Norden, ersetzen dort aber keine eigene Wirtschaftskraft (3 BE)."
+        },
+        {
+          "titel": "3) Risiken und Sicherheit der Zahlen (11 BE)",
+          "inhalt": "• Das Land hängt stark von London und der Finanzbranche ab, der schwierigere Zugang zum EU-Markt verstärkt das Risiko (3 BE). • M3: Alle Quellen nennen Verluste, aber verschieden hohe (2 BE). • Sie messen Verschiedenes: Produktivität auf lange Sicht oder das BIP bis 2025, deshalb darf man sie nicht einfach vergleichen (3 BE). • Der Verlauf ohne Brexit ist nicht beobachtbar, Corona und Energiepreise wirkten zur selben Zeit (3 BE)."
+        },
+        {
+          "titel": "3) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Gruppen, dann Risiken, dann Kritik an M3. Fachbegriffe: Disparitäten, Abhängigkeit, Modellrechnung."
+        },
+        {
+          "titel": "4) Vergleich mit Frankfurt (10 BE)",
+          "inhalt": "• Gemeinsam: Cluster aus Banken, Beratern und Flughafen, hohe Mieten, Pendler (3 BE). • M4: Frankfurt liegt bei 238, die Region London bei 173. Das ist kein Beweis für mehr Wohlstand, denn Pendler erwirtschaften BIP, zählen aber nicht als Einwohner. Das zeigt der Extremwert 2 325 für Westminster und City (4 BE). • Deutschland hat mehrere starke Zentren wie Stuttgart, München und Hamburg, das Königreich ist stärker auf London ausgerichtet. Trotzdem liegen Sachsen-Anhalt und Nordostengland beide bei 72 (3 BE)."
+        },
+        {
+          "titel": "4) Argumente dafür (4 BE)",
+          "inhalt": "• Finanzdienste bringen hohe Einkommen und Steuern. • Sie ziehen Beratung, IT und internationale Firmen an. • Ein bestehender Vorsprung bei Wissen und Vertrauen ist schwer zu kopieren. • Der Brexit bietet anderen Plätzen wie Frankfurt eine Chance, über 60 Banken kamen neu oder bauten aus."
+        },
+        {
+          "titel": "4) Argumente dagegen (4 BE)",
+          "inhalt": "• Finanzkrisen treffen ein spezialisiertes Land besonders hart. • Hohe Löhne ballen sich, während andere Regionen zurückbleiben. • Bankstellen fallen durch Software und künstliche Intelligenz weg. • Mieten steigen, Normalverdiener werden verdrängt."
+        },
+        {
+          "titel": "4) Kriterien und mögliches Fazit (7 BE)",
+          "inhalt": "Kriterien: Wohlstand, regionale Gerechtigkeit, Krisenfestigkeit, Steuereinnahmen (3 BE). Mögliches Fazit: Die Tertiärisierung machte das Land reicher, ihr Nutzen kam aber räumlich ungleich an. Ein Finanzzentrum ist sinnvoll, wenn daneben andere Branchen und Regionen gestärkt werden (4 BE). Man kann auch urteilen, dass die Unterschiede eher aus der alten Industrie stammen, denn der Abstand war schon 1998 groß."
+        },
+        {
+          "titel": "Das unterscheidet eine sehr gute von einer guten Antwort",
+          "inhalt": "• Sie erkennt die Verzerrung durch Pendler. • Sie wechselt die Maßstabsebene: Stadtteil, Stadt, Region, Land. • Sie sagt, dass M1 erst 1998 beginnt und den großen Umbruch der 1980er-Jahre nicht zeigt."
+        }
+      ],
+      "ergebnis": "1) London zog von 162 auf 173 davon, Nordostengland fiel auf 72; 2) schwache Industrie, Reformen und Agglomerationsvorteile machten London zum Zentrum; 3) Gewinner sind Hochqualifizierte und London, die Brexit-Zahlen sind Modellrechnungen; 4) Finanzzentrum nur zusammen mit starken anderen Regionen sinnvoll (begründetes Urteil).",
+      "bild": "erdkunde/ek-w03-koenigreich.svg",
+      "links": [
+        {
+          "titel": "ONS: BIP der britischen Regionen",
+          "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/regionaleconomicactivitybygrossdomesticproductuk/latest"
+        },
+        {
+          "titel": "OBR: Brexit-Analyse",
+          "url": "https://obr.uk/forecasts-in-depth/the-economy-forecast/brexit-analysis/"
+        },
+        {
+          "titel": "NBER: Studie zu den Folgen des Brexits",
+          "url": "https://www.nber.org/system/files/working_papers/w34459/w34459.pdf"
+        }
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 16–17, 19–20; ONS 2026; Eurostat 2026; OBR; NBER 2025 (Fachwissen ergänzt)"
+    }
+  ]
+}

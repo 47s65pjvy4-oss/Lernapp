@@ -9,7 +9,10 @@
 import {
   BookOpen,
   Brain,
+  Briefcase,
+  ChartPie,
   ClipboardList,
+  Cpu,
   Dna,
   Factory,
   Flame,
@@ -18,11 +21,15 @@ import {
   GitFork,
   Globe,
   Layers,
+  MapPin,
   Microscope,
   Pickaxe,
+  Plane,
   Recycle,
   Scissors,
+  Ship,
   Sprout,
+  Store,
   Sun,
   Tractor,
   TreeDeciduous,
@@ -46,6 +53,7 @@ const LT3: Sachgebiet = { titel: 'Entstehung und Entwicklung des Lebens', thema:
 const LT4: Sachgebiet = { titel: 'Lebewesen in ihrer Umwelt', thema: 'teal' }
 const LT5: Sachgebiet = { titel: 'Informationsverarbeitung in Lebewesen', thema: 'blue' }
 const RES: Sachgebiet = { titel: 'Ressourcen', thema: 'teal' }
+const WIR: Sachgebiet = { titel: 'Wirtschaft', thema: 'amber' }
 
 const OPTIK: Record<string, [Sachgebiet, LucideIcon]> = {
   'lt1-biosysteme': [LT1, Microscope],
@@ -82,6 +90,16 @@ const OPTIK: Record<string, [Sachgebiet, LucideIcon]> = {
   'ek6-metalle-syndrome': [RES, Pickaxe],
   'ek7-energie': [RES, Wind],
   'ek-ressourcen-abituraufgaben': [RES, ClipboardList],
+
+  'ek8-sektoren-strukturwandel': [WIR, ChartPie],
+  'ek9-industriestandorte': [WIR, MapPin],
+  'ek10-altindustrie': [WIR, Factory],
+  'ek11-innovation-cluster': [WIR, Cpu],
+  'ek12-dienstleistungen': [WIR, Briefcase],
+  'ek13-handel-global-cities': [WIR, Store],
+  'ek14-tourismus': [WIR, Plane],
+  'ek15-globalisierung': [WIR, Ship],
+  'ek-wirtschaft-abituraufgaben': [WIR, ClipboardList],
 }
 
 export function themenOptik(id: string, bereich: string): { sachgebiet: Sachgebiet; Icon: LucideIcon } {

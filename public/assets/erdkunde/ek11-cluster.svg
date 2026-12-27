@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 400" width="460" height="400" font-family="Arial, Helvetica, sans-serif"><rect width="460" height="400" fill="#fff"/>
+<text x="10" y="22" text-anchor="start" font-size="14" fill="#222" font-weight="bold">Wie sich ein Cluster selbst verstärkt</text>
+<rect x="10" y="44" width="200" height="46" rx="7" fill="#e3f0fb" stroke="#1f6fb2" stroke-width="1.5"/>
+<text x="110.0" y="63.3" text-anchor="middle" font-size="12.5" fill="#222" font-weight="bold">Firmen einer Branche</text>
+<text x="110.0" y="79.3" text-anchor="middle" font-size="12.5" fill="#222">sitzen nah beieinander</text>
+<rect x="250" y="44" width="200" height="46" rx="7" fill="#fff6dc" stroke="#b26a00" stroke-width="1.5"/>
+<text x="350.0" y="63.3" text-anchor="middle" font-size="12.5" fill="#222" font-weight="bold">Austausch, Konkurrenz</text>
+<text x="350.0" y="79.3" text-anchor="middle" font-size="12.5" fill="#222">neue Ideen entstehen</text>
+<rect x="250" y="150" width="200" height="46" rx="7" fill="#fff6dc" stroke="#b26a00" stroke-width="1.5"/>
+<text x="350.0" y="169.3" text-anchor="middle" font-size="12.5" fill="#222" font-weight="bold">Zustrom</text>
+<text x="350.0" y="185.3" text-anchor="middle" font-size="12.5" fill="#222">Fachkräfte und Kapital</text>
+<rect x="10" y="150" width="200" height="46" rx="7" fill="#e6f4ea" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="110.0" y="169.3" text-anchor="middle" font-size="12.5" fill="#222" font-weight="bold">Neue Betriebe</text>
+<text x="110.0" y="185.3" text-anchor="middle" font-size="12.5" fill="#222">Spin-offs, Zulieferer</text>
+<polyline points="210,67 250,67" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="250,67 241.0,72.0 241.0,62.0" fill="#444"/>
+<polyline points="350,90 350,150" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="350,150 345.0,141.0 355.0,141.0" fill="#444"/>
+<polyline points="250,173 210,173" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="210,173 219.0,168.0 219.0,178.0" fill="#444"/>
+<polyline points="110,150 110,90" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="110,90 115.0,99.0 105.0,99.0" fill="#444"/>
+<text x="230" y="124" text-anchor="middle" font-size="12.5" fill="#1f6fb2" font-weight="bold">verstärkt sich</text>
+<rect x="110" y="240" width="240" height="46" rx="7" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+<text x="230.0" y="259.3" text-anchor="middle" font-size="12.5" fill="#222" font-weight="bold">Mieten und Löhne steigen</text>
+<text x="230.0" y="275.3" text-anchor="middle" font-size="12.5" fill="#222">Verkehr ist überlastet</text>
+<polyline points="350,196 290,240" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="290,240 294.3,230.6 300.2,238.7" fill="#444"/>
+<rect x="110" y="322" width="240" height="46" rx="7" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+<text x="230.0" y="341.3" text-anchor="middle" font-size="12.5" fill="#222" font-weight="bold">Firmen und Menschen ziehen weg</text>
+<text x="230.0" y="357.3" text-anchor="middle" font-size="12.5" fill="#222">Ärmere werden verdrängt</text>
+<polyline points="230,286 230,322" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="230,322 225.0,313.0 235.0,313.0" fill="#444"/>
+<polyline points="110,345 5,345 5,67 10,67" fill="none" stroke="#c0392b" stroke-width="2"/>
+<polygon points="10,67 1.0,72.0 1.0,62.0" fill="#c0392b"/>
+<text x="10" y="390" text-anchor="start" font-size="11" fill="#555">Grauer Pfeil = „führt zu“, roter Pfeil = „bremst“</text>
+</svg>
