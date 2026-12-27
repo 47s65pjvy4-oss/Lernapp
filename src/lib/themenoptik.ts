@@ -38,6 +38,7 @@ import {
   Store,
   Sun,
   Tractor,
+  TrainFront,
   TreeDeciduous,
   Users,
   Wheat,
@@ -117,6 +118,7 @@ const OPTIK: Record<string, [Sachgebiet, LucideIcon]> = {
   'ek-bevoelkerung-abituraufgaben': [BEV, ClipboardList],
 
   'ek21-verstaedterung': [STL, Building2],
+  'ek22-stadtentwicklung': [STL, TrainFront],
 }
 
 export function themenOptik(id: string, bereich: string): { sachgebiet: Sachgebiet; Icon: LucideIcon } {
