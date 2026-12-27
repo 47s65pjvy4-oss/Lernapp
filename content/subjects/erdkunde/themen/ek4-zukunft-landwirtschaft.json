@@ -1,0 +1,104 @@
+{
+  "id": "ek4-zukunft-landwirtschaft",
+  "titel": "Zukunft der Landwirtschaft",
+  "bereich": "Ressourcen",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek4-zukunft-landwirtschaft-k01",
+      "frage": "Warum ist die Landwirtschaft für die planetaren Grenzen so wichtig, und warum darf man die Grenzen nicht einzeln betrachten?",
+      "antwort": "Sie belastet mehrere Grenzen zugleich: Klima, Artenvielfalt, Süßwasser, Landnutzung und die Kreisläufe von Stickstoff und Phosphor. Die Grenzen hängen zusammen. Wird Wald zu Acker, gehen Arten verloren, CO₂ wird frei, und Regen kann ausbleiben, der den Ertrag sichert.",
+      "tags": [
+        "planetare Grenzen",
+        "Zusammenhang"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 15 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek4-zukunft-landwirtschaft-k02",
+      "frage": "In Teilen Chinas werden Obstblüten von Hand bestäubt. Wofür ist das ein Beispiel?",
+      "antwort": "Für eine Rückkopplung: Pestizide und Monokultur sollten den Ertrag steigern, ließen aber die Bienen sterben. Damit fehlt dem Obstbau die Bestäubung. Die Intensivierung zerstört so ihre eigene Grundlage.",
+      "tags": [
+        "Rückkopplung",
+        "Biodiversität"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 15"
+    },
+    {
+      "id": "ek4-zukunft-landwirtschaft-k03",
+      "frage": "„Wachse oder weiche“ gegen „Weiter wie bisher ist keine Option“: Worüber streiten Befürworter der Intensivierung und der Weltagrarbericht?",
+      "antwort": "Die einen sagen, nur intensive Großbetriebe decken den steigenden Bedarf. Der Weltagrarbericht setzt auf Kleinbauern, die auf wenig Fläche viel erzeugen und durch Vielfalt Krisen besser überstehen. Dahinter steht die Frage, ob man Erfolg nur am Ertrag oder auch an Umwelt und Einkommen misst.",
+      "tags": [
+        "Kleinbauern",
+        "Weltagrarbericht",
+        "Perspektiven"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 16"
+    },
+    {
+      "id": "ek4-zukunft-landwirtschaft-k04",
+      "frage": "Das Modell der Anbausysteme zeigt Wege zu einer produktiven und nachhaltigen Landwirtschaft. Warum müssen Kleinbauern dabei anders unterstützt werden als konventionelle Betriebe?",
+      "antwort": "Konventionelle Betriebe sind produktiv und müssen Chemie durch biologische Prozesse ersetzen. Kleinbauern und traditionelle Systeme müssen vor allem ihren Ertrag steigern, dafür sieht das Modell staatliche Hilfe und lokales Wissen vor. Was es nicht zeigt: Während der Umstellung können Ernte und Einkommen sinken.",
+      "tags": [
+        "Modell",
+        "Grenzen des Modells"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 16"
+    },
+    {
+      "id": "ek4-zukunft-landwirtschaft-k05",
+      "frage": "Ökolandbau schont Boden und Gewässer. Warum ist „100 % Bio“ allein trotzdem keine Lösung?",
+      "antwort": "Die Erträge je Hektar sind niedriger, für dieselbe Menge braucht man also mehr Fläche. Je Kilogramm Ernte ist die Umweltbelastung deshalb nicht immer kleiner. Sinnvoll wird Ökolandbau vor allem zusammen mit weniger Fleisch und weniger Abfall.",
+      "tags": [
+        "Ökolandbau",
+        "Zielkonflikt"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 17"
+    },
+    {
+      "id": "ek4-zukunft-landwirtschaft-k06",
+      "frage": "Precision Farming spart Dünger und Treibstoff. Warum reicht diese Effizienz allein nicht für eine nachhaltige Landwirtschaft?",
+      "antwort": "Wächst der Verbrauch weiter, zehrt er die Einsparung wieder auf. Die teure Technik nützt außerdem vor allem Großbetrieben. Nötig sind auch geschlossene Kreisläufe (Konsistenz) und weniger Verbrauch (Suffizienz).",
+      "tags": [
+        "Effizienz",
+        "Suffizienz",
+        "Smart Farming"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 17–18"
+    },
+    {
+      "id": "ek4-zukunft-landwirtschaft-k07",
+      "frage": "Grüne Gentechnik gegen den Hunger: Was spricht dafür, was dagegen?",
+      "antwort": "Dafür sprechen Sorten, die Trockenheit oder Insekten besser aushalten. Dagegen sprechen resistente Unkräuter, die mehr Herbizide nötig machen, und die mögliche Ausbreitung auf Nachbarflächen. Hunger ist zudem auch ein Verteilungsproblem, Gentechnik kann also höchstens ein Baustein sein.",
+      "tags": [
+        "Gentechnik",
+        "Pro und Contra"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 8, S. 18"
+    },
+    {
+      "id": "ek4-zukunft-landwirtschaft-k08",
+      "frage": "Was zeigt das Chololo Ecovillage in Tansania über den Kampf gegen Desertifikation?",
+      "antwort": "Einfache, angepasste Technik kann wirken, wenn sie mehrere Glieder des Teufelskreises zugleich trifft. Sparöfen schonen den Wald, der Sanddamm speichert Wasser, Mischanbau schützt den Boden. Eine einzelne Maßnahme könnte den Kreis kaum durchbrechen.",
+      "bild": "erdkunde/ek4-teufelskreis.svg",
+      "tags": [
+        "Raumbeispiel",
+        "Chololo",
+        "Desertifikation"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 19–20"
+    },
+    {
+      "id": "ek4-zukunft-landwirtschaft-k09",
+      "frage": "Was ist von Chololo auf andere Trockensavannen übertragbar, und warum ist der Erfolg noch nicht gesichert?",
+      "antwort": "Übertragbar ist das Prinzip, am Naturraum und am ganzen Kreislauf anzusetzen, nicht das genaue Rezept. Unsicher ist, ob Geld, Beratung und Zugtiere nach dem Projektende bleiben. Außerdem stammen die ersten Ertragszahlen vom Projekt selbst und umfassen nur zwei Jahre.",
+      "tags": [
+        "Raumbeispiel",
+        "Übertragbarkeit",
+        "Quellenkritik"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 20"
+    }
+  ],
+  "aufgaben": []
+}
