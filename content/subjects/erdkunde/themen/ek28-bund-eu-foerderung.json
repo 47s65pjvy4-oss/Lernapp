@@ -1,0 +1,80 @@
+{
+  "id": "ek28-bund-eu-foerderung",
+  "titel": "Bund und EU: Rahmen setzen, Regionen fördern",
+  "bereich": "Raumplanung",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek28-bund-eu-foerderung-k01",
+      "frage": "In älteren Büchern hat der Bund bei der Raumordnung nur eine „Rahmenkompetenz“. Was gilt seit 2006?",
+      "antwort": "Die Raumordnung gehört seitdem zur konkurrierenden Gesetzgebung: Der Bund darf sie mit dem Raumordnungsgesetz auch im Einzelnen regeln. Die Länder dürfen davon aber durch eigene Gesetze abweichen, Bayern tut das zum Beispiel. Der alte Begriff Rahmengesetzgebung kann in Prüfungen noch vorkommen.",
+      "tags": [
+        "Raumordnungsgesetz",
+        "Rechtsstand"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 7; Art. 72 und 74 GG (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek28-bund-eu-foerderung-k02",
+      "frage": "Warum bezuschusst die GRW Betriebe und Gewerbeflächen, statt das Geld den Einwohnern schwacher Regionen zu geben?",
+      "antwort": "Der Zuschuss soll Investitionen auslösen, die sonst woanders stattfänden. Daraus entstehen Arbeitsplätze, Einkommen und Steuern, die nach dem Ende der Förderung bleiben. Das misslingt, wenn Firmen ohnehin investiert hätten oder danach wieder gehen.",
+      "tags": [
+        "GRW",
+        "Wirkungskette"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 7, 14 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek28-bund-eu-foerderung-k03",
+      "frage": "Ein großes Werk zieht in eine schwache Region. Wann profitiert das Umland, und wann verliert es?",
+      "antwort": "Es profitiert durch Ausbreitungseffekte, wenn das Werk dort Aufträge vergibt und Pendler ihr Einkommen mitbringen. Es verliert durch Entzugseffekte, wenn Fachkräfte und Kaufkraft an den Wachstumspol abwandern. Arbeitsplätze am Pol allein beweisen also noch keinen Ausgleich.",
+      "tags": [
+        "Wachstumspol",
+        "Polarisationstheorie"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 13–14"
+    },
+    {
+      "id": "ek28-bund-eu-foerderung-k04",
+      "frage": "Deutschland gehört zu den reichen EU-Staaten. Warum fließt trotzdem Geld aus dem EFRE hierher?",
+      "antwort": "Der EFRE stuft Regionen ein, nicht ganze Staaten, und der deutsche Mittelwert verdeckt schwächere Räume, etwa im Osten. Auch stärkere Regionen erhalten Mittel, aber weniger. Der Kohäsionsfonds richtet sich dagegen nach dem Staat, deshalb geht Deutschland dort leer aus.",
+      "tags": [
+        "EFRE",
+        "Kohäsionspolitik",
+        "Vergleich"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 9–10 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek28-bund-eu-foerderung-k05",
+      "frage": "Die EU verlangt, dass Regionen einen Teil der Projektkosten selbst zahlen. Welches Problem löst das, und welches schafft es?",
+      "antwort": "Wer eigenes Geld einsetzt, beantragt eher Projekte, die wirklich gebraucht werden. Gerade arme Gemeinden können den Eigenanteil aber oft nicht aufbringen. So kann Förderung an denen vorbeigehen, für die sie gedacht ist.",
+      "tags": [
+        "EU-Förderung",
+        "Zielkonflikt"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 10"
+    },
+    {
+      "id": "ek28-bund-eu-foerderung-k06",
+      "frage": "Der Bundesverkehrswegeplan bringt eine neue Autobahn in eine abgelegene Region. Warum kann das die Region sogar schwächen?",
+      "antwort": "Die Straße wirkt in beide Richtungen: Betriebe erreichen neue Märkte, aber Kunden und Pendler erreichen auch die nächste Großstadt schneller. Auswärtige Konkurrenz kommt ebenfalls leichter hinein. Dazu kommen Lärm und zerschnittene Freiräume.",
+      "tags": [
+        "Bundesverkehrswegeplan",
+        "Typischer Fehler"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 3, 7 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek28-bund-eu-foerderung-k07",
+      "frage": "Im Hunsrück soll ein Nationalpark die Region stärken. Unter welcher Bedingung geht diese Rechnung auf?",
+      "antwort": "Die Idee ist endogene Entwicklung: Die eigene Landschaft zieht Gäste an, und die bringen Einkommen gegen die Abwanderung. Das klappt nur, wenn Führungen, Gasthöfe und Lieferanten aus der Region kommen und das Geld dort bleibt. Dem steht der Verzicht auf Holzeinschlag gegenüber.",
+      "tags": [
+        "Endogene Entwicklung",
+        "Nationalpark Hunsrück-Hochwald"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 14–15, 17"
+    }
+  ],
+  "aufgaben": []
+}
