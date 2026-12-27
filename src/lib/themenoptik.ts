@@ -21,6 +21,7 @@ import {
   Scissors,
   Sprout,
   Sun,
+  Tractor,
   TreeDeciduous,
   Users,
   Zap,
@@ -39,6 +40,7 @@ const LT2: Sachgebiet = { titel: 'Genetische Grundlagen des Lebens', thema: 'vio
 const LT3: Sachgebiet = { titel: 'Entstehung und Entwicklung des Lebens', thema: 'rose' }
 const LT4: Sachgebiet = { titel: 'Lebewesen in ihrer Umwelt', thema: 'teal' }
 const LT5: Sachgebiet = { titel: 'Informationsverarbeitung in Lebewesen', thema: 'blue' }
+const RES: Sachgebiet = { titel: 'Ressourcen', thema: 'teal' }
 
 const OPTIK: Record<string, [Sachgebiet, LucideIcon]> = {
   'lt1-biosysteme': [LT1, Microscope],
@@ -66,6 +68,8 @@ const OPTIK: Record<string, [Sachgebiet, LucideIcon]> = {
   'lt5-neuronen-hormone': [LT5, Zap],
   'lt5-gehirn': [LT5, Brain],
   'lt5-verfahren': [LT5, ClipboardList],
+
+  'ek1-agrarstruktur': [RES, Tractor],
 }
 
 export function themenOptik(id: string, bereich: string): { sachgebiet: Sachgebiet; Icon: LucideIcon } {

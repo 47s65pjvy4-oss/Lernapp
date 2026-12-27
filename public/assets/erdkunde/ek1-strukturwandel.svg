@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 330" width="460" height="330" font-family="Arial, Helvetica, sans-serif"><rect width="460" height="330" fill="#fff"/>
+<text x="10" y="22" text-anchor="start" font-size="14" fill="#222" font-weight="bold">„Wachse oder weiche“: der Strukturwandel verstärkt sich</text>
+<rect x="20" y="45" width="190" height="48" rx="7" fill="#e3f0fb" stroke="#1f6fb2" stroke-width="1.5"/>
+<text x="115.0" y="65.2" text-anchor="middle" font-size="13.5" fill="#222">Maschinen, Dünger,</text>
+<text x="115.0" y="82.2" text-anchor="middle" font-size="13.5" fill="#222">Züchtung</text>
+<rect x="250" y="45" width="190" height="48" rx="7" fill="#fff6dc" stroke="#b26a00" stroke-width="1.5"/>
+<text x="345.0" y="73.7" text-anchor="middle" font-size="13.5" fill="#222">hoher Kapitalbedarf</text>
+<rect x="250" y="130" width="190" height="48" rx="7" fill="#fff6dc" stroke="#b26a00" stroke-width="1.5"/>
+<text x="345.0" y="150.2" text-anchor="middle" font-size="13.5" fill="#222">lohnt nur bei</text>
+<text x="345.0" y="167.2" text-anchor="middle" font-size="13.5" fill="#222">großen Mengen</text>
+<rect x="20" y="130" width="190" height="48" rx="7" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+<text x="115.0" y="150.2" text-anchor="middle" font-size="13.5" fill="#222">Angebot steigt,</text>
+<text x="115.0" y="167.2" text-anchor="middle" font-size="13.5" fill="#222">Erzeugerpreise sinken</text>
+<rect x="20" y="225" width="190" height="60" rx="7" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+<text x="115.0" y="251.2" text-anchor="middle" font-size="13.5" fill="#222">kleine Betriebe geben auf</text>
+<text x="115.0" y="268.2" text-anchor="middle" font-size="13.5" fill="#222">oder laufen im Nebenerwerb</text>
+<rect x="250" y="225" width="190" height="60" rx="7" fill="#e6f4ea" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="345.0" y="242.7" text-anchor="middle" font-size="13.5" fill="#222">übrige Betriebe</text>
+<text x="345.0" y="259.7" text-anchor="middle" font-size="13.5" fill="#222">wachsen und</text>
+<text x="345.0" y="276.7" text-anchor="middle" font-size="13.5" fill="#222">spezialisieren sich</text>
+<polyline points="210,69 250,69" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="250.0,69.0 241.0,74.0 241.0,64.0" fill="#444"/>
+<polyline points="345,93 345,130" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="345.0,130.0 340.0,121.0 350.0,121.0" fill="#444"/>
+<polyline points="250,154 210,154" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="210.0,154.0 219.0,149.0 219.0,159.0" fill="#444"/>
+<polyline points="115,178 115,225" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="115.0,225.0 110.0,216.0 120.0,216.0" fill="#444"/>
+<polyline points="210,255 250,255" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="250.0,255.0 241.0,260.0 241.0,250.0" fill="#444"/>
+<text x="230" y="247" text-anchor="middle" font-size="12.5" fill="#444">Fläche</text>
+<polyline points="440,255 452,255 452,69 440,69" fill="none" stroke="#444" stroke-width="2"/>
+<polygon points="440.0,69.0 449.0,64.0 449.0,74.0" fill="#444"/>
+<text x="10" y="315" text-anchor="start" font-size="12" fill="#555">Pfeil = „führt zu“ oder „verstärkt“</text>
+</svg>
