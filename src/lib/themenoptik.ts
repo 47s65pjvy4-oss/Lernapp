@@ -24,6 +24,7 @@ import {
   Tractor,
   TreeDeciduous,
   Users,
+  Wheat,
   Zap,
   type LucideIcon,
 } from 'lucide-react'
@@ -70,6 +71,7 @@ const OPTIK: Record<string, [Sachgebiet, LucideIcon]> = {
   'lt5-verfahren': [LT5, ClipboardList],
 
   'ek1-agrarstruktur': [RES, Tractor],
+  'ek2-intensivierung': [RES, Wheat],
 }
 
 export function themenOptik(id: string, bereich: string): { sachgebiet: Sachgebiet; Icon: LucideIcon } {
