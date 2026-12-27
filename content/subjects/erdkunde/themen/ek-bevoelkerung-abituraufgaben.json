@@ -1,0 +1,163 @@
+{
+  "id": "ek-bevoelkerung-abituraufgaben",
+  "titel": "Raumbeispiele im Abiturstil: Bevölkerung",
+  "bereich": "Bevölkerung",
+  "baustein": "pflicht",
+  "karten": [],
+  "aufgaben": [
+    {
+      "id": "ek-bevoelkerung-abituraufgaben-a01",
+      "titel": "Marokko und Nigeria: Demographische Dividende oder Wachstumsfalle?",
+      "aufgabe": "Leitfrage: Wird das Bevölkerungswachstum für Marokko und Nigeria zur Chance oder zur Falle?\n\nDer Raum: Marokko liegt in Nordwestafrika zwischen Atlantik, Mittelmeer und Sahara. Der Norden hat Winterregen, nach Süden wird es schnell trocken, und Dürrejahre treffen die Landwirtschaft hart. 2025 lebten dort rund 38 Mio. Menschen. Nigeria in Westafrika ist mit rund 238 Mio. Menschen das bevölkerungsreichste Land des Kontinents. Es reicht vom feuchten Süden am Golf von Guinea bis zur trockenen Savanne im Norden, exportiert vor allem Erdöl und leidet in Teilen des Nordens unter bewaffneten Konflikten. In beiden Ländern leben heute über 60 % der Menschen in Städten.\n\nMaterialien:\nM1: Geburten- und Sterberate, Kinderzahl je Frau\nM2: Altersaufbau 2024\nM3: Bevölkerung und Altersgruppen\nM4: Wirtschaft, Arbeit und Familie\nM5: Boden, Wasser und Ernährung\n\nAufgaben:\n1 Beschreiben Sie die Entwicklung von Geburten- und Sterberate (M1) und den Altersaufbau 2024 (M2) in beiden Ländern. (8 BE)\n2 Ordnen Sie Marokko und Nigeria in das Modell des demographischen Übergangs ein und erläutern Sie Ursachen für den unterschiedlichen Verlauf (M1, M2, M4). (20 BE)\n3 Analysieren Sie die Tragfähigkeit beider Länder (M3, M5). Beziehen Sie Ihr Wissen aus dem Baustein „Ressourcen“ ein. (23 BE)\n4 Vergleichen Sie die Voraussetzungen für eine demographische Dividende (M3, M4) und beurteilen Sie, ob das Bevölkerungswachstum für beide Länder eher Chance oder Falle ist. (25 BE)",
+      "schwierigkeit": 3,
+      "schritte": [
+        {
+          "titel": "1) Entwicklung und Altersaufbau beschreiben (8 BE)",
+          "inhalt": "• M1 Marokko: Die Geburtenrate fiel von 44,7 auf 16,4 ‰, die Sterberate von 16,6 auf 5,7 ‰ (1970 bis 2024). Der Überschuss sank von rund 28 auf rund 11 ‰ (2 BE). • M1 Nigeria: Die Sterberate fiel von 24,2 auf 11,6 ‰, die Geburtenrate blieb bis 2010 über 42 ‰ und sank dann auf 32,5 ‰. Der Überschuss lag 2010 bei rund 28 ‰ und 2024 bei rund 21 ‰ (2 BE). • M2 Marokko: Die Balken sind von 0 bis 44 Jahren ähnlich breit, die Basis ist etwas schmaler als bei 10 bis 14 Jahren (2 BE). • M2 Nigeria: breite Basis und schnell schmaler werdende Balken, allein die 0- bis 4-Jährigen stellen gut 14 % der Bevölkerung (2 BE)."
+        },
+        {
+          "titel": "1) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: erst M1 für beide Länder, dann M2 im direkten Vergleich. Nenne Raum, Jahr und Einheit. Fachbegriffe: natürliches Wachstum, Pyramidenform, Übergang zur Glockenform."
+        },
+        {
+          "titel": "2) Einordnung in das Modell (8 BE)",
+          "inhalt": "• Marokko: späte Phase III am Übergang zu Phase IV, denn beide Raten sind niedrig und der Abstand schrumpft (2 BE). • Beleg: 2,2 Kinder je Frau liegen nahe am Ersatzniveau von etwa 2,1, die Form nähert sich der Glocke (2 BE). • Nigeria: frühe Phase III, denn die Geburtenrate sinkt seit 2010 deutlich, ist aber noch fast dreimal so hoch wie die Sterberate (2 BE). • Beleg: 4,4 Kinder je Frau und eine klare Pyramide. Bis etwa 2010 passte Phase II (2 BE)."
+        },
+        {
+          "titel": "2) Ursachen für den Unterschied (12 BE)",
+          "inhalt": "• Sterberate: Medizin, Impfungen und sauberes Wasser wirkten in Marokko früher und stärker (3 BE). • Familienplanung: Laut Buch nutzen sie 59 % der Frauen in Marokko, aber nur 12 % in Nigeria. Zugang, Bildung und Mitsprache unterscheiden sich (3 BE). • Kinder als Absicherung: Wo viele informell oder von der Landwirtschaft leben, ersetzen Kinder die Rente, das hält die Geburtenrate hoch (3 BE). • Abweichung vom Modell: In Marokko sank die Kinderzahl stark, obwohl nur 19,7 % der Frauen am Arbeitsmarkt sind. In Nigeria sind es 80,7 %, meist ohne feste Stelle. Arbeit von Frauen senkt die Geburten also nicht automatisch (3 BE)."
+        },
+        {
+          "titel": "2) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Phase nennen, mit Zahlen belegen, Ursachen erklären, Grenze des Modells zeigen. Fachbegriffe: Ersatzniveau, TFR, Hochtransformation, informeller Sektor. Hinweis: Nationale Mittelwerte verdecken die Unterschiede zwischen Süd- und Nordnigeria."
+        },
+        {
+          "titel": "3) Druck auf Boden und Wasser (11 BE)",
+          "inhalt": "• Boden: Das Ackerland je Einwohner sank in Marokko von 0,47 auf 0,19 ha und in Nigeria von 0,45 auf 0,16 ha, also um etwa 60 und 64 % (3 BE). • Rechnung: Die gesamte Ackerfläche blieb in Marokko bei rund 7 Mio. ha, in Nigeria wuchs sie von rund 25 auf rund 37 Mio. ha. Nigeria nahm also neues Land unter den Pflug und kam trotzdem nicht nach (3 BE). • Wasser: Beide liegen unter 1 000 m³ je Einwohner, was als Wasserknappheit gilt. Marokko entnimmt mit 50,8 % schon einen großen Teil seiner Vorräte (3 BE). • Nigeria nutzt nur 9,7 % und erhält zusätzlich Flusswasser aus Nachbarländern. Dort fehlen eher Leitungen, Speicher und Geld als Wasser (2 BE)."
+        },
+        {
+          "titel": "3) Ernährung und Verknüpfung mit „Ressourcen“ (12 BE)",
+          "inhalt": "• Marokkos Getreideertrag fiel von 2,3 t je ha (2021) auf 0,9 t (2022). Das zeigt, wie stark der Regenfeldbau vom Niederschlag abhängt (3 BE). • Nigerias Ertrag bleibt mit 1,6 bis 1,7 t niedrig. Hier fehlen eher Dünger, Saatgut und Zugang zu Krediten, bessere Technik könnte die Tragfähigkeit also erhöhen (3 BE). • Folgen der Übernutzung: kürzere Brache, Erosion und Desertifikation in der Savanne, in Marokko sinkendes Grundwasser durch Bewässerung (3 BE). • Hunger: In Nigeria stieg der Anteil Unterernährter von 10,5 auf 22,2 %, in Marokko nur von 4,7 auf 6,5 %, obwohl der Boden ähnlich knapp ist. Marokko kann eher Nahrung einführen, in Nigeria wirken Armut, Preise und Konflikte mit (3 BE)."
+        },
+        {
+          "titel": "3) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Boden, Wasser, Ernährung, danach die Folgerung: Tragfähigkeit hängt an Fläche, Technik, Kaufkraft und Verteilung. Fachbegriffe: Tragfähigkeit, Wasserstress, Desertifikation, Regenfeldbau, Ernährungssicherheit. Malthus erklärt den Druck auf die Fläche, aber nicht den Unterschied beim Hunger."
+        },
+        {
+          "titel": "4) Vergleich der Voraussetzungen (10 BE)",
+          "inhalt": "• Zeitfenster Marokko: Der Anteil von 15 bis 64 Jahren stieg von 56,8 % (1990) auf 66,2 % (2024), hält sich bis 2040 und sinkt danach. Das Fenster ist schon lange offen (2 BE). • Zeitfenster Nigeria: Der Anteil steigt erst von 55,9 % (2024) auf 64,6 % (2050), das Fenster öffnet sich gerade (2 BE). • Abhängige je 100 Erwerbsfähige: Marokko 51 (2024) und 54 (2050), Nigeria 79 und 55 (2 BE). • Rechnung: Nigeria hat 2024 rund 130 Mio. Menschen im Erwerbsalter, 2050 rund 232 Mio. Es müssten im Schnitt fast 4 Mio. im Jahr zusätzlich Arbeit finden (2 BE). • Wirtschaft: Das BIP je Einwohner wuchs von 2010 bis 2025 in Marokko um rund 33 %, in Nigeria nur um rund 2 % (2 BE)."
+        },
+        {
+          "titel": "4) Argumente für die Chance (4 BE)",
+          "inhalt": "• Marokko muss heute weniger Kinder versorgen und kann mehr in Bildung und Industrie investieren. • Nigeria hat einen großen Binnenmarkt und viele junge Menschen, die Firmen gründen können. • In beiden Ländern sinkt die Kinderzahl, die Versorgungslast nimmt in Nigeria also ab. • Ostasien zeigt, dass der Weg mit Bildung und Arbeitsplätzen möglich ist."
+        },
+        {
+          "titel": "4) Argumente für die Falle (4 BE)",
+          "inhalt": "• In Marokko sind 21,9 % der Jungen arbeitslos und die meisten Frauen nicht am Arbeitsmarkt, ein Teil der Dividende verfällt. • Marokko altert, bevor es reich ist: 16,4 % sind 2050 ab 65 Jahre alt. • Nigerias 5,3 % Jugendarbeitslosigkeit täuschen, denn wer sich mit Gelegenheitsarbeit durchschlägt, gilt nicht als arbeitslos. • Boden, Schulen und Stellen wachsen dort langsamer als die Bevölkerung, das fördert Armut, Konflikte und Abwanderung."
+        },
+        {
+          "titel": "4) Kriterien und mögliches Fazit (7 BE)",
+          "inhalt": "Kriterien: Zeitfenster, Arbeitsplätze, Bildung, Stellung der Frauen, Ernährung und Umwelt, politische Stabilität (3 BE). Mögliches Fazit: Für Marokko ist die Dividende eine Chance, die bis etwa 2040 genutzt werden muss, vor allem durch Arbeit für Frauen und Junge und sparsamen Umgang mit Wasser. Nigeria droht kurzfristig eher die Wachstumsfalle, sie ist aber nicht festgelegt, wenn Bildung für Mädchen, Landwirtschaft und Arbeitsplätze schnell gefördert werden (4 BE). Ein optimistischeres Urteil für Nigeria ist möglich, wenn du die sinkende Geburtenrate und den großen Markt stärker gewichtest."
+        },
+        {
+          "titel": "Das unterscheidet eine sehr gute von einer guten Antwort",
+          "inhalt": "• Sie erkennt, dass die niedrige Arbeitslosenquote in Nigeria kein Zeichen für gute Arbeit ist. • Sie trennt Bevölkerungsdruck von Armut und Verteilung, statt Hunger nur mit der Kopfzahl zu erklären. • Sie nennt für beide Länder verschiedene Zeitfenster und kennzeichnet die Werte ab 2025 als Projektion."
+        }
+      ],
+      "ergebnis": "1) Marokko hat niedrige Raten und eine schmaler werdende Basis, Nigeria einen hohen Überschuss und eine Pyramide; 2) Marokko späte Phase III am Übergang zu IV, Nigeria frühe Phase III, Ursachen sind Gesundheit, Familienplanung und Absicherung; 3) Boden und Wasser je Kopf sind in beiden knapp, Hunger trifft wegen Armut und Konflikten vor allem Nigeria; 4) Marokko muss ein offenes Fenster nutzen, Nigeria muss die Voraussetzungen erst schaffen (begründetes Urteil).",
+      "bild": "erdkunde/ek-b01-marokko-nigeria.svg",
+      "links": [
+        {
+          "titel": "UN: World Population Prospects",
+          "url": "https://population.un.org/wpp/"
+        },
+        {
+          "titel": "Weltbank: Daten zu Marokko",
+          "url": "https://data.worldbank.org/country/morocco"
+        },
+        {
+          "titel": "Weltbank: Daten zu Nigeria",
+          "url": "https://data.worldbank.org/country/nigeria"
+        }
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 1–5; UN World Population Prospects 2024 und Weltbank, abgerufen im Dezember 2026 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-bevoelkerung-abituraufgaben-a02",
+      "titel": "USA: Einwanderungsland mit Zukunft?",
+      "aufgabe": "Leitfrage: Bleiben die USA ein Einwanderungsland, und wem nützt das?\n\nDer Raum: In den USA lebten 2025 rund 342 Mio. Menschen. Seit dem 19. Jahrhundert prägt Einwanderung das Land, zuerst vor allem aus Europa, seit den 1960er-Jahren vor allem aus Lateinamerika und Asien. Mexiko ist das wichtigste einzelne Herkunftsland, die gemeinsame Grenze ist rund 3 100 km lang und stark gesichert. Kalifornien lebt von Hightech und zugleich von Obst- und Gemüsebau mit vielen migrantischen Arbeitskräften. Seit 2025 verfolgt die Regierung einen deutlich strengeren Kurs.\n\nMaterialien:\nM1: Im Ausland Geborene in den USA\nM2: USA und Mexiko im Vergleich\nM3: Arbeitsmarkt der USA\nM4: Rücküberweisungen nach Mexiko\nM5: Regeln, Wanderungssaldo und drei Positionen (eigener Text, Positionen zugespitzt)\n\nM5\nRegeln im Rückblick: 1924 begrenzten Quoten die Einwanderung nach Herkunft, 1965 wurden sie abgeschafft und die Familienzusammenführung gestärkt. Von 1942 bis 1964 warb das Bracero-Programm mexikanische Saisonarbeiter an. 1986 erhielten viele Menschen ohne Papiere ein Bleiberecht, zugleich wurden Strafen für Arbeitgeber eingeführt.\nRechtslage (Stand Herbst 2026): Für bestimmte neue H-1B-Visa für Fachkräfte verlangt die Regierung seit September 2025 eine Gebühr von 100 000 US-Dollar. Mehrere Gerichte haben sie 2026 für unzulässig erklärt oder blockiert, der Streit ist nicht abgeschlossen. Seit Januar 2026 gilt eine Steuer von 1 % auf bar eingezahlte Überweisungen ins Ausland.\nWanderungssaldo: Das US Census Bureau schätzt +2,7 Mio. (Juli 2023 bis Juni 2024) und +1,3 Mio. (Juli 2024 bis Juni 2025), für das folgende Jahr erwartete es rund +0,3 Mio. Forschende von Brookings und AEI kommen für das Kalenderjahr 2025 auf −260 000 bis −70 000 und erwarten für 2026 −890 000 bis −340 000 (Stand Dezember 2026).\nEine Obstbäuerin aus Kalifornien: „Ohne die Leute aus Mexiko bleibt die Ernte liegen. Von hier bewirbt sich fast niemand.“\nEin Bauarbeiter aus Arizona: „Wer ohne Papiere für weniger Geld arbeitet, drückt auch meinen Lohn. Regeln müssen für alle gelten.“\nEine Mutter aus Mexiko, seit 20 Jahren in Los Angeles: „Ich putze, zahle Steuern und schicke Geld nach Hause. Meine Kinder sind US-Bürger, ich habe jeden Tag Angst.“\n\nAufgaben:\n1 Beschreiben Sie die Entwicklung des Anteils der im Ausland Geborenen in den USA (M1) und der Rücküberweisungen nach Mexiko (M4). (8 BE)\n2 Erläutern Sie Ursachen der Einwanderung aus Europa im 19. Jahrhundert und aus Mexiko seit dem 20. Jahrhundert mit dem Push-Pull-Modell und ordnen Sie Migrationstypen zu (M2, M5). (20 BE)\n3 Analysieren Sie die Folgen der Migration für den Arbeitsmarkt der USA und für Mexiko (M2–M5). Beziehen Sie Ihr Wissen zum Strukturwandel aus dem Baustein „Wirtschaft“ ein. (23 BE)\n4 Stellen Sie die Interessen der Beteiligten gegenüber und beurteilen Sie, ob die USA auch künftig auf Einwanderung angewiesen sind (M2, M3, M5). (25 BE)",
+      "schwierigkeit": 3,
+      "schritte": [
+        {
+          "titel": "1) Entwicklungen beschreiben (8 BE)",
+          "inhalt": "• M1: Der Anteil lag 1890 bei 14,8 % und 1910 bei 14,7 %, danach fiel er bis 1970 auf 4,7 % (2 BE). • Seitdem stieg er wieder auf 14,8 % (2024), also auf den Stand von 1890. Die Zahl wuchs von rund 10 Mio. (1960) auf rund 50 Mio. (2024) (2 BE). • M4: Die Rücküberweisungen stiegen von 3,1 Mrd. (1990) auf 67,9 Mrd. US-Dollar (2024), das ist rund das 22-Fache (2 BE). • 2025 sanken sie auf 65,1 Mrd., also um rund 4 %. Der Anteil am BIP stieg von 1,2 auf bis zu 3,9 % (2020) (2 BE)."
+        },
+        {
+          "titel": "1) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: Gesamttrend, Phasen, Auffälligkeiten, jeweils mit Jahr und Einheit. Hinweis: M4 ist nicht um die Inflation bereinigt, deshalb ist der Anteil am BIP wichtig. Die Jahre auf der Achse von M4 haben ungleiche Abstände."
+        },
+        {
+          "titel": "2) Europa im 19. Jahrhundert (7 BE)",
+          "inhalt": "• Push: In Europa sank die Sterberate, die Geburtenrate blieb hoch (Phase II und III). Land und Arbeit wurden knapp, dazu kamen Missernten, Armut und Verfolgung (3 BE). • Pull: billiges Land, Arbeit in der wachsenden Industrie, politische Freiheit (2 BE). • Typ: vor allem Emigration und Immigration auf Dauer, weil Rückreisen teuer waren. Ein Teil kehrte trotzdem zurück (2 BE)."
+        },
+        {
+          "titel": "2) Mexiko seit dem 20. Jahrhundert (9 BE)",
+          "inhalt": "• Pull: Das BIP je Einwohner ist in den USA rund 3,5-mal so hoch (90 027 gegen 25 902 KKP-Dollar), Farmen, Bau und Haushalte suchen Arbeitskräfte (2 BE). • Push: niedrige Löhne, wenig Stellen für große junge Jahrgänge (3,4 Kinder je Frau 1990) und in manchen Regionen Gewalt (2 BE). • Hindernisse: gesicherte Grenze, Visaregeln, Kosten und Trennung von der Familie (2 BE). • Typen: Bracero-Arbeiter waren als befristete Remigration geplant, viele blieben (Immigration). Wer Geld schickt und an beiden Orten lebt, ist transnational (3 BE)."
+        },
+        {
+          "titel": "2) Leistung und Grenzen des Modells (4 BE)",
+          "inhalt": "• Netzwerke erklären, warum die Wanderung nach dem Ende des Programms 1964 weiterging, das einfache Modell zeigt das kaum (2 BE). • Der Staat wirkt doppelt: 1924 senkten Quoten die Einwanderung, 1965 öffnete das neue Gesetz den Weg für Familien aus Lateinamerika und Asien. Das passt zum Tief von 1970 in M1 (2 BE). Fachbegriffe: intervenierende Hindernisse, Kettenmigration, selektive Migration."
+        },
+        {
+          "titel": "3) Folgen für den Arbeitsmarkt der USA (12 BE)",
+          "inhalt": "• Bedeutung: 19,1 % der Erwerbspersonen sind im Ausland geboren, das ist mehr als ihr Anteil an der Bevölkerung (14,8 %, 2024). Es kommen also vor allem Menschen im Erwerbsalter (3 BE). • Strukturwandel: Der tertiäre Sektor wächst an beiden Enden. Fachkräfte arbeiten im Silicon Valley, andere in Pflege, Küche und Reinigung. In Service-Berufen arbeiten 21,2 % der Zugewanderten, aber nur 15,6 % der übrigen (3 BE). • Landwirtschaft: 35 % der Angestellten haben keine Arbeitserlaubnis, 16 % ein Saisonvisum. Der Sektor hängt von Menschen mit schwachen Rechten ab, das begünstigt niedrige Löhne (3 BE). • Verdrängung: Die Arbeitslosenquoten sind fast gleich (4,2 und 4,3 %), das spricht gegen eine allgemeine Verdrängung. In einzelnen Branchen kann der Lohndruck trotzdem bestehen (3 BE)."
+        },
+        {
+          "titel": "3) Folgen für Mexiko (11 BE)",
+          "inhalt": "• Chancen: 65,1 Mrd. US-Dollar (3,5 % des BIP) finanzieren Konsum, Hausbau und Schule in vielen Familien (3 BE). • Risiken: Der Rückgang 2025 zeigt, wie abhängig Familien von Politik und Konjunktur in den USA sind (2 BE). • Abwanderung Junger und Qualifizierter schwächt Dörfer, Familien leben getrennt (3 BE). • Wandel: Mit 1,9 Kindern je Frau wachsen auch in Mexiko weniger Junge nach, 2050 sind 17,0 % ab 65 Jahre alt. Der Druck zur Auswanderung dürfte sinken, und Mexiko braucht seine Arbeitskräfte selbst (3 BE)."
+        },
+        {
+          "titel": "3) Aufbau und Fachbegriffe",
+          "inhalt": "Aufbau: erst Zielland, dann Herkunftsland, jeweils Chancen und Risiken. Fachbegriffe: Tertiärisierung, Polarisierung des Arbeitsmarkts, Rücküberweisungen, Braindrain, irreguläre Migration. Vorsicht: Umfragen erfassen Menschen ohne Papiere nur ungenau."
+        },
+        {
+          "titel": "4) Interessen der Beteiligten (10 BE)",
+          "inhalt": "• Betriebe wollen genug und bezahlbare Arbeitskräfte, vor allem in Landwirtschaft, Pflege und Technik (2 BE). • Einheimische mit einfachen Jobs fürchten Lohndruck und teure Wohnungen und fordern, dass Regeln gelten (2 BE). • Migranten wollen Einkommen, Sicherheit und einen klaren Status (2 BE). • Der Staat muss Kontrolle, Rechtsschutz, Steuereinnahmen und Wahlversprechen abwägen (2 BE). • Mexiko profitiert vom Geld, verliert aber Arbeitskräfte und ist von Entscheidungen in Washington abhängig (2 BE)."
+        },
+        {
+          "titel": "4) Argumente dafür, dass Einwanderung nötig bleibt (4 BE)",
+          "inhalt": "• Das natürliche Wachstum betrug 2024 nur 1,6 ‰, für 2050 wird ein Minus von 1,1 ‰ erwartet. • 23,1 % sind 2050 ab 65 Jahre alt, Renten und Pflege brauchen Beitragszahler und Personal. • Die Projektion von 373 Mio. Menschen gilt nur mit Zuwanderung. • Forschung und Hightech leben von Talenten aus aller Welt."
+        },
+        {
+          "titel": "4) Argumente dagegen oder dafür, sie zu begrenzen (4 BE)",
+          "inhalt": "• Automatisierung, höhere Löhne und mehr Beschäftigung im Inland können einen Teil der Lücke schließen. • Wer legal einwandern will, braucht verlässliche und durchgesetzte Regeln. • Hohe Zuwanderung in kurzer Zeit belastet Wohnungsmarkt, Schulen und Gemeinden. • Auch Zugewanderte altern, Einwanderung verschiebt das Problem nur."
+        },
+        {
+          "titel": "4) Kriterien und mögliches Fazit (7 BE)",
+          "inhalt": "Kriterien: Demographie, Arbeitsmarkt, Rechte der Migranten, Zusammenhalt, Folgen für Herkunftsländer (3 BE). Mögliches Fazit: Die USA sind demographisch und wirtschaftlich weiter auf Einwanderung angewiesen, ob sie Einwanderungsland bleiben, ist aber eine politische Entscheidung. Der Einbruch des Wanderungssaldos seit 2025 zeigt, wie schnell Politik wirkt. Am meisten nützen legale Wege mit sicheren Rechten, denn sie verringern Ausbeutung und Lohndruck zugleich (4 BE). Auch ein Urteil für eine stärkere Begrenzung ist möglich, wenn du erklärst, wer die Arbeit übernimmt und wie die Alterung finanziert wird."
+        },
+        {
+          "titel": "Das unterscheidet eine sehr gute von einer guten Antwort",
+          "inhalt": "• Sie erklärt, warum die Schätzungen zum Saldo verschieden sind: anderer Zeitraum und andere Methode, nicht einfach ein Fehler. • Sie trennt legale, irreguläre und Fluchtmigration, statt von „den Migranten“ zu sprechen. • Sie erkennt, dass auch Mexiko altert und die Zuwanderung von dort nicht unbegrenzt weitergeht."
+        }
+      ],
+      "ergebnis": "1) Anteil der im Ausland Geborenen fiel bis 1970 auf 4,7 % und stieg auf 14,8 %, Rücküberweisungen auf das 22-Fache mit Rückgang 2025; 2) Geburtenüberschuss und Landmangel in Europa, Lohngefälle und Arbeitskräftebedarf bei Mexiko, Typen von Immigration bis transnational; 3) Zuwanderung stützt Dienste und Landwirtschaft, Mexiko gewinnt Geld und wird abhängig; 4) demographisch bleibt Einwanderung wichtig, über das Ausmaß entscheidet die Politik (begründetes Urteil).",
+      "bild": "erdkunde/ek-b02-usa.svg",
+      "links": [
+        {
+          "titel": "BLS: Foreign-born Workers 2025",
+          "url": "https://www.bls.gov/news.release/forbrn.nr0.htm"
+        },
+        {
+          "titel": "Brookings: Wanderungssaldo der USA, Dezember 2026",
+          "url": "https://www.brookings.edu/articles/macroeconomic-implications-of-immigration-flows-2025-2028-december-2026-update/"
+        },
+        {
+          "titel": "CRS: Beschäftigte in der US-Landwirtschaft ohne Papiere",
+          "url": "https://www.congress.gov/crs-product/IF13083"
+        }
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 6–8; US Census Bureau; Bureau of Labor Statistics 2026; Congressional Research Service 2025; Brookings und AEI 2026; UN World Population Prospects 2024 und Weltbank, abgerufen im Dezember 2026 (Fachwissen ergänzt)"
+    }
+  ]
+}

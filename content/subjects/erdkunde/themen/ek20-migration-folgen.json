@@ -1,0 +1,62 @@
+{
+  "id": "ek20-migration-folgen",
+  "titel": "Migration: Folgen für Herkunfts- und Zielländer",
+  "bereich": "Bevölkerung",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek20-migration-folgen-k01",
+      "frage": "Viele Ärztinnen verlassen ein armes Land. Unter welchen Bedingungen kann aus dem Braindrain ein Gewinn werden?",
+      "antwort": "Zuerst verliert das Land teuer ausgebildete Fachkräfte, und Kranke werden schlechter versorgt. Ein Gewinn entsteht, wenn viele mit neuem Wissen zurückkehren, Kontakte knüpfen oder mehr Junge eine Ausbildung beginnen. Dafür muss es zu Hause gute Stellen und stabile Verhältnisse geben.",
+      "tags": [
+        "Braindrain",
+        "Herkunftsland"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 7 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek20-migration-folgen-k02",
+      "frage": "Indien erhält weltweit die meisten Rücküberweisungen. Warum ist trotzdem ein kleiner Staat wie Tonga stärker von ihnen abhängig?",
+      "antwort": "Entscheidend ist der Anteil am BIP, nicht die Summe, und der ist in Tonga sehr hoch. Verlieren die Ausgewanderten ihre Arbeit, bricht dort sofort der Konsum ein. Das Geld lindert Armut, ersetzt aber keine eigenen Arbeitsplätze und erreicht die ärmsten Familien ohne Angehörige im Ausland kaum.",
+      "tags": [
+        "Rücküberweisungen",
+        "Abhängigkeit"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek20-migration-folgen-k03",
+      "frage": "„Zuwanderer nehmen den Einheimischen die Arbeit weg.“ Wann stimmt das teilweise, und was fehlt an der Aussage?",
+      "antwort": "Konkurrenz entsteht vor allem dort, wo beide dieselben einfachen Arbeiten suchen. Oft ergänzen sie sich aber, und Zugewanderte kaufen ein und gründen Firmen, das schafft neue Stellen. Die Zahl der Arbeitsplätze ist also nicht fest, die Folgen verteilen sich nur ungleich.",
+      "tags": [
+        "Zielland",
+        "Arbeitsmarkt",
+        "Typischer Fehler"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 8 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek20-migration-folgen-k04",
+      "frage": "Warum gelingt Integration in einer Stadt gut, während in einer anderen Konflikte entstehen?",
+      "antwort": "Hilfreich sind schneller Zugang zu Arbeit, Sprache und Schule und genug Wohnungen. Sind Wohnraum und Stellen knapp, erleben Einheimische und Zugewanderte sich als Konkurrenten, und Parteien können das ausnutzen. Diskriminierung verstärkt die Trennung, auch bei guter Qualifikation.",
+      "tags": [
+        "Zielland",
+        "Integration",
+        "Perspektiven"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 8"
+    },
+    {
+      "id": "ek20-migration-folgen-k05",
+      "frage": "Die USA holten bis 1964 mexikanische Saisonarbeiter ins Land (Bracero-Programm). Warum profitierten nicht alle Seiten gleich?",
+      "antwort": "Farmen bekamen billige Arbeitskräfte, Familien in Mexiko bekamen Geld. Die Arbeiter waren aber an befristete Verträge gebunden und konnten sich gegen schlechte Bedingungen kaum wehren. Ob Migration allen nützt, hängt deshalb stark von Rechten und sicherem Status ab.",
+      "tags": [
+        "Raumbeispiel",
+        "USA",
+        "Perspektiven"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 8 (Fachwissen ergänzt)"
+    }
+  ],
+  "aufgaben": []
+}

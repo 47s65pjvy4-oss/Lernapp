@@ -1,0 +1,110 @@
+{
+  "id": "ek16-demographischer-uebergang",
+  "titel": "Weltbevölkerung und demographischer Übergang",
+  "bereich": "Bevölkerung",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek16-demographischer-uebergang-k01",
+      "frage": "In welchem Moment wächst eine Bevölkerung im Modell des demographischen Übergangs am schnellsten, und warum gerade dann?",
+      "antwort": "Am Übergang von Phase II zu III, denn dort ist der Abstand zwischen Geburten- und Sterberate am größten. Die Sterberate ist durch Hygiene, Medizin und bessere Ernährung schon gesunken, die Geburtenrate beginnt erst zu fallen. Nicht viele Geburten allein lassen die Bevölkerung wachsen, sondern der Überschuss.",
+      "bild": "erdkunde/ek16-uebergang.svg",
+      "tags": [
+        "Demographischer Übergang",
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek16-demographischer-uebergang-k02",
+      "frage": "Warum sinkt die Geburtenrate im demographischen Übergang erst Jahrzehnte nach der Sterberate?",
+      "antwort": "Impfungen und sauberes Wasser wirken schnell, Familienbilder ändern sich langsam. Eltern bekommen erst weniger Kinder, wenn sie erleben, dass fast alle überleben, und wenn Kinder nicht mehr als Arbeitskräfte und Altersvorsorge gebraucht werden. Bildung und eigenes Einkommen von Frauen beschleunigen diesen Wandel.",
+      "tags": [
+        "Demographischer Übergang",
+        "Ursachen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek16-demographischer-uebergang-k03",
+      "frage": "Die Frauen eines Landes bekommen nur noch 2,0 Kinder. Warum kann die Bevölkerung trotzdem noch Jahrzehnte wachsen?",
+      "antwort": "Früher wurden viele Kinder geboren, und diese großen Jahrgänge kommen jetzt ins Elternalter. Viele Mütter mit je wenigen Kindern ergeben zusammen immer noch mehr Geburten als Sterbefälle. Dieser Altersstruktureffekt endet erst, wenn die großen Jahrgänge alt werden.",
+      "tags": [
+        "Altersstruktureffekt",
+        "TFR"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek16-demographischer-uebergang-k04",
+      "frage": "Ein unbekanntes Land hat 28 ‰ Geburten und 7 ‰ Sterbefälle. Wie ordnest du es ins Modell des Übergangs ein?",
+      "antwort": "Die Differenz beträgt 21 ‰, das sind 2,1 % natürliches Wachstum im Jahr. Niedrige Sterberate und noch hohe Geburtenrate sprechen für Phase III. Sicher ist das erst mit einer Zeitreihe, die zeigt, dass die Geburtenrate wirklich fällt.",
+      "tags": [
+        "Demographischer Übergang",
+        "Anwendung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek16-demographischer-uebergang-k05",
+      "frage": "Marokko hatte 2024 eine Sterberate von 5,7 ‰, die USA hatten 9,0 ‰. Leben die Menschen in Marokko also gesünder?",
+      "antwort": "Nein, denn die Sterberate hängt stark vom Alter der Bevölkerung ab. In den USA leben anteilig mehr als doppelt so viele Menschen ab 65 Jahren, deshalb sterben je 1 000 Einwohner mehr. Für den Vergleich der Gesundheit taugt die Lebenserwartung besser.",
+      "tags": [
+        "Sterberate",
+        "Typischer Fehler"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 1; Weltbank 2026 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek16-demographischer-uebergang-k06",
+      "frage": "Warum wuchsen viele Entwicklungsländer nach 1950 schneller als Europa im 19. Jahrhundert?",
+      "antwort": "Europa musste Medizin und Hygiene erst über Generationen entwickeln, die Sterberate sank langsam. Entwicklungsländer übernahmen fertige Impfstoffe und Medikamente, dort fiel sie in wenigen Jahrzehnten. Die Geburtenrate kam nicht so schnell nach, die Lücke wurde größer.",
+      "tags": [
+        "Demographischer Übergang",
+        "Vergleich"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek16-demographischer-uebergang-k07",
+      "frage": "Aus welcher Erfahrung stammt das Modell des demographischen Übergangs, und wo versagt es deshalb?",
+      "antwort": "Es verallgemeinert den Weg europäischer Industrieländer und nimmt an, dass Modernisierung die Raten in fester Reihenfolge senkt. In Frankreich fiel die Geburtenrate aber früh, fast zugleich mit der Sterberate, und China senkte sie auch durch staatlichen Zwang. Migration, Kriege und Seuchen kommen gar nicht vor.",
+      "tags": [
+        "Demographischer Übergang",
+        "Grenzen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 2 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek16-demographischer-uebergang-k08",
+      "frage": "Warum reicht es oft nicht, in armen Regionen Verhütungsmittel zu verteilen, um die Kinderzahl zu senken?",
+      "antwort": "Wo Rente und Pflegeversicherung fehlen, sind Kinder eine vernünftige Absicherung. Dazu kommen Normen und fehlende Mitsprache von Frauen. Verhütung wirkt erst zusammen mit Schulbildung, späterer Heirat und sozialer Sicherung.",
+      "tags": [
+        "Fertilität",
+        "Typischer Fehler"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek16-demographischer-uebergang-k09",
+      "frage": "Die UN erwarteten 2022 für das Jahr 2100 noch 10,4 Mrd. Menschen, 2024 nur 10,2 Mrd. Hat sich die UN verrechnet?",
+      "antwort": "Nein, eine Projektion ist eine Wenn-dann-Rechnung und keine sichere Vorhersage. In China und anderen großen Ländern fiel die Kinderzahl stärker als angenommen, also änderten sich die Annahmen. Schon ein halbes Kind mehr oder weniger je Frau verschiebt das Ergebnis für 2100 um Milliarden.",
+      "tags": [
+        "Projektion",
+        "UN"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 1; UN World Population Prospects 2024 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek16-demographischer-uebergang-k10",
+      "frage": "Die Wachstumsrate der Weltbevölkerung sinkt seit Jahrzehnten. Warum kamen trotzdem lange jedes Jahr ähnlich viele Menschen dazu?",
+      "antwort": "Die Rate bezieht sich auf eine immer größere Ausgangszahl. 2 % von 4 Mrd. sind 80 Mio., 1 % von 8 Mrd. sind ebenfalls 80 Mio. Deshalb musst du bei Diagrammen immer prüfen, ob relatives oder absolutes Wachstum gezeigt wird.",
+      "tags": [
+        "Wachstum",
+        "Typischer Fehler"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 1 (Fachwissen ergänzt)"
+    }
+  ],
+  "aufgaben": []
+}

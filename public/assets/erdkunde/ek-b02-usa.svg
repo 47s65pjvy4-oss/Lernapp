@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 1134" width="460" height="1134" font-family="Arial, Helvetica, sans-serif"><rect width="460" height="1134" fill="#fff"/>
+<text x="10" y="24" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M1  Im Ausland Geborene in den USA</text>
+<text x="10" y="42" text-anchor="start" font-size="11" fill="#555">Anteil an der Bevölkerung in %</text>
+<line x1="36" y1="200" x2="446" y2="200" stroke="#ddd" stroke-width="1"/>
+<text x="30" y="204" text-anchor="end" font-size="11" fill="#555">0</text>
+<line x1="36" y1="157" x2="446" y2="157" stroke="#ddd" stroke-width="1"/>
+<text x="30" y="161" text-anchor="end" font-size="11" fill="#555">5</text>
+<line x1="36" y1="114" x2="446" y2="114" stroke="#ddd" stroke-width="1"/>
+<text x="30" y="118" text-anchor="end" font-size="11" fill="#555">10</text>
+<line x1="36" y1="71" x2="446" y2="71" stroke="#ddd" stroke-width="1"/>
+<text x="30" y="75" text-anchor="end" font-size="11" fill="#555">15</text>
+<path d="M44.0,72.7 L101.6,73.6 L159.2,100.2 L216.8,140.7 L274.4,159.6 L332.1,132.1 L389.7,89.1 L430.0,72.7" fill="none" stroke="#1f6fb2" stroke-width="2.5" />
+<circle cx="44.0" cy="72.7" r="4" fill="#1f6fb2"/>
+<text x="44" y="63.72" text-anchor="middle" font-size="12.5" fill="#222" font-weight="bold">14,8</text>
+<text x="44" y="217" text-anchor="middle" font-size="12" fill="#222">1890</text>
+<circle cx="101.6" cy="73.6" r="4" fill="#1f6fb2"/>
+<text x="101.612" y="64.58" text-anchor="middle" font-size="12.5" fill="#222" font-weight="bold">14,7</text>
+<text x="101.612" y="217" text-anchor="middle" font-size="12" fill="#222">1910</text>
+<circle cx="159.2" cy="100.2" r="4" fill="#1f6fb2"/>
+<text x="159.224" y="91.24" text-anchor="middle" font-size="12.5" fill="#222" font-weight="bold">11,6</text>
+<text x="159.224" y="217" text-anchor="middle" font-size="12" fill="#222">1930</text>
+<circle cx="216.8" cy="140.7" r="4" fill="#1f6fb2"/>
+<text x="216.836" y="131.66" text-anchor="middle" font-size="12.5" fill="#222" font-weight="bold">6,9</text>
+<text x="216.836" y="217" text-anchor="middle" font-size="12" fill="#222">1950</text>
+<circle cx="274.4" cy="159.6" r="4" fill="#1f6fb2"/>
+<text x="274.448" y="177.58" text-anchor="middle" font-size="12.5" fill="#222" font-weight="bold">4,7</text>
+<text x="274.448" y="217" text-anchor="middle" font-size="12" fill="#222">1970</text>
+<circle cx="332.1" cy="132.1" r="4" fill="#1f6fb2"/>
+<text x="332.06" y="123.06" text-anchor="middle" font-size="12.5" fill="#222" font-weight="bold">7,9</text>
+<text x="332.06" y="217" text-anchor="middle" font-size="12" fill="#222">1990</text>
+<circle cx="389.7" cy="89.1" r="4" fill="#1f6fb2"/>
+<text x="389.672" y="80.06" text-anchor="middle" font-size="12.5" fill="#222" font-weight="bold">12,9</text>
+<text x="389.672" y="217" text-anchor="middle" font-size="12" fill="#222">2010</text>
+<circle cx="430.0" cy="72.7" r="4" fill="#1f6fb2"/>
+<text x="430" y="63.72" text-anchor="middle" font-size="12.5" fill="#222" font-weight="bold">14,8</text>
+<text x="430" y="217" text-anchor="middle" font-size="12" fill="#222">2024</text>
+<text x="10" y="236" text-anchor="start" font-size="11.5" fill="#222">Anzahl: 1960 rund 10 Mio., 2019 rund 45 Mio., 2024 rund 50 Mio.</text>
+<text x="10" y="252" text-anchor="start" font-size="11" fill="#555">Quellen: US Census Bureau (ab 2010 American Community Survey); Lernzettel S. 8</text>
+<text x="10" y="288" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M2  USA und Mexiko im Vergleich</text>
+<rect x="10.0" y="300.0" width="440.0" height="24.0" fill="#e8eef4"/>
+<text x="14" y="316" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">Merkmal</text>
+<text x="345" y="316" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">USA</text>
+<text x="446" y="316" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">Mexiko</text>
+<text x="14" y="340" text-anchor="start" font-size="12.5" fill="#222">BIP je Einwohner 2025 (KKP-$)</text>
+<text x="345" y="340" text-anchor="end" font-size="12.5" fill="#222">90 027</text>
+<text x="446" y="340" text-anchor="end" font-size="12.5" fill="#222">25 902</text>
+<line x1="10" y1="348" x2="450" y2="348" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="364" text-anchor="start" font-size="12.5" fill="#222">Kinder je Frau 1990</text>
+<text x="345" y="364" text-anchor="end" font-size="12.5" fill="#222">2,1</text>
+<text x="446" y="364" text-anchor="end" font-size="12.5" fill="#222">3,4</text>
+<line x1="10" y1="372" x2="450" y2="372" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="388" text-anchor="start" font-size="12.5" fill="#222">Kinder je Frau 2024</text>
+<text x="345" y="388" text-anchor="end" font-size="12.5" fill="#222">1,6</text>
+<text x="446" y="388" text-anchor="end" font-size="12.5" fill="#222">1,9</text>
+<line x1="10" y1="396" x2="450" y2="396" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="412" text-anchor="start" font-size="12.5" fill="#222">Geburten- / Sterberate 2024 (‰)</text>
+<text x="345" y="412" text-anchor="end" font-size="12.5" fill="#222">10,6 / 9,0</text>
+<text x="446" y="412" text-anchor="end" font-size="12.5" fill="#222">15,5 / 6,2</text>
+<line x1="10" y1="420" x2="450" y2="420" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="436" text-anchor="start" font-size="12.5" fill="#222">Geburten- / Sterberate 2050* (‰)</text>
+<text x="345" y="436" text-anchor="end" font-size="12.5" fill="#222">9,9 / 11,0</text>
+<text x="446" y="436" text-anchor="end" font-size="12.5" fill="#222">11,0 / 8,7</text>
+<line x1="10" y1="444" x2="450" y2="444" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="460" text-anchor="start" font-size="12.5" fill="#222">Bevölkerung 2024 (Mio.)</text>
+<text x="345" y="460" text-anchor="end" font-size="12.5" fill="#222">340,0</text>
+<text x="446" y="460" text-anchor="end" font-size="12.5" fill="#222">130,9</text>
+<line x1="10" y1="468" x2="450" y2="468" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="484" text-anchor="start" font-size="12.5" fill="#222">Bevölkerung 2050* (Mio.)</text>
+<text x="345" y="484" text-anchor="end" font-size="12.5" fill="#222">373,1</text>
+<text x="446" y="484" text-anchor="end" font-size="12.5" fill="#222">148,9</text>
+<line x1="10" y1="492" x2="450" y2="492" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="508" text-anchor="start" font-size="12.5" fill="#222">Anteil ab 65 Jahre 2024</text>
+<text x="345" y="508" text-anchor="end" font-size="12.5" fill="#222">17,9 %</text>
+<text x="446" y="508" text-anchor="end" font-size="12.5" fill="#222">8,3 %</text>
+<line x1="10" y1="516" x2="450" y2="516" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="532" text-anchor="start" font-size="12.5" fill="#222">Anteil ab 65 Jahre 2050*</text>
+<text x="345" y="532" text-anchor="end" font-size="12.5" fill="#222">23,1 %</text>
+<text x="446" y="532" text-anchor="end" font-size="12.5" fill="#222">17,0 %</text>
+<line x1="10" y1="540" x2="450" y2="540" stroke="#bbb" stroke-width="1"/>
+<text x="10" y="556" text-anchor="start" font-size="11" fill="#555">* Projektion von 2024, mittlere Variante mit angenommener Zuwanderung</text>
+<text x="10" y="571" text-anchor="start" font-size="11" fill="#555">Quellen: Weltbank, Stand Dezember 2026; UN World Population Prospects 2024</text>
+<text x="10" y="606" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M3  Arbeitsmarkt der USA</text>
+<rect x="10.0" y="618.0" width="440.0" height="24.0" fill="#e8eef4"/>
+<text x="14" y="634" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">2025</text>
+<text x="345" y="634" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">im Ausland geb.</text>
+<text x="446" y="634" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">in USA geb.</text>
+<text x="14" y="658" text-anchor="start" font-size="12.5" fill="#222">Anteil an allen Erwerbspersonen</text>
+<text x="345" y="658" text-anchor="end" font-size="12.5" fill="#222">19,1 %</text>
+<text x="446" y="658" text-anchor="end" font-size="12.5" fill="#222">80,9 %</text>
+<line x1="10" y1="666" x2="450" y2="666" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="682" text-anchor="start" font-size="12.5" fill="#222">Davon in Service-Berufen**</text>
+<text x="345" y="682" text-anchor="end" font-size="12.5" fill="#222">21,2 %</text>
+<text x="446" y="682" text-anchor="end" font-size="12.5" fill="#222">15,6 %</text>
+<line x1="10" y1="690" x2="450" y2="690" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="706" text-anchor="start" font-size="12.5" fill="#222">Arbeitslosenquote</text>
+<text x="345" y="706" text-anchor="end" font-size="12.5" fill="#222">4,2 %</text>
+<text x="446" y="706" text-anchor="end" font-size="12.5" fill="#222">4,3 %</text>
+<line x1="10" y1="714" x2="450" y2="714" stroke="#bbb" stroke-width="1"/>
+<text x="10" y="730" text-anchor="start" font-size="11" fill="#555">** Service occupations, z. B. Pflegehilfe, Küche, Reinigung. Quelle: BLS 2026</text>
+<text x="10" y="756" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">Angestellte in der Landwirtschaft nach Status, in %</text>
+<rect x="10.0" y="766.0" width="116.8" height="28.0" fill="#1f6fb2"/>
+<text x="68.4" y="785" text-anchor="middle" font-size="13" fill="#fff" font-weight="bold">27</text>
+<rect x="128.8" y="766.0" width="68.4" height="28.0" fill="#2e7d32"/>
+<text x="163" y="785" text-anchor="middle" font-size="13" fill="#fff" font-weight="bold">16</text>
+<rect x="199.2" y="766.0" width="94.8" height="28.0" fill="#c9772b"/>
+<text x="246.6" y="785" text-anchor="middle" font-size="13" fill="#fff" font-weight="bold">22</text>
+<rect x="296.0" y="766.0" width="152.0" height="28.0" fill="#c0392b"/>
+<text x="372" y="785" text-anchor="middle" font-size="13" fill="#fff" font-weight="bold">35</text>
+<rect x="10.0" y="806.0" width="11.0" height="11.0" fill="#1f6fb2"/>
+<text x="27" y="816" text-anchor="start" font-size="12" fill="#222">US-Bürger</text>
+<rect x="230.0" y="806.0" width="11.0" height="11.0" fill="#2e7d32"/>
+<text x="247" y="816" text-anchor="start" font-size="12" fill="#222">Saisonvisum H-2A</text>
+<rect x="10.0" y="824.0" width="11.0" height="11.0" fill="#c9772b"/>
+<text x="27" y="834" text-anchor="start" font-size="12" fill="#222">andere Arbeitserlaubnis</text>
+<rect x="230.0" y="824.0" width="11.0" height="11.0" fill="#c0392b"/>
+<text x="247" y="834" text-anchor="start" font-size="12" fill="#222">ohne Arbeitserlaubnis</text>
+<text x="10" y="858" text-anchor="start" font-size="11" fill="#555">Quelle: Congressional Research Service, August 2025 (Berechnung aus Umfragen)</text>
+<text x="10" y="894" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M4  Rücküberweisungen nach Mexiko</text>
+<text x="10" y="912" text-anchor="start" font-size="11" fill="#555">in Mrd. US-Dollar (nominal), darunter Anteil am BIP</text>
+<line x1="20" y1="1054" x2="446" y2="1054" stroke="#888" stroke-width="1"/>
+<rect x="33.0" y="1049.0" width="38.0" height="5.0" fill="#6d4bb5"/>
+<text x="52" y="1043.04" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">3,1</text>
+<text x="52" y="1070" text-anchor="middle" font-size="12" fill="#222">1990</text>
+<text x="52" y="1086" text-anchor="middle" font-size="12" fill="#555">1,2 %</text>
+<rect x="105.0" y="1042.0" width="38.0" height="12.0" fill="#6d4bb5"/>
+<text x="124" y="1036" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">7,5</text>
+<text x="124" y="1070" text-anchor="middle" font-size="12" fill="#222">2000</text>
+<text x="124" y="1086" text-anchor="middle" font-size="12" fill="#555">1,0 %</text>
+<rect x="177.0" y="1017.5" width="38.0" height="36.5" fill="#6d4bb5"/>
+<text x="196" y="1011.52" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">22,8</text>
+<text x="196" y="1070" text-anchor="middle" font-size="12" fill="#222">2010</text>
+<text x="196" y="1086" text-anchor="middle" font-size="12" fill="#555">2,1 %</text>
+<rect x="249.0" y="983.6" width="38.0" height="70.4" fill="#6d4bb5"/>
+<text x="268" y="977.6" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">44,0</text>
+<text x="268" y="1070" text-anchor="middle" font-size="12" fill="#222">2020</text>
+<text x="268" y="1086" text-anchor="middle" font-size="12" fill="#555">3,9 %</text>
+<rect x="321.0" y="945.4" width="38.0" height="108.6" fill="#6d4bb5"/>
+<text x="340" y="939.36" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">67,9</text>
+<text x="340" y="1070" text-anchor="middle" font-size="12" fill="#222">2024</text>
+<text x="340" y="1086" text-anchor="middle" font-size="12" fill="#555">3,7 %</text>
+<rect x="393.0" y="949.8" width="38.0" height="104.2" fill="#6d4bb5"/>
+<text x="412" y="943.84" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">65,1</text>
+<text x="412" y="1070" text-anchor="middle" font-size="12" fill="#222">2025</text>
+<text x="412" y="1086" text-anchor="middle" font-size="12" fill="#555">3,5 %</text>
+<text x="10" y="1106" text-anchor="start" font-size="11" fill="#555">Aus allen Ländern, der größte Teil kommt aus den USA.</text>
+<text x="10" y="1121" text-anchor="start" font-size="11" fill="#555">Quelle: Weltbank, Stand Dezember 2026</text>
+</svg>

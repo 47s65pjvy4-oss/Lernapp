@@ -1,0 +1,90 @@
+{
+  "id": "ek18-tragfaehigkeit",
+  "titel": "Tragfähigkeit: Wie viele Menschen trägt die Erde?",
+  "bereich": "Bevölkerung",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek18-tragfaehigkeit-k01",
+      "frage": "Warum trat die von Malthus erwartete Hungerkatastrophe weltweit bisher nicht ein?",
+      "antwort": "Malthus ließ die Bevölkerung exponentiell und die Nahrung nur linear wachsen. Dünger, Züchtung und Bewässerung steigerten die Erträge aber viel stärker, und mit der Entwicklung sank die Kinderzahl. Er behandelte also Technik und Verhalten fast wie feste Größen.",
+      "tags": [
+        "Malthus",
+        "Annahmen",
+        "Grenzen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 4"
+    },
+    {
+      "id": "ek18-tragfaehigkeit-k02",
+      "frage": "Die Studie „Grenzen des Wachstums“ (1972) warnt wie Malthus vor Knappheit. Was macht ihr Modell anders?",
+      "antwort": "Es verknüpft Bevölkerung, Industrie, Nahrung, Rohstoffe und Umwelt durch Rückkopplungen, statt nur Menschen und Nahrung zu vergleichen. Weil Schäden verzögert sichtbar werden, kann die Menschheit die Grenze erst überschreiten und danach abstürzen. Eine frühe Umsteuerung führt im Modell dagegen zu Stabilität.",
+      "tags": [
+        "Grenzen des Wachstums",
+        "Vergleich"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 4"
+    },
+    {
+      "id": "ek18-tragfaehigkeit-k03",
+      "frage": "Im Modell „Grenzen des Wachstums“ werden die Rohstoffvorräte verdoppelt. Warum kommt es trotzdem zum Rückgang?",
+      "antwort": "Mehr Rohstoffe verlängern das Wachstum, damit steigen aber auch Verschmutzung und Bodenverlust. Dann bremst statt der Rohstoffe die Umwelt. Erst mehrere Maßnahmen zusammen stabilisieren das System, etwa Effizienz, Umweltschutz und höhere Erträge.",
+      "tags": [
+        "Grenzen des Wachstums",
+        "Rückkopplung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 4"
+    },
+    {
+      "id": "ek18-tragfaehigkeit-k04",
+      "frage": "Typischer Fehler: „Der Club of Rome hat sich geirrt, der Zusammenbruch kam nicht.“ Was ist daran falsch?",
+      "antwort": "Die Studie lieferte Szenarien unter Annahmen, keine Vorhersage mit Datum. Im Standardlauf liegt der Rückgang erst im 21. Jahrhundert. Berechtigt ist eher die Kritik, dass das Modell die Welt als Einheit rechnet und regionale Unterschiede verdeckt.",
+      "tags": [
+        "Grenzen des Wachstums",
+        "Typischer Fehler"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 4 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek18-tragfaehigkeit-k05",
+      "frage": "Warum zählt „Earth for All“ (2022) Gleichheit und die Stärkung von Frauen zu den Wegen aus der Umweltkrise?",
+      "antwort": "Bildung und Rechte für Frauen senken die Kinderzahl, die Weltbevölkerung erreicht ihren Höchststand früher. Weniger Ungleichheit schafft Vertrauen und Zustimmung für teure Umweltpolitik. Ob Staaten so stark umverteilen, bleibt die offene politische Frage.",
+      "tags": [
+        "Earth for All",
+        "Zusammenhang"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 4 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek18-tragfaehigkeit-k06",
+      "frage": "Laut Planetary Health Check 2026 sind sieben von neun planetaren Grenzen überschritten. Heißt das, die Erde ist überbevölkert?",
+      "antwort": "Nein, das Konzept misst Eingriffe in das Erdsystem und keine Höchstzahl an Menschen. Dieselbe Zahl von Menschen belastet die Erde je nach Konsum und Technik ganz verschieden. Überschritten heißt außerdem höheres Risiko, nicht dass ein Kipppunkt schon erreicht ist.",
+      "tags": [
+        "Planetare Grenzen",
+        "Typischer Fehler"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 4; PIK, Planetary Health Check 2026 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek18-tragfaehigkeit-k07",
+      "frage": "Äthiopien verbraucht mit 1,0 gha je Kopf wenig und liegt doch über seiner Biokapazität von 0,6 gha (Buch 2022). Warum greift „zu viele Menschen“ als Erklärung zu kurz?",
+      "antwort": "Mehr Menschen teilen sich zwar die Fläche, aber Rodung und Erosion senken auch, was sie hergibt. Armut, Konflikte und schlechte Regierungsführung verhindern Investitionen in den Boden. Es zählen also Bevölkerung, Nutzung und Verteilung zusammen.",
+      "tags": [
+        "Ökologischer Fußabdruck",
+        "Regional"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek18-tragfaehigkeit-k08",
+      "frage": "Die Niederlande verbrauchen mehr Fläche, als ihr Land hergibt, und hungern nicht. Warum ist das kein Vorbild für die ganze Erde?",
+      "antwort": "Ein reiches Land kauft Futter und Rohstoffe ein und nutzt so die Biokapazität anderer Räume. Das geht nur, solange andere etwas abgeben. Die Erde als Ganzes kann nichts importieren, deshalb ist Tragfähigkeit regional dehnbar, global aber nicht.",
+      "tags": [
+        "Tragfähigkeit",
+        "Global und regional"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 5 (Fachwissen ergänzt)"
+    }
+  ],
+  "aufgaben": []
+}
