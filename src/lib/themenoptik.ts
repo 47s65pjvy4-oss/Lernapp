@@ -26,6 +26,7 @@ import {
   Microscope,
   Pickaxe,
   Plane,
+  Pyramid,
   Recycle,
   Scissors,
   Ship,
@@ -104,6 +105,7 @@ const OPTIK: Record<string, [Sachgebiet, LucideIcon]> = {
   'ek-wirtschaft-abituraufgaben': [WIR, ClipboardList],
 
   'ek16-demographischer-uebergang': [BEV, ChartLine],
+  'ek17-altersstruktur': [BEV, Pyramid],
 }
 
 export function themenOptik(id: string, bereich: string): { sachgebiet: Sachgebiet; Icon: LucideIcon } {

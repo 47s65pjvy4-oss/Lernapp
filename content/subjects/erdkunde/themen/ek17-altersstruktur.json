@@ -1,0 +1,90 @@
+{
+  "id": "ek17-altersstruktur",
+  "titel": "Altersstruktur: Dividende und Alterung",
+  "bereich": "Bevölkerung",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek17-altersstruktur-k01",
+      "frage": "Wie wird aus einer Bevölkerungspyramide im Lauf des demographischen Übergangs eine Urne?",
+      "antwort": "Sinkt die Geburtenrate, wird jeder neue Jahrgang kleiner und die Basis schmaler. Die alten, großen Jahrgänge wandern nach oben und bilden erst eine breite Mitte, dann eine breite Spitze. Eine höhere Lebenserwartung verstärkt das.",
+      "bild": "erdkunde/ek17-altersformen.svg",
+      "tags": [
+        "Altersstrukturdiagramm",
+        "Demographischer Übergang"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 2–3"
+    },
+    {
+      "id": "ek17-altersstruktur-k02",
+      "frage": "Warum öffnet der demographische Übergang ein Zeitfenster für Wachstum, und warum schließt es sich wieder?",
+      "antwort": "Bekommen Familien weniger Kinder, müssen Erwerbsfähige weniger Menschen versorgen, und Geld wird für Bildung und Investitionen frei. Später gehen genau diese großen Jahrgänge in Rente, und nur wenige Junge rücken nach. Die demographische Dividende ist deshalb einmalig und befristet.",
+      "tags": [
+        "Demographische Dividende",
+        "Zeitfenster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 3"
+    },
+    {
+      "id": "ek17-altersstruktur-k03",
+      "frage": "Zwei Länder haben gleich viele Menschen im Erwerbsalter. Warum wird das eine reich und das andere instabil?",
+      "antwort": "Das Erwerbsalter sagt nur, wer arbeiten könnte. Mit guten Schulen, Gesundheit und genug produktiven Stellen steigen Einkommen und Steuereinnahmen. Fehlen die Stellen, wachsen Armut, informelle Arbeit und Unzufriedenheit, und viele wollen abwandern.",
+      "tags": [
+        "Demographische Dividende",
+        "Voraussetzungen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 3, 5"
+    },
+    {
+      "id": "ek17-altersstruktur-k04",
+      "frage": "Ein unbekanntes Land hat eine schmale Basis, die breitesten Balken bei 20 bis 40 Jahren und wenige Alte. Was rätst du der Regierung?",
+      "antwort": "Die Geburten sind schon gesunken, die Dividende ist gerade möglich. Das Land sollte jetzt in Ausbildung und Arbeitsplätze investieren und Rücklagen für die Rente bilden. In etwa 25 bis 40 Jahren altern diese Jahrgänge, dann ist es dafür zu spät.",
+      "tags": [
+        "Altersstrukturdiagramm",
+        "Anwendung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 3"
+    },
+    {
+      "id": "ek17-altersstruktur-k05",
+      "frage": "Ein Altersdiagramm zeigt bei Männern von 25 bis 45 eine starke Ausbuchtung, bei Frauen nicht. Warum versagt hier die Zuordnung zu Pyramide, Glocke oder Urne?",
+      "antwort": "Die Grundformen erklären sich aus Geburten und Sterbefällen, hier wirkt aber Zuwanderung von Arbeitern, wie in den Golfstaaten. Auch Kriege und einzelne geburtenstarke Jahrgänge verformen das Bild. Du brauchst deshalb zusätzlich Wanderungsdaten.",
+      "tags": [
+        "Altersstrukturdiagramm",
+        "Grenzen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 3, 6 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek17-altersstruktur-k06",
+      "frage": "Warum kann Zuwanderung die Alterung in Deutschland bremsen, aber nicht aufhalten?",
+      "antwort": "Zugewanderte sind im Schnitt jünger und zahlen früh in die Sozialkassen ein, wenn sie Arbeit finden. Aber auch sie werden alt, und ihre Kinderzahl nähert sich oft der im Zielland an. Ohne längere Lebensarbeitszeit, höhere Produktivität oder andere Vorsorge bleibt die Lücke bei der Rente.",
+      "tags": [
+        "Alterung",
+        "Migration"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 3, 8 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek17-altersstruktur-k07",
+      "frage": "Nigeria und Marokko sollen 2050 fast gleich viele Abhängige je 100 Erwerbsfähige haben (etwa 55). Warum brauchen sie trotzdem verschiedene Politik?",
+      "antwort": "In Nigeria sind die Abhängigen meist Kinder, in Marokko fast zur Hälfte Menschen ab 65. Nigeria braucht vor allem Schulen und später Jobs, Marokko zusätzlich Renten und Pflege. Gleiche Quotienten können also gegensätzliche Altersstrukturen verdecken.",
+      "tags": [
+        "Abhängigkeitsquotient",
+        "Raumbeispiel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 3, 5; UN World Population Prospects 2024, Projektion (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek17-altersstruktur-k08",
+      "frage": "China lockerte seine Ein-Kind-Politik ab 2016 für alle Paare. Warum stieg die Geburtenzahl trotzdem nicht dauerhaft?",
+      "antwort": "Kleine Familien waren normal geworden, und Wohnung, Bildung und Betreuung sind teuer. Außerdem gibt es wegen der früheren Geburtenausfälle weniger Frauen im Elternalter. Aus der Dividende wird so schnell Alterung, und Politik kann das kaum zurückdrehen.",
+      "tags": [
+        "Alterung",
+        "China"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 1, 3 (Fachwissen ergänzt)"
+    }
+  ],
+  "aufgaben": []
+}
