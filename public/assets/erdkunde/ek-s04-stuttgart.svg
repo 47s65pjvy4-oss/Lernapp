@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 1130" width="460" height="1130" font-family="Arial, Helvetica, sans-serif"><rect width="460" height="1130" fill="#fff"/>
+<text x="10" y="24" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M1  Messstelle Am Neckartor: Stickstoffdioxid (NO₂)</text>
+<text x="44" y="220" text-anchor="end" font-size="11.5" fill="#555">0</text>
+<line x1="50" y1="216" x2="440" y2="216" stroke="#e3e3e3" stroke-width="1"/>
+<text x="44" y="186" text-anchor="end" font-size="11.5" fill="#555">20</text>
+<line x1="50" y1="182" x2="440" y2="182" stroke="#e3e3e3" stroke-width="1"/>
+<text x="44" y="152" text-anchor="end" font-size="11.5" fill="#555">40</text>
+<line x1="50" y1="148" x2="440" y2="148" stroke="#e3e3e3" stroke-width="1"/>
+<text x="44" y="118" text-anchor="end" font-size="11.5" fill="#555">60</text>
+<line x1="50" y1="114" x2="440" y2="114" stroke="#e3e3e3" stroke-width="1"/>
+<text x="44" y="84" text-anchor="end" font-size="11.5" fill="#555">80</text>
+<line x1="50" y1="80" x2="440" y2="80" stroke="#e3e3e3" stroke-width="1"/>
+<rect x="80" y="68.1" width="42" height="147.9" fill="#1f5f99"/>
+<text x="101" y="81.1" text-anchor="middle" font-size="13" fill="#fff" font-weight="bold">87</text>
+<text x="101" y="232" text-anchor="middle" font-size="12.5" fill="#222">2015</text>
+<rect x="158" y="156.5" width="42" height="59.5" fill="#1f5f99"/>
+<text x="179" y="169.5" text-anchor="middle" font-size="13" fill="#fff" font-weight="bold">35</text>
+<text x="179" y="232" text-anchor="middle" font-size="12.5" fill="#222">2021</text>
+<rect x="236" y="163.3" width="42" height="52.7" fill="#1f5f99"/>
+<text x="257" y="176.3" text-anchor="middle" font-size="13" fill="#fff" font-weight="bold">31</text>
+<text x="257" y="232" text-anchor="middle" font-size="12.5" fill="#222">2024</text>
+<rect x="314" y="158.2" width="42" height="57.8" fill="#1f5f99"/>
+<text x="335" y="171.2" text-anchor="middle" font-size="13" fill="#fff" font-weight="bold">34</text>
+<text x="335" y="232" text-anchor="middle" font-size="12.5" fill="#222">2025</text>
+<line x1="50" y1="148" x2="360" y2="148" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="364" y="144" text-anchor="start" font-size="11.5" fill="#c0392b" font-weight="bold">Grenzwert</text>
+<text x="364" y="159" text-anchor="start" font-size="11.5" fill="#c0392b">bis Ende 2029</text>
+<line x1="50" y1="182" x2="360" y2="182" stroke="#d9822b" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="364" y="178" text-anchor="start" font-size="11.5" fill="#9a4f00" font-weight="bold">Grenzwert</text>
+<text x="364" y="193" text-anchor="start" font-size="11.5" fill="#9a4f00">ab 2030</text>
+<line x1="50" y1="216" x2="440" y2="216" stroke="#444" stroke-width="1.5"/>
+<text x="10" y="255" text-anchor="start" font-size="11" fill="#555">Jahresmittel in µg/m³. Zeitachse mit ungleichen Abständen. Die Station</text>
+<text x="10" y="270" text-anchor="start" font-size="11" fill="#555">zog wegen Bauarbeiten um, neuere Werte sind nur bedingt vergleichbar.</text>
+<text x="10" y="285" text-anchor="start" font-size="11" fill="#555">Feinstaub (PM10): 72 Tage über 50 µg/m³ (2015), 11 Tage (2021)</text>
+<text x="10" y="300" text-anchor="start" font-size="11" fill="#555">Quellen: Lernzettel S. 44; Landtag BW 2025; LUBW 2026</text>
+<text x="10" y="336" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M2  Dicht bebaute Stadt im Vergleich zum Umland</text>
+<rect x="10" y="348" width="440" height="24" fill="#e8eef4"/>
+<text x="14" y="364" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">Klimagröße</text>
+<text x="446" y="364" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">Unterschied zum Umland</text>
+<text x="14" y="388" text-anchor="start" font-size="12.5" fill="#222">Lufttemperatur, Jahresmittel</text>
+<text x="446" y="388" text-anchor="end" font-size="12.5" fill="#222">etwa +2 °C</text>
+<line x1="10" y1="396" x2="450" y2="396" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="412" text-anchor="start" font-size="12.5" fill="#222">Tiefste Temperatur im Winter</text>
+<text x="446" y="412" text-anchor="end" font-size="12.5" fill="#222">bis +10 °C</text>
+<line x1="10" y1="420" x2="450" y2="420" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="436" text-anchor="start" font-size="12.5" fill="#222">Gespeicherte Wärme</text>
+<text x="446" y="436" text-anchor="end" font-size="12.5" fill="#222">bis +40 %</text>
+<line x1="10" y1="444" x2="450" y2="444" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="460" text-anchor="start" font-size="12.5" fill="#222">Windgeschwindigkeit</text>
+<text x="446" y="460" text-anchor="end" font-size="12.5" fill="#222">bis −20 %</text>
+<line x1="10" y1="468" x2="450" y2="468" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="484" text-anchor="start" font-size="12.5" fill="#222">Verdunstung</text>
+<text x="446" y="484" text-anchor="end" font-size="12.5" fill="#222">geringer</text>
+<text x="10" y="511" text-anchor="start" font-size="11" fill="#555">Allgemeine Richtwerte, keine Messung aus Stuttgart</text>
+<text x="10" y="526" text-anchor="start" font-size="11" fill="#555">Quelle: Lernzettel S. 35 (Buch 2022)</text>
+<text x="10" y="562" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M3  Relief und Luftaustausch (Schema)</text>
+<rect x="0" y="574" width="460" height="108" fill="#eef2fa"/>
+<path d="M0,596 C60,598 90,666 140,666 L320,666 C370,666 400,598 460,596 L460,682 L0,682 Z" fill="#b9d3a8" stroke="#7d9c6a" stroke-width="1.5"/>
+<rect x="158" y="642" width="18" height="24" fill="#8a8f98" stroke="#666" stroke-width="1.5"/>
+<rect x="182" y="628" width="18" height="38" fill="#8a8f98" stroke="#666" stroke-width="1.5"/>
+<rect x="206" y="612" width="18" height="54" fill="#8a8f98" stroke="#666" stroke-width="1.5"/>
+<rect x="232" y="620" width="18" height="46" fill="#8a8f98" stroke="#666" stroke-width="1.5"/>
+<rect x="258" y="634" width="18" height="32" fill="#8a8f98" stroke="#666" stroke-width="1.5"/>
+<rect x="284" y="644" width="18" height="22" fill="#8a8f98" stroke="#666" stroke-width="1.5"/>
+<line x1="70" y1="600" x2="115.876" y2="649.405" stroke="#1f5f99" stroke-width="3.5"/>
+<polygon points="122.0,656.0 112.2,652.8 119.5,646.0" fill="#1f5f99"/>
+<line x1="390" y1="600" x2="344.124" y2="649.405" stroke="#1f5f99" stroke-width="3.5"/>
+<polygon points="338.0,656.0 340.5,646.0 347.8,652.8" fill="#1f5f99"/>
+<text x="12" y="588" text-anchor="start" font-size="12" fill="#1f5f99" font-weight="bold">Kaltluft vom Hang</text>
+<text x="448" y="588" text-anchor="end" font-size="12" fill="#1f5f99" font-weight="bold">Kaltluft vom Hang</text>
+<text x="230" y="604" text-anchor="middle" font-size="12" fill="#222" font-weight="bold">Talkessel</text>
+<text x="10" y="701" text-anchor="start" font-size="11" fill="#555">Nicht maßstäblich. Eigene Darstellung nach Lernzettel S. 43–44</text>
+<text x="10" y="737" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M4  Stuttgart Rosenstein: Stadt auf alten Gleisen</text>
+<rect x="10" y="749" width="440" height="24" fill="#e8eef4"/>
+<text x="14" y="765" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">Merkmal</text>
+<text x="446" y="765" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">Angabe</text>
+<text x="14" y="789" text-anchor="start" font-size="12.5" fill="#222">Frei werdende Gleisfläche</text>
+<text x="446" y="789" text-anchor="end" font-size="12.5" fill="#222">rund 85 ha</text>
+<line x1="10" y1="797" x2="450" y2="797" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="813" text-anchor="start" font-size="12.5" fill="#222">Geplante Wohnungen</text>
+<text x="446" y="813" text-anchor="end" font-size="12.5" fill="#222">4 700 bis 5 700</text>
+<line x1="10" y1="821" x2="450" y2="821" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="837" text-anchor="start" font-size="12.5" fill="#222">Erwartete Bewohner</text>
+<text x="446" y="837" text-anchor="end" font-size="12.5" fill="#222">rund 10 000</text>
+<line x1="10" y1="845" x2="450" y2="845" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="861" text-anchor="start" font-size="12.5" fill="#222">Geschätzte Kosten der Erschließung</text>
+<text x="446" y="861" text-anchor="end" font-size="12.5" fill="#222">1,2 bis 1,6 Mrd. €</text>
+<line x1="10" y1="869" x2="450" y2="869" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="885" text-anchor="start" font-size="12.5" fill="#222">Voraussetzung</text>
+<text x="446" y="885" text-anchor="end" font-size="12.5" fill="#222">Tiefbahnhof ganz in Betrieb</text>
+<text x="10" y="912" text-anchor="start" font-size="11" fill="#555">Die Gleise liegen oben, bis der Tiefbahnhof (Stuttgart 21) alles übernimmt.</text>
+<text x="10" y="927" text-anchor="start" font-size="11" fill="#555">Das wird bis Ende 2027 erwartet. Bauzeit bis Anfang der 2040er-Jahre.</text>
+<text x="10" y="942" text-anchor="start" font-size="11" fill="#555">Quellen: Projekt Rosenstein und Staatsanzeiger, Stand 2026</text>
+<text x="10" y="978" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M5  Stimmen zum Projekt (fiktiv)</text>
+<text x="10" y="1008" text-anchor="start" font-size="12.5" fill="#222">Wohnungssuchende: „Ich pendle 50 Minuten, weil hier alles zu teuer ist.“</text>
+<text x="10" y="1026" text-anchor="start" font-size="12.5" fill="#222">Anwohner im Nordbahnhofviertel: „Kommen die neuen Häuser, steigt</text>
+<text x="10" y="1044" text-anchor="start" font-size="12.5" fill="#222">auch unsere Miete.“</text>
+<text x="10" y="1062" text-anchor="start" font-size="12.5" fill="#222">Klimaplanerin: „Offene Gleise kühlen nachts stark ab. Wer hier baut,</text>
+<text x="10" y="1080" text-anchor="start" font-size="12.5" fill="#222">muss Schneisen und Grün freihalten.“</text>
+<text x="10" y="1098" text-anchor="start" font-size="12.5" fill="#222">Investorin: „Mit zu vielen Auflagen rechnet sich der Bau nicht.“</text>
+<text x="10" y="1116" text-anchor="start" font-size="12.5" fill="#222">Bürgermeister einer Umlandgemeinde: „Baut ihr nicht, bauen wir.“</text>
+</svg>

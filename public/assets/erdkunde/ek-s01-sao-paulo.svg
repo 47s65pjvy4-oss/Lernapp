@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 1015" width="460" height="1015" font-family="Arial, Helvetica, sans-serif"><rect width="460" height="1015" fill="#fff"/>
+<text x="10" y="24" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M1  Einwohner der Metropolregion São Paulo</text>
+<text x="10" y="58" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">1991</text>
+<rect x="56" y="40" width="144.69" height="26" fill="#1f5f99"/>
+<rect x="200.69" y="40" width="86.985" height="26" fill="#8fb8de"/>
+<text x="128.345" y="58" text-anchor="middle" font-size="12.5" fill="#fff" font-weight="bold">9,6</text>
+<text x="244.183" y="58" text-anchor="middle" font-size="12.5" fill="#222" font-weight="bold">5,8</text>
+<text x="293.675" y="58" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">15,4</text>
+<text x="10" y="92" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">2000</text>
+<rect x="56" y="74" width="156.51" height="26" fill="#1f5f99"/>
+<rect x="212.51" y="74" width="111.66" height="26" fill="#8fb8de"/>
+<text x="134.255" y="92" text-anchor="middle" font-size="12.5" fill="#fff" font-weight="bold">10,4</text>
+<text x="268.34" y="92" text-anchor="middle" font-size="12.5" fill="#222" font-weight="bold">7,4</text>
+<text x="330.17" y="92" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">17,9</text>
+<text x="10" y="126" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">2010</text>
+<rect x="56" y="108" width="168.81" height="26" fill="#1f5f99"/>
+<rect x="224.81" y="108" width="126.45" height="26" fill="#8fb8de"/>
+<text x="140.405" y="126" text-anchor="middle" font-size="12.5" fill="#fff" font-weight="bold">11,3</text>
+<text x="288.035" y="126" text-anchor="middle" font-size="12.5" fill="#222" font-weight="bold">8,4</text>
+<text x="357.26" y="126" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">19,7</text>
+<text x="10" y="160" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">2022</text>
+<rect x="56" y="142" width="171.78" height="26" fill="#1f5f99"/>
+<rect x="227.78" y="142" width="139.2" height="26" fill="#8fb8de"/>
+<text x="141.89" y="160" text-anchor="middle" font-size="12.5" fill="#fff" font-weight="bold">11,5</text>
+<text x="297.38" y="160" text-anchor="middle" font-size="12.5" fill="#222" font-weight="bold">9,3</text>
+<text x="372.98" y="160" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">20,7</text>
+<rect x="56" y="178" width="12" height="12" fill="#1f5f99"/>
+<text x="74" y="189" text-anchor="start" font-size="12.5" fill="#222">Stadtgebiet</text>
+<rect x="180" y="178" width="12" height="12" fill="#8fb8de"/>
+<text x="198" y="189" text-anchor="start" font-size="12.5" fill="#222">Umland (Region minus Stadt)</text>
+<text x="10" y="211" text-anchor="start" font-size="11" fill="#555">Angaben in Mio., gerundet. Umland eigene Berechnung.</text>
+<text x="10" y="226" text-anchor="start" font-size="11" fill="#555">Quelle: IBGE, Volkszählungen 1991 bis 2022 (über Stadt São Paulo)</text>
+<text x="10" y="262" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M2  Wohnen in Favelas im Stadtgebiet, 2022</text>
+<rect x="10" y="274" width="440" height="24" fill="#e8eef4"/>
+<text x="14" y="290" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">Merkmal</text>
+<text x="446" y="290" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">Wert</text>
+<text x="14" y="314" text-anchor="start" font-size="12.5" fill="#222">Bewohner von Favelas</text>
+<text x="446" y="314" text-anchor="end" font-size="12.5" fill="#222">1 728 265</text>
+<line x1="10" y1="322" x2="450" y2="322" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="338" text-anchor="start" font-size="12.5" fill="#222">Anteil an den Einwohnern der Stadt</text>
+<text x="446" y="338" text-anchor="end" font-size="12.5" fill="#222">15,1 %</text>
+<line x1="10" y1="346" x2="450" y2="346" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="362" text-anchor="start" font-size="12.5" fill="#222">Gebiete, die als Favela zählen</text>
+<text x="446" y="362" text-anchor="end" font-size="12.5" fill="#222">1 359</text>
+<line x1="10" y1="370" x2="450" y2="370" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="386" text-anchor="start" font-size="12.5" fill="#222">Größte Favela (Paraisópolis)</text>
+<text x="446" y="386" text-anchor="end" font-size="12.5" fill="#222">58 527 Einw.</text>
+<line x1="10" y1="394" x2="450" y2="394" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="410" text-anchor="start" font-size="12.5" fill="#222">Zum Vergleich: Anteil in ganz Brasilien</text>
+<text x="446" y="410" text-anchor="end" font-size="12.5" fill="#222">8,1 %</text>
+<text x="10" y="437" text-anchor="start" font-size="11" fill="#555">Favela nach IBGE: u. a. unsicheres Wohnrecht oder fehlende Netze</text>
+<text x="10" y="452" text-anchor="start" font-size="11" fill="#555">Quelle: IBGE, Zensus 2022. Anteil der Stadt eigene Berechnung</text>
+<text x="10" y="488" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M3  Wasserverbrauch und Leitungsverluste, 2020</text>
+<rect x="10" y="500" width="440" height="24" fill="#e8eef4"/>
+<text x="14" y="516" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">Raum</text>
+<text x="340" y="516" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">Liter je Person und Tag</text>
+<text x="446" y="516" text-anchor="end" font-size="12.5" fill="#222" font-weight="bold">Verluste</text>
+<text x="14" y="540" text-anchor="start" font-size="12.5" fill="#222">Bundesstaat São Paulo</text>
+<text x="340" y="540" text-anchor="end" font-size="12.5" fill="#222">176,0</text>
+<text x="446" y="540" text-anchor="end" font-size="12.5" fill="#222">34,4 %</text>
+<line x1="10" y1="548" x2="450" y2="548" stroke="#bbb" stroke-width="1"/>
+<text x="14" y="564" text-anchor="start" font-size="12.5" fill="#222">Brasilien</text>
+<text x="340" y="564" text-anchor="end" font-size="12.5" fill="#222">152,1</text>
+<text x="446" y="564" text-anchor="end" font-size="12.5" fill="#222">40,1 %</text>
+<text x="10" y="591" text-anchor="start" font-size="11" fill="#555">Verluste: Anteil des Wassers, der im Netz verloren geht (Lecks, Anzapfen)</text>
+<text x="10" y="606" text-anchor="start" font-size="11" fill="#555">Quelle: Lernzettel S. 8 (Buch 2022)</text>
+<text x="10" y="642" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M4  Speichersystem Cantareira, Füllstand</text>
+<text x="86" y="673" text-anchor="end" font-size="12.5" fill="#222">9.12.2025</text>
+<rect x="92" y="659" width="57.13" height="18" fill="#1f5f99"/>
+<text x="154.13" y="673" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">19,7 %</text>
+<text x="86" y="697" text-anchor="end" font-size="12.5" fill="#222">13.1.2026</text>
+<rect x="92" y="683" width="55.97" height="18" fill="#1f5f99"/>
+<text x="152.97" y="697" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">19,3 %</text>
+<text x="86" y="721" text-anchor="end" font-size="12.5" fill="#222">31.8.2026</text>
+<rect x="92" y="707" width="95.7" height="18" fill="#1f5f99"/>
+<text x="192.7" y="721" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">33,0 %</text>
+<text x="86" y="745" text-anchor="end" font-size="12.5" fill="#222">13.12.2026</text>
+<rect x="92" y="731" width="198.65" height="18" fill="#1f5f99"/>
+<text x="295.65" y="745" text-anchor="start" font-size="12.5" fill="#222" font-weight="bold">68,5 %</text>
+<text x="10" y="772" text-anchor="start" font-size="12.5" fill="#222">Ab August 2025 senkte der Versorger nachts den Druck im Netz,</text>
+<text x="10" y="790" text-anchor="start" font-size="12.5" fill="#222">zeitweise zehn Stunden lang, seit August 2026 höchstens acht.</text>
+<text x="10" y="808" text-anchor="start" font-size="12.5" fill="#222">In der Krise 2015 hing rund 40 % der Haushalte an diesem System.</text>
+<text x="10" y="827" text-anchor="start" font-size="11" fill="#555">Quellen: Sabesp nach TMC und Exame, Dezember 2026; Lernzettel S. 8</text>
+<text x="10" y="863" text-anchor="start" font-size="14.5" fill="#222" font-weight="bold">M5  Stimmen aus der Region (fiktiv)</text>
+<text x="10" y="893" text-anchor="start" font-size="12.5" fill="#222">Bewohnerin am Südrand: „Nachts kommt nichts aus dem Hahn. Die</text>
+<text x="10" y="911" text-anchor="start" font-size="12.5" fill="#222">Nachbarn im Hochhaus merken das nicht, sie haben Tanks.“</text>
+<text x="10" y="929" text-anchor="start" font-size="12.5" fill="#222">Investor: „Am Rand ist Land bezahlbar. Ohne neue Wohnungen</text>
+<text x="10" y="947" text-anchor="start" font-size="12.5" fill="#222">ziehen die Leute eben ohne Genehmigung dorthin.“</text>
+<text x="10" y="965" text-anchor="start" font-size="12.5" fill="#222">Versorger: „Neue Rohre kosten Milliarden. Der Preis muss steigen.“</text>
+<text x="10" y="983" text-anchor="start" font-size="12.5" fill="#222">Stadtverwaltung: „Am Stausee darf niemand bauen, aber wir können</text>
+<text x="10" y="1001" text-anchor="start" font-size="12.5" fill="#222">nicht Tausende Familien ohne Ersatzwohnung wegschicken.“</text>
+</svg>
