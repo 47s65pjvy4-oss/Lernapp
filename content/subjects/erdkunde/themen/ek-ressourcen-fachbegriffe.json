@@ -875,7 +875,7 @@
     {
       "id": "ek-ressourcen-fachbegriffe-k063",
       "frage": "Antibiotika-Resistenz",
-      "antwort": "Fähigkeit von Bakterien, ein eigentlich wirksames Medikament zu überleben. Sie breitet sich durch Selektion aus, weil nur unempfindliche Erreger übrig bleiben.\n\nGefördert durch häufige Behandlung in dichten Tierbeständen. Die Erreger werden nicht „immun“.",
+      "antwort": "Fähigkeit von Bakterien, ein eigentlich wirksames Medikament zu überleben. Sie breitet sich durch Selektion aus, weil nur unempfindliche Erreger übrig bleiben.\n\nHäufige Behandlung in dichten Tierbeständen fördert sie, „immun“ werden die Erreger aber nicht.",
       "umgekehrt": {
         "frage": "Fähigkeit von Bakterien, ein eigentlich wirksames Medikament zu überleben. Sie breitet sich durch Selektion aus, weil nur unempfindliche Erreger übrig bleiben.",
         "antwort": "Antibiotika-Resistenz"
@@ -3507,7 +3507,7 @@
     {
       "id": "ek-ressourcen-fachbegriffe-k251",
       "frage": "Energieeffizienz",
-      "antwort": "Verhältnis von Nutzen zu eingesetztem Strom oder Brennstoff. Sie steigt, wenn man dasselbe Ergebnis mit weniger Verbrauch erreicht.\n\nLED statt Glühlampe. Verzicht zählt dagegen zur Suffizienz.",
+      "antwort": "Verhältnis von Nutzen zu eingesetztem Strom oder Brennstoff. Sie steigt, wenn man dasselbe Ergebnis mit weniger Verbrauch erreicht.\n\nLED statt Glühlampe, Verzicht zählt dagegen zur Suffizienz.",
       "umgekehrt": {
         "frage": "Verhältnis von Nutzen zu eingesetztem Strom oder Brennstoff. Sie steigt, wenn man dasselbe Ergebnis mit weniger Verbrauch erreicht.",
         "antwort": "Energieeffizienz"

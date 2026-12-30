@@ -665,7 +665,7 @@
     {
       "id": "ek-bevoelkerung-fachbegriffe-k048",
       "frage": "ökologischer Fußabdruck",
-      "antwort": "Fruchtbare Land- und Wasserfläche, die rechnerisch nötig ist, um den Verbrauch einer Bevölkerung zu decken und ihre Abfälle samt CO₂ aufzunehmen.\n\nNachfrage nach Natur. Das Angebot heißt Biokapazität. Einheit: globaler Hektar.",
+      "antwort": "Fruchtbare Land- und Wasserfläche, die rechnerisch nötig ist, um den Verbrauch einer Bevölkerung zu decken und ihre Abfälle samt CO₂ aufzunehmen.\n\nNachfrage nach Natur, gemessen in globalen Hektar. Das Angebot heißt Biokapazität.",
       "umgekehrt": {
         "frage": "Fruchtbare Land- und Wasserfläche, die rechnerisch nötig ist, um den Verbrauch einer Bevölkerung zu decken und ihre Abfälle samt CO₂ aufzunehmen.",
         "antwort": "ökologischer Fußabdruck"

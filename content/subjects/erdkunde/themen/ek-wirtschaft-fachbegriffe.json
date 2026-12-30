@@ -665,7 +665,7 @@
     {
       "id": "ek-wirtschaft-fachbegriffe-k048",
       "frage": "Reingewichtsmaterial",
-      "antwort": "Rohstoff, der mit seiner vollen Masse in das fertige Produkt eingeht.\n\nGarn. Er zieht den Betrieb nicht einseitig zum Rohstoff. Gegenbegriff: Gewichtsverlustmaterial.",
+      "antwort": "Rohstoff, der mit seiner vollen Masse in das fertige Produkt eingeht.\n\nGarn zieht den Betrieb nicht einseitig zum Rohstoff. Gegenbegriff: Gewichtsverlustmaterial.",
       "umgekehrt": {
         "frage": "Rohstoff, der mit seiner vollen Masse in das fertige Produkt eingeht.",
         "antwort": "Reingewichtsmaterial"
@@ -2387,7 +2387,7 @@
     {
       "id": "ek-wirtschaft-fachbegriffe-k171",
       "frage": "Hub-and-Spoke-System",
-      "antwort": "Verkehrsnetz, das Ströme über wenige große Knoten bündelt, während kleinere Orte über Zubringer angebunden sind.\n\nFlughafen Frankfurt. Gut ausgelastet, aber störanfällig. Gegenstück: Point-to-Point.",
+      "antwort": "Verkehrsnetz, das Ströme über wenige große Knoten bündelt, während kleinere Orte über Zubringer angebunden sind.\n\nFlughafen Frankfurt, gut ausgelastet, aber störanfällig. Gegenstück: Point-to-Point.",
       "umgekehrt": {
         "frage": "Verkehrsnetz, das Ströme über wenige große Knoten bündelt, während kleinere Orte über Zubringer angebunden sind.",
         "antwort": "Hub-and-Spoke-System"
