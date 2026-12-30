@@ -1,5 +1,6 @@
-import { useCallback, useEffect, useState, type ReactNode } from 'react'
+import { useCallback, useEffect, useState, type KeyboardEvent as ReactKeyboardEvent, type ReactNode } from 'react'
 import { motion, MotionConfig } from 'framer-motion'
+import { Trash2 } from 'lucide-react'
 import { useParams, useSearchParams } from 'react-router-dom'
 import { Formel, Text } from '../components/Mathe'
 import { WebLinks } from '../components/Versuch'
@@ -10,6 +11,7 @@ import { aktuelleAuswahl } from '../lib/auswahl'
 import { bausteinUrl } from '../lib/bausteine'
 import { findeFach, kartenItems } from '../lib/content'
 import { datumVon, proTag, logStore } from '../lib/log'
+import { loescheKarte, stelleKarteWiederHer } from '../lib/eigene'
 import { zieleStore } from '../lib/einstellungen'
 import { hatMarke, notizenStore } from '../lib/notizen'
 import { istRueckwaerts, richtungStore } from '../lib/richtung'
@@ -23,6 +25,9 @@ import { itemId, type Fach, type LernItem } from '../types'
 
 /** Karten pro Runde. Kurze Runden halten die Konzentration hoch. */
 const RUNDE = 20
+
+/** So lange lässt sich das Löschen einer Karte rückgängig machen. */
+const RUECKGAENGIG_MS = 6000
 
 type Modus = 'alle' | 'schwach' | 'faellig' | 'marken'
 
@@ -70,7 +75,12 @@ function Lernrunde({ fach }: { fach: Fach }) {
   const [offen, setOffen] = useState(false)
   // Antwort schon gesehen? Dann ist bewerten auch möglich, wenn die Karte wieder umgedreht wurde.
   const [gesehen, setGesehen] = useState(false)
-  const [ergebnis, setErgebnis] = useState({ 1: 0, 2: 0, 3: 0 })
+  // Bewertung je Karte, damit eine gelöschte Karte am Rundenende nicht mitzählt.
+  const [bewertet, setBewertet] = useState<Record<string, 1 | 2 | 3>>({})
+  // Zuletzt gelöschte Karte und ihre Stelle, solange die Meldung zu sehen ist.
+  const [geloescht, setGeloescht] = useState<{ item: LernItem; pos: number } | null>(null)
+  // Ein durch Löschen geleerter Stapel ist ein Rundenende, kein leeres Thema.
+  const [hatGeloescht, setHatGeloescht] = useState(false)
 
   const item = stapel[pos]
   const karte = item?.art === 'karte' ? item.karte : undefined
@@ -83,7 +93,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
     (s: 1 | 2 | 3) => {
       if (!karte) return
       bewerten(fach.id, karte.id, s)
-      setErgebnis((e) => ({ ...e, [s]: e[s] + 1 }))
+      setBewertet((b) => ({ ...b, [karte.id]: s }))
       setOffen(false)
       setGesehen(false)
       setPos((p) => p + 1)
@@ -98,12 +108,45 @@ function Lernrunde({ fach }: { fach: Fach }) {
     setGesehen(false)
   }, [])
 
+  /** Löscht die aktuelle Karte. `pos` bleibt gleich und zeigt dann auf die nächste Karte. */
+  const loesche = () => {
+    if (!item || !karte) return
+    loescheKarte(karte.id)
+    setStapel((st) => st.filter((i) => i !== item))
+    setGeloescht({ item, pos })
+    setHatGeloescht(true)
+    setOffen(false)
+    setGesehen(false)
+    // Der Knopf sitzt unten auf der Karte, die nächste Frage steht oben.
+    window.scrollTo(0, 0)
+  }
+
+  /** Setzt die gelöschte Karte wieder an ihre Stelle und zeigt sie an. */
+  const macheRueckgaengig = () => {
+    if (!geloescht) return
+    stelleKarteWiederHer(itemId(geloescht.item))
+    setStapel((st) => [...st.slice(0, geloescht.pos), geloescht.item, ...st.slice(geloescht.pos)])
+    setPos(geloescht.pos)
+    setGeloescht(null)
+    setOffen(false)
+    setGesehen(false)
+    window.scrollTo(0, 0)
+  }
+
+  useEffect(() => {
+    if (!geloescht) return
+    const uhr = setTimeout(() => setGeloescht(null), RUECKGAENGIG_MS)
+    return () => clearTimeout(uhr)
+  }, [geloescht])
+
   const neueRunde = () => {
     setStapel(baueStapel(fach, themaId, bereich, modus))
     setPos(0)
     setOffen(false)
     setGesehen(false)
-    setErgebnis({ 1: 0, 2: 0, 3: 0 })
+    setBewertet({})
+    setGeloescht(null)
+    setHatGeloescht(false)
   }
 
   useEffect(() => {
@@ -131,7 +174,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
 
   // ---- Leerer Stapel / Rundenende -----------------------------------------
 
-  if (stapel.length === 0) {
+  if (stapel.length === 0 && !hatGeloescht) {
     return (
       <Rahmen zurueck={zurueck}>
         <div className="lese my-auto flex flex-col items-center py-10 text-center">
@@ -145,17 +188,20 @@ function Lernrunde({ fach }: { fach: Fach }) {
     )
   }
 
+  const meldung = geloescht && <GeloeschtMeldung onRueckgaengig={macheRueckgaengig} />
+
   if (fertig || !item || !karte) {
+    const stufen = stapel.map((i) => bewertet[itemId(i)]).filter((s) => s !== undefined)
     return (
       <Rahmen zurueck={zurueck}>
         <div className="lese my-auto flex flex-col items-center py-10 text-center">
-          <p className="text-2xl font-semibold tracking-tight">Runde geschafft</p>
-          <p className="mt-1 text-muted">{stapel.length} Karten bewertet</p>
+          <p className="text-2xl font-semibold tracking-tight">{stapel.length === 0 ? 'Keine Karten mehr in dieser Runde' : 'Runde geschafft'}</p>
+          <p className="mt-1 text-muted">{stufen.length} {stufen.length === 1 ? 'Karte' : 'Karten'} bewertet</p>
           <TagesStand />
           <div className="mt-8 flex gap-6">
             {([1, 2, 3] as const).map((s) => (
               <div key={s} className="flex flex-col items-center gap-1">
-                <span className={`text-3xl font-semibold tabular-nums ${STUFEN[s].text}`}>{ergebnis[s]}</span>
+                <span className={`text-3xl font-semibold tabular-nums ${STUFEN[s].text}`}>{stufen.filter((x) => x === s).length}</span>
                 <span className="text-xs text-muted">{STUFEN[s].kurz}</span>
               </div>
             ))}
@@ -169,6 +215,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
             </ZurueckLink>
           </div>
         </div>
+        {meldung && <div className="sticky bottom-0 pb-[calc(env(safe-area-inset-bottom)+1.25rem)]">{meldung}</div>}
       </Rahmen>
     )
   }
@@ -182,9 +229,10 @@ function Lernrunde({ fach }: { fach: Fach }) {
     <Rahmen zurueck={zurueck} fortschritt={{ pos, gesamt: stapel.length }}>
       <MotionConfig reducedMotion="user">
         <div className="flex flex-1 flex-col pb-2" style={{ perspective: '1600px' }}>
-          {/* key: neue Karte = neues Element, damit sie nie sichtbar zurückdreht und die nächste Antwort verrät */}
+          {/* key: neue Karte = neues Element, damit sie nie sichtbar zurückdreht und die nächste Antwort verrät.
+              Mit Karten-ID, weil `pos` nach dem Löschen gleich bleibt. */}
           <motion.div
-            key={pos}
+            key={`${pos}-${karte.id}`}
             initial={false}
             animate={{ rotateY: offen ? 180 : 0 }}
             transition={{ duration: 0.55, ease: [0.4, 0, 0.2, 1] }}
@@ -249,6 +297,18 @@ function Lernrunde({ fach }: { fach: Fach }) {
               <div className="mt-4 flex items-center gap-2">
                 <MarkeKnopf id={karte.id} className="-ml-2" />
                 <span className="text-xs text-muted">Merken</span>
+                <button
+                  type="button"
+                  onClick={(e) => {
+                    e.stopPropagation()
+                    loesche()
+                  }}
+                  onKeyDown={behalteTaste}
+                  className="-mr-3 ml-auto inline-flex min-h-11 items-center gap-1.5 rounded-lg px-3 text-xs text-muted transition hover:bg-s0/40 hover:text-ink"
+                >
+                  <Trash2 className="size-4" aria-hidden="true" />
+                  Löschen
+                </button>
               </div>
               <NotizFeld id={karte.id} />
             </div>
@@ -257,6 +317,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
       </MotionConfig>
 
       <div className="sticky bottom-0 bg-linear-to-t from-bg/90 to-transparent pt-4 pb-[calc(env(safe-area-inset-bottom)+1.25rem)]">
+        {meldung && <div className="mb-2">{meldung}</div>}
         <div className="mb-3 flex items-center justify-between text-sm">
           <button
             type="button"
@@ -293,6 +354,31 @@ function Lernrunde({ fach }: { fach: Fach }) {
         )}
       </div>
     </Rahmen>
+  )
+}
+
+/** Leertaste und Enter lösen den fokussierten Knopf aus, statt die Karte umzudrehen. */
+function behalteTaste(e: ReactKeyboardEvent) {
+  if (e.key === ' ' || e.key === 'Enter') e.stopPropagation()
+}
+
+/** Steht im Seitenfluss über den Knöpfen, damit sie nichts verdeckt. */
+function GeloeschtMeldung({ onRueckgaengig }: { onRueckgaengig: () => void }) {
+  return (
+    <div
+      role="status"
+      className="flex items-center justify-between gap-3 rounded-xl border border-line bg-surface py-1 pr-1 pl-4 text-sm shadow-lg shadow-black/10"
+    >
+      Karte gelöscht
+      <button
+        type="button"
+        onClick={onRueckgaengig}
+        onKeyDown={behalteTaste}
+        className="min-h-11 rounded-lg px-3 font-medium text-accent transition hover:bg-s0/40"
+      >
+        Rückgängig
+      </button>
+    </div>
   )
 }
 
