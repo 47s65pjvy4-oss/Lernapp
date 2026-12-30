@@ -1,0 +1,1199 @@
+{
+  "id": "ek-bevoelkerung-fachbegriffe",
+  "titel": "Fachbegriffe: Bevölkerung",
+  "bereich": "Bevölkerung",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k001",
+      "frage": "Bevölkerungsprojektion",
+      "antwort": "Rechnung, die zeigt, wie sich die Einwohnerzahl entwickelt, wenn bestimmte Annahmen zu Geburten, Sterbefällen und Wanderungen eintreten.\n\nWenn-dann-Aussage. Eine Prognose nennt dagegen die Entwicklung, die man wirklich erwartet.",
+      "umgekehrt": {
+        "frage": "Rechnung, die zeigt, wie sich die Einwohnerzahl entwickelt, wenn bestimmte Annahmen zu Geburten, Sterbefällen und Wanderungen eintreten.",
+        "antwort": "Bevölkerungsprojektion\n\nauch: bedingte Vorausberechnung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek16-demographischer-uebergang"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k002",
+      "frage": "Bevölkerungsprognose",
+      "antwort": "Aussage darüber, welche Einwohnerzahl man nach heutigem Wissen tatsächlich für am wahrscheinlichsten hält.\n\nEine Projektion rechnet dagegen nur durch, was unter gesetzten Annahmen geschieht. Im Alltag werden beide oft gleichgesetzt.",
+      "umgekehrt": {
+        "frage": "Aussage darüber, welche Einwohnerzahl man nach heutigem Wissen tatsächlich für am wahrscheinlichsten hält.",
+        "antwort": "Bevölkerungsprognose"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek16-demographischer-uebergang"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 13"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k003",
+      "frage": "absolutes Wachstum",
+      "antwort": "Zunahme einer Einwohnerzahl, gemessen in Personen.\n\nPlus 1 Mio. Menschen. In Prozent ausgedrückt ist es relatives Wachstum.",
+      "umgekehrt": {
+        "frage": "Zunahme einer Einwohnerzahl, gemessen in Personen.",
+        "antwort": "absolutes Wachstum"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek16-demographischer-uebergang"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k004",
+      "frage": "relatives Wachstum",
+      "antwort": "Zunahme einer Einwohnerzahl im Verhältnis zum Ausgangswert, angegeben in Prozent.\n\nPlus 2 %. In Personen gemessen ist es absolutes Wachstum.",
+      "umgekehrt": {
+        "frage": "Zunahme einer Einwohnerzahl im Verhältnis zum Ausgangswert, angegeben in Prozent.",
+        "antwort": "relatives Wachstum"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek16-demographischer-uebergang"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k005",
+      "frage": "Geburtenrate (GR)",
+      "antwort": "Zahl der Lebendgeborenen pro Jahr je 1000 Einwohner, angegeben in Promille.\n\nSie hängt von der Altersstruktur ab. Die Fertilitätsrate zählt dagegen Kinder je Frau.",
+      "umgekehrt": {
+        "frage": "Zahl der Lebendgeborenen pro Jahr je 1000 Einwohner, angegeben in Promille.",
+        "antwort": "Geburtenrate (GR)\n\nauch: Geburtenziffer"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek16-demographischer-uebergang"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k006",
+      "frage": "Sterberate (SR)",
+      "antwort": "Zahl der Gestorbenen pro Jahr je 1000 Einwohner, angegeben in Promille.\n\nSie steigt auch, wenn eine Gesellschaft altert, nicht nur bei schlechter Versorgung.",
+      "umgekehrt": {
+        "frage": "Zahl der Gestorbenen pro Jahr je 1000 Einwohner, angegeben in Promille.",
+        "antwort": "Sterberate (SR)\n\nauch: Mortalitätsrate"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek16-demographischer-uebergang"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k007",
+      "frage": "Wachstumsrate",
+      "antwort": "Differenz aus Geborenen und Gestorbenen je 1000 Einwohner und Jahr, je nach Definition ergänzt um Zu- und Fortzüge.\n\n10 ‰ sind 1 %. Ohne Wanderung heißt sie natürlich, mit Wanderung gesamt.",
+      "umgekehrt": {
+        "frage": "Differenz aus Geborenen und Gestorbenen je 1000 Einwohner und Jahr, je nach Definition ergänzt um Zu- und Fortzüge.",
+        "antwort": "Wachstumsrate"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek16-demographischer-uebergang"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k008",
+      "frage": "Fertilitätsrate (TFR)",
+      "antwort": "Rechnerische Zahl der Kinder, die eine Frau zwischen 15 und 49 Jahren bekäme, wenn die heutigen altersspezifischen Werte immer gälten.\n\nRund 2,1 entspricht dem Ersatzniveau. Fertilität allein meint allgemein die Geburtenhäufigkeit.",
+      "umgekehrt": {
+        "frage": "Rechnerische Zahl der Kinder, die eine Frau zwischen 15 und 49 Jahren bekäme, wenn die heutigen altersspezifischen Werte immer gälten.",
+        "antwort": "Fertilitätsrate (TFR)\n\nauch: zusammengefasste Geburtenziffer"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek16-demographischer-uebergang"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k009",
+      "frage": "Altersstruktureffekt",
+      "antwort": "Weiteres Wachstum trotz niedriger Kinderzahl je Frau, weil besonders viele junge Menschen selbst Eltern werden.\n\nErklärt, warum die Weltbevölkerung noch Jahrzehnte zunimmt.",
+      "umgekehrt": {
+        "frage": "Weiteres Wachstum trotz niedriger Kinderzahl je Frau, weil besonders viele junge Menschen selbst Eltern werden.",
+        "antwort": "Altersstruktureffekt\n\nauch: demographischer Schwung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek16-demographischer-uebergang"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k010",
+      "frage": "Ersatzniveau",
+      "antwort": "Kinderzahl je Frau, bei der die Kinder ihre Elterngeneration langfristig ohne Wanderung zahlenmäßig ausgleichen.\n\nEtwa 2,1 bei niedriger Sterblichkeit.",
+      "umgekehrt": {
+        "frage": "Kinderzahl je Frau, bei der die Kinder ihre Elterngeneration langfristig ohne Wanderung zahlenmäßig ausgleichen.",
+        "antwort": "Ersatzniveau\n\nauch: Bestandserhaltungsniveau"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek16-demographischer-uebergang"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k011",
+      "frage": "Übersterblichkeit",
+      "antwort": "Mehr Todesfälle in einem Zeitraum, als statistisch zu erwarten wären.\n\nWährend einer Pandemie oder Hitzewelle.",
+      "umgekehrt": {
+        "frage": "Mehr Todesfälle in einem Zeitraum, als statistisch zu erwarten wären.",
+        "antwort": "Übersterblichkeit"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek16-demographischer-uebergang"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k012",
+      "frage": "konstante Variante",
+      "antwort": "UN-Vorausberechnung, die annimmt, dass die heutige Kinderzahl je Frau unverändert bleibt.\n\nErgibt die höchste Weltbevölkerung, gilt als Rechenbeispiel.",
+      "umgekehrt": {
+        "frage": "UN-Vorausberechnung, die annimmt, dass die heutige Kinderzahl je Frau unverändert bleibt.",
+        "antwort": "konstante Variante"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek16-demographischer-uebergang"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k013",
+      "frage": "mittlere Variante",
+      "antwort": "UN-Vorausberechnung mit der Entwicklung der Kinderzahl, die als wahrscheinlich gilt.\n\nNach UN 2024: rund 10,2 Mrd. Menschen im Jahr 2100.",
+      "umgekehrt": {
+        "frage": "UN-Vorausberechnung mit der Entwicklung der Kinderzahl, die als wahrscheinlich gilt.",
+        "antwort": "mittlere Variante"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek16-demographischer-uebergang"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k014",
+      "frage": "hohe Variante",
+      "antwort": "UN-Vorausberechnung mit langfristig 0,5 Kindern je Frau mehr als erwartet.\n\nGegenstück: niedrige Variante mit 0,5 Kindern weniger.",
+      "umgekehrt": {
+        "frage": "UN-Vorausberechnung mit langfristig 0,5 Kindern je Frau mehr als erwartet.",
+        "antwort": "hohe Variante"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek16-demographischer-uebergang"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k015",
+      "frage": "niedrige Variante",
+      "antwort": "UN-Vorausberechnung mit langfristig 0,5 Kindern je Frau weniger als erwartet.\n\nGegenstück: hohe Variante mit 0,5 Kindern mehr.",
+      "umgekehrt": {
+        "frage": "UN-Vorausberechnung mit langfristig 0,5 Kindern je Frau weniger als erwartet.",
+        "antwort": "niedrige Variante"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek16-demographischer-uebergang"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k016",
+      "frage": "Ein-Kind-Politik",
+      "antwort": "Staatliche Vorgabe in China ab etwa 1980, die den meisten Paaren nur einmal Nachwuchs erlaubte.\n\nEnde 2015 beschlossen, seit 2016 galt die Zwei-Kind-Regel. Folge: schnelle Alterung.",
+      "umgekehrt": {
+        "frage": "Staatliche Vorgabe in China ab etwa 1980, die den meisten Paaren nur einmal Nachwuchs erlaubte.",
+        "antwort": "Ein-Kind-Politik"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek16-demographischer-uebergang"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 1 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k017",
+      "frage": "Familienplanung",
+      "antwort": "Bewusste Entscheidung von Paaren über Zahl und Zeitpunkt ihrer Kinder, unterstützt durch Aufklärung und Verhütung.\n\nWirkt vor allem zusammen mit Bildung und Selbstbestimmung von Frauen.",
+      "umgekehrt": {
+        "frage": "Bewusste Entscheidung von Paaren über Zahl und Zeitpunkt ihrer Kinder, unterstützt durch Aufklärung und Verhütung.",
+        "antwort": "Familienplanung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek16-demographischer-uebergang"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 2 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k018",
+      "frage": "natürlicher Saldo",
+      "antwort": "Zahl der Geborenen minus Zahl der Gestorbenen eines Raumes.\n\nDer Wanderungssaldo erfasst dagegen Zu- und Fortzüge.",
+      "umgekehrt": {
+        "frage": "Zahl der Geborenen minus Zahl der Gestorbenen eines Raumes.",
+        "antwort": "natürlicher Saldo\n\nauch: natürliches Wachstum, Geburtenüberschuss oder Geburtendefizit"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek16-demographischer-uebergang"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 13"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k019",
+      "frage": "Wanderungssaldo",
+      "antwort": "Zahl der Zuzüge minus Zahl der Fortzüge eines Raumes.\n\nPositiv heißt Gewinn. Der natürliche Saldo erfasst dagegen Geburten und Sterbefälle.",
+      "umgekehrt": {
+        "frage": "Zahl der Zuzüge minus Zahl der Fortzüge eines Raumes.",
+        "antwort": "Wanderungssaldo\n\nauch: Migrationssaldo, Nettomigration"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek16-demographischer-uebergang"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 13"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k020",
+      "frage": "Bevölkerungsbilanz",
+      "antwort": "Gesamte Veränderung der Einwohnerzahl aus Geburten, Sterbefällen, Zuzügen und Fortzügen.\n\nNatürlicher Saldo plus Wanderungssaldo.",
+      "umgekehrt": {
+        "frage": "Gesamte Veränderung der Einwohnerzahl aus Geburten, Sterbefällen, Zuzügen und Fortzügen.",
+        "antwort": "Bevölkerungsbilanz\n\nauch: Bevölkerungssaldo"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek16-demographischer-uebergang"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 13"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k021",
+      "frage": "Modell des demographischen Übergangs",
+      "antwort": "Fünfstufige Darstellung, wie im Zuge der Industrialisierung erst die Sterblichkeit und später die Geburtenhäufigkeit sinkt.\n\nVon Thompson (1929) und Notestein (1945). Grenze: Migration fehlt, die Abfolge ist nicht zwingend.",
+      "umgekehrt": {
+        "frage": "Fünfstufige Darstellung, wie im Zuge der Industrialisierung erst die Sterblichkeit und später die Geburtenhäufigkeit sinkt.",
+        "antwort": "Modell des demographischen Übergangs"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek16-demographischer-uebergang"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k022",
+      "frage": "prätransformative Phase",
+      "antwort": "Ausgangszustand mit hohen Werten bei Geburten und Sterbefällen, sodass die Bevölkerung kaum wächst.\n\nAgrargesellschaft mit Hunger und Seuchen.",
+      "umgekehrt": {
+        "frage": "Ausgangszustand mit hohen Werten bei Geburten und Sterbefällen, sodass die Bevölkerung kaum wächst.",
+        "antwort": "prätransformative Phase\n\nauch: Vorbereitungsphase, Phase I"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek16-demographischer-uebergang"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k023",
+      "frage": "frühtransformative Phase",
+      "antwort": "Abschnitt, in dem die Sterblichkeit stark sinkt, während die Geburtenhäufigkeit hoch bleibt, sodass das Wachstum zunimmt.\n\nBessere Medizin, Hygiene und Ernährung.",
+      "umgekehrt": {
+        "frage": "Abschnitt, in dem die Sterblichkeit stark sinkt, während die Geburtenhäufigkeit hoch bleibt, sodass das Wachstum zunimmt.",
+        "antwort": "frühtransformative Phase\n\nauch: Einleitungsphase, Phase II"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek16-demographischer-uebergang"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k024",
+      "frage": "hochtransformative Phase",
+      "antwort": "Abschnitt, in dem auch die Geburtenhäufigkeit deutlich sinkt und das Wachstum erst seinen Höchstwert erreicht und dann abnimmt.\n\nKenia, Nigeria am Anfang. Ursachen: Bildung, Verhütung, Verstädterung.",
+      "umgekehrt": {
+        "frage": "Abschnitt, in dem auch die Geburtenhäufigkeit deutlich sinkt und das Wachstum erst seinen Höchstwert erreicht und dann abnimmt.",
+        "antwort": "hochtransformative Phase\n\nauch: Umschwungphase, Phase III"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek16-demographischer-uebergang"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k025",
+      "frage": "spättransformative Phase",
+      "antwort": "Abschnitt, in dem sich Geburten- und Sterbewerte auf niedrigem Stand annähern, sodass das Wachstum nur noch gering ist.\n\nSozialstaat, hohe Kosten für Kinder.",
+      "umgekehrt": {
+        "frage": "Abschnitt, in dem sich Geburten- und Sterbewerte auf niedrigem Stand annähern, sodass das Wachstum nur noch gering ist.",
+        "antwort": "spättransformative Phase\n\nauch: Einlenkungsphase, Phase IV"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek16-demographischer-uebergang"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k026",
+      "frage": "posttransformative Phase",
+      "antwort": "Endzustand mit sehr wenigen Geburten, in dem die Bevölkerung ohne Zuwanderung stagniert oder schrumpft.\n\nDie Sterberate kann durch Alterung wieder steigen.",
+      "umgekehrt": {
+        "frage": "Endzustand mit sehr wenigen Geburten, in dem die Bevölkerung ohne Zuwanderung stagniert oder schrumpft.",
+        "antwort": "posttransformative Phase\n\nauch: Ausklangphase, Phase V"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek16-demographischer-uebergang"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k027",
+      "frage": "demographisches Vergleichsdiagramm",
+      "antwort": "Grafik mit der Sterberate auf der einen und der Geburtenrate auf der anderen Achse, in der Diagonalen denselben Geburtenüberschuss anzeigen.\n\nZeigt den Weg mehrerer Länder durch den Übergang. Grenze: kein direkter Zeitmaßstab.",
+      "umgekehrt": {
+        "frage": "Grafik mit der Sterberate auf der einen und der Geburtenrate auf der anderen Achse, in der Diagonalen denselben Geburtenüberschuss anzeigen.",
+        "antwort": "demographisches Vergleichsdiagramm"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek16-demographischer-uebergang"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k028",
+      "frage": "Altersstrukturdiagramm",
+      "antwort": "Grafik, die die Bevölkerung zu einem Zeitpunkt nach Lebensjahren und Geschlecht gliedert, Männer links, Frauen rechts.\n\nGrundformen: Pyramide, Glocke, Urne.",
+      "umgekehrt": {
+        "frage": "Grafik, die die Bevölkerung zu einem Zeitpunkt nach Lebensjahren und Geschlecht gliedert, Männer links, Frauen rechts.",
+        "antwort": "Altersstrukturdiagramm\n\nauch: Bevölkerungspyramide"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek17-altersstruktur"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 3"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k029",
+      "frage": "demographische Dividende",
+      "antwort": "Zeitlich begrenzte wirtschaftliche Chance, wenn der Anteil der Menschen im Erwerbsalter gegenüber Kindern und Alten steigt.\n\nKein Automatismus: Es braucht Bildung und Arbeitsplätze. Beispiel China.",
+      "umgekehrt": {
+        "frage": "Zeitlich begrenzte wirtschaftliche Chance, wenn der Anteil der Menschen im Erwerbsalter gegenüber Kindern und Alten steigt.",
+        "antwort": "demographische Dividende\n\nauch: demographischer Bonus"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek17-altersstruktur"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 3"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k030",
+      "frage": "demographische Alterung",
+      "antwort": "Zunahme des Anteils der Senioren durch weniger Geburten und längeres Leben.\n\nKann auch bei stabiler Einwohnerzahl eintreten, anders als Schrumpfung.",
+      "umgekehrt": {
+        "frage": "Zunahme des Anteils der Senioren durch weniger Geburten und längeres Leben.",
+        "antwort": "demographische Alterung\n\nauch: Überalterung (wertend)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek17-altersstruktur"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 3"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k031",
+      "frage": "Abhängigkeitsquotient",
+      "antwort": "Verhältnis der unter 15- und ab 65-Jährigen zu den 15- bis 64-Jährigen, meist je 100.\n\nZählt nur das Alter und nicht, wer wirklich arbeitet.",
+      "umgekehrt": {
+        "frage": "Verhältnis der unter 15- und ab 65-Jährigen zu den 15- bis 64-Jährigen, meist je 100.",
+        "antwort": "Abhängigkeitsquotient\n\nauch: Abhängigenquotient, Gesamtquotient"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek17-altersstruktur"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 3"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k032",
+      "frage": "Pyramidenform",
+      "antwort": "Altersaufbau mit breiter Basis und schmaler Spitze: viele Kinder, wenige Alte, starkes Wachstum.\n\nTypisch für frühe Phasen des Übergangs, z. B. Nigeria.",
+      "umgekehrt": {
+        "frage": "Altersaufbau mit breiter Basis und schmaler Spitze: viele Kinder, wenige Alte, starkes Wachstum.",
+        "antwort": "Pyramidenform"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek17-altersstruktur"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 3"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k033",
+      "frage": "Glockenform",
+      "antwort": "Altersaufbau mit ähnlich starken jungen und mittleren Jahrgängen, die Bevölkerung bleibt annähernd stabil.\n\nTypisch für die spättransformative Phase.",
+      "umgekehrt": {
+        "frage": "Altersaufbau mit ähnlich starken jungen und mittleren Jahrgängen, die Bevölkerung bleibt annähernd stabil.",
+        "antwort": "Glockenform"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek17-altersstruktur"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 3"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k034",
+      "frage": "Urnenform",
+      "antwort": "Altersaufbau mit schmaler Basis und breiten mittleren und älteren Jahrgängen, die Bevölkerung altert und schrumpft oft.\n\nTypisch für Phase V, z. B. Japan, Deutschland.",
+      "umgekehrt": {
+        "frage": "Altersaufbau mit schmaler Basis und breiten mittleren und älteren Jahrgängen, die Bevölkerung altert und schrumpft oft.",
+        "antwort": "Urnenform"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek17-altersstruktur"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 3"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k035",
+      "frage": "Babyboom",
+      "antwort": "Zeitraum mit ungewöhnlich vielen Geburten, der im Diagramm als Ausbuchtung nach oben wandert.\n\nDeutschland Mitte der 1950er- bis Ende der 1960er-Jahre.",
+      "umgekehrt": {
+        "frage": "Zeitraum mit ungewöhnlich vielen Geburten, der im Diagramm als Ausbuchtung nach oben wandert.",
+        "antwort": "Babyboom"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek17-altersstruktur"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 3 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k036",
+      "frage": "Lebenserwartung",
+      "antwort": "Zahl der Jahre, die ein Neugeborenes im Durchschnitt vor sich hätte, wenn die heutige Sterblichkeit gleich bliebe.\n\nIndikator für Gesundheit und Entwicklungsstand.",
+      "umgekehrt": {
+        "frage": "Zahl der Jahre, die ein Neugeborenes im Durchschnitt vor sich hätte, wenn die heutige Sterblichkeit gleich bliebe.",
+        "antwort": "Lebenserwartung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek17-altersstruktur"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 3 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k037",
+      "frage": "Kohorte",
+      "antwort": "Gruppe von Menschen mit demselben Geburtsjahr oder Geburtszeitraum.\n\nDie Jahrgänge 1960 bis 1964. Sie rückt im Diagramm gemeinsam nach oben.",
+      "umgekehrt": {
+        "frage": "Gruppe von Menschen mit demselben Geburtsjahr oder Geburtszeitraum.",
+        "antwort": "Kohorte"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek17-altersstruktur"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 13"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k038",
+      "frage": "Kohorteneffekt",
+      "antwort": "Auswirkung davon, dass einzelne Geburtsjahrgänge besonders stark oder schwach besetzt sind.\n\nGeburtenausfall im Krieg ergibt später auch wenige Eltern.",
+      "umgekehrt": {
+        "frage": "Auswirkung davon, dass einzelne Geburtsjahrgänge besonders stark oder schwach besetzt sind.",
+        "antwort": "Kohorteneffekt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek17-altersstruktur"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 3 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k039",
+      "frage": "Erwerbsfähige",
+      "antwort": "Alle Menschen zwischen 15 und 64 Jahren, egal ob sie tatsächlich arbeiten.\n\nErwerbstätige sind nur die, die wirklich eine Arbeit ausüben.",
+      "umgekehrt": {
+        "frage": "Alle Menschen zwischen 15 und 64 Jahren, egal ob sie tatsächlich arbeiten.",
+        "antwort": "Erwerbsfähige\n\nauch: Bevölkerung im Erwerbsalter"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek17-altersstruktur"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k040",
+      "frage": "Tragfähigkeit",
+      "antwort": "Zahl der Menschen, die ein Raum bei gegebenem Lebensstandard und gegebener Wirtschaftsweise langfristig versorgen kann, ohne seine ökologischen Grundlagen zu zerstören.\n\nSie ändert sich mit Technik, Handel und Konsum. Hier geht es um Einwohner, bei der touristischen um Gäste.",
+      "umgekehrt": {
+        "frage": "Zahl der Menschen, die ein Raum bei gegebenem Lebensstandard und gegebener Wirtschaftsweise langfristig versorgen kann, ohne seine ökologischen Grundlagen zu zerstören.",
+        "antwort": "Tragfähigkeit"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek18-tragfaehigkeit"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 4"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k041",
+      "frage": "Kipppunkt",
+      "antwort": "Kritischer Schwellenwert, nach dessen Überschreiten sich ein System grundlegend und oft unumkehrbar verändert.\n\nAbschmelzen des Grönlandeises. Planetare Grenzen sind dagegen Vorsorgewerte davor.",
+      "umgekehrt": {
+        "frage": "Kritischer Schwellenwert, nach dessen Überschreiten sich ein System grundlegend und oft unumkehrbar verändert.",
+        "antwort": "Kipppunkt\n\nauch: Tipping Point"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek18-tragfaehigkeit"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 4"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k042",
+      "frage": "Bevölkerungstheorie nach Malthus",
+      "antwort": "Lehre von 1798, nach der die Menschenzahl exponentiell, die Nahrungsmenge aber nur linear wächst, sodass Hunger und Krisen folgen.\n\nGrenze: unterschätzt technischen Fortschritt, Handel und Verteilung.",
+      "umgekehrt": {
+        "frage": "Lehre von 1798, nach der die Menschenzahl exponentiell, die Nahrungsmenge aber nur linear wächst, sodass Hunger und Krisen folgen.",
+        "antwort": "Bevölkerungstheorie nach Malthus"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek18-tragfaehigkeit"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 4"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k043",
+      "frage": "Grenzen des Wachstums",
+      "antwort": "Computersimulation von 1972, nach der endliche Ressourcen und Umweltbelastung bei unveränderter Wirtschaftsweise zum Zusammenbruch führen.\n\nSzenarien und keine Prognosen. Nachfolger im Denken: Earth for All.",
+      "umgekehrt": {
+        "frage": "Computersimulation von 1972, nach der endliche Ressourcen und Umweltbelastung bei unveränderter Wirtschaftsweise zum Zusammenbruch führen.",
+        "antwort": "Grenzen des Wachstums\n\nauch: Meadows-Studie, Bericht an den Club of Rome"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek18-tragfaehigkeit"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 4"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k044",
+      "frage": "Earth for All",
+      "antwort": "Simulation von 2022, die Natur, Wirtschaft und Gesellschaft verknüpft und zwei Zukunftspfade bis 2100 vergleicht.\n\nDie Pfade heißen Too Little Too Late und Giant Leap.",
+      "umgekehrt": {
+        "frage": "Simulation von 2022, die Natur, Wirtschaft und Gesellschaft verknüpft und zwei Zukunftspfade bis 2100 vergleicht.",
+        "antwort": "Earth for All"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek18-tragfaehigkeit"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 4"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k045",
+      "frage": "Too Little Too Late",
+      "antwort": "Zukunftspfad der Studie Earth for All, in dem alles weiterläuft wie bisher und Erwärmung, Ungleichheit und Spannungen zunehmen.\n\nGegenentwurf: Giant Leap.",
+      "umgekehrt": {
+        "frage": "Zukunftspfad der Studie Earth for All, in dem alles weiterläuft wie bisher und Erwärmung, Ungleichheit und Spannungen zunehmen.",
+        "antwort": "Too Little Too Late"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek18-tragfaehigkeit"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 4"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k046",
+      "frage": "Giant Leap",
+      "antwort": "Zukunftspfad der Studie Earth for All, in dem fünf Kehrtwenden bei Armut, Ungleichheit, Frauen, Ernährung und Energie das Wohlbefinden steigern.\n\nGegenentwurf: Too Little Too Late.",
+      "umgekehrt": {
+        "frage": "Zukunftspfad der Studie Earth for All, in dem fünf Kehrtwenden bei Armut, Ungleichheit, Frauen, Ernährung und Energie das Wohlbefinden steigern.",
+        "antwort": "Giant Leap"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek18-tragfaehigkeit"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 4"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k047",
+      "frage": "planetare Grenzen",
+      "antwort": "Neun messbare Schwellen für Prozesse des Erdsystems, unterhalb derer die Menschheit sicher leben kann.\n\nKlima, Artenvielfalt, Süßwasser. Überschritten heißt höheres Risiko und nicht schon Kipppunkt.",
+      "umgekehrt": {
+        "frage": "Neun messbare Schwellen für Prozesse des Erdsystems, unterhalb derer die Menschheit sicher leben kann.",
+        "antwort": "planetare Grenzen"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek18-tragfaehigkeit"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 4"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k048",
+      "frage": "ökologischer Fußabdruck",
+      "antwort": "Fruchtbare Land- und Wasserfläche, die rechnerisch nötig ist, um den Verbrauch einer Bevölkerung zu decken und ihre Abfälle samt CO₂ aufzunehmen.\n\nNachfrage nach Natur. Das Angebot heißt Biokapazität. Einheit: globaler Hektar.",
+      "umgekehrt": {
+        "frage": "Fruchtbare Land- und Wasserfläche, die rechnerisch nötig ist, um den Verbrauch einer Bevölkerung zu decken und ihre Abfälle samt CO₂ aufzunehmen.",
+        "antwort": "ökologischer Fußabdruck"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek18-tragfaehigkeit"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k049",
+      "frage": "Biokapazität",
+      "antwort": "Vorhandene produktive Fläche, die Ressourcen erneuern und Abfälle aufnehmen kann.\n\nAngebot der Natur. Die Nachfrage misst der ökologische Fußabdruck.",
+      "umgekehrt": {
+        "frage": "Vorhandene produktive Fläche, die Ressourcen erneuern und Abfälle aufnehmen kann.",
+        "antwort": "Biokapazität"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek18-tragfaehigkeit"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k050",
+      "frage": "globaler Hektar (gha)",
+      "antwort": "Rechengröße für eine Fläche mit weltweit durchschnittlicher biologischer Produktivität.\n\nMacht Fußabdruck und Biokapazität verschiedener Länder vergleichbar.",
+      "umgekehrt": {
+        "frage": "Rechengröße für eine Fläche mit weltweit durchschnittlicher biologischer Produktivität.",
+        "antwort": "globaler Hektar (gha)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek18-tragfaehigkeit"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 5 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k051",
+      "frage": "ökologisches Defizit",
+      "antwort": "Lage, in der der Naturverbrauch eines Raumes größer ist als das, was seine Flächen erneuern können.\n\nAusgeglichen durch Importe oder Raubbau. Gegenteil: ökologische Reserve.",
+      "umgekehrt": {
+        "frage": "Lage, in der der Naturverbrauch eines Raumes größer ist als das, was seine Flächen erneuern können.",
+        "antwort": "ökologisches Defizit"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek18-tragfaehigkeit"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k052",
+      "frage": "ökologische Reserve",
+      "antwort": "Lage, in der die Flächen eines Raumes mehr erneuern können, als seine Bevölkerung verbraucht.\n\nGegenteil: ökologisches Defizit.",
+      "umgekehrt": {
+        "frage": "Lage, in der die Flächen eines Raumes mehr erneuern können, als seine Bevölkerung verbraucht.",
+        "antwort": "ökologische Reserve"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek18-tragfaehigkeit"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k053",
+      "frage": "Migration",
+      "antwort": "Vorübergehender oder dauerhafter Wechsel des Wohnortes von Menschen.\n\nPendler und Touristen zählen nicht dazu, weil ihr Wohnort gleich bleibt.",
+      "umgekehrt": {
+        "frage": "Vorübergehender oder dauerhafter Wechsel des Wohnortes von Menschen.",
+        "antwort": "Migration"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek19-migration-ursachen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k054",
+      "frage": "internationale Migration",
+      "antwort": "Wechsel des Wohnortes über eine Staatsgrenze hinweg.\n\nGegenbegriff: Binnenmigration.",
+      "umgekehrt": {
+        "frage": "Wechsel des Wohnortes über eine Staatsgrenze hinweg.",
+        "antwort": "internationale Migration"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek19-migration-ursachen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k055",
+      "frage": "Binnenmigration",
+      "antwort": "Wechsel des Wohnortes innerhalb eines Staates.\n\nWanderarbeiter in China. Gegenbegriff: internationale Migration.",
+      "umgekehrt": {
+        "frage": "Wechsel des Wohnortes innerhalb eines Staates.",
+        "antwort": "Binnenmigration\n\nauch: Binnenwanderung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek19-migration-ursachen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k056",
+      "frage": "Flüchtling",
+      "antwort": "Person, die sich wegen begründeter Furcht vor Verfolgung außerhalb ihres Herkunftsstaates befindet und dort keinen Schutz findet.\n\nDer Schutzstatus stellt das nur fest. Binnenvertriebene gehören rechtlich nicht dazu.",
+      "umgekehrt": {
+        "frage": "Person, die sich wegen begründeter Furcht vor Verfolgung außerhalb ihres Herkunftsstaates befindet und dort keinen Schutz findet.",
+        "antwort": "Flüchtling"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek19-migration-ursachen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k057",
+      "frage": "Genfer Flüchtlingskonvention",
+      "antwort": "Internationaler Vertrag von 1951, der festlegt, wer wegen Verfolgung Schutz erhält und welche Rechte er hat.\n\nGründe: Ethnie, Religion, Nationalität, soziale Gruppe, politische Überzeugung.",
+      "umgekehrt": {
+        "frage": "Internationaler Vertrag von 1951, der festlegt, wer wegen Verfolgung Schutz erhält und welche Rechte er hat.",
+        "antwort": "Genfer Flüchtlingskonvention"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek19-migration-ursachen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k058",
+      "frage": "Zwangsmigration",
+      "antwort": "Ortswechsel, zu dem Menschen durch Krieg, Vertreibung oder Umsiedlung genötigt werden.\n\nDie Übergänge zur freiwilligen Wanderung sind fließend.",
+      "umgekehrt": {
+        "frage": "Ortswechsel, zu dem Menschen durch Krieg, Vertreibung oder Umsiedlung genötigt werden.",
+        "antwort": "Zwangsmigration"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek19-migration-ursachen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k059",
+      "frage": "Binnenvertriebene",
+      "antwort": "Menschen, die vor Gewalt oder Katastrophen fliehen, aber im eigenen Land bleiben.\n\nSie sind keine Flüchtlinge im Sinn der Genfer Konvention.",
+      "umgekehrt": {
+        "frage": "Menschen, die vor Gewalt oder Katastrophen fliehen, aber im eigenen Land bleiben.",
+        "antwort": "Binnenvertriebene"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek19-migration-ursachen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 6 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k060",
+      "frage": "Push-Faktoren",
+      "antwort": "Abstoßende Bedingungen am Herkunftsort, die Menschen zum Weggehen bewegen.\n\nArmut, Krieg, Dürre. Gegenstück: Pull-Faktoren.",
+      "umgekehrt": {
+        "frage": "Abstoßende Bedingungen am Herkunftsort, die Menschen zum Weggehen bewegen.",
+        "antwort": "Push-Faktoren"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek19-migration-ursachen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k061",
+      "frage": "Pull-Faktoren",
+      "antwort": "Anziehende Bedingungen am Zielort, tatsächlich oder nur vermutet.\n\nArbeit, höhere Löhne, Sicherheit. Gegenstück: Push-Faktoren.",
+      "umgekehrt": {
+        "frage": "Anziehende Bedingungen am Zielort, tatsächlich oder nur vermutet.",
+        "antwort": "Pull-Faktoren"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek19-migration-ursachen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k062",
+      "frage": "intervenierende Hindernisse",
+      "antwort": "Barrieren zwischen Herkunfts- und Zielort, die eine Wanderung erschweren oder unmöglich machen.\n\nKosten, Grenzen, Visaregeln, Entfernung.",
+      "umgekehrt": {
+        "frage": "Barrieren zwischen Herkunfts- und Zielort, die eine Wanderung erschweren oder unmöglich machen.",
+        "antwort": "intervenierende Hindernisse"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek19-migration-ursachen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k063",
+      "frage": "Push-Pull-Modell nach Lee",
+      "antwort": "Erklärung von Wanderung durch das Abwägen von Vor- und Nachteilen an Herkunfts- und Zielort, Barrieren dazwischen und persönlichen Umständen.\n\nVon 1966. Grenze: Zwang und Netzwerke kommen zu kurz.",
+      "umgekehrt": {
+        "frage": "Erklärung von Wanderung durch das Abwägen von Vor- und Nachteilen an Herkunfts- und Zielort, Barrieren dazwischen und persönlichen Umständen.",
+        "antwort": "Push-Pull-Modell nach Lee"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek19-migration-ursachen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k064",
+      "frage": "Emigration",
+      "antwort": "Dauerhaftes Verlassen des Herkunftslandes, aus dessen Sicht betrachtet.\n\nAus Sicht des Ziellandes heißt derselbe Vorgang Immigration.",
+      "umgekehrt": {
+        "frage": "Dauerhaftes Verlassen des Herkunftslandes, aus dessen Sicht betrachtet.",
+        "antwort": "Emigration\n\nauch: Auswanderung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek19-migration-ursachen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k065",
+      "frage": "Immigration",
+      "antwort": "Dauerhafte Niederlassung in einem neuen Land, aus dessen Sicht betrachtet.\n\nAus Sicht des Herkunftslandes heißt derselbe Vorgang Emigration.",
+      "umgekehrt": {
+        "frage": "Dauerhafte Niederlassung in einem neuen Land, aus dessen Sicht betrachtet.",
+        "antwort": "Immigration\n\nauch: Einwanderung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek19-migration-ursachen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k066",
+      "frage": "Remigration",
+      "antwort": "Typ internationaler Wanderung, bei dem der Aufenthalt befristet ist und die Heimkehr von Anfang an geplant ist.\n\nGastarbeiter. Der Begriff wird politisch auch als Kampfwort für Abschiebung benutzt.",
+      "umgekehrt": {
+        "frage": "Typ internationaler Wanderung, bei dem der Aufenthalt befristet ist und die Heimkehr von Anfang an geplant ist.",
+        "antwort": "Remigration\n\nauch: Rückkehrmigration"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek19-migration-ursachen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k067",
+      "frage": "Diaspora-Migration",
+      "antwort": "Typ internationaler Wanderung, bei dem Gruppen in der Fremde ihre Herkunftsidentität dauerhaft bewahren.\n\nReligiöse Gruppen nach Vertreibung. Transnationale Migranten fühlen sich dagegen mehreren Räumen zugehörig.",
+      "umgekehrt": {
+        "frage": "Typ internationaler Wanderung, bei dem Gruppen in der Fremde ihre Herkunftsidentität dauerhaft bewahren.",
+        "antwort": "Diaspora-Migration"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek19-migration-ursachen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k068",
+      "frage": "transnationale Migration",
+      "antwort": "Wanderung, bei der Menschen dauerhaft enge soziale und wirtschaftliche Bindungen in mehreren Ländern zugleich behalten.\n\nPolnische Pflegekräfte in Deutschland. Leitidee „sowohl als auch“.",
+      "umgekehrt": {
+        "frage": "Wanderung, bei der Menschen dauerhaft enge soziale und wirtschaftliche Bindungen in mehreren Ländern zugleich behalten.",
+        "antwort": "transnationale Migration"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek19-migration-ursachen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k069",
+      "frage": "irreguläre Migration",
+      "antwort": "Einreise oder Aufenthalt in einem Land ohne die nötige staatliche Genehmigung.\n\nDer Begriff vermeidet das Wort „illegal“ für Menschen.",
+      "umgekehrt": {
+        "frage": "Einreise oder Aufenthalt in einem Land ohne die nötige staatliche Genehmigung.",
+        "antwort": "irreguläre Migration"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek19-migration-ursachen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k070",
+      "frage": "Migrationsnetzwerk",
+      "antwort": "Kontakte zu Verwandten, Bekannten und Institutionen am Zielort, die Kosten und Risiken einer Wanderung senken.\n\nFührt zu Nachzug in dieselben Städte.",
+      "umgekehrt": {
+        "frage": "Kontakte zu Verwandten, Bekannten und Institutionen am Zielort, die Kosten und Risiken einer Wanderung senken.",
+        "antwort": "Migrationsnetzwerk"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek19-migration-ursachen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k071",
+      "frage": "Migrationssystem",
+      "antwort": "Dauerhafte Wanderungsbeziehung zwischen bestimmten Ländern, gewachsen aus Geschichte, Politik und Wirtschaft.\n\nMexiko und USA. Ein Netzwerk besteht dagegen aus persönlichen Kontakten.",
+      "umgekehrt": {
+        "frage": "Dauerhafte Wanderungsbeziehung zwischen bestimmten Ländern, gewachsen aus Geschichte, Politik und Wirtschaft.",
+        "antwort": "Migrationssystem"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek19-migration-ursachen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 7 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k072",
+      "frage": "selektive Migration",
+      "antwort": "Überdurchschnittlich häufiges Weg- oder Zuziehen bestimmter Gruppen, etwa junger und gut ausgebildeter Menschen.\n\nVerändert die Altersstruktur am Herkunftsort.",
+      "umgekehrt": {
+        "frage": "Überdurchschnittlich häufiges Weg- oder Zuziehen bestimmter Gruppen, etwa junger und gut ausgebildeter Menschen.",
+        "antwort": "selektive Migration\n\nauch: selektive Abwanderung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek19-migration-ursachen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k073",
+      "frage": "translokaler Alltag",
+      "antwort": "Lebensführung an mehreren Orten zugleich, zwischen denen Menschen, Geld, Wissen und Ideen zirkulieren.\n\nFamilien mit Häusern in zwei Ländern.",
+      "umgekehrt": {
+        "frage": "Lebensführung an mehreren Orten zugleich, zwischen denen Menschen, Geld, Wissen und Ideen zirkulieren.",
+        "antwort": "translokaler Alltag"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek19-migration-ursachen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k074",
+      "frage": "Saisonmigration",
+      "antwort": "Zeitweilige Wanderung zur Arbeit während weniger Monate im Jahr, meist mit regelmäßiger Rückkehr.\n\nErntehelfer beim Spargel oder in Kalifornien.",
+      "umgekehrt": {
+        "frage": "Zeitweilige Wanderung zur Arbeit während weniger Monate im Jahr, meist mit regelmäßiger Rückkehr.",
+        "antwort": "Saisonmigration\n\nauch: Saisonarbeitswanderung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek19-migration-ursachen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 8"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k075",
+      "frage": "Bracero-Programm",
+      "antwort": "Abkommen der USA mit Mexiko von 1942 bis 1964, das mexikanische Arbeitskräfte befristet vor allem in die Landwirtschaft holte.\n\nViele blieben oder holten Verwandte nach.",
+      "umgekehrt": {
+        "frage": "Abkommen der USA mit Mexiko von 1942 bis 1964, das mexikanische Arbeitskräfte befristet vor allem in die Landwirtschaft holte.",
+        "antwort": "Bracero-Programm"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek19-migration-ursachen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 8"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k076",
+      "frage": "Braindrain",
+      "antwort": "Abwanderung gut ausgebildeter Menschen, durch die das Herkunftsland Wissen und Fachkräfte verliert.\n\nÄrzte aus Subsahara-Afrika. Gegenstück: Braingain.",
+      "umgekehrt": {
+        "frage": "Abwanderung gut ausgebildeter Menschen, durch die das Herkunftsland Wissen und Fachkräfte verliert.",
+        "antwort": "Braindrain"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek20-migration-folgen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k077",
+      "frage": "Braingain",
+      "antwort": "Gewinn an Wissen und Fachkräften für ein Land durch Zuwanderung oder Rückkehr.\n\nGegenstück: Braindrain.",
+      "umgekehrt": {
+        "frage": "Gewinn an Wissen und Fachkräften für ein Land durch Zuwanderung oder Rückkehr.",
+        "antwort": "Braingain"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek20-migration-folgen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k078",
+      "frage": "Braincirculation",
+      "antwort": "Hin- und Herfließen von Wissen zwischen Ländern, weil Fachkräfte pendeln, zurückkehren und in Kontakt bleiben.\n\nBeide Länder können profitieren.",
+      "umgekehrt": {
+        "frage": "Hin- und Herfließen von Wissen zwischen Ländern, weil Fachkräfte pendeln, zurückkehren und in Kontakt bleiben.",
+        "antwort": "Braincirculation"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek20-migration-folgen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k079",
+      "frage": "Rücküberweisungen",
+      "antwort": "Geld, das Ausgewanderte an ihre Familien im Herkunftsland senden.\n\nSteigert Konsum und Investitionen, kann aber abhängig machen.",
+      "umgekehrt": {
+        "frage": "Geld, das Ausgewanderte an ihre Familien im Herkunftsland senden.",
+        "antwort": "Rücküberweisungen\n\nauch: Remittances"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek20-migration-folgen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k080",
+      "frage": "Migrationshintergrund",
+      "antwort": "Statistisches Merkmal: Die Person selbst oder mindestens ein Elternteil besaß bei der Geburt nicht die deutsche Staatsangehörigkeit.\n\nEinwanderungsgeschichte fragt dagegen nach dem tatsächlichen Zuzug.",
+      "umgekehrt": {
+        "frage": "Statistisches Merkmal: Die Person selbst oder mindestens ein Elternteil besaß bei der Geburt nicht die deutsche Staatsangehörigkeit.",
+        "antwort": "Migrationshintergrund"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek20-migration-folgen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k081",
+      "frage": "Einwanderungsgeschichte",
+      "antwort": "Statistisches Merkmal: Die Person selbst oder beide Eltern sind seit 1950 nach Deutschland gezogen.\n\nMigrationshintergrund fragt dagegen nach der Staatsangehörigkeit bei der Geburt.",
+      "umgekehrt": {
+        "frage": "Statistisches Merkmal: Die Person selbst oder beide Eltern sind seit 1950 nach Deutschland gezogen.",
+        "antwort": "Einwanderungsgeschichte"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek20-migration-folgen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k082",
+      "frage": "Familiennachzug",
+      "antwort": "Zuwanderung von Ehepartnern und Kindern zu einer Person, die schon im Zielland lebt.\n\nGastarbeiter in Deutschland nach dem Anwerbestopp 1973.",
+      "umgekehrt": {
+        "frage": "Zuwanderung von Ehepartnern und Kindern zu einer Person, die schon im Zielland lebt.",
+        "antwort": "Familiennachzug\n\nauch: Kettenmigration (im weiteren Sinn)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek20-migration-folgen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 8 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k083",
+      "frage": "Aussiedler",
+      "antwort": "Deutschstämmige aus Osteuropa und der früheren Sowjetunion, die nach dem Ende der Vertreibungen nach Deutschland kamen.\n\nDie Vertriebenen kamen dagegen direkt nach dem Zweiten Weltkrieg.",
+      "umgekehrt": {
+        "frage": "Deutschstämmige aus Osteuropa und der früheren Sowjetunion, die nach dem Ende der Vertreibungen nach Deutschland kamen.",
+        "antwort": "Aussiedler\n\nauch: seit 1993: Spätaussiedler"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek20-migration-folgen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 8 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k084",
+      "frage": "Hispanics",
+      "antwort": "Menschen in den USA mit Herkunft aus Ländern, in denen Kastilisch Amtssprache ist, auch in Europa.\n\nSie müssen selbst kein Spanisch sprechen. Brasilianer zählen nicht dazu, anders als bei Latinos.",
+      "umgekehrt": {
+        "frage": "Menschen in den USA mit Herkunft aus Ländern, in denen Kastilisch Amtssprache ist, auch in Europa.",
+        "antwort": "Hispanics"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek20-migration-folgen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 8"
+    },
+    {
+      "id": "ek-bevoelkerung-fachbegriffe-k085",
+      "frage": "Latinos",
+      "antwort": "Menschen in den USA mit Herkunft aus Lateinamerika, auch aus Brasilien.\n\nSpanier zählen nicht dazu, anders als bei Hispanics.",
+      "umgekehrt": {
+        "frage": "Menschen in den USA mit Herkunft aus Lateinamerika, auch aus Brasilien.",
+        "antwort": "Latinos"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek20-migration-folgen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 8"
+    }
+  ],
+  "aufgaben": []
+}
