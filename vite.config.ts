@@ -36,6 +36,8 @@ export default defineConfig({
       workbox: {
         // Inhalte und Schriften mit in den Cache, damit die App offline vollständig ist.
         globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
+        // Die App-Datei enthält alle Karten und ist größer als die Standardgrenze von 2 MiB.
+        maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
       },
     }),
   ],

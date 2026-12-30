@@ -66,7 +66,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
   const [stapel, setStapel] = useState(() => baueStapel(fach, themaId, bereich, modus))
   const [pos, setPos] = useState(0)
   // Richtung bei Vokabelkarten gilt für die ganze Runde.
-  const [richtung] = useState(() => richtungStore.get())
+  const [richtung] = useState(() => richtungStore(fach.id).get())
   const [offen, setOffen] = useState(false)
   // Antwort schon gesehen? Dann ist bewerten auch möglich, wenn die Karte wieder umgedreht wurde.
   const [gesehen, setGesehen] = useState(false)

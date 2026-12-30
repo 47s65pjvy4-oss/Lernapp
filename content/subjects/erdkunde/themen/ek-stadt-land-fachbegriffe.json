@@ -1,0 +1,3327 @@
+{
+  "id": "ek-stadt-land-fachbegriffe",
+  "titel": "Fachbegriffe: Stadt und Land",
+  "bereich": "Stadt und Land",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-stadt-land-fachbegriffe-k001",
+      "frage": "Verstädterung",
+      "antwort": "Zunahme der urbanen Bevölkerung, ihrer Fläche oder der Zahl großer Siedlungen in einem Raum, also ein mengenmäßiger Vorgang.\n\nUrbanisierung meint die Ausbreitung der Lebensweise.",
+      "umgekehrt": {
+        "frage": "Zunahme der urbanen Bevölkerung, ihrer Fläche oder der Zahl großer Siedlungen in einem Raum, also ein mengenmäßiger Vorgang.",
+        "antwort": "Verstädterung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k002",
+      "frage": "Urbanisierung",
+      "antwort": "Ausbreitung städtischer Lebensweisen, Werte und Konsummuster, auch in ländliche Räume.\n\nQualitativ, auch ohne Zuzug möglich. Im Phasenmodell der Stadtregion heißt so auch die erste Phase, in der die Kernstadt wächst.",
+      "umgekehrt": {
+        "frage": "Ausbreitung städtischer Lebensweisen, Werte und Konsummuster, auch in ländliche Räume.",
+        "antwort": "Urbanisierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k003",
+      "frage": "Verstädterungsgrad",
+      "antwort": "Anteil der Menschen, die in urbanen Siedlungen leben, an der Gesamtbevölkerung eines Raumes in Prozent.\n\nZustand zu einem Zeitpunkt. Die Verstädterungsrate misst das Tempo.",
+      "umgekehrt": {
+        "frage": "Anteil der Menschen, die in urbanen Siedlungen leben, an der Gesamtbevölkerung eines Raumes in Prozent.",
+        "antwort": "Verstädterungsgrad\n\nauch: Verstädterungsquote"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k004",
+      "frage": "Verstädterungsrate",
+      "antwort": "Jährlicher Zuwachs der urbanen Bevölkerung in Prozent des Vorjahreswertes.\n\nTempo. In Afrika hoch, obwohl der Verstädterungsgrad noch niedrig ist.",
+      "umgekehrt": {
+        "frage": "Jährlicher Zuwachs der urbanen Bevölkerung in Prozent des Vorjahreswertes.",
+        "antwort": "Verstädterungsrate"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k005",
+      "frage": "demographische Verstädterung",
+      "antwort": "Zuwachs der Einwohner in den urbanen Siedlungen eines Landes, nur nach der Personenzahl betrachtet.\n\nTeilaspekt der Verstädterung ohne Fläche und Zahl der Städte.",
+      "umgekehrt": {
+        "frage": "Zuwachs der Einwohner in den urbanen Siedlungen eines Landes, nur nach der Personenzahl betrachtet.",
+        "antwort": "demographische Verstädterung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k006",
+      "frage": "Landflucht",
+      "antwort": "Starke Abwanderung aus dörflichen Regionen, meist in große Zentren.\n\nUrsachen: zu wenig Boden und Arbeit. Verstädterung hat daneben auch natürliches Wachstum als Ursache.",
+      "umgekehrt": {
+        "frage": "Starke Abwanderung aus dörflichen Regionen, meist in große Zentren.",
+        "antwort": "Landflucht"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k007",
+      "frage": "Slum",
+      "antwort": "Wohnviertel mit schweren Mängeln bei Wohnraum, Wasser, Abwasser oder Rechtssicherheit.\n\nUN-Oberbegriff. Favela ist die brasilianische Bezeichnung für häufig informelle Viertel.",
+      "umgekehrt": {
+        "frage": "Wohnviertel mit schweren Mängeln bei Wohnraum, Wasser, Abwasser oder Rechtssicherheit.",
+        "antwort": "Slum"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k008",
+      "frage": "Favela",
+      "antwort": "Brasilianische Bezeichnung für ein häufig informell entstandenes Wohnviertel.\n\nAusstattung und Rechtslage sind sehr verschieden.",
+      "umgekehrt": {
+        "frage": "Brasilianische Bezeichnung für ein häufig informell entstandenes Wohnviertel.",
+        "antwort": "Favela"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 8"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k009",
+      "frage": "Kernstadt",
+      "antwort": "Zentrale Gemeinde eines Verdichtungsraumes innerhalb ihrer Verwaltungsgrenze.\n\nMit dem Umland zusammen bildet sie die Stadtregion.",
+      "umgekehrt": {
+        "frage": "Zentrale Gemeinde eines Verdichtungsraumes innerhalb ihrer Verwaltungsgrenze.",
+        "antwort": "Kernstadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 4"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k010",
+      "frage": "Agglomeration",
+      "antwort": "Dicht besiedelter Raum aus einer oder mehreren Kernstädten und den eng verflochtenen Umlandgemeinden.\n\nRhein-Ruhr. Eine Metropolregion reicht weiter und schließt auch entfernte Orte ein.",
+      "umgekehrt": {
+        "frage": "Dicht besiedelter Raum aus einer oder mehreren Kernstädten und den eng verflochtenen Umlandgemeinden.",
+        "antwort": "Agglomeration\n\nauch: Agglomerationsraum, Ballungsraum, Verdichtungsraum"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 4"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k011",
+      "frage": "Umland",
+      "antwort": "Gemeinden rund um eine Großstadt, die mit ihr durch Pendler, Handel und Versorgung verflochten sind.\n\nEinzelne Vororte darin heißen Suburbs.",
+      "umgekehrt": {
+        "frage": "Gemeinden rund um eine Großstadt, die mit ihr durch Pendler, Handel und Versorgung verflochten sind.",
+        "antwort": "Umland"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 8"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k012",
+      "frage": "Millionenstadt",
+      "antwort": "Städtische Siedlung mit mindestens 1 000 000 Einwohnern.\n\nVergleiche nur bei gleicher Abgrenzung. Ab 10 Mio. spricht man von Megastadt.",
+      "umgekehrt": {
+        "frage": "Städtische Siedlung mit mindestens 1 000 000 Einwohnern.",
+        "antwort": "Millionenstadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 4"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k013",
+      "frage": "Megastadt",
+      "antwort": "Städtischer Ballungsraum mit mindestens zehn Millionen Einwohnern.\n\nReines Größenmaß. Eine Global City ist durch ihre Macht bestimmt.",
+      "umgekehrt": {
+        "frage": "Städtischer Ballungsraum mit mindestens zehn Millionen Einwohnern.",
+        "antwort": "Megastadt\n\nauch: Megacity"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 4"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k014",
+      "frage": "Metastadt",
+      "antwort": "Städtischer Ballungsraum mit mehr als 20 Millionen Einwohnern.\n\nTokio, Delhi. Erfüllt damit auch das Kriterium der Megastadt.",
+      "umgekehrt": {
+        "frage": "Städtischer Ballungsraum mit mehr als 20 Millionen Einwohnern.",
+        "antwort": "Metastadt\n\nauch: Metacity, Hypercity"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 4"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k015",
+      "frage": "Eingemeindung",
+      "antwort": "Eingliederung bisher selbstständiger Orte in eine Nachbarstadt.\n\nLässt eine Stadt in der Statistik wachsen, obwohl niemand umzieht: Berlin 1920.",
+      "umgekehrt": {
+        "frage": "Eingliederung bisher selbstständiger Orte in eine Nachbarstadt.",
+        "antwort": "Eingemeindung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 4 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k016",
+      "frage": "demographische Primacy",
+      "antwort": "Überragende Vormachtstellung der größten Stadt eines Landes nach der Einwohnerzahl.\n\nMessbar mit dem Primacy Index. Die funktionale Form betrifft Aufgaben statt Einwohner.",
+      "umgekehrt": {
+        "frage": "Überragende Vormachtstellung der größten Stadt eines Landes nach der Einwohnerzahl.",
+        "antwort": "demographische Primacy\n\nauch: demographische Primatstellung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k017",
+      "frage": "Primacy Index",
+      "antwort": "Einwohnerzahl der größten Stadt eines Landes geteilt durch die der zweitgrößten.\n\nÜber 2 spricht das Buch von einer Primatstadt.",
+      "umgekehrt": {
+        "frage": "Einwohnerzahl der größten Stadt eines Landes geteilt durch die der zweitgrößten.",
+        "antwort": "Primacy Index"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k018",
+      "frage": "Primatstadt",
+      "antwort": "Größter Ort eines Landes, der mehr als doppelt so viele Einwohner hat wie der zweitgrößte.\n\nParis, Bangkok.",
+      "umgekehrt": {
+        "frage": "Größter Ort eines Landes, der mehr als doppelt so viele Einwohner hat wie der zweitgrößte.",
+        "antwort": "Primatstadt\n\nauch: Primate City"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k019",
+      "frage": "funktionale Primacy",
+      "antwort": "Überproportionale Bündelung der wichtigsten politischen, wirtschaftlichen und kulturellen Einrichtungen eines Landes in einer einzigen Stadt.\n\nDie demographische Form betrifft nur die Einwohnerzahl.",
+      "umgekehrt": {
+        "frage": "Überproportionale Bündelung der wichtigsten politischen, wirtschaftlichen und kulturellen Einrichtungen eines Landes in einer einzigen Stadt.",
+        "antwort": "funktionale Primacy\n\nauch: funktionale Primatstellung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k020",
+      "frage": "Metropole",
+      "antwort": "Überregional bedeutende Großstadt mit wichtigen politischen, wirtschaftlichen und kulturellen Steuerungsaufgaben.\n\nEine Global City steuert weltweit.",
+      "umgekehrt": {
+        "frage": "Überregional bedeutende Großstadt mit wichtigen politischen, wirtschaftlichen und kulturellen Steuerungsaufgaben.",
+        "antwort": "Metropole"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k021",
+      "frage": "Metropolisierung",
+      "antwort": "Zunehmende Konzentration von Bevölkerung und wichtigen Einrichtungen in einer oder wenigen führenden Städten eines Landes.\n\nFührt oft zu Defiziten im Hinterland.",
+      "umgekehrt": {
+        "frage": "Zunehmende Konzentration von Bevölkerung und wichtigen Einrichtungen in einer oder wenigen führenden Städten eines Landes.",
+        "antwort": "Metropolisierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k022",
+      "frage": "Polarisierung",
+      "antwort": "Prozess, in dem sich soziale oder räumliche Gegensätze immer weiter verschärfen.\n\nReiche Metropole, armes Hinterland. Eine Disparität ist dagegen der Zustand des Gefälles.",
+      "umgekehrt": {
+        "frage": "Prozess, in dem sich soziale oder räumliche Gegensätze immer weiter verschärfen.",
+        "antwort": "Polarisierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k023",
+      "frage": "Marginalisierung",
+      "antwort": "Vorgang, durch den Menschen oder Räume den Zugang zu Arbeit, Wohnraum und Teilhabe verlieren und ins Abseits geraten.\n\nWörtlich „an den Rand drängen“.",
+      "umgekehrt": {
+        "frage": "Vorgang, durch den Menschen oder Räume den Zugang zu Arbeit, Wohnraum und Teilhabe verlieren und ins Abseits geraten.",
+        "antwort": "Marginalisierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k024",
+      "frage": "Stadtphysiognomie",
+      "antwort": "Sichtbares Erscheinungsbild einer Siedlung mit Gebäuden, Höhen und Silhouette.\n\nSagt allein nichts über soziale Verhältnisse aus.",
+      "umgekehrt": {
+        "frage": "Sichtbares Erscheinungsbild einer Siedlung mit Gebäuden, Höhen und Silhouette.",
+        "antwort": "Stadtphysiognomie\n\nauch: Stadtbild"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k025",
+      "frage": "Amerikanisierung",
+      "antwort": "Angleichung von Skylines weltweit an das Vorbild der USA mit Hochhäusern im Zentrum.\n\nShanghai, Dubai. Verwestlichung ist weiter gefasst.",
+      "umgekehrt": {
+        "frage": "Angleichung von Skylines weltweit an das Vorbild der USA mit Hochhäusern im Zentrum.",
+        "antwort": "Amerikanisierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k026",
+      "frage": "Nachfragedichte",
+      "antwort": "Zahl der möglichen Nutzer eines Angebots je Fläche.\n\nHoch in der Großstadt, deshalb lohnen sich dort U-Bahn und Fachkliniken.",
+      "umgekehrt": {
+        "frage": "Zahl der möglichen Nutzer eines Angebots je Fläche.",
+        "antwort": "Nachfragedichte"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k027",
+      "frage": "Infrastruktur",
+      "antwort": "Grundausstattung eines Raumes mit technischen Netzen und sozialen Einrichtungen.\n\nTechnisch: Straßen, Wasser, Strom. Sozial: Schulen, Kliniken.",
+      "umgekehrt": {
+        "frage": "Grundausstattung eines Raumes mit technischen Netzen und sozialen Einrichtungen.",
+        "antwort": "Infrastruktur"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k028",
+      "frage": "Fragmentierung",
+      "antwort": "Zerfall des Stadtraums in ein Mosaik sozial, baulich oder funktional getrennter Teile mit wenig Austausch.\n\nGated Community neben Armutsviertel. Segregation beschreibt nur die ungleiche Verteilung von Gruppen.",
+      "umgekehrt": {
+        "frage": "Zerfall des Stadtraums in ein Mosaik sozial, baulich oder funktional getrennter Teile mit wenig Austausch.",
+        "antwort": "Fragmentierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k029",
+      "frage": "städtischer Stoffwechsel",
+      "antwort": "Aufnahme von Wasser, Energie und Gütern durch einen Ballungsraum, ihre Umwandlung und die Abgabe von Abfall, Abwasser und Wärme.\n\nZeigt die Abhängigkeit vom Umland.",
+      "umgekehrt": {
+        "frage": "Aufnahme von Wasser, Energie und Gütern durch einen Ballungsraum, ihre Umwandlung und die Abgabe von Abfall, Abwasser und Wärme.",
+        "antwort": "städtischer Stoffwechsel\n\nauch: urbaner Metabolismus"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k030",
+      "frage": "Vulnerabilität",
+      "antwort": "Anfälligkeit von Menschen und Systemen für Schäden durch Gefahren, gemessen auch an ihren Möglichkeiten, sie zu bewältigen.\n\nArme Hangsiedlung bei Starkregen. Gegenbegriff: Resilienz.",
+      "umgekehrt": {
+        "frage": "Anfälligkeit von Menschen und Systemen für Schäden durch Gefahren, gemessen auch an ihren Möglichkeiten, sie zu bewältigen.",
+        "antwort": "Vulnerabilität\n\nauch: Verwundbarkeit"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k031",
+      "frage": "Regierbarkeit",
+      "antwort": "Fähigkeit der Verantwortlichen, gemeinsame Probleme einer Millionenstadt zu lösen und Entscheidungen durchzusetzen.\n\nSinkt durch Korruption, schnelles Wachstum und Fragmentierung.",
+      "umgekehrt": {
+        "frage": "Fähigkeit der Verantwortlichen, gemeinsame Probleme einer Millionenstadt zu lösen und Entscheidungen durchzusetzen.",
+        "antwort": "Regierbarkeit"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k032",
+      "frage": "Partizipation",
+      "antwort": "Mitwirkung der Betroffenen an Planung und Umsetzung.\n\nBürgerforum, Befragung.",
+      "umgekehrt": {
+        "frage": "Mitwirkung der Betroffenen an Planung und Umsetzung.",
+        "antwort": "Partizipation\n\nauch: Bürgerbeteiligung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k033",
+      "frage": "Suburb",
+      "antwort": "Vorort außerhalb der Kernstadt, vor allem in Nordamerika.\n\nÜberwiegt das Wohnen stark, ist er eine Schlafstadt.",
+      "umgekehrt": {
+        "frage": "Vorort außerhalb der Kernstadt, vor allem in Nordamerika.",
+        "antwort": "Suburb"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 8"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k034",
+      "frage": "Niederschlagsdefizit",
+      "antwort": "Fehlmenge an Regen im Vergleich zum langjährigen Mittel.\n\nSão Paulo 2014. Gemessen mit dem SPI.",
+      "umgekehrt": {
+        "frage": "Fehlmenge an Regen im Vergleich zum langjährigen Mittel.",
+        "antwort": "Niederschlagsdefizit"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 8"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k035",
+      "frage": "standardisierter Niederschlagsindex (SPI)",
+      "antwort": "Kennzahl für die Abweichung der Regenmenge vom Üblichen: negative Werte zeigen Trockenheit, positive Nässe.\n\nErklärt allein noch keine Dürre.",
+      "umgekehrt": {
+        "frage": "Kennzahl für die Abweichung der Regenmenge vom Üblichen: negative Werte zeigen Trockenheit, positive Nässe.",
+        "antwort": "standardisierter Niederschlagsindex (SPI)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 8"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k036",
+      "frage": "fliegende Flüsse",
+      "antwort": "Luftströmungen, die große Mengen Wasserdampf aus dem Amazonasregenwald in andere Regionen tragen.\n\nRodung kann den Regen in São Paulo verringern.",
+      "umgekehrt": {
+        "frage": "Luftströmungen, die große Mengen Wasserdampf aus dem Amazonasregenwald in andere Regionen tragen.",
+        "antwort": "fliegende Flüsse"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 8"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k037",
+      "frage": "Evapotranspiration",
+      "antwort": "Gesamte Verdunstung aus Boden- und Wasseroberflächen und aus den Blättern der Pflanzen.\n\nEvaporation (Oberflächen) plus Transpiration (Pflanzen).",
+      "umgekehrt": {
+        "frage": "Gesamte Verdunstung aus Boden- und Wasseroberflächen und aus den Blättern der Pflanzen.",
+        "antwort": "Evapotranspiration"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 8"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k038",
+      "frage": "Einzugsgebiet",
+      "antwort": "Fläche, aus der alles Wasser einem bestimmten Fluss oder Speicher zufließt.\n\nBeim Handel heißt das Gebiet der Kunden Einzugsbereich.",
+      "umgekehrt": {
+        "frage": "Fläche, aus der alles Wasser einem bestimmten Fluss oder Speicher zufließt.",
+        "antwort": "Einzugsgebiet"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 8"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k039",
+      "frage": "Rationierung",
+      "antwort": "Zuteilung eines knappen Gutes in begrenzter Menge oder nur zu bestimmten Zeiten.\n\nWasser an nur zwei Tagen pro Woche.",
+      "umgekehrt": {
+        "frage": "Zuteilung eines knappen Gutes in begrenzter Menge oder nur zu bestimmten Zeiten.",
+        "antwort": "Rationierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek21-verstaedterung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 8"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k040",
+      "frage": "Bevölkerungsdichte",
+      "antwort": "Durchschnittliche Zahl der Menschen je Quadratkilometer eines Raumes.\n\nMittelwert, der große Unterschiede innerhalb eines Landes verdeckt.",
+      "umgekehrt": {
+        "frage": "Durchschnittliche Zahl der Menschen je Quadratkilometer eines Raumes.",
+        "antwort": "Bevölkerungsdichte\n\nauch: Einwohnerdichte"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 9"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k041",
+      "frage": "Bevölkerungskonzentration",
+      "antwort": "Räumliche Ballung vieler Menschen auf einem kleinen Teil der Gesamtfläche.\n\n70 % der Menschheit leben auf 7 % des Festlands.",
+      "umgekehrt": {
+        "frage": "Räumliche Ballung vieler Menschen auf einem kleinen Teil der Gesamtfläche.",
+        "antwort": "Bevölkerungskonzentration"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 9"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k042",
+      "frage": "Stadt-Land-Kontinuum",
+      "antwort": "Fließender Übergang vom dicht bebauten Zentrum über die Vororte bis zu dünn besiedelten Gebieten.\n\nErsetzt die Vorstellung einer scharfen Grenze.",
+      "umgekehrt": {
+        "frage": "Fließender Übergang vom dicht bebauten Zentrum über die Vororte bis zu dünn besiedelten Gebieten.",
+        "antwort": "Stadt-Land-Kontinuum"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 9"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k043",
+      "frage": "städtische Region",
+      "antwort": "Gebietstyp in Deutschland, in dem mindestens die Hälfte der Einwohner in Orten mit mehr als 20 000 Einwohnern lebt.\n\n33 bis unter 50 %: Region mit Verdichtungsansätzen.",
+      "umgekehrt": {
+        "frage": "Gebietstyp in Deutschland, in dem mindestens die Hälfte der Einwohner in Orten mit mehr als 20 000 Einwohnern lebt.",
+        "antwort": "städtische Region"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 9"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k044",
+      "frage": "Region mit Verdichtungsansätzen",
+      "antwort": "Gebietstyp in Deutschland, in dem 33 bis unter 50 % der Einwohner in Groß- und Mittelstädten leben.\n\nSteht zwischen städtischer und ländlicher Region.",
+      "umgekehrt": {
+        "frage": "Gebietstyp in Deutschland, in dem 33 bis unter 50 % der Einwohner in Groß- und Mittelstädten leben.",
+        "antwort": "Region mit Verdichtungsansätzen"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 9"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k045",
+      "frage": "ländliche Region",
+      "antwort": "Gebietstyp in Deutschland, in dem weniger als 33 % der Einwohner in Groß- und Mittelstädten leben.\n\nLändlicher Raum ist dagegen ein allgemeiner Begriff ohne festen Wert.",
+      "umgekehrt": {
+        "frage": "Gebietstyp in Deutschland, in dem weniger als 33 % der Einwohner in Groß- und Mittelstädten leben.",
+        "antwort": "ländliche Region"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 9"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k046",
+      "frage": "Stadt",
+      "antwort": "Größere, dicht bebaute Siedlung, die Einwohner, Arbeitsplätze und vielfältige Dienste auch für das Umland bündelt.\n\nJe nach Fragestellung statistisch, rechtlich, soziologisch oder funktional abgegrenzt.",
+      "umgekehrt": {
+        "frage": "Größere, dicht bebaute Siedlung, die Einwohner, Arbeitsplätze und vielfältige Dienste auch für das Umland bündelt.",
+        "antwort": "Stadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 10"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k047",
+      "frage": "Dorf",
+      "antwort": "Kleinere, historisch oft von der Landwirtschaft geprägte Siedlung mit wenigen spezialisierten Angeboten.\n\nHeute häufig vor allem Wohnort.",
+      "umgekehrt": {
+        "frage": "Kleinere, historisch oft von der Landwirtschaft geprägte Siedlung mit wenigen spezialisierten Angeboten.",
+        "antwort": "Dorf"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 10"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k048",
+      "frage": "statistischer Stadtbegriff",
+      "antwort": "Abgrenzung urbaner Siedlungen allein nach einer Mindestzahl an Einwohnern.\n\nDeutschland ab 2000. Die Schwellen sind je Land verschieden.",
+      "umgekehrt": {
+        "frage": "Abgrenzung urbaner Siedlungen allein nach einer Mindestzahl an Einwohnern.",
+        "antwort": "statistischer Stadtbegriff"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 10"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k049",
+      "frage": "historisch-juristischer Stadtbegriff",
+      "antwort": "Abgrenzung urbaner Siedlungen nach verliehenen Rechten und Privilegien wie Markt-, Münz- und Stapelrecht.\n\nMauer und kompakter Kern sind Hinweise.",
+      "umgekehrt": {
+        "frage": "Abgrenzung urbaner Siedlungen nach verliehenen Rechten und Privilegien wie Markt-, Münz- und Stapelrecht.",
+        "antwort": "historisch-juristischer Stadtbegriff"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 10"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k050",
+      "frage": "soziologischer Stadtbegriff",
+      "antwort": "Abgrenzung urbaner Siedlungen nach der Vielfalt von Milieus, Kulturen und Haushaltsformen.\n\nViele Einpersonenhaushalte.",
+      "umgekehrt": {
+        "frage": "Abgrenzung urbaner Siedlungen nach der Vielfalt von Milieus, Kulturen und Haushaltsformen.",
+        "antwort": "soziologischer Stadtbegriff"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 10"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k051",
+      "frage": "funktionsräumlicher Stadtbegriff",
+      "antwort": "Abgrenzung und Gliederung urbaner Siedlungen nach den Aufgaben ihrer Teile, etwa Wohnen, Arbeiten und Versorgung.\n\nBaut auf den Daseinsgrundfunktionen auf.",
+      "umgekehrt": {
+        "frage": "Abgrenzung und Gliederung urbaner Siedlungen nach den Aufgaben ihrer Teile, etwa Wohnen, Arbeiten und Versorgung.",
+        "antwort": "funktionsräumlicher Stadtbegriff"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 10"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k052",
+      "frage": "geographischer Stadtbegriff",
+      "antwort": "Umfassende Abgrenzung urbaner Siedlungen, die Gestalt, Größe, Dichte, Wirtschaft, Sozialstruktur und Beziehungen zum Umland verbindet.\n\nDie Gewichtung muss man am Ort begründen.",
+      "umgekehrt": {
+        "frage": "Umfassende Abgrenzung urbaner Siedlungen, die Gestalt, Größe, Dichte, Wirtschaft, Sozialstruktur und Beziehungen zum Umland verbindet.",
+        "antwort": "geographischer Stadtbegriff"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 10"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k053",
+      "frage": "Stapelrecht",
+      "antwort": "Mittelalterliches Privileg, durchreisende Händler zu zwingen, ihre Waren einige Zeit vor Ort anzubieten.\n\nKöln profitierte davon.",
+      "umgekehrt": {
+        "frage": "Mittelalterliches Privileg, durchreisende Händler zu zwingen, ihre Waren einige Zeit vor Ort anzubieten.",
+        "antwort": "Stapelrecht"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 10"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k054",
+      "frage": "Daseinsgrundfunktionen",
+      "antwort": "Sieben elementare Tätigkeiten des Menschen mit Raumanspruch: wohnen, arbeiten, sich versorgen, sich bilden, sich erholen, am Verkehr teilnehmen, in Gemeinschaft leben.\n\nDaseinsvorsorge meint dagegen Leistungen, die der Staat sichert.",
+      "umgekehrt": {
+        "frage": "Sieben elementare Tätigkeiten des Menschen mit Raumanspruch: wohnen, arbeiten, sich versorgen, sich bilden, sich erholen, am Verkehr teilnehmen, in Gemeinschaft leben.",
+        "antwort": "Daseinsgrundfunktionen"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 10"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k055",
+      "frage": "Pendlersaldo",
+      "antwort": "Zahl der Menschen, die zur Arbeit in eine Gemeinde kommen, minus Zahl derer, die sie dafür verlassen.\n\nPositiv: Die Gemeinde ist ein Arbeitsort.",
+      "umgekehrt": {
+        "frage": "Zahl der Menschen, die zur Arbeit in eine Gemeinde kommen, minus Zahl derer, die sie dafür verlassen.",
+        "antwort": "Pendlersaldo"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 10"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k056",
+      "frage": "Einpendler",
+      "antwort": "Beschäftigte, die in einer Gemeinde arbeiten, aber außerhalb wohnen.\n\nAus Sicht der Wohngemeinde sind dieselben Menschen Auspendler.",
+      "umgekehrt": {
+        "frage": "Beschäftigte, die in einer Gemeinde arbeiten, aber außerhalb wohnen.",
+        "antwort": "Einpendler"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 23"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k057",
+      "frage": "Auspendler",
+      "antwort": "Beschäftigte, die in einer Gemeinde wohnen, aber außerhalb arbeiten.\n\nAus Sicht der Arbeitsgemeinde sind dieselben Menschen Einpendler.",
+      "umgekehrt": {
+        "frage": "Beschäftigte, die in einer Gemeinde wohnen, aber außerhalb arbeiten.",
+        "antwort": "Auspendler"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 23"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k058",
+      "frage": "Landstadt",
+      "antwort": "Deutscher Siedlungstyp mit 2000 bis 5000 Einwohnern.\n\nNächste Stufe: Kleinstadt.",
+      "umgekehrt": {
+        "frage": "Deutscher Siedlungstyp mit 2000 bis 5000 Einwohnern.",
+        "antwort": "Landstadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 10"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k059",
+      "frage": "Kleinstadt",
+      "antwort": "Deutscher Siedlungstyp mit über 5000 bis 20 000 Einwohnern.\n\nNächste Stufe: Mittelstadt.",
+      "umgekehrt": {
+        "frage": "Deutscher Siedlungstyp mit über 5000 bis 20 000 Einwohnern.",
+        "antwort": "Kleinstadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 10"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k060",
+      "frage": "Mittelstadt",
+      "antwort": "Deutscher Siedlungstyp mit über 20 000 bis 100 000 Einwohnern.\n\nNächste Stufe: Großstadt.",
+      "umgekehrt": {
+        "frage": "Deutscher Siedlungstyp mit über 20 000 bis 100 000 Einwohnern.",
+        "antwort": "Mittelstadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 10"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k061",
+      "frage": "Großstadt",
+      "antwort": "Deutscher Siedlungstyp mit mehr als 100 000 Einwohnern.\n\nDas BBSR zählt schon genau 100 000 dazu.",
+      "umgekehrt": {
+        "frage": "Deutscher Siedlungstyp mit mehr als 100 000 Einwohnern.",
+        "antwort": "Großstadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 10"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k062",
+      "frage": "ländlicher Raum",
+      "antwort": "Dünner besiedeltes Gebiet mit viel Freifläche und kleinen Siedlungen.\n\nSehr verschieden: stadtnah wachsend oder peripher schrumpfend.",
+      "umgekehrt": {
+        "frage": "Dünner besiedeltes Gebiet mit viel Freifläche und kleinen Siedlungen.",
+        "antwort": "ländlicher Raum"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 11"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k063",
+      "frage": "Multifunktionalität",
+      "antwort": "Gleichzeitige Nutzung eines Raumes für viele Zwecke, die sich ergänzen oder um Fläche konkurrieren.\n\nDorf: Landwirtschaft, Wohnen, Windkraft, Erholung.",
+      "umgekehrt": {
+        "frage": "Gleichzeitige Nutzung eines Raumes für viele Zwecke, die sich ergänzen oder um Fläche konkurrieren.",
+        "antwort": "Multifunktionalität"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 11"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k064",
+      "frage": "flächenintensives Gewerbe",
+      "antwort": "Betriebe, die für Produktion, Lager oder Verkehr besonders viel Boden brauchen.\n\nLogistikzentrum an der Autobahn.",
+      "umgekehrt": {
+        "frage": "Betriebe, die für Produktion, Lager oder Verkehr besonders viel Boden brauchen.",
+        "antwort": "flächenintensives Gewerbe"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 11"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k065",
+      "frage": "Streusiedlung",
+      "antwort": "Ländliche Ortsform, bei der Einzelhöfe weit voneinander entfernt ohne Kern liegen.\n\nKurze Wege zum Feld, teure Leitungen.",
+      "umgekehrt": {
+        "frage": "Ländliche Ortsform, bei der Einzelhöfe weit voneinander entfernt ohne Kern liegen.",
+        "antwort": "Streusiedlung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k066",
+      "frage": "Reihendorf",
+      "antwort": "Ländliche Siedlungsform, bei der die Höfe hintereinander entlang einer Straße oder eines Tals stehen.\n\nBeim Angerdorf liegt in der Mitte zusätzlich ein länglicher Platz.",
+      "umgekehrt": {
+        "frage": "Ländliche Siedlungsform, bei der die Höfe hintereinander entlang einer Straße oder eines Tals stehen.",
+        "antwort": "Reihendorf"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k067",
+      "frage": "Angerdorf",
+      "antwort": "Ländliche Siedlungsform, bei der die Höfe einen länglichen, gemeinsam genutzten Freiplatz säumen.\n\nDer Platz ist länglich und nicht rund wie beim Rundplatzdorf.",
+      "umgekehrt": {
+        "frage": "Ländliche Siedlungsform, bei der die Höfe einen länglichen, gemeinsam genutzten Freiplatz säumen.",
+        "antwort": "Angerdorf"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k068",
+      "frage": "Haufendorf",
+      "antwort": "Ländliche Siedlungsform mit dichtem, unregelmäßigem Kern aus Häusern und verwinkelten Gassen.\n\nHüttenberg-Reiskirchen bei Wetzlar.",
+      "umgekehrt": {
+        "frage": "Ländliche Siedlungsform mit dichtem, unregelmäßigem Kern aus Häusern und verwinkelten Gassen.",
+        "antwort": "Haufendorf"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k069",
+      "frage": "Rundplatzdorf",
+      "antwort": "Ländliche Siedlungsform, bei der die Höfe einen kreisförmigen Innenraum mit nur einem engen Zugang umschließen.\n\nIm Wendland verbreitet.",
+      "umgekehrt": {
+        "frage": "Ländliche Siedlungsform, bei der die Höfe einen kreisförmigen Innenraum mit nur einem engen Zugang umschließen.",
+        "antwort": "Rundplatzdorf\n\nauch: Rundling"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k070",
+      "frage": "Dorferneuerung",
+      "antwort": "Verbesserung von Gebäuden, Ortsbild, Versorgung und Wohnumfeld in einer ländlichen Gemeinde, oft öffentlich gefördert.\n\nDorfladen, sanierter Ortskern.",
+      "umgekehrt": {
+        "frage": "Verbesserung von Gebäuden, Ortsbild, Versorgung und Wohnumfeld in einer ländlichen Gemeinde, oft öffentlich gefördert.",
+        "antwort": "Dorferneuerung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k071",
+      "frage": "Erreichbarkeit",
+      "antwort": "Aufwand an Zeit und Kosten, um zu Arbeit, Schule oder Versorgung zu gelangen.\n\nZentraler Faktor dafür, ob Dörfer wachsen oder schrumpfen.",
+      "umgekehrt": {
+        "frage": "Aufwand an Zeit und Kosten, um zu Arbeit, Schule oder Versorgung zu gelangen.",
+        "antwort": "Erreichbarkeit"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k072",
+      "frage": "Abwanderung",
+      "antwort": "Fortzug vieler Menschen aus einem Raum.\n\nFührt nur dann zu weniger Einwohnern, wenn Zuzüge und Geburten sie nicht ausgleichen.",
+      "umgekehrt": {
+        "frage": "Fortzug vieler Menschen aus einem Raum.",
+        "antwort": "Abwanderung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k073",
+      "frage": "Bevölkerungsverlust",
+      "antwort": "Sinken der Einwohnerzahl, weil Fortzüge und Sterbefälle zusammen größer sind als Zuzüge und Geburten.\n\nAbwanderung ist nur eine mögliche Ursache.",
+      "umgekehrt": {
+        "frage": "Sinken der Einwohnerzahl, weil Fortzüge und Sterbefälle zusammen größer sind als Zuzüge und Geburten.",
+        "antwort": "Bevölkerungsverlust\n\nauch: Bevölkerungsrückgang"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k074",
+      "frage": "Schrumpfungsprozess",
+      "antwort": "Anhaltender Rückgang der Einwohner, der den Abbau von Läden, Bussen und Schulen nach sich zieht.\n\nVerstärkt er sich selbst, spricht man von einer Schrumpfungsspirale.",
+      "umgekehrt": {
+        "frage": "Anhaltender Rückgang der Einwohner, der den Abbau von Läden, Bussen und Schulen nach sich zieht.",
+        "antwort": "Schrumpfungsprozess\n\nauch: Schrumpfung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k075",
+      "frage": "Speckgürtel",
+      "antwort": "Umgangssprachlich für das wohlhabende, oft wachsende Umland einer Großstadt.\n\nEntsteht durch Suburbanisierung.",
+      "umgekehrt": {
+        "frage": "Umgangssprachlich für das wohlhabende, oft wachsende Umland einer Großstadt.",
+        "antwort": "Speckgürtel"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 13"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k076",
+      "frage": "lebenszyklische Wanderung",
+      "antwort": "Wechsel des Wohnortes, der mit Ausbildung, Berufseinstieg, Familiengründung oder Pflege im Alter zusammenhängt.\n\nStudierende ziehen in die Stadt, junge Familien ins Umland.",
+      "umgekehrt": {
+        "frage": "Wechsel des Wohnortes, der mit Ausbildung, Berufseinstieg, Familiengründung oder Pflege im Alter zusammenhängt.",
+        "antwort": "lebenszyklische Wanderung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek25-laendlicher-raum"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 13"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k077",
+      "frage": "Suburbanisierung",
+      "antwort": "Verlagerung von Bevölkerung, Handel und Betrieben aus der Kernstadt ins Umland.\n\nUrban Sprawl beschreibt die Form, die dabei entsteht.",
+      "umgekehrt": {
+        "frage": "Verlagerung von Bevölkerung, Handel und Betrieben aus der Kernstadt ins Umland.",
+        "antwort": "Suburbanisierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k078",
+      "frage": "Wohnsuburbanisierung",
+      "antwort": "Umzug von Haushalten aus der Kernstadt ins Umland, während der Arbeitsplatz oft in der Stadt bleibt.\n\nTeil der Suburbanisierung, zu der auch Handel und Industrie gehören.",
+      "umgekehrt": {
+        "frage": "Umzug von Haushalten aus der Kernstadt ins Umland, während der Arbeitsplatz oft in der Stadt bleibt.",
+        "antwort": "Wohnsuburbanisierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 13"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k079",
+      "frage": "Desurbanisierung",
+      "antwort": "Abschnitt, in dem Kern und Vororte zusammen Einwohner verlieren, während weiter entfernte Räume gewinnen.\n\nUnterschied zur Suburbanisierung: Die ganze Stadtregion schrumpft.",
+      "umgekehrt": {
+        "frage": "Abschnitt, in dem Kern und Vororte zusammen Einwohner verlieren, während weiter entfernte Räume gewinnen.",
+        "antwort": "Desurbanisierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 31"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k080",
+      "frage": "Reurbanisierung",
+      "antwort": "Erneuter Gewinn an Einwohnern und Bedeutung für den Kern nach einer Zeit der Verluste.\n\nWohnen in der HafenCity Hamburg.",
+      "umgekehrt": {
+        "frage": "Erneuter Gewinn an Einwohnern und Bedeutung für den Kern nach einer Zeit der Verluste.",
+        "antwort": "Reurbanisierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 31"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k081",
+      "frage": "neue Suburbanität",
+      "antwort": "Erneutes Wachstum von Stadtrand und nahem Umland, nachdem zuvor viele in den Kern zurückgekehrt waren.\n\nUrsachen: knappes Bauland und hohe Mieten.",
+      "umgekehrt": {
+        "frage": "Erneutes Wachstum von Stadtrand und nahem Umland, nachdem zuvor viele in den Kern zurückgekehrt waren.",
+        "antwort": "neue Suburbanität"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 31"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k082",
+      "frage": "Phasenmodell der Stadtregion",
+      "antwort": "Darstellung, in der nacheinander Kern, Vororte, fernere Räume und wieder der Kern an Bevölkerung gewinnen.\n\nUrbanisierung, Suburbanisierung, Desurbanisierung, Reurbanisierung.",
+      "umgekehrt": {
+        "frage": "Darstellung, in der nacheinander Kern, Vororte, fernere Räume und wieder der Kern an Bevölkerung gewinnen.",
+        "antwort": "Phasenmodell der Stadtregion\n\nauch: Modell der Stadtentwicklungsphasen"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 31"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k083",
+      "frage": "Stadtregion",
+      "antwort": "Zentrale Gemeinde zusammen mit dem Umland, das mit ihr durch Pendler und Versorgung verbunden ist.\n\nBremen mit Delmenhorst und Stuhr.",
+      "umgekehrt": {
+        "frage": "Zentrale Gemeinde zusammen mit dem Umland, das mit ihr durch Pendler und Versorgung verbunden ist.",
+        "antwort": "Stadtregion"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 23"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k084",
+      "frage": "Stadt-Umland-Wanderung",
+      "antwort": "Umzug zwischen einem urbanen Zentrum und seinen Nachbargemeinden in beide Richtungen.\n\nÜberwiegt der Weg nach außen, liegt Wohnsuburbanisierung vor.",
+      "umgekehrt": {
+        "frage": "Umzug zwischen einem urbanen Zentrum und seinen Nachbargemeinden in beide Richtungen.",
+        "antwort": "Stadt-Umland-Wanderung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 23"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k085",
+      "frage": "Konversionsfläche",
+      "antwort": "Gelände, das früher Militär, Industrie, Bahn oder Hafen diente und für andere Zwecke umgestaltet wird.\n\nHafenCity Hamburg. Eine Brachfläche liegt dagegen noch ungenutzt da.",
+      "umgekehrt": {
+        "frage": "Gelände, das früher Militär, Industrie, Bahn oder Hafen diente und für andere Zwecke umgestaltet wird.",
+        "antwort": "Konversionsfläche"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 31"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k086",
+      "frage": "Empty-Nest-Generation",
+      "antwort": "Eltern, deren Kinder ausgezogen sind und denen das große Haus oft zu aufwendig wird.\n\nZiehen teils zurück in die Innenstadt.",
+      "umgekehrt": {
+        "frage": "Eltern, deren Kinder ausgezogen sind und denen das große Haus oft zu aufwendig wird.",
+        "antwort": "Empty-Nest-Generation"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 31"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k087",
+      "frage": "Stadtgründung",
+      "antwort": "Bewusstes Anlegen eines neuen urbanen Siedlungskerns.\n\nHäufung in Mitteleuropa um 1300.",
+      "umgekehrt": {
+        "frage": "Bewusstes Anlegen eines neuen urbanen Siedlungskerns.",
+        "antwort": "Stadtgründung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 14"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k088",
+      "frage": "Stadtentwicklung",
+      "antwort": "Alle Veränderungen einer urbanen Siedlung im Lauf der Zeit: Wachstum, Schrumpfung, Umbau und sozialer Wandel.\n\nUmfasst mehr als nur Wachstum.",
+      "umgekehrt": {
+        "frage": "Alle Veränderungen einer urbanen Siedlung im Lauf der Zeit: Wachstum, Schrumpfung, Umbau und sozialer Wandel.",
+        "antwort": "Stadtentwicklung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 14"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k089",
+      "frage": "lagebedingte Standortfaktoren",
+      "antwort": "Vorteile eines Ortes durch seine natürlichen Eigenschaften, etwa Bucht, fruchtbarer Boden oder Rohstoffe.\n\nFunktionale ergeben sich dagegen aus der Aufgabe im Netz der Orte.",
+      "umgekehrt": {
+        "frage": "Vorteile eines Ortes durch seine natürlichen Eigenschaften, etwa Bucht, fruchtbarer Boden oder Rohstoffe.",
+        "antwort": "lagebedingte Standortfaktoren\n\nauch: topographische Lage"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 14"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k090",
+      "frage": "funktionale Standortfaktoren",
+      "antwort": "Vorteile eines Ortes durch seine Aufgabe im regionalen Netz, etwa als Markt, Verkehrsknoten oder Herrschaftssitz.\n\nLagebedingte ergeben sich dagegen aus der Natur.",
+      "umgekehrt": {
+        "frage": "Vorteile eines Ortes durch seine Aufgabe im regionalen Netz, etwa als Markt, Verkehrsknoten oder Herrschaftssitz.",
+        "antwort": "funktionale Standortfaktoren"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 14"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k091",
+      "frage": "Furt",
+      "antwort": "Flache Stelle, an der man einen Fluss zu Fuß oder mit Wagen queren kann.\n\nAusgangspunkt vieler Städte, z. B. Frankfurt.",
+      "umgekehrt": {
+        "frage": "Flache Stelle, an der man einen Fluss zu Fuß oder mit Wagen queren kann.",
+        "antwort": "Furt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 14"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k092",
+      "frage": "Stadtgrundriss",
+      "antwort": "Darstellung von Straßen, Plätzen und Gebäuden einer urbanen Siedlung von oben.\n\nDer Aufriss zeigt dagegen die Höhen.",
+      "umgekehrt": {
+        "frage": "Darstellung von Straßen, Plätzen und Gebäuden einer urbanen Siedlung von oben.",
+        "antwort": "Stadtgrundriss"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 14"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k093",
+      "frage": "Stadtaufriss",
+      "antwort": "Ansicht einer urbanen Siedlung von der Seite mit Gebäudehöhen und Silhouette.\n\nDer Grundriss zeigt sie dagegen von oben.",
+      "umgekehrt": {
+        "frage": "Ansicht einer urbanen Siedlung von der Seite mit Gebäudehöhen und Silhouette.",
+        "antwort": "Stadtaufriss"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 14"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k094",
+      "frage": "Stadtbauperiode",
+      "antwort": "Epoche mit typischen Bauformen und Planungszielen.\n\nRömerzeit, Mittelalter, frühe Neuzeit, Industrialisierung, Moderne.",
+      "umgekehrt": {
+        "frage": "Epoche mit typischen Bauformen und Planungszielen.",
+        "antwort": "Stadtbauperiode"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 14"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k095",
+      "frage": "Idealgrundriss",
+      "antwort": "Vereinfachtes Muster, das die typischen räumlichen Merkmale einer Bauepoche zeigt.\n\nDient zum Vergleich mit echten Stadtplänen.",
+      "umgekehrt": {
+        "frage": "Vereinfachtes Muster, das die typischen räumlichen Merkmale einer Bauepoche zeigt.",
+        "antwort": "Idealgrundriss"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 14"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k096",
+      "frage": "Blockrandbebauung",
+      "antwort": "Bauweise, bei der Häuser geschlossen entlang der Straßen stehen und einen Innenbereich umschließen.\n\nTypisch für die Gründerzeit. Gegenstück: Zeilenbauweise.",
+      "umgekehrt": {
+        "frage": "Bauweise, bei der Häuser geschlossen entlang der Straßen stehen und einen Innenbereich umschließen.",
+        "antwort": "Blockrandbebauung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 14"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k097",
+      "frage": "Mietskaserne",
+      "antwort": "Dicht belegtes, mehrgeschossiges Wohnhaus der Industrialisierung mit Seitenflügeln, Hinterhäusern und engen Höfen.\n\nBerlin-Kreuzberg.",
+      "umgekehrt": {
+        "frage": "Dicht belegtes, mehrgeschossiges Wohnhaus der Industrialisierung mit Seitenflügeln, Hinterhäusern und engen Höfen.",
+        "antwort": "Mietskaserne"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 14"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k098",
+      "frage": "gründerzeitliche Bebauung",
+      "antwort": "Dichte Stadterweiterungen vor allem aus dem späten 19. Jahrhundert, gebaut für die vielen Zuziehenden der Industrialisierung.\n\nHeute oft saniert und begehrt.",
+      "umgekehrt": {
+        "frage": "Dichte Stadterweiterungen vor allem aus dem späten 19. Jahrhundert, gebaut für die vielen Zuziehenden der Industrialisierung.",
+        "antwort": "gründerzeitliche Bebauung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 25"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k099",
+      "frage": "Werkssiedlung",
+      "antwort": "Wohnungen, die ein Unternehmen im 19. Jahrhundert für seine Beschäftigten nahe der Fabrik baute.\n\nRuhrgebiet.",
+      "umgekehrt": {
+        "frage": "Wohnungen, die ein Unternehmen im 19. Jahrhundert für seine Beschäftigten nahe der Fabrik baute.",
+        "antwort": "Werkssiedlung\n\nauch: Arbeitersiedlung, Zechenkolonie"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 15 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k100",
+      "frage": "Zeilenbauweise",
+      "antwort": "Anordnung der Moderne, bei der lange Häuser parallel und oft quer zur Straße mit Grün dazwischen stehen.\n\nMehr Licht und Luft als beim Blockrand.",
+      "umgekehrt": {
+        "frage": "Anordnung der Moderne, bei der lange Häuser parallel und oft quer zur Straße mit Grün dazwischen stehen.",
+        "antwort": "Zeilenbauweise\n\nauch: Zeilenbau"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 15 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k101",
+      "frage": "Großwohnsiedlung",
+      "antwort": "Einheitlich geplantes Gebiet mit sehr vielen Wohnungen in meist mehrgeschossigen, vorgefertigten Gebäuden.\n\nHamburg-Steilshoop, 1960er- und 1970er-Jahre.",
+      "umgekehrt": {
+        "frage": "Einheitlich geplantes Gebiet mit sehr vielen Wohnungen in meist mehrgeschossigen, vorgefertigten Gebäuden.",
+        "antwort": "Großwohnsiedlung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 30"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k102",
+      "frage": "Forum",
+      "antwort": "Zentraler Platz einer römischen Siedlung am Schnittpunkt der Hauptachsen, Ort für Markt, Politik und Gericht.\n\nIm Mittelalter übernimmt der Marktplatz diese Rolle.",
+      "umgekehrt": {
+        "frage": "Zentraler Platz einer römischen Siedlung am Schnittpunkt der Hauptachsen, Ort für Markt, Politik und Gericht.",
+        "antwort": "Forum"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 15"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k103",
+      "frage": "Bastion",
+      "antwort": "Vorspringendes Bollwerk einer Festungsmauer, von dem aus Angreifer seitlich beschossen werden konnten.\n\nErgibt die Sternform nach Vauban.",
+      "umgekehrt": {
+        "frage": "Vorspringendes Bollwerk einer Festungsmauer, von dem aus Angreifer seitlich beschossen werden konnten.",
+        "antwort": "Bastion"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 15"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k104",
+      "frage": "Wallanlagen",
+      "antwort": "Frühere Befestigung aus Erdaufschüttungen, Gräben und Bollwerken rund um eine Siedlung.\n\nHeute oft grüner Ring, z. B. in Bremen.",
+      "umgekehrt": {
+        "frage": "Frühere Befestigung aus Erdaufschüttungen, Gräben und Bollwerken rund um eine Siedlung.",
+        "antwort": "Wallanlagen"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 23"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k105",
+      "frage": "Altstadt",
+      "antwort": "Historischer Kern einer urbanen Siedlung.\n\nGegenstück: Neustadt.",
+      "umgekehrt": {
+        "frage": "Historischer Kern einer urbanen Siedlung.",
+        "antwort": "Altstadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 23"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k106",
+      "frage": "Neustadt",
+      "antwort": "Planmäßige Erweiterung neben dem historischen Kern.\n\nKann selbst Jahrhunderte alt sein, wie in Bremen.",
+      "umgekehrt": {
+        "frage": "Planmäßige Erweiterung neben dem historischen Kern.",
+        "antwort": "Neustadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 23"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k107",
+      "frage": "Hansestadt",
+      "antwort": "Ort, der historisch zu einem mittelalterlichen Bund norddeutscher Kaufleute und Handelsplätze gehörte.\n\nBremen, Hamburg, Lübeck.",
+      "umgekehrt": {
+        "frage": "Ort, der historisch zu einem mittelalterlichen Bund norddeutscher Kaufleute und Handelsplätze gehörte.",
+        "antwort": "Hansestadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 23"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k108",
+      "frage": "Nachverdichtung",
+      "antwort": "Zusätzlicher Wohnraum innerhalb bestehender Siedlungen durch Aufstocken, Baulücken oder Anbauten.\n\nSpart Fläche am Rand, kann aber Kaltluftbahnen verbauen.",
+      "umgekehrt": {
+        "frage": "Zusätzlicher Wohnraum innerhalb bestehender Siedlungen durch Aufstocken, Baulücken oder Anbauten.",
+        "antwort": "Nachverdichtung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 42"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k109",
+      "frage": "Rückbau",
+      "antwort": "Geplanter Abriss von Gebäuden oder Gebäudeteilen, um dauerhaften Leerstand zu verringern.\n\nPlattenbauten in Ostdeutschland.",
+      "umgekehrt": {
+        "frage": "Geplanter Abriss von Gebäuden oder Gebäudeteilen, um dauerhaften Leerstand zu verringern.",
+        "antwort": "Rückbau"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 30"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k110",
+      "frage": "Sanierung",
+      "antwort": "Verbesserung alter Gebäude oder ganzer Quartiere, damit sie heutigen Ansprüchen genügen.\n\nVerändert nur den Bau. Kommt sozialer Wandel hinzu, ist es Gentrifizierung.",
+      "umgekehrt": {
+        "frage": "Verbesserung alter Gebäude oder ganzer Quartiere, damit sie heutigen Ansprüchen genügen.",
+        "antwort": "Sanierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 25"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k111",
+      "frage": "Entkernung",
+      "antwort": "Abriss von Hinterhäusern und Anbauten im Inneren eines Baublocks, um Licht und Freiflächen zu schaffen.\n\nBerlin-Kreuzberg.",
+      "umgekehrt": {
+        "frage": "Abriss von Hinterhäusern und Anbauten im Inneren eines Baublocks, um Licht und Freiflächen zu schaffen.",
+        "antwort": "Entkernung\n\nauch: Blockentkernung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 25"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k112",
+      "frage": "Altlasten",
+      "antwort": "Schadstoffe im Boden aus früherer gewerblicher oder militärischer Nutzung.\n\nVerteuern die Nutzung alter Industriegelände.",
+      "umgekehrt": {
+        "frage": "Schadstoffe im Boden aus früherer gewerblicher oder militärischer Nutzung.",
+        "antwort": "Altlasten"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 25"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k113",
+      "frage": "Revitalisierung",
+      "antwort": "Gezielte Wiederbelebung eines Quartiers durch neue Nutzungen, bessere Erreichbarkeit und attraktive öffentliche Räume.\n\nBahntrasse in Chicago als Fuß- und Radweg.",
+      "umgekehrt": {
+        "frage": "Gezielte Wiederbelebung eines Quartiers durch neue Nutzungen, bessere Erreichbarkeit und attraktive öffentliche Räume.",
+        "antwort": "Revitalisierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek22-stadtentwicklung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 32"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k114",
+      "frage": "römische Stadt",
+      "antwort": "Historischer Siedlungstyp mit rechtwinkligem Raster, zwei Hauptachsen, Forum, Tempel, Thermen und Mauer.\n\nTrier, Köln.",
+      "umgekehrt": {
+        "frage": "Historischer Siedlungstyp mit rechtwinkligem Raster, zwei Hauptachsen, Forum, Tempel, Thermen und Mauer.",
+        "antwort": "römische Stadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 15"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k115",
+      "frage": "mittelalterliche Stadt",
+      "antwort": "Historischer Siedlungstyp mit dichtem Kern, gewundenen Gassen, Markt, Kirche und Mauer.\n\n8. bis 15. Jahrhundert, z. B. Münster.",
+      "umgekehrt": {
+        "frage": "Historischer Siedlungstyp mit dichtem Kern, gewundenen Gassen, Markt, Kirche und Mauer.",
+        "antwort": "mittelalterliche Stadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 15"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k116",
+      "frage": "frühneuzeitliche Residenzstadt",
+      "antwort": "Historischer Siedlungstyp, dessen Straßen auf das Schloss eines Fürsten ausgerichtet sind, oft mit geometrischen Gärten und Festung.\n\nMannheim, Karlsruhe.",
+      "umgekehrt": {
+        "frage": "Historischer Siedlungstyp, dessen Straßen auf das Schloss eines Fürsten ausgerichtet sind, oft mit geometrischen Gärten und Festung.",
+        "antwort": "frühneuzeitliche Residenzstadt\n\nauch: barocke Planstadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 15"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k117",
+      "frage": "Stadt der Industrialisierung",
+      "antwort": "Siedlungstyp des 19. Jahrhunderts mit Bahnhof, Fabriken, Mietskasernen und getrennten Villenvierteln.\n\nSchnelles Wachstum durch Zuzug vom Land.",
+      "umgekehrt": {
+        "frage": "Siedlungstyp des 19. Jahrhunderts mit Bahnhof, Fabriken, Mietskasernen und getrennten Villenvierteln.",
+        "antwort": "Stadt der Industrialisierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 15"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k118",
+      "frage": "Stadt der Moderne",
+      "antwort": "Siedlungstyp des 20. Jahrhunderts mit getrennten Bereichen für Wohnen, Arbeiten und Einkaufen, Großsiedlungen und breiten Straßen.\n\nGeprägt durch das Auto.",
+      "umgekehrt": {
+        "frage": "Siedlungstyp des 20. Jahrhunderts mit getrennten Bereichen für Wohnen, Arbeiten und Einkaufen, Großsiedlungen und breiten Straßen.",
+        "antwort": "Stadt der Moderne"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 15"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k119",
+      "frage": "Gliederungsmodell der deutschen Stadt",
+      "antwort": "Schema, das von innen nach außen Marktkern, frühere Befestigung, Bahn- und Industriegürtel, Wohngebiete und Gewerbe an der Umgehungsstraße zeigt.\n\nZeigt, wie Bauepochen nebeneinander fortbestehen.",
+      "umgekehrt": {
+        "frage": "Schema, das von innen nach außen Marktkern, frühere Befestigung, Bahn- und Industriegürtel, Wohngebiete und Gewerbe an der Umgehungsstraße zeigt.",
+        "antwort": "Gliederungsmodell der deutschen Stadt\n\nauch: Entstehungs- und Gliederungsmodell"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 16"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k120",
+      "frage": "Verwestlichung",
+      "antwort": "Übernahme europäischer und nordamerikanischer Bauformen, Techniken und Lebensweisen in anderen Kulturräumen.\n\nAuch ohne Kolonialherrschaft möglich, anders als koloniale Überformung.",
+      "umgekehrt": {
+        "frage": "Übernahme europäischer und nordamerikanischer Bauformen, Techniken und Lebensweisen in anderen Kulturräumen.",
+        "antwort": "Verwestlichung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 17"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k121",
+      "frage": "koloniale Überformung",
+      "antwort": "Umgestaltung vorhandener Städte durch fremde Herrscher, die neue Viertel für Verwaltung, Handel und Militär bauen.\n\nNeustadt von Marrakech.",
+      "umgekehrt": {
+        "frage": "Umgestaltung vorhandener Städte durch fremde Herrscher, die neue Viertel für Verwaltung, Handel und Militär bauen.",
+        "antwort": "koloniale Überformung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 17"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k122",
+      "frage": "islamisch-orientalische Stadt",
+      "antwort": "Siedlungstyp Nordafrikas und Vorderasiens mit ummauertem Kern, Hauptmoschee, Basar und Wohnquartieren mit Sackgassen.\n\nMarrakech. Später kam oft eine moderne Neustadt dazu.",
+      "umgekehrt": {
+        "frage": "Siedlungstyp Nordafrikas und Vorderasiens mit ummauertem Kern, Hauptmoschee, Basar und Wohnquartieren mit Sackgassen.",
+        "antwort": "islamisch-orientalische Stadt\n\nauch: orientalische Stadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 17"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k123",
+      "frage": "Rentenkapitalismus",
+      "antwort": "Wirtschaftsweise, bei der reiche Eigentümer Land oder Werkstätten verpachten und Erträge abschöpfen, ohne viel zu investieren.\n\nHistorisches Erklärungsmodell für den Orient.",
+      "umgekehrt": {
+        "frage": "Wirtschaftsweise, bei der reiche Eigentümer Land oder Werkstätten verpachten und Erträge abschöpfen, ohne viel zu investieren.",
+        "antwort": "Rentenkapitalismus"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 17"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k124",
+      "frage": "Medina",
+      "antwort": "Historischer, oft ummauerter Kern einer nordafrikanischen oder orientalischen Siedlung.\n\nMarrakech.",
+      "umgekehrt": {
+        "frage": "Historischer, oft ummauerter Kern einer nordafrikanischen oder orientalischen Siedlung.",
+        "antwort": "Medina"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 17"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k125",
+      "frage": "Basar",
+      "antwort": "Marktbereich aus überdachten oder engen Laden- und Handwerksgassen nahe der Hauptmoschee.\n\nTraditionelles Gegenstück zur City.",
+      "umgekehrt": {
+        "frage": "Marktbereich aus überdachten oder engen Laden- und Handwerksgassen nahe der Hauptmoschee.",
+        "antwort": "Basar\n\nauch: Souk"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 17"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k126",
+      "frage": "Hauptmoschee",
+      "antwort": "Religiöser Mittelpunkt für die gesamte islamisch-orientalische Stadt.\n\nQuartiersmoscheen dienen nur einem Viertel.",
+      "umgekehrt": {
+        "frage": "Religiöser Mittelpunkt für die gesamte islamisch-orientalische Stadt.",
+        "antwort": "Hauptmoschee\n\nauch: Freitagsmoschee"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 17"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k127",
+      "frage": "Quartiersmoschee",
+      "antwort": "Kleines Gebetshaus für die Bewohner eines einzelnen Viertels.\n\nDie Hauptmoschee ist für die ganze Stadt da.",
+      "umgekehrt": {
+        "frage": "Kleines Gebetshaus für die Bewohner eines einzelnen Viertels.",
+        "antwort": "Quartiersmoschee"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 17"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k128",
+      "frage": "Innenhofhaus",
+      "antwort": "Meist niedriges Gebäude mit Flachdach, dessen Zimmer sich um eine geschützte Freifläche in der Mitte gruppieren und das zur Straße fast geschlossen ist.\n\nTypisch für den Orient. In Lateinamerika: Patiohaus.",
+      "umgekehrt": {
+        "frage": "Meist niedriges Gebäude mit Flachdach, dessen Zimmer sich um eine geschützte Freifläche in der Mitte gruppieren und das zur Straße fast geschlossen ist.",
+        "antwort": "Innenhofhaus"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 17"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k129",
+      "frage": "Sackgasse",
+      "antwort": "Weg ohne Durchgang, der im Wohnquartier endet.\n\nSchützt im Orient die Privatsphäre, in modernen Siedlungen vor Verkehr.",
+      "umgekehrt": {
+        "frage": "Weg ohne Durchgang, der im Wohnquartier endet.",
+        "antwort": "Sackgasse"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 17"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k130",
+      "frage": "Zitadelle",
+      "antwort": "Eigenständig befestigte militärische Anlage in oder an einer Stadt.\n\nSitz des Herrschers in orientalischen Städten.",
+      "umgekehrt": {
+        "frage": "Eigenständig befestigte militärische Anlage in oder an einer Stadt.",
+        "antwort": "Zitadelle\n\nauch: Kasbah"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 17"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k131",
+      "frage": "duale Struktur",
+      "antwort": "Nebeneinander einer traditionellen Altstadt und einer modernen Neustadt.\n\nHaben beide ein eigenes Zentrum, ist die Stadt zweipolig.",
+      "umgekehrt": {
+        "frage": "Nebeneinander einer traditionellen Altstadt und einer modernen Neustadt.",
+        "antwort": "duale Struktur"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 17"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k132",
+      "frage": "zweipolige Stadt",
+      "antwort": "Siedlung, in der traditioneller und moderner Teil jeweils ein eigenes Zentrum haben, etwa Basar und Geschäftsviertel.\n\nMarrakech.",
+      "umgekehrt": {
+        "frage": "Siedlung, in der traditioneller und moderner Teil jeweils ein eigenes Zentrum haben, etwa Basar und Geschäftsviertel.",
+        "antwort": "zweipolige Stadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 17"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k133",
+      "frage": "City",
+      "antwort": "Zentraler Geschäftskern mit Einzelhandel, Büros und Diensten, sehr hohen Bodenpreisen und wenigen Bewohnern.\n\nDie Innenstadt ist größer und umfasst auch Wohnviertel.",
+      "umgekehrt": {
+        "frage": "Zentraler Geschäftskern mit Einzelhandel, Büros und Diensten, sehr hohen Bodenpreisen und wenigen Bewohnern.",
+        "antwort": "City\n\nauch: Central Business District (CBD), Hauptgeschäftszentrum"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 24"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k134",
+      "frage": "Kolonialstadt",
+      "antwort": "Von einer fremden Macht in Übersee gegründete oder umgebaute Siedlung zur Kontrolle und wirtschaftlichen Ausbeutung des Landes.\n\nLima.",
+      "umgekehrt": {
+        "frage": "Von einer fremden Macht in Übersee gegründete oder umgebaute Siedlung zur Kontrolle und wirtschaftlichen Ausbeutung des Landes.",
+        "antwort": "Kolonialstadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 19"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k135",
+      "frage": "Hafenstadt",
+      "antwort": "Siedlung an Küste oder Fluss, die vor allem vom Schiffsverkehr und Warenumschlag lebt.\n\nCallao bei Lima.",
+      "umgekehrt": {
+        "frage": "Siedlung an Küste oder Fluss, die vor allem vom Schiffsverkehr und Warenumschlag lebt.",
+        "antwort": "Hafenstadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 19"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k136",
+      "frage": "Ackerbürgerstadt",
+      "antwort": "Siedlung, deren Bewohner häufig selbst Felder im Umland bewirtschaften.\n\nIn Europa und im kolonialen Lateinamerika.",
+      "umgekehrt": {
+        "frage": "Siedlung, deren Bewohner häufig selbst Felder im Umland bewirtschaften.",
+        "antwort": "Ackerbürgerstadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 19"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k137",
+      "frage": "Schachbrettgrundriss",
+      "antwort": "Straßennetz aus sich rechtwinklig kreuzenden Straßen mit regelmäßigen Häuserblöcken.\n\nSpanische Kolonialstadt, San Francisco, Mannheim.",
+      "umgekehrt": {
+        "frage": "Straßennetz aus sich rechtwinklig kreuzenden Straßen mit regelmäßigen Häuserblöcken.",
+        "antwort": "Schachbrettgrundriss\n\nauch: Schachbrettmuster, Gridiron Pattern"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 19"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k138",
+      "frage": "Cuadras",
+      "antwort": "Spanische Bezeichnung für die gleichseitigen Häuserblöcke der Kolonialzeit in Lateinamerika.\n\nTeile des Schachbrettgrundrisses.",
+      "umgekehrt": {
+        "frage": "Spanische Bezeichnung für die gleichseitigen Häuserblöcke der Kolonialzeit in Lateinamerika.",
+        "antwort": "Cuadras\n\nauch: im Buch: Quadras"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 19"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k139",
+      "frage": "Plaza Mayor",
+      "antwort": "Zentraler Hauptplatz spanischer Kolonialgründungen mit Kathedrale, Rathaus und Häusern der Oberschicht.\n\nLima.",
+      "umgekehrt": {
+        "frage": "Zentraler Hauptplatz spanischer Kolonialgründungen mit Kathedrale, Rathaus und Häusern der Oberschicht.",
+        "antwort": "Plaza Mayor"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 19"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k140",
+      "frage": "Patiohaus",
+      "antwort": "Lateinamerikanischer, meist eingeschossiger Wohnbau spanischen Ursprungs, der einen Innenhof umschließt.\n\nIm Orient: Innenhofhaus.",
+      "umgekehrt": {
+        "frage": "Lateinamerikanischer, meist eingeschossiger Wohnbau spanischen Ursprungs, der einen Innenhof umschließt.",
+        "antwort": "Patiohaus"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 19"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k141",
+      "frage": "Kern-Rand-Gefälle",
+      "antwort": "Abnahme von Wohnqualität und sozialem Status mit wachsender Entfernung von der Mitte.\n\nGalt in der Kolonialstadt, heute nur noch teilweise.",
+      "umgekehrt": {
+        "frage": "Abnahme von Wohnqualität und sozialem Status mit wachsender Entfernung von der Mitte.",
+        "antwort": "Kern-Rand-Gefälle\n\nauch: Zentrum-Peripherie-Gefälle in der Stadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 19"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k142",
+      "frage": "Marginalviertel",
+      "antwort": "Städtisches Armutsgebiet mit schlechter Versorgung und benachteiligter Bevölkerung.\n\nBetont die Benachteiligung. Informelle Siedlung betont die fehlende Genehmigung.",
+      "umgekehrt": {
+        "frage": "Städtisches Armutsgebiet mit schlechter Versorgung und benachteiligter Bevölkerung.",
+        "antwort": "Marginalviertel"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 19"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k143",
+      "frage": "Konsolidierung",
+      "antwort": "Schrittweise Verbesserung einer anfangs einfachen Hüttensiedlung durch feste Häuser, Strom, Wasser und Straßen.\n\nFrühere Favela wird zum normalen Stadtviertel.",
+      "umgekehrt": {
+        "frage": "Schrittweise Verbesserung einer anfangs einfachen Hüttensiedlung durch feste Häuser, Strom, Wasser und Straßen.",
+        "antwort": "Konsolidierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 19"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k144",
+      "frage": "Barrio cerrado",
+      "antwort": "Spanische Bezeichnung für eine bewachte, abgeschlossene Wohnanlage.\n\nIn Brasilien: Condomínio fechado.",
+      "umgekehrt": {
+        "frage": "Spanische Bezeichnung für eine bewachte, abgeschlossene Wohnanlage.",
+        "antwort": "Barrio cerrado"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 19"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k145",
+      "frage": "Condomínio fechado",
+      "antwort": "Portugiesische Bezeichnung für eine bewachte, abgeschlossene Wohnanlage in Brasilien.\n\nIm spanischen Lateinamerika: Barrio cerrado.",
+      "umgekehrt": {
+        "frage": "Portugiesische Bezeichnung für eine bewachte, abgeschlossene Wohnanlage in Brasilien.",
+        "antwort": "Condomínio fechado"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 19"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k146",
+      "frage": "Degradierung",
+      "antwort": "Baulicher, sozialer oder wirtschaftlicher Abstieg eines Viertels.\n\nBeim Boden heißt der Verlust an Fruchtbarkeit Bodendegradation. Gegenrichtung: Gentrifizierung.",
+      "umgekehrt": {
+        "frage": "Baulicher, sozialer oder wirtschaftlicher Abstieg eines Viertels.",
+        "antwort": "Degradierung\n\nauch: Abwertung, Filtering-down"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 19"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k147",
+      "frage": "lateinamerikanische Stadt",
+      "antwort": "Siedlungstyp, der sich in vier Phasen von der Kolonialgründung rund um die Plaza zum Mosaik abgeschotteter Inseln entwickelte.\n\nKompakt, sektoral, polarisiert, fragmentiert.",
+      "umgekehrt": {
+        "frage": "Siedlungstyp, der sich in vier Phasen von der Kolonialgründung rund um die Plaza zum Mosaik abgeschotteter Inseln entwickelte.",
+        "antwort": "lateinamerikanische Stadt\n\nauch: Entwicklungsmodell der lateinamerikanischen Stadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 20"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k148",
+      "frage": "kompakte Stadt",
+      "antwort": "Erste Phase der lateinamerikanischen Entwicklung (Kolonialzeit): klein und dicht, Oberschicht an der Plaza, Arme am Rand.\n\nEtwa 1550 bis 1820.",
+      "umgekehrt": {
+        "frage": "Erste Phase der lateinamerikanischen Entwicklung (Kolonialzeit): klein und dicht, Oberschicht an der Plaza, Arme am Rand.",
+        "antwort": "kompakte Stadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 20"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k149",
+      "frage": "sektorale Stadt",
+      "antwort": "Zweite Phase der lateinamerikanischen Entwicklung (um 1920): Oberschicht und Industrie wachsen keilförmig entlang von Ausfallstraßen und Bahnen.\n\nFolge: Der einfache Abfall vom Zentrum zum Rand löst sich auf.",
+      "umgekehrt": {
+        "frage": "Zweite Phase der lateinamerikanischen Entwicklung (um 1920): Oberschicht und Industrie wachsen keilförmig entlang von Ausfallstraßen und Bahnen.",
+        "antwort": "sektorale Stadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 20"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k150",
+      "frage": "polarisierte Stadt",
+      "antwort": "Dritte Phase der lateinamerikanischen Entwicklung (um 1970): scharfer Gegensatz zwischen reichen Vierteln und informellen Siedlungen am Rand.\n\nLandflucht und Investitionsmangel im Zentrum.",
+      "umgekehrt": {
+        "frage": "Dritte Phase der lateinamerikanischen Entwicklung (um 1970): scharfer Gegensatz zwischen reichen Vierteln und informellen Siedlungen am Rand.",
+        "antwort": "polarisierte Stadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 20"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k151",
+      "frage": "fragmentierte Stadt",
+      "antwort": "Vierte Phase der lateinamerikanischen Entwicklung (um 2000): Gated Communities, Malls und Armutsviertel liegen mosaikartig nebeneinander.\n\nSão Paulo.",
+      "umgekehrt": {
+        "frage": "Vierte Phase der lateinamerikanischen Entwicklung (um 2000): Gated Communities, Malls und Armutsviertel liegen mosaikartig nebeneinander.",
+        "antwort": "fragmentierte Stadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 20"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k152",
+      "frage": "nordamerikanische Stadt",
+      "antwort": "Siedlungstyp mit Hochhauskern, Straßenraster, Übergangszone und weit ausgedehnten Vororten mit Edge Cities.\n\nGeprägt durch Auto und Freeway.",
+      "umgekehrt": {
+        "frage": "Siedlungstyp mit Hochhauskern, Straßenraster, Übergangszone und weit ausgedehnten Vororten mit Edge Cities.",
+        "antwort": "nordamerikanische Stadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 21"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k153",
+      "frage": "Schwarzplan",
+      "antwort": "Vereinfachte Karte, in der nur Gebäude dunkel und alle freien Flächen hell dargestellt sind.\n\nZeigt Baublöcke und Dichte auf einen Blick.",
+      "umgekehrt": {
+        "frage": "Vereinfachte Karte, in der nur Gebäude dunkel und alle freien Flächen hell dargestellt sind.",
+        "antwort": "Schwarzplan\n\nauch: Figure-Ground-Plan"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 21"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k154",
+      "frage": "Downtown",
+      "antwort": "Zentraler Innenstadtbereich in Nordamerika mit Hochhäusern.\n\nIhr am stärksten genutzter Kern ist der CBD.",
+      "umgekehrt": {
+        "frage": "Zentraler Innenstadtbereich in Nordamerika mit Hochhäusern.",
+        "antwort": "Downtown"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 21"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k155",
+      "frage": "Urban Sprawl",
+      "antwort": "Flächenhafte, oft zersplitterte Ausdehnung locker bebauter Gebiete ins Umland.\n\nBeschreibt die Form. Suburbanisierung beschreibt den Vorgang der Verlagerung.",
+      "umgekehrt": {
+        "frage": "Flächenhafte, oft zersplitterte Ausdehnung locker bebauter Gebiete ins Umland.",
+        "antwort": "Urban Sprawl\n\nauch: Zersiedelung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 21"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k156",
+      "frage": "Schlafstadt",
+      "antwort": "Vorort, in dem fast nur gewohnt wird, weil die meisten Erwerbstätigen anderswo arbeiten.\n\nGegenstück: Edge City mit vielen Arbeitsplätzen.",
+      "umgekehrt": {
+        "frage": "Vorort, in dem fast nur gewohnt wird, weil die meisten Erwerbstätigen anderswo arbeiten.",
+        "antwort": "Schlafstadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 21"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k157",
+      "frage": "Commercial Strip",
+      "antwort": "Band aus Läden, Tankstellen und Schnellrestaurants entlang einer amerikanischen Ausfallstraße.\n\nEine Shopping Mall ist dagegen ein geschlossener Komplex.",
+      "umgekehrt": {
+        "frage": "Band aus Läden, Tankstellen und Schnellrestaurants entlang einer amerikanischen Ausfallstraße.",
+        "antwort": "Commercial Strip"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 21"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k158",
+      "frage": "Edge City",
+      "antwort": "Eigenständiges Arbeits- und Geschäftszentrum am Stadtrand mit oft mehr Arbeitsplätzen als Einwohnern.\n\nMacht der Downtown Konkurrenz.",
+      "umgekehrt": {
+        "frage": "Eigenständiges Arbeits- und Geschäftszentrum am Stadtrand mit oft mehr Arbeitsplätzen als Einwohnern.",
+        "antwort": "Edge City"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 21"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k159",
+      "frage": "Hightech-Korridor",
+      "antwort": "Band von Forschungseinrichtungen und innovativen Firmen entlang einer Verkehrsachse.\n\nEin Cluster ist über Vernetzung bestimmt und nicht über die Lage an der Straße.",
+      "umgekehrt": {
+        "frage": "Band von Forschungseinrichtungen und innovativen Firmen entlang einer Verkehrsachse.",
+        "antwort": "Hightech-Korridor"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 21"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k160",
+      "frage": "Dichtegradient",
+      "antwort": "Verlauf der Zahl der Einwohner je Fläche vom Zentrum bis zum Rand.\n\nNeue Gipfel außen weisen auf Edge Cities hin.",
+      "umgekehrt": {
+        "frage": "Verlauf der Zahl der Einwohner je Fläche vom Zentrum bis zum Rand.",
+        "antwort": "Dichtegradient"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 21"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k161",
+      "frage": "Übergangszone",
+      "antwort": "Ring um den CBD nordamerikanischer Städte mit Verfall, Armut und daneben sanierten Bereichen.\n\nDort setzt häufig Gentrifizierung ein.",
+      "umgekehrt": {
+        "frage": "Ring um den CBD nordamerikanischer Städte mit Verfall, Armut und daneben sanierten Bereichen.",
+        "antwort": "Übergangszone\n\nauch: Zone in Transition"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek23-stadtmodelle"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 22"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k162",
+      "frage": "Innenstadt",
+      "antwort": "Zentraler Teil eines größeren Ortes, der neben dem Geschäftskern auch Wohnviertel umfasst.\n\nDie City ist nur der Geschäftskern darin.",
+      "umgekehrt": {
+        "frage": "Zentraler Teil eines größeren Ortes, der neben dem Geschäftskern auch Wohnviertel umfasst.",
+        "antwort": "Innenstadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek24-segregation-gentrifizierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 24"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k163",
+      "frage": "Angebotsbreite",
+      "antwort": "Vielfalt verschiedener Warengruppen in einem Geschäft oder Zentrum.\n\nKaufhaus. Die Auswahl innerhalb einer Gruppe heißt Angebotstiefe.",
+      "umgekehrt": {
+        "frage": "Vielfalt verschiedener Warengruppen in einem Geschäft oder Zentrum.",
+        "antwort": "Angebotsbreite\n\nauch: Sortimentsbreite"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek24-segregation-gentrifizierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 24"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k164",
+      "frage": "Angebotstiefe",
+      "antwort": "Auswahl an verschiedenen Ausführungen innerhalb einer einzigen Warengruppe.\n\nSchuhfachgeschäft. Die Vielfalt der Gruppen heißt Angebotsbreite.",
+      "umgekehrt": {
+        "frage": "Auswahl an verschiedenen Ausführungen innerhalb einer einzigen Warengruppe.",
+        "antwort": "Angebotstiefe\n\nauch: Sortimentstiefe"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek24-segregation-gentrifizierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 24"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k165",
+      "frage": "Passantenfrequenz",
+      "antwort": "Zahl der Fußgänger, die an einer Zählstelle je Stunde vorbeikommen.\n\nKaufingerstraße München über 11 000. Sagt nichts über den Umsatz.",
+      "umgekehrt": {
+        "frage": "Zahl der Fußgänger, die an einer Zählstelle je Stunde vorbeikommen.",
+        "antwort": "Passantenfrequenz"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek24-segregation-gentrifizierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 24"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k166",
+      "frage": "Standortgemeinschaft",
+      "antwort": "Benachbarte Ansiedlung mehrerer Betriebe, weil alle von denselben Kundenströmen und dem Ruf der Lage profitieren.\n\nKonkurrenzanziehung gilt speziell für gleichartige Läden.",
+      "umgekehrt": {
+        "frage": "Benachbarte Ansiedlung mehrerer Betriebe, weil alle von denselben Kundenströmen und dem Ruf der Lage profitieren.",
+        "antwort": "Standortgemeinschaft"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek24-segregation-gentrifizierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 24"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k167",
+      "frage": "Funktionsentmischung",
+      "antwort": "Räumliche Aufteilung von Wohnen, Arbeiten und Versorgung auf verschiedene Gebiete.\n\nFolge: mehr Verkehr. Gegenteil: Funktionsmischung.",
+      "umgekehrt": {
+        "frage": "Räumliche Aufteilung von Wohnen, Arbeiten und Versorgung auf verschiedene Gebiete.",
+        "antwort": "Funktionsentmischung\n\nauch: Funktionstrennung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek24-segregation-gentrifizierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 24"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k168",
+      "frage": "sozialräumliche Differenzierung",
+      "antwort": "Herausbildung von Stadtvierteln, die sich in Bebauung, Ausstattung und Bewohnern unterscheiden.\n\nOberbegriff. Segregation betrifft nur die Verteilung der Gruppen.",
+      "umgekehrt": {
+        "frage": "Herausbildung von Stadtvierteln, die sich in Bebauung, Ausstattung und Bewohnern unterscheiden.",
+        "antwort": "sozialräumliche Differenzierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek24-segregation-gentrifizierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 26"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k169",
+      "frage": "Segregation",
+      "antwort": "Ungleiche Verteilung von Bevölkerungsgruppen auf die Viertel einer Stadt.\n\nNach sozialen, demographischen oder ethnischen Merkmalen.",
+      "umgekehrt": {
+        "frage": "Ungleiche Verteilung von Bevölkerungsgruppen auf die Viertel einer Stadt.",
+        "antwort": "Segregation"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek24-segregation-gentrifizierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 26"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k170",
+      "frage": "soziale Segregation",
+      "antwort": "Räumliche Trennung von Bewohnern nach Einkommen, Bildung oder Beruf.\n\nArme konzentrieren sich, wo Mieten niedrig sind.",
+      "umgekehrt": {
+        "frage": "Räumliche Trennung von Bewohnern nach Einkommen, Bildung oder Beruf.",
+        "antwort": "soziale Segregation"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek24-segregation-gentrifizierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 26"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k171",
+      "frage": "demographische Segregation",
+      "antwort": "Räumliche Trennung von Bewohnern nach Alter und Haushaltsform.\n\nJunge Familien am Stadtrand, Singles in der Innenstadt.",
+      "umgekehrt": {
+        "frage": "Räumliche Trennung von Bewohnern nach Alter und Haushaltsform.",
+        "antwort": "demographische Segregation"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek24-segregation-gentrifizierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 26"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k172",
+      "frage": "ethnische Segregation",
+      "antwort": "Räumliche Trennung von Bewohnern nach Herkunft, Sprache oder Religion.\n\nChicago. Ursachen: Netzwerke, aber auch Diskriminierung.",
+      "umgekehrt": {
+        "frage": "Räumliche Trennung von Bewohnern nach Herkunft, Sprache oder Religion.",
+        "antwort": "ethnische Segregation"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek24-segregation-gentrifizierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 26"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k173",
+      "frage": "Ghetto",
+      "antwort": "Durch Ausgrenzung und Zwang entstandenes Wohnviertel einer benachteiligten Minderheit.\n\nEine bloße Häufung einer ethnischen Gruppe genügt nicht.",
+      "umgekehrt": {
+        "frage": "Durch Ausgrenzung und Zwang entstandenes Wohnviertel einer benachteiligten Minderheit.",
+        "antwort": "Ghetto"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek24-segregation-gentrifizierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 21"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k174",
+      "frage": "informelle Siedlung",
+      "antwort": "Wohngebiet, das außerhalb regulärer Planung oder ohne Eigentumsrechte am Boden entstanden ist.\n\nMuss nicht arm bleiben. Marginalviertel betont die Benachteiligung.",
+      "umgekehrt": {
+        "frage": "Wohngebiet, das außerhalb regulärer Planung oder ohne Eigentumsrechte am Boden entstanden ist.",
+        "antwort": "informelle Siedlung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek24-segregation-gentrifizierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 27"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k175",
+      "frage": "Gated Community",
+      "antwort": "Wohngebiet mit Zaun, Wachdienst und Zugangskontrolle, oft mit eigenen Freizeiteinrichtungen.\n\nSão Paulo, Potsdam. Verstärkt die Fragmentierung.",
+      "umgekehrt": {
+        "frage": "Wohngebiet mit Zaun, Wachdienst und Zugangskontrolle, oft mit eigenen Freizeiteinrichtungen.",
+        "antwort": "Gated Community"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek24-segregation-gentrifizierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 27"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k176",
+      "frage": "Gentrifizierung",
+      "antwort": "Bauliche und soziale Aufwertung eines Viertels, bei der Einkommensstärkere zuziehen und bisherige Bewohner oft weichen müssen.\n\nHamburg-Schanzenviertel. Sanierung allein genügt nicht.",
+      "umgekehrt": {
+        "frage": "Bauliche und soziale Aufwertung eines Viertels, bei der Einkommensstärkere zuziehen und bisherige Bewohner oft weichen müssen.",
+        "antwort": "Gentrifizierung\n\nauch: Gentrification"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek24-segregation-gentrifizierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 28"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k177",
+      "frage": "Pioniere",
+      "antwort": "Erste Zuziehende in ein günstiges Altbauviertel, etwa Studierende und Kunstschaffende, die es durch Kultur und Eigenarbeit beleben.\n\nIhnen folgen die Gentrifier.",
+      "umgekehrt": {
+        "frage": "Erste Zuziehende in ein günstiges Altbauviertel, etwa Studierende und Kunstschaffende, die es durch Kultur und Eigenarbeit beleben.",
+        "antwort": "Pioniere"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek24-segregation-gentrifizierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 28"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k178",
+      "frage": "Gentrifier",
+      "antwort": "Einkommensstärkere Zuziehende, die nach den ersten Kreativen in ein aufgewertetes Viertel kommen und höhere Mieten zahlen.\n\nSpäter können sie selbst von Supergentrifiern verdrängt werden.",
+      "umgekehrt": {
+        "frage": "Einkommensstärkere Zuziehende, die nach den ersten Kreativen in ein aufgewertetes Viertel kommen und höhere Mieten zahlen.",
+        "antwort": "Gentrifier"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek24-segregation-gentrifizierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 28"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k179",
+      "frage": "Supergentrifier",
+      "antwort": "Sehr vermögende Haushalte, die in ein bereits aufgewertetes Viertel ziehen und dort auch die obere Mittelschicht ablösen.\n\nLetzte Phasen im Modell.",
+      "umgekehrt": {
+        "frage": "Sehr vermögende Haushalte, die in ein bereits aufgewertetes Viertel ziehen und dort auch die obere Mittelschicht ablösen.",
+        "antwort": "Supergentrifier"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek24-segregation-gentrifizierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 28"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k180",
+      "frage": "Supergentrifizierung",
+      "antwort": "Nochmalige Aufwertung eines schon teuren Viertels durch Luxusmodernisierung und Zuzug sehr Reicher.\n\nDie erste Aufwertung heißt nur Gentrifizierung.",
+      "umgekehrt": {
+        "frage": "Nochmalige Aufwertung eines schon teuren Viertels durch Luxusmodernisierung und Zuzug sehr Reicher.",
+        "antwort": "Supergentrifizierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek24-segregation-gentrifizierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 28"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k181",
+      "frage": "Verdrängung",
+      "antwort": "Erzwungener Fortzug bisheriger Bewohner, weil Mieten steigen oder ihnen gekündigt wird.\n\nAuch indirekt, wenn Ärmere keine Wohnung mehr finden.",
+      "umgekehrt": {
+        "frage": "Erzwungener Fortzug bisheriger Bewohner, weil Mieten steigen oder ihnen gekündigt wird.",
+        "antwort": "Verdrängung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek24-segregation-gentrifizierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 28"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k182",
+      "frage": "Phasenmodell der Gentrifizierung",
+      "antwort": "Sechsstufige Darstellung, wie sich in einem Viertel die Anteile von Pionieren und immer reicheren Gruppen verschieben.\n\nGrenze: Phasen können ausbleiben oder sich überlappen.",
+      "umgekehrt": {
+        "frage": "Sechsstufige Darstellung, wie sich in einem Viertel die Anteile von Pionieren und immer reicheren Gruppen verschieben.",
+        "antwort": "Phasenmodell der Gentrifizierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek24-segregation-gentrifizierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 28"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k183",
+      "frage": "Gentrifizierungs-Karawane",
+      "antwort": "Weiterwandern verdrängter Pioniere in das nächste günstige Viertel, wo die Aufwertung von vorn beginnt.\n\nDer Vorgang verlagert sich räumlich.",
+      "umgekehrt": {
+        "frage": "Weiterwandern verdrängter Pioniere in das nächste günstige Viertel, wo die Aufwertung von vorn beginnt.",
+        "antwort": "Gentrifizierungs-Karawane"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek24-segregation-gentrifizierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 29"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k184",
+      "frage": "Luxussanierung",
+      "antwort": "Sehr aufwendige Modernisierung von Altbauten, nach der die Wohnungen nur für Wohlhabende bezahlbar sind.\n\nTreibt die späten Phasen der Gentrifizierung an.",
+      "umgekehrt": {
+        "frage": "Sehr aufwendige Modernisierung von Altbauten, nach der die Wohnungen nur für Wohlhabende bezahlbar sind.",
+        "antwort": "Luxussanierung\n\nauch: Luxusmodernisierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek24-segregation-gentrifizierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 28 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k185",
+      "frage": "Armutsquote",
+      "antwort": "Anteil der Menschen oder Haushalte, deren Einkommen unter einer festgelegten Grenze liegt.\n\nChicago: hoch in Englewood, niedrig in Lake View.",
+      "umgekehrt": {
+        "frage": "Anteil der Menschen oder Haushalte, deren Einkommen unter einer festgelegten Grenze liegt.",
+        "antwort": "Armutsquote"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek24-segregation-gentrifizierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 32"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k186",
+      "frage": "White Flight",
+      "antwort": "Historische Abwanderung hellhäutiger Mittelschichthaushalte aus US-Kernstädten in die Vororte.\n\nChicago. Verstärkte die ethnische Segregation.",
+      "umgekehrt": {
+        "frage": "Historische Abwanderung hellhäutiger Mittelschichthaushalte aus US-Kernstädten in die Vororte.",
+        "antwort": "White Flight"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek24-segregation-gentrifizierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 32"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k187",
+      "frage": "nachhaltige Stadtentwicklung",
+      "antwort": "Vorausschauende Planung für urbane Räume, die wirtschaftliche Tragfähigkeit, soziale Teilhabe und Schutz der Lebensgrundlagen verbindet.\n\n15-Minuten-Stadt, Schwammstadt.",
+      "umgekehrt": {
+        "frage": "Vorausschauende Planung für urbane Räume, die wirtschaftliche Tragfähigkeit, soziale Teilhabe und Schutz der Lebensgrundlagen verbindet.",
+        "antwort": "nachhaltige Stadtentwicklung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 39"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k188",
+      "frage": "Stadtökologie",
+      "antwort": "Forschungsgebiet zu den Wechselwirkungen zwischen Menschen, Bebauung, Boden, Wasser, Luft und Lebewesen in urbanen Räumen.\n\nIhr Gegenstand ist das urbane Ökosystem.",
+      "umgekehrt": {
+        "frage": "Forschungsgebiet zu den Wechselwirkungen zwischen Menschen, Bebauung, Boden, Wasser, Luft und Lebewesen in urbanen Räumen.",
+        "antwort": "Stadtökologie"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 34"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k189",
+      "frage": "urbanes Ökosystem",
+      "antwort": "Vom Menschen stark umgestalteter Lebensraum, der Energie und Stoffe von außen bezieht und Wärme, Abfall und Schadstoffe abgibt.\n\nDie Wissenschaft davon heißt Stadtökologie.",
+      "umgekehrt": {
+        "frage": "Vom Menschen stark umgestalteter Lebensraum, der Energie und Stoffe von außen bezieht und Wärme, Abfall und Schadstoffe abgibt.",
+        "antwort": "urbanes Ökosystem"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 34"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k190",
+      "frage": "Versiegelung",
+      "antwort": "Abdeckung des Bodens durch Gebäude, Asphalt oder Pflaster, sodass weniger Regen eindringt.\n\nFlächenverbrauch umfasst dagegen auch Gärten und Grünanlagen.",
+      "umgekehrt": {
+        "frage": "Abdeckung des Bodens durch Gebäude, Asphalt oder Pflaster, sodass weniger Regen eindringt.",
+        "antwort": "Versiegelung\n\nauch: Bodenversiegelung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 34"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k191",
+      "frage": "Flächenverbrauch",
+      "antwort": "Umwandlung von Äckern, Wiesen oder Wald in Siedlungs- und Verkehrsgebiete.\n\nNur etwa die Hälfte davon ist wirklich versiegelt.",
+      "umgekehrt": {
+        "frage": "Umwandlung von Äckern, Wiesen oder Wald in Siedlungs- und Verkehrsgebiete.",
+        "antwort": "Flächenverbrauch\n\nauch: Flächeninanspruchnahme"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 34"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k192",
+      "frage": "Ausgleichsfläche",
+      "antwort": "Unbebautes Gebiet, das Belastungen benachbarter Siedlungen mildert, etwa durch Kaltluft, Schatten oder Wasserspeicherung.\n\nWiesen am Hang über Stuttgart.",
+      "umgekehrt": {
+        "frage": "Unbebautes Gebiet, das Belastungen benachbarter Siedlungen mildert, etwa durch Kaltluft, Schatten oder Wasserspeicherung.",
+        "antwort": "Ausgleichsfläche\n\nauch: ökologischer Ausgleichsraum"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 34"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k193",
+      "frage": "Stadtklima",
+      "antwort": "Durch Bebauung, Bodenbedeckung und Abwärme veränderte örtliche Verhältnisse bei Temperatur, Wind und Luft im Vergleich zum Umland.\n\nWärmer, windärmer, trockener, mehr Schadstoffe.",
+      "umgekehrt": {
+        "frage": "Durch Bebauung, Bodenbedeckung und Abwärme veränderte örtliche Verhältnisse bei Temperatur, Wind und Luft im Vergleich zum Umland.",
+        "antwort": "Stadtklima"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 35"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k194",
+      "frage": "Wärmeinsel",
+      "antwort": "Bereich mit höherer Lufttemperatur als im Umland, besonders in klaren, windstillen Nächten.\n\nMauern und Asphalt speichern Sonnenenergie.",
+      "umgekehrt": {
+        "frage": "Bereich mit höherer Lufttemperatur als im Umland, besonders in klaren, windstillen Nächten.",
+        "antwort": "Wärmeinsel\n\nauch: urbane Hitzeinsel"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 35"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k195",
+      "frage": "Verdunstungskühlung",
+      "antwort": "Senkung der Temperatur dadurch, dass Wasser aus Pflanzen und Böden gasförmig wird und der Umgebung Energie entzieht.\n\nParks sind im Sommer deshalb kühler.",
+      "umgekehrt": {
+        "frage": "Senkung der Temperatur dadurch, dass Wasser aus Pflanzen und Böden gasförmig wird und der Umgebung Energie entzieht.",
+        "antwort": "Verdunstungskühlung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 35"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k196",
+      "frage": "Flurwind",
+      "antwort": "Schwache lokale Strömung am Boden aus dem kühleren Umland in die wärmere Stadt.\n\nEntsteht durch die Wärmeinsel, braucht freie Luftleitbahnen.",
+      "umgekehrt": {
+        "frage": "Schwache lokale Strömung am Boden aus dem kühleren Umland in die wärmere Stadt.",
+        "antwort": "Flurwind"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 35"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k197",
+      "frage": "Luftleitbahn",
+      "antwort": "Hindernisarmer Raum, etwa ein Tal oder Grünzug, durch den kühle Strömung in die Stadt gelangt.\n\nDarf nicht zugebaut werden. Sie ist der Weg, der Flurwind die Strömung.",
+      "umgekehrt": {
+        "frage": "Hindernisarmer Raum, etwa ein Tal oder Grünzug, durch den kühle Strömung in die Stadt gelangt.",
+        "antwort": "Luftleitbahn\n\nauch: Kaltluftschneise, Frischluftschneise"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 35"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k198",
+      "frage": "Emission",
+      "antwort": "Freisetzung von Schadstoffen, Lärm oder Wärme an ihrer Quelle.\n\nAuspuff. Was beim Menschen ankommt, heißt Immission.",
+      "umgekehrt": {
+        "frage": "Freisetzung von Schadstoffen, Lärm oder Wärme an ihrer Quelle.",
+        "antwort": "Emission"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 36"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k199",
+      "frage": "Emittent",
+      "antwort": "Verursacher, der Schadstoffe, Lärm oder Wärme freisetzt.\n\nKraftwerk, Auto.",
+      "umgekehrt": {
+        "frage": "Verursacher, der Schadstoffe, Lärm oder Wärme freisetzt.",
+        "antwort": "Emittent"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 36"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k200",
+      "frage": "Immission",
+      "antwort": "Einwirkung von Schadstoffen oder Lärm an dem Ort, an dem sie ankommen.\n\nMessstation am Neckartor. An der Quelle heißt es Emission.",
+      "umgekehrt": {
+        "frage": "Einwirkung von Schadstoffen oder Lärm an dem Ort, an dem sie ankommen.",
+        "antwort": "Immission"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 36"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k201",
+      "frage": "Lärm",
+      "antwort": "Unerwünschter oder störender Schall.\n\nAb etwa 55 dB dauerhaft störend.",
+      "umgekehrt": {
+        "frage": "Unerwünschter oder störender Schall.",
+        "antwort": "Lärm"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 36"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k202",
+      "frage": "Dezibel (dB)",
+      "antwort": "Maßeinheit für die Lautstärke von Schall.\n\n10 dB mehr klingen etwa doppelt so laut.",
+      "umgekehrt": {
+        "frage": "Maßeinheit für die Lautstärke von Schall.",
+        "antwort": "Dezibel (dB)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 36"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k203",
+      "frage": "Lärmbrennpunkt",
+      "antwort": "Ort, an dem besonders viele Menschen starkem Verkehrsgeräusch ausgesetzt sind.\n\nHauptstraße mit Wohnhäusern.",
+      "umgekehrt": {
+        "frage": "Ort, an dem besonders viele Menschen starkem Verkehrsgeräusch ausgesetzt sind.",
+        "antwort": "Lärmbrennpunkt\n\nauch: Hotspot"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 36"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k204",
+      "frage": "Luftschadstoffe",
+      "antwort": "Gase und Teilchen in der Atmosphäre, die Gesundheit oder Umwelt gefährden.\n\nStickoxide, Schwefeldioxid, Feinstaub.",
+      "umgekehrt": {
+        "frage": "Gase und Teilchen in der Atmosphäre, die Gesundheit oder Umwelt gefährden.",
+        "antwort": "Luftschadstoffe"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 37"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k205",
+      "frage": "Schwefeldioxid (SO₂)",
+      "antwort": "Gas, das beim Verbrennen von Kohle und Heizöl entsteht und sauren Regen verursacht.\n\nSeit den 1990er-Jahren in Deutschland stark gesunken.",
+      "umgekehrt": {
+        "frage": "Gas, das beim Verbrennen von Kohle und Heizöl entsteht und sauren Regen verursacht.",
+        "antwort": "Schwefeldioxid (SO₂)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 37"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k206",
+      "frage": "Stickoxide (NOₓ)",
+      "antwort": "Gase, die vor allem bei hohen Verbrennungstemperaturen in Motoren entstehen, besonders bei Dieselfahrzeugen.\n\nDazu gehört Stickstoffdioxid (NO₂), es reizt die Atemwege.",
+      "umgekehrt": {
+        "frage": "Gase, die vor allem bei hohen Verbrennungstemperaturen in Motoren entstehen, besonders bei Dieselfahrzeugen.",
+        "antwort": "Stickoxide (NOₓ)\n\nauch: Stickstoffoxide"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 37"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k207",
+      "frage": "Feinstaub",
+      "antwort": "Winzige Schwebeteilchen in der Luft aus Verbrennung, Reifen- und Bremsabrieb, die tief in die Lunge gelangen.\n\nEinteilung nach Größe, z. B. PM10.",
+      "umgekehrt": {
+        "frage": "Winzige Schwebeteilchen in der Luft aus Verbrennung, Reifen- und Bremsabrieb, die tief in die Lunge gelangen.",
+        "antwort": "Feinstaub"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 37"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k208",
+      "frage": "PM10",
+      "antwort": "Größenklasse von Schwebeteilchen mit höchstens etwa zehn Mikrometern Durchmesser.\n\nNoch feiner ist PM2,5.",
+      "umgekehrt": {
+        "frage": "Größenklasse von Schwebeteilchen mit höchstens etwa zehn Mikrometern Durchmesser.",
+        "antwort": "PM10"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 37"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k209",
+      "frage": "Straßenschlucht",
+      "antwort": "Enger Verkehrsraum zwischen hohen Häuserzeilen, in dem sich Abgase stauen.\n\nDichte Baumkronen können das verstärken.",
+      "umgekehrt": {
+        "frage": "Enger Verkehrsraum zwischen hohen Häuserzeilen, in dem sich Abgase stauen.",
+        "antwort": "Straßenschlucht"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 37"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k210",
+      "frage": "Überdachwind",
+      "antwort": "Luftströmung oberhalb der Häuser, die die Luft in den Straßen je nach Bebauung mehr oder weniger durchmischt.\n\nHohe Häuserzeilen schwächen seine Wirkung am Boden.",
+      "umgekehrt": {
+        "frage": "Luftströmung oberhalb der Häuser, die die Luft in den Straßen je nach Bebauung mehr oder weniger durchmischt.",
+        "antwort": "Überdachwind"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 37"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k211",
+      "frage": "Luftreinhalteplan",
+      "antwort": "Bündel von Maßnahmen einer Behörde, um Grenzwerte für Schadstoffe nicht zu überschreiten.\n\nUmweltzone, Tempo 30, Fahrverbote.",
+      "umgekehrt": {
+        "frage": "Bündel von Maßnahmen einer Behörde, um Grenzwerte für Schadstoffe nicht zu überschreiten.",
+        "antwort": "Luftreinhalteplan"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 37"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k212",
+      "frage": "Umweltzone",
+      "antwort": "Gebiet, in das nur schadstoffarme Fahrzeuge mit Plakette einfahren dürfen.\n\nTeil eines Luftreinhalteplans.",
+      "umgekehrt": {
+        "frage": "Gebiet, in das nur schadstoffarme Fahrzeuge mit Plakette einfahren dürfen.",
+        "antwort": "Umweltzone"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 37 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k213",
+      "frage": "heißer Tag",
+      "antwort": "24 Stunden, in denen die Lufttemperatur mindestens 30 °C erreicht.\n\nEr zählt zugleich als Sommertag.",
+      "umgekehrt": {
+        "frage": "24 Stunden, in denen die Lufttemperatur mindestens 30 °C erreicht.",
+        "antwort": "heißer Tag\n\nauch: Hitzetag, Tropentag"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 38"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k214",
+      "frage": "Sommertag",
+      "antwort": "Meteorologische Bezeichnung, wenn das Maximum der Lufttemperatur mindestens 25 °C beträgt.\n\nAb 30 °C zusätzlich heißer Tag.",
+      "umgekehrt": {
+        "frage": "Meteorologische Bezeichnung, wenn das Maximum der Lufttemperatur mindestens 25 °C beträgt.",
+        "antwort": "Sommertag"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 38"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k215",
+      "frage": "Tropennacht",
+      "antwort": "Zeit zwischen Abend und Morgen, in der die Lufttemperatur nicht unter 20 °C sinkt.\n\nBelastet den Schlaf, häufig in Wärmeinseln.",
+      "umgekehrt": {
+        "frage": "Zeit zwischen Abend und Morgen, in der die Lufttemperatur nicht unter 20 °C sinkt.",
+        "antwort": "Tropennacht"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 43"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k216",
+      "frage": "Starkregen",
+      "antwort": "Sehr große Niederschlagsmenge in kurzer Zeit.\n\nÜberlastet die Kanalisation, wenn viel Boden versiegelt ist.",
+      "umgekehrt": {
+        "frage": "Sehr große Niederschlagsmenge in kurzer Zeit.",
+        "antwort": "Starkregen"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 38"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k217",
+      "frage": "Oberflächenabfluss",
+      "antwort": "Teil des Niederschlags, der weder versickert noch verdunstet und sofort über den Boden wegströmt.\n\nSteigt mit der Versiegelung.",
+      "umgekehrt": {
+        "frage": "Teil des Niederschlags, der weder versickert noch verdunstet und sofort über den Boden wegströmt.",
+        "antwort": "Oberflächenabfluss"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 38"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k218",
+      "frage": "Entsiegelung",
+      "antwort": "Entfernen wasserundurchlässiger Beläge oder Ersatz durch durchlässige.\n\nRasengittersteine statt Asphalt.",
+      "umgekehrt": {
+        "frage": "Entfernen wasserundurchlässiger Beläge oder Ersatz durch durchlässige.",
+        "antwort": "Entsiegelung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 38"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k219",
+      "frage": "Gartenstadt",
+      "antwort": "Idee von Ebenezer Howard (1898): begrenzte, durchgrünte Siedlung mit eigenen Arbeitsplätzen, Versorgung und landwirtschaftlichem Gürtel.\n\nOft blieb nur ein grüner Wohnvorort ohne Arbeitsplätze.",
+      "umgekehrt": {
+        "frage": "Idee von Ebenezer Howard (1898): begrenzte, durchgrünte Siedlung mit eigenen Arbeitsplätzen, Versorgung und landwirtschaftlichem Gürtel.",
+        "antwort": "Gartenstadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 39"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k220",
+      "frage": "Autarkie",
+      "antwort": "Vollständige wirtschaftliche Selbstversorgung eines Ortes oder Landes.\n\nSubsistenz meint die Versorgung einer Familie.",
+      "umgekehrt": {
+        "frage": "Vollständige wirtschaftliche Selbstversorgung eines Ortes oder Landes.",
+        "antwort": "Autarkie"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 39"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k221",
+      "frage": "Grüngürtel",
+      "antwort": "Zusammenhängender Freiraum rund um eine Stadt, der ihr Wachstum begrenzt und der Erholung dient.\n\nKöln, London.",
+      "umgekehrt": {
+        "frage": "Zusammenhängender Freiraum rund um eine Stadt, der ihr Wachstum begrenzt und der Erholung dient.",
+        "antwort": "Grüngürtel"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 39"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k222",
+      "frage": "Schwammstadt",
+      "antwort": "Planungsprinzip, bei dem Regen dort versickert, gespeichert oder verdunstet wird, wo er fällt.\n\nHilft gegen Überflutung und Hitze zugleich.",
+      "umgekehrt": {
+        "frage": "Planungsprinzip, bei dem Regen dort versickert, gespeichert oder verdunstet wird, wo er fällt.",
+        "antwort": "Schwammstadt\n\nauch: Sponge City"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 40"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k223",
+      "frage": "Retention",
+      "antwort": "Zeitweiliges Zurückhalten von Niederschlag oder Hochwasser, das danach verzögert abfließt.\n\nMulde, Aue. Das Gebiet dafür heißt Retentionsraum.",
+      "umgekehrt": {
+        "frage": "Zeitweiliges Zurückhalten von Niederschlag oder Hochwasser, das danach verzögert abfließt.",
+        "antwort": "Retention\n\nauch: Wasserrückhalt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 40"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k224",
+      "frage": "Zisterne",
+      "antwort": "Behälter, der Regenwasser zur späteren Nutzung sammelt.\n\nBewässerung im Schulhof.",
+      "umgekehrt": {
+        "frage": "Behälter, der Regenwasser zur späteren Nutzung sammelt.",
+        "antwort": "Zisterne"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 40"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k225",
+      "frage": "blau-grüne Infrastruktur",
+      "antwort": "Vernetzter Verbund aus Wasserflächen, Speichern und Pflanzen in der Stadt.\n\nKühlt, speichert Regen und dient der Erholung.",
+      "umgekehrt": {
+        "frage": "Vernetzter Verbund aus Wasserflächen, Speichern und Pflanzen in der Stadt.",
+        "antwort": "blau-grüne Infrastruktur"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 40"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k226",
+      "frage": "Gründach",
+      "antwort": "Bepflanzte Gebäudeoberseite, die Regen in Substrat und Pflanzen speichert.\n\nEin Retentionsdach staut zusätzlich Wasser und gibt es gedrosselt ab.",
+      "umgekehrt": {
+        "frage": "Bepflanzte Gebäudeoberseite, die Regen in Substrat und Pflanzen speichert.",
+        "antwort": "Gründach"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 40"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k227",
+      "frage": "Retentionsdach",
+      "antwort": "Gebäudeoberseite, die Regen vorübergehend anstaut und gedrosselt abgibt.\n\nBeim Gründach steht die Bepflanzung im Vordergrund.",
+      "umgekehrt": {
+        "frage": "Gebäudeoberseite, die Regen vorübergehend anstaut und gedrosselt abgibt.",
+        "antwort": "Retentionsdach"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 40"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k228",
+      "frage": "Urban Gardening",
+      "antwort": "Anbau von Obst, Gemüse und Kräutern mitten in der Stadt, auf Brachen, Dächern oder in Gemeinschaftsbeeten.\n\nSoziale Treffpunkte, kaum Beitrag zur Gesamtversorgung.",
+      "umgekehrt": {
+        "frage": "Anbau von Obst, Gemüse und Kräutern mitten in der Stadt, auf Brachen, Dächern oder in Gemeinschaftsbeeten.",
+        "antwort": "Urban Gardening\n\nauch: urbaner Gartenbau"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 40"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k229",
+      "frage": "Sharing Economy",
+      "antwort": "Wirtschaftsform, bei der mehrere Personen Güter oder Räume nacheinander oder gemeinsam nutzen, oft über digitale Plattformen vermittelt.\n\nCarsharing.",
+      "umgekehrt": {
+        "frage": "Wirtschaftsform, bei der mehrere Personen Güter oder Räume nacheinander oder gemeinsam nutzen, oft über digitale Plattformen vermittelt.",
+        "antwort": "Sharing Economy\n\nauch: Ökonomie des Teilens"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 41"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k230",
+      "frage": "Rebound-Effekt",
+      "antwort": "Zusätzlicher Konsum infolge einer Einsparung, der den Umweltvorteil teilweise oder ganz aufhebt.\n\nSparsameres Auto wird mehr gefahren.",
+      "umgekehrt": {
+        "frage": "Zusätzlicher Konsum infolge einer Einsparung, der den Umweltvorteil teilweise oder ganz aufhebt.",
+        "antwort": "Rebound-Effekt\n\nauch: Rückschlageffekt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 41"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k231",
+      "frage": "Sharewashing",
+      "antwort": "Werbung, die ein rein kommerzielles Angebot als nachhaltiges Teilen darstellt.\n\nVerwandt mit Greenwashing.",
+      "umgekehrt": {
+        "frage": "Werbung, die ein rein kommerzielles Angebot als nachhaltiges Teilen darstellt.",
+        "antwort": "Sharewashing"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 41"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k232",
+      "frage": "15-Minuten-Stadt",
+      "antwort": "Leitidee, nach der Arbeit, Einkauf, Bildung und Erholung von der Wohnung aus in einer Viertelstunde zu Fuß oder mit dem Rad erreichbar sind.\n\nParis seit 2020.",
+      "umgekehrt": {
+        "frage": "Leitidee, nach der Arbeit, Einkauf, Bildung und Erholung von der Wohnung aus in einer Viertelstunde zu Fuß oder mit dem Rad erreichbar sind.",
+        "antwort": "15-Minuten-Stadt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 41"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k233",
+      "frage": "Smart City",
+      "antwort": "Urbaner Raum, der digitale Vernetzung und Daten für Verkehr, Energie und Verwaltung nutzt, um die Lebensqualität zu steigern.\n\nRisiken: Datenschutz, Ausschluss ohne Internet.",
+      "umgekehrt": {
+        "frage": "Urbaner Raum, der digitale Vernetzung und Daten für Verkehr, Energie und Verwaltung nutzt, um die Lebensqualität zu steigern.",
+        "antwort": "Smart City"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 41"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k234",
+      "frage": "Funktionsmischung",
+      "antwort": "Nebeneinander von Wohnen, Arbeiten, Einkaufen und Freizeit im selben Quartier.\n\nKurze Wege. Gegenteil: Funktionsentmischung.",
+      "umgekehrt": {
+        "frage": "Nebeneinander von Wohnen, Arbeiten, Einkaufen und Freizeit im selben Quartier.",
+        "antwort": "Funktionsmischung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 42"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k235",
+      "frage": "Kessellage",
+      "antwort": "Position einer Stadt in einem von Hängen umgebenen Becken, in dem die Luft schlecht ausgetauscht wird.\n\nStuttgart.",
+      "umgekehrt": {
+        "frage": "Position einer Stadt in einem von Hängen umgebenen Becken, in dem die Luft schlecht ausgetauscht wird.",
+        "antwort": "Kessellage"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 43"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k236",
+      "frage": "Inversion",
+      "antwort": "Wetterlage, bei der wärmere Luft über kalter Bodenluft liegt und wie ein Deckel den Luftaustausch nach oben verhindert.\n\nSchadstoffe sammeln sich am Boden.",
+      "umgekehrt": {
+        "frage": "Wetterlage, bei der wärmere Luft über kalter Bodenluft liegt und wie ein Deckel den Luftaustausch nach oben verhindert.",
+        "antwort": "Inversion\n\nauch: Temperaturumkehr"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 43"
+    },
+    {
+      "id": "ek-stadt-land-fachbegriffe-k237",
+      "frage": "Infrarotthermografie",
+      "antwort": "Verfahren, das Oberflächentemperaturen anhand der abgegebenen Wärmestrahlung als Bild darstellt.\n\nZeigt nicht die Lufttemperatur.",
+      "umgekehrt": {
+        "frage": "Verfahren, das Oberflächentemperaturen anhand der abgegebenen Wärmestrahlung als Bild darstellt.",
+        "antwort": "Infrarotthermografie\n\nauch: Thermalaufnahme"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek26-nachhaltige-stadt"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 43"
+    }
+  ],
+  "aufgaben": []
+}

@@ -89,7 +89,8 @@ export default function Uebersicht() {
 function FachUebersicht({ fach }: { fach: Fach }) {
   const auswahl = useAuswahl(fach)
   const progress = useProgress()
-  const richtung = useRichtung()
+  const richtung = useRichtung(fach.id)
+  const vokabeln = fach.id === 'englisch'
 
   const anzahlKarten = kartenItems(auswahl).length
   const gesamt = verteilung(progress, alleItems(auswahl).map(itemId))
@@ -141,12 +142,12 @@ function FachUebersicht({ fach }: { fach: Fach }) {
 
         {fach.themen.some((t) => t.karten.some((k) => k.umgekehrt)) && (
           <div className="mt-4 flex flex-wrap items-center gap-3 text-sm">
-            <span className="text-muted">Vokabeln abfragen:</span>
-            <div role="radiogroup" aria-label="Richtung der Vokabelkarten" className="flex rounded-full border border-line p-0.5">
+            <span className="text-muted">{vokabeln ? 'Vokabeln' : 'Fachbegriffe'} abfragen:</span>
+            <div role="radiogroup" aria-label={vokabeln ? 'Richtung der Vokabelkarten' : 'Richtung der Fachbegriffe'} className="flex rounded-full border border-line p-0.5">
               {(
                 [
-                  ['vor', 'Englisch → Deutsch'],
-                  ['rueck', 'Deutsch → Englisch'],
+                  ['vor', vokabeln ? 'Englisch → Deutsch' : 'Begriff → Definition'],
+                  ['rueck', vokabeln ? 'Deutsch → Englisch' : 'Definition → Begriff'],
                   ['gemischt', 'Gemischt'],
                 ] as [Richtung, string][]
               ).map(([wert, label]) => (
@@ -155,7 +156,7 @@ function FachUebersicht({ fach }: { fach: Fach }) {
                   type="button"
                   role="radio"
                   aria-checked={richtung === wert}
-                  onClick={() => setzeRichtung(wert)}
+                  onClick={() => setzeRichtung(fach.id, wert)}
                   className={`rounded-full px-3.5 py-1.5 transition ${richtung === wert ? 'bg-ink text-bg' : 'text-muted hover:text-ink'}`}
                 >
                   {label}

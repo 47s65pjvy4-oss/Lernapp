@@ -1,0 +1,2767 @@
+{
+  "id": "ek-wirtschaft-fachbegriffe",
+  "titel": "Fachbegriffe: Wirtschaft",
+  "bereich": "Wirtschaft",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k001",
+      "frage": "Wirtschaftssektoren",
+      "antwort": "Einteilung ähnlicher Tätigkeiten in große Gruppen: Rohstoffgewinnung, Verarbeitung und Dienstleistungen.\n\nMessbar am Anteil der Erwerbstätigen oder am BIP. Teils wird ein vierter (quartärer) abgetrennt.",
+      "umgekehrt": {
+        "frage": "Einteilung ähnlicher Tätigkeiten in große Gruppen: Rohstoffgewinnung, Verarbeitung und Dienstleistungen.",
+        "antwort": "Wirtschaftssektoren"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k002",
+      "frage": "primärer Sektor",
+      "antwort": "Teil der Wirtschaft, der Rohstoffe direkt aus der Natur gewinnt: Land- und Forstwirtschaft, Fischerei, Bergbau.\n\nIn der amtlichen Statistik zählt der Bergbau zum produzierenden Gewerbe.",
+      "umgekehrt": {
+        "frage": "Teil der Wirtschaft, der Rohstoffe direkt aus der Natur gewinnt: Land- und Forstwirtschaft, Fischerei, Bergbau.",
+        "antwort": "primärer Sektor\n\nauch: Urproduktion"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k003",
+      "frage": "sekundärer Sektor",
+      "antwort": "Teil der Wirtschaft, der Rohstoffe zu Halb- und Fertigwaren verarbeitet: Industrie, Handwerk, Bau, Energieversorgung.\n\nDer Handel gehört nicht dazu, er ist tertiär.",
+      "umgekehrt": {
+        "frage": "Teil der Wirtschaft, der Rohstoffe zu Halb- und Fertigwaren verarbeitet: Industrie, Handwerk, Bau, Energieversorgung.",
+        "antwort": "sekundärer Sektor\n\nauch: Güterproduktion, industrieller Sektor"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k004",
+      "frage": "tertiärer Sektor",
+      "antwort": "Teil der Wirtschaft, der Leistungen für Personen und Unternehmen erbringt, ohne Waren herzustellen.\n\nHandel, Verkehr, Banken, Bildung, Pflege.",
+      "umgekehrt": {
+        "frage": "Teil der Wirtschaft, der Leistungen für Personen und Unternehmen erbringt, ohne Waren herzustellen.",
+        "antwort": "tertiärer Sektor\n\nauch: Dienstleistungssektor"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k005",
+      "frage": "quartärer Sektor",
+      "antwort": "Teil der Wirtschaft mit hochwertigen, wissensintensiven Leistungen wie Forschung, Management, Beratung und Regierung.\n\nWird oft als Teil des tertiären Sektors mitgezählt.",
+      "umgekehrt": {
+        "frage": "Teil der Wirtschaft mit hochwertigen, wissensintensiven Leistungen wie Forschung, Management, Beratung und Regierung.",
+        "antwort": "quartärer Sektor"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k006",
+      "frage": "Arbeitsproduktivität",
+      "antwort": "Wirtschaftsleistung, die je Beschäftigtem oder je geleisteter Stunde erbracht wird.\n\nSteigt durch Mechanisierung und Automatisierung. Ist der BIP-Anteil eines Sektors kleiner als sein Beschäftigtenanteil, liegt sie unter dem Durchschnitt.",
+      "umgekehrt": {
+        "frage": "Wirtschaftsleistung, die je Beschäftigtem oder je geleisteter Stunde erbracht wird.",
+        "antwort": "Arbeitsproduktivität"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k007",
+      "frage": "Automatisierung",
+      "antwort": "Einsatz von Technik, die Vorgänge selbstständig steuert und ausführt, sodass der Mensch nur noch überwacht.\n\nRoboter in der Montage. Bei der Mechanisierung bedient der Mensch die Maschine noch selbst.",
+      "umgekehrt": {
+        "frage": "Einsatz von Technik, die Vorgänge selbstständig steuert und ausführt, sodass der Mensch nur noch überwacht.",
+        "antwort": "Automatisierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k008",
+      "frage": "Sektorenmodell nach Fourastié",
+      "antwort": "Theorie, nach der sich die Beschäftigung in jedem Land von der Landwirtschaft über die Industrie zu den Dienstleistungen verlagert.\n\nGrenze: Im Globalen Süden wird die Industriephase oft übersprungen, und auch Dienste lassen sich rationalisieren.",
+      "umgekehrt": {
+        "frage": "Theorie, nach der sich die Beschäftigung in jedem Land von der Landwirtschaft über die Industrie zu den Dienstleistungen verlagert.",
+        "antwort": "Sektorenmodell nach Fourastié\n\nauch: Drei-Sektoren-Hypothese"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k009",
+      "frage": "Agrargesellschaft",
+      "antwort": "Entwicklungsstufe eines Landes, in der die große Mehrheit der Erwerbstätigen in der Landwirtschaft arbeitet.\n\nErste Phase bei Fourastié, Deutschland bis ins 19. Jahrhundert.",
+      "umgekehrt": {
+        "frage": "Entwicklungsstufe eines Landes, in der die große Mehrheit der Erwerbstätigen in der Landwirtschaft arbeitet.",
+        "antwort": "Agrargesellschaft"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 1 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k010",
+      "frage": "Industriegesellschaft",
+      "antwort": "Entwicklungsstufe eines Landes, in der die Produktion in Fabriken Beschäftigung, Wohlstand und Alltag prägt.\n\nMittlere Phase bei Fourastié, Westdeutschland in den 1960er-Jahren.",
+      "umgekehrt": {
+        "frage": "Entwicklungsstufe eines Landes, in der die Produktion in Fabriken Beschäftigung, Wohlstand und Alltag prägt.",
+        "antwort": "Industriegesellschaft"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 1 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k011",
+      "frage": "Dienstleistungsgesellschaft",
+      "antwort": "Entwicklungsstufe eines Landes, in der die meisten Erwerbstätigen in Handel, Verkehr, Verwaltung, Bildung oder Pflege arbeiten.\n\nLetzte Phase bei Fourastié, Deutschland heute mit rund drei Vierteln.",
+      "umgekehrt": {
+        "frage": "Entwicklungsstufe eines Landes, in der die meisten Erwerbstätigen in Handel, Verkehr, Verwaltung, Bildung oder Pflege arbeiten.",
+        "antwort": "Dienstleistungsgesellschaft"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 1 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k012",
+      "frage": "Arbeitsteilung",
+      "antwort": "Zerlegung der Produktion in einzelne Schritte, die von spezialisierten Personen, Betrieben oder Ländern erledigt werden.\n\nErhöht die Produktivität, verlangt aber mehr Koordination.",
+      "umgekehrt": {
+        "frage": "Zerlegung der Produktion in einzelne Schritte, die von spezialisierten Personen, Betrieben oder Ländern erledigt werden.",
+        "antwort": "Arbeitsteilung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 1 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k013",
+      "frage": "Strukturwandel",
+      "antwort": "Langfristige, dauerhafte Verschiebung der Gewichte von Branchen und Sektoren einer Volkswirtschaft.\n\nDie Konjunktur schwankt dagegen nur kurzfristig.",
+      "umgekehrt": {
+        "frage": "Langfristige, dauerhafte Verschiebung der Gewichte von Branchen und Sektoren einer Volkswirtschaft.",
+        "antwort": "Strukturwandel\n\nauch: wirtschaftlicher Strukturwandel"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k014",
+      "frage": "Konjunktur",
+      "antwort": "Kurz- bis mittelfristiges Auf und Ab der gesamten Wirtschaftslage über einige Jahre.\n\nBoom und Rezession. Strukturwandel ist dagegen dauerhaft.",
+      "umgekehrt": {
+        "frage": "Kurz- bis mittelfristiges Auf und Ab der gesamten Wirtschaftslage über einige Jahre.",
+        "antwort": "Konjunktur"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k015",
+      "frage": "sektoraler Strukturwandel",
+      "antwort": "Verschiebung von Beschäftigung und Wertschöpfung zwischen Landwirtschaft, Industrie und Dienstleistungen.\n\nVon der Agrar- über die Industrie- zur Dienstleistungsgesellschaft.",
+      "umgekehrt": {
+        "frage": "Verschiebung von Beschäftigung und Wertschöpfung zwischen Landwirtschaft, Industrie und Dienstleistungen.",
+        "antwort": "sektoraler Strukturwandel"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k016",
+      "frage": "Tertiärisierung",
+      "antwort": "Bedeutungsgewinn der Dienstleistungen, gemessen an Beschäftigten und Wirtschaftsleistung.\n\nLetzte Phase des sektoralen Strukturwandels. Im Globalen Süden entsteht sie oft aus fehlenden Alternativen.",
+      "umgekehrt": {
+        "frage": "Bedeutungsgewinn der Dienstleistungen, gemessen an Beschäftigten und Wirtschaftsleistung.",
+        "antwort": "Tertiärisierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k017",
+      "frage": "intrasektoraler Strukturwandel",
+      "antwort": "Veränderung von Technik, Qualifikation und Branchen innerhalb desselben Wirtschaftsbereichs.\n\nRoboter und Fachkräfte ersetzen in der Industrie einfache Handarbeit.",
+      "umgekehrt": {
+        "frage": "Veränderung von Technik, Qualifikation und Branchen innerhalb desselben Wirtschaftsbereichs.",
+        "antwort": "intrasektoraler Strukturwandel"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k018",
+      "frage": "regionaler Strukturwandel",
+      "antwort": "Umbau der Wirtschaft eines bestimmten Raumes, oft als Folge der Verschiebung zwischen den Sektoren.\n\nRuhrgebiet: von Kohle und Stahl zu Dienstleistung und Technologie.",
+      "umgekehrt": {
+        "frage": "Umbau der Wirtschaft eines bestimmten Raumes, oft als Folge der Verschiebung zwischen den Sektoren.",
+        "antwort": "regionaler Strukturwandel"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k019",
+      "frage": "Outsourcing",
+      "antwort": "Auslagerung von Leistungen, die nicht zur eigenen Stärke gehören, an eine andere Firma.\n\nEntscheidend ist die andere Firma. Beim Offshoring ist es das andere Land.",
+      "umgekehrt": {
+        "frage": "Auslagerung von Leistungen, die nicht zur eigenen Stärke gehören, an eine andere Firma.",
+        "antwort": "Outsourcing"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k020",
+      "frage": "Offshoring",
+      "antwort": "Verlagerung von Unternehmensaufgaben ins Ausland, meist wegen niedrigerer Kosten.\n\nCallcenter in Bangalore. Die Aufgabe kann im eigenen Konzern bleiben, anders als beim Outsourcing.",
+      "umgekehrt": {
+        "frage": "Verlagerung von Unternehmensaufgaben ins Ausland, meist wegen niedrigerer Kosten.",
+        "antwort": "Offshoring"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 2 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k021",
+      "frage": "Kernkompetenz",
+      "antwort": "Fähigkeit oder Leistung, die ein Unternehmen besser beherrscht als andere und auf die es sich deshalb konzentriert.\n\nAlles Übrige wird oft durch Outsourcing vergeben.",
+      "umgekehrt": {
+        "frage": "Fähigkeit oder Leistung, die ein Unternehmen besser beherrscht als andere und auf die es sich deshalb konzentriert.",
+        "antwort": "Kernkompetenz"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k022",
+      "frage": "Wertschöpfung",
+      "antwort": "Betrag, um den ein einzelnes Unternehmen ein Gut durch eigene Leistung aufwertet: Verkaufspreis minus eingekaufte Vorleistungen.\n\nSummiert man sie für eine Branche oder Region, spricht man von Bruttowertschöpfung.",
+      "umgekehrt": {
+        "frage": "Betrag, um den ein einzelnes Unternehmen ein Gut durch eigene Leistung aufwertet: Verkaufspreis minus eingekaufte Vorleistungen.",
+        "antwort": "Wertschöpfung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k023",
+      "frage": "Bruttowertschöpfung",
+      "antwort": "Statistische Größe: Gesamtwert der in einer Branche oder Region erzeugten Waren und Dienste eines Jahres abzüglich der Vorleistungen, vor Abzug von Abschreibungen.\n\nLandwirtschaft in Deutschland nur 0,7 %. Mit Gütersteuern und ohne Subventionen ergibt sich daraus das BIP.",
+      "umgekehrt": {
+        "frage": "Statistische Größe: Gesamtwert der in einer Branche oder Region erzeugten Waren und Dienste eines Jahres abzüglich der Vorleistungen, vor Abzug von Abschreibungen.",
+        "antwort": "Bruttowertschöpfung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 3"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k024",
+      "frage": "Bruttoinlandsprodukt (BIP)",
+      "antwort": "Gesamtwert aller Waren und Dienste, die in einem Jahr innerhalb der Grenzen eines Landes für den Endverbrauch entstehen, egal von wem.\n\nDas Bruttonationaleinkommen zählt dagegen nach dem Wohnort der Menschen.",
+      "umgekehrt": {
+        "frage": "Gesamtwert aller Waren und Dienste, die in einem Jahr innerhalb der Grenzen eines Landes für den Endverbrauch entstehen, egal von wem.",
+        "antwort": "Bruttoinlandsprodukt (BIP)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k025",
+      "frage": "internationale Arbeitsteilung",
+      "antwort": "Spezialisierung von Ländern auf bestimmte Produkte oder Produktionsschritte.\n\nEntwicklung in Deutschland, Montage in Asien.",
+      "umgekehrt": {
+        "frage": "Spezialisierung von Ländern auf bestimmte Produkte oder Produktionsschritte.",
+        "antwort": "internationale Arbeitsteilung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k026",
+      "frage": "informelle Wirtschaft",
+      "antwort": "Erwerbstätigkeit ohne Vertrag, Steuern und soziale Absicherung, die der Staat kaum erfasst.\n\nStraßenhändler und Schuhputzer. In BIP und BNE wird sie nur teilweise geschätzt.",
+      "umgekehrt": {
+        "frage": "Erwerbstätigkeit ohne Vertrag, Steuern und soziale Absicherung, die der Staat kaum erfasst.",
+        "antwort": "informelle Wirtschaft\n\nauch: informeller Sektor, Schattenwirtschaft (im weiten Sinn)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 3"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k027",
+      "frage": "Selbstversorgungswirtschaft",
+      "antwort": "Legale, unbezahlte Arbeit für den eigenen Haushalt oder als private Hilfe, die in keiner Statistik auftaucht.\n\nGartenarbeit, Nachbarschaftshilfe. Subsistenzwirtschaft meint dagegen eine ganze Landwirtschaft für den Eigenbedarf.",
+      "umgekehrt": {
+        "frage": "Legale, unbezahlte Arbeit für den eigenen Haushalt oder als private Hilfe, die in keiner Statistik auftaucht.",
+        "antwort": "Selbstversorgungswirtschaft"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 3"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k028",
+      "frage": "Untergrundwirtschaft",
+      "antwort": "Dem Staat verborgene, illegale Erwerbstätigkeiten.\n\nSchwarzarbeit, Schmuggel. Die Selbstversorgung ist dagegen legal.",
+      "umgekehrt": {
+        "frage": "Dem Staat verborgene, illegale Erwerbstätigkeiten.",
+        "antwort": "Untergrundwirtschaft"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 3"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k029",
+      "frage": "Bruttonationaleinkommen (BNE)",
+      "antwort": "Summe dessen, was alle Bewohner eines Landes in einem Jahr verdienen, auch wenn es aus dem Ausland kommt.\n\nDas BIP zählt dagegen alles, was im Land entsteht.",
+      "umgekehrt": {
+        "frage": "Summe dessen, was alle Bewohner eines Landes in einem Jahr verdienen, auch wenn es aus dem Ausland kommt.",
+        "antwort": "Bruttonationaleinkommen (BNE)\n\nauch: früher: Bruttosozialprodukt (BSP)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 3"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k030",
+      "frage": "Formalisierung",
+      "antwort": "Schrittweise Überführung nicht angemeldeter Arbeit in ein geregeltes, besteuertes und abgesichertes Verhältnis.\n\nEinfache Anmeldung, Mikrokredite, Sozialversicherung.",
+      "umgekehrt": {
+        "frage": "Schrittweise Überführung nicht angemeldeter Arbeit in ein geregeltes, besteuertes und abgesichertes Verhältnis.",
+        "antwort": "Formalisierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek8-sektoren-strukturwandel"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 3"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k031",
+      "frage": "verarbeitendes Gewerbe",
+      "antwort": "Alle Industrie- und Handwerksbetriebe, die aus Rohstoffen und Zwischenprodukten Waren herstellen.\n\nMaschinen- und Fahrzeugbau. Es ist der größte Teil des produzierenden Gewerbes.",
+      "umgekehrt": {
+        "frage": "Alle Industrie- und Handwerksbetriebe, die aus Rohstoffen und Zwischenprodukten Waren herstellen.",
+        "antwort": "verarbeitendes Gewerbe"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek9-industriestandorte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 4"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k032",
+      "frage": "produzierendes Gewerbe",
+      "antwort": "Statistische Sammelgruppe aus Warenherstellung in Industrie und Handwerk, Bergbau, Energie- und Wasserversorgung sowie Bau.\n\nDas verarbeitende Gewerbe ist darin mit rund 70 % der Beschäftigten der größte Teil.",
+      "umgekehrt": {
+        "frage": "Statistische Sammelgruppe aus Warenherstellung in Industrie und Handwerk, Bergbau, Energie- und Wasserversorgung sowie Bau.",
+        "antwort": "produzierendes Gewerbe"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek9-industriestandorte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 4"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k033",
+      "frage": "arbeitsintensive Produktion",
+      "antwort": "Herstellungsweise, bei der die Lohnkosten gegenüber den Kosten für Maschinen überwiegen.\n\nNähen von Kleidung. Sie wandert leicht in Niedriglohnländer ab.",
+      "umgekehrt": {
+        "frage": "Herstellungsweise, bei der die Lohnkosten gegenüber den Kosten für Maschinen überwiegen.",
+        "antwort": "arbeitsintensive Produktion\n\nauch: lohnintensive Produktion"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek9-industriestandorte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 4"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k034",
+      "frage": "kapitalintensive Produktion",
+      "antwort": "Herstellungsweise, bei der die Kosten für Maschinen und Anlagen gegenüber den Lohnkosten überwiegen.\n\nChemie, Stahl. Fachkräfte und Infrastruktur zählen hier mehr als niedrige Löhne.",
+      "umgekehrt": {
+        "frage": "Herstellungsweise, bei der die Kosten für Maschinen und Anlagen gegenüber den Lohnkosten überwiegen.",
+        "antwort": "kapitalintensive Produktion"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek9-industriestandorte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 4"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k035",
+      "frage": "Rückverlagerung",
+      "antwort": "Eine zuvor ins Ausland abgewanderte Fertigung zieht wieder ins Heimatland.\n\nGründe: Automatisierung, unsichere Lieferketten. Bisher Einzelfälle.",
+      "umgekehrt": {
+        "frage": "Eine zuvor ins Ausland abgewanderte Fertigung zieht wieder ins Heimatland.",
+        "antwort": "Rückverlagerung\n\nauch: Reshoring"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek9-industriestandorte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 4"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k036",
+      "frage": "Industrialisierung",
+      "antwort": "Langfristige Ausbreitung der maschinellen, arbeitsteiligen Fabrikproduktion mit tiefen sozialen und räumlichen Folgen.\n\nDie industrielle Revolution ist nur der Umbruch an ihrem Beginn.",
+      "umgekehrt": {
+        "frage": "Langfristige Ausbreitung der maschinellen, arbeitsteiligen Fabrikproduktion mit tiefen sozialen und räumlichen Folgen.",
+        "antwort": "Industrialisierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek9-industriestandorte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 4"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k037",
+      "frage": "industrielle Revolution",
+      "antwort": "Tiefgreifender technischer Umbruch ab dem 18. Jahrhundert in England durch Dampfmaschine und mechanischen Webstuhl.\n\nSie eröffnet den längeren Prozess der Industrialisierung.",
+      "umgekehrt": {
+        "frage": "Tiefgreifender technischer Umbruch ab dem 18. Jahrhundert in England durch Dampfmaschine und mechanischen Webstuhl.",
+        "antwort": "industrielle Revolution"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek9-industriestandorte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 4"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k038",
+      "frage": "Manufaktur",
+      "antwort": "Vorläufer der Fabrik, in dem Waren arbeitsteilig, aber noch von Hand hergestellt wurden.\n\nDie Fabrik nutzt dagegen Maschinen mit Fremdantrieb.",
+      "umgekehrt": {
+        "frage": "Vorläufer der Fabrik, in dem Waren arbeitsteilig, aber noch von Hand hergestellt wurden.",
+        "antwort": "Manufaktur"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek9-industriestandorte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 4"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k039",
+      "frage": "Kapitalintensität",
+      "antwort": "Verhältnis des Einsatzes von Maschinen und Anlagen zum Einsatz von Arbeit in einem Betrieb.\n\nIst sie hoch, werden Werke langfristig angelegt und selten verlagert.",
+      "umgekehrt": {
+        "frage": "Verhältnis des Einsatzes von Maschinen und Anlagen zum Einsatz von Arbeit in einem Betrieb.",
+        "antwort": "Kapitalintensität"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek9-industriestandorte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k040",
+      "frage": "Standortfaktoren",
+      "antwort": "Eigenschaften eines Ortes, die für die Ansiedlung eines Betriebs oder Haushalts günstig oder ungünstig sind.\n\nMan unterscheidet harte und weiche. Ihre Gewichtung hängt von der Branche ab.",
+      "umgekehrt": {
+        "frage": "Eigenschaften eines Ortes, die für die Ansiedlung eines Betriebs oder Haushalts günstig oder ungünstig sind.",
+        "antwort": "Standortfaktoren"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek9-industriestandorte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k041",
+      "frage": "harte Standortfaktoren",
+      "antwort": "In Geld messbare Eigenschaften eines Ortes, die sich direkt auf Kosten und Erlöse eines Betriebs auswirken.\n\nLöhne, Steuern, Verkehrsanbindung, Bodenpreise.",
+      "umgekehrt": {
+        "frage": "In Geld messbare Eigenschaften eines Ortes, die sich direkt auf Kosten und Erlöse eines Betriebs auswirken.",
+        "antwort": "harte Standortfaktoren"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek9-industriestandorte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k042",
+      "frage": "weiche Standortfaktoren",
+      "antwort": "Schwer messbare, subjektiv bewertete Eigenschaften eines Ortes, die nur indirekt auf den Betrieb wirken.\n\nWohnqualität, Image, Kulturangebot. Wichtig, um Fachkräfte zu gewinnen.",
+      "umgekehrt": {
+        "frage": "Schwer messbare, subjektiv bewertete Eigenschaften eines Ortes, die nur indirekt auf den Betrieb wirken.",
+        "antwort": "weiche Standortfaktoren"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek9-industriestandorte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k043",
+      "frage": "Agglomerationsvorteile",
+      "antwort": "Kostenersparnis und Nutzen, die Betriebe durch die räumliche Nähe zu vielen anderen Betrieben, Arbeitskräften und Kunden haben.\n\nZwei Arten: Localisation Economies (gleiche Branche) und Urbanisation Economies (Vielfalt der Großstadt).",
+      "umgekehrt": {
+        "frage": "Kostenersparnis und Nutzen, die Betriebe durch die räumliche Nähe zu vielen anderen Betrieben, Arbeitskräften und Kunden haben.",
+        "antwort": "Agglomerationsvorteile\n\nauch: Ballungsvorteile"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek9-industriestandorte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k044",
+      "frage": "Agglomerationsnachteile",
+      "antwort": "Probleme durch zu starke räumliche Verdichtung, die Firmen und Beschäftigte zum Abwandern bringen.\n\nHohe Mieten und Staus im Silicon Valley.",
+      "umgekehrt": {
+        "frage": "Probleme durch zu starke räumliche Verdichtung, die Firmen und Beschäftigte zum Abwandern bringen.",
+        "antwort": "Agglomerationsnachteile\n\nauch: Ballungsnachteile"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek9-industriestandorte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 13"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k045",
+      "frage": "Fühlungsvorteile",
+      "antwort": "Nutzen aus persönlichen Kontakten und schnellem Informationsaustausch zwischen benachbarten Firmen.\n\nTeil der Agglomerationsvorteile, wirkt über Face-to-Face-Kontakte.",
+      "umgekehrt": {
+        "frage": "Nutzen aus persönlichen Kontakten und schnellem Informationsaustausch zwischen benachbarten Firmen.",
+        "antwort": "Fühlungsvorteile"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek9-industriestandorte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k046",
+      "frage": "Transportkostenminimalpunkt",
+      "antwort": "Ort, an dem die Beförderung von Rohstoffen und Endprodukt zusammen am billigsten ist.\n\nOptimaler Standort bei Weber, wenn Löhne und Ballung nichts ändern.",
+      "umgekehrt": {
+        "frage": "Ort, an dem die Beförderung von Rohstoffen und Endprodukt zusammen am billigsten ist.",
+        "antwort": "Transportkostenminimalpunkt\n\nauch: tonnenkilometrischer Minimalpunkt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek9-industriestandorte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k047",
+      "frage": "Industriestandorttheorie nach Weber",
+      "antwort": "Modell von 1909, nach dem ein Betrieb dort steht, wo die Beförderung von Material und Ware am wenigsten kostet. Löhne und Ballung können den Ort verschieben.\n\nBrauchbar für schwere Massengüter wie Stahl und Zement.",
+      "umgekehrt": {
+        "frage": "Modell von 1909, nach dem ein Betrieb dort steht, wo die Beförderung von Material und Ware am wenigsten kostet. Löhne und Ballung können den Ort verschieben.",
+        "antwort": "Industriestandorttheorie nach Weber"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek9-industriestandorte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k048",
+      "frage": "Reingewichtsmaterial",
+      "antwort": "Rohstoff, der mit seiner vollen Masse in das fertige Produkt eingeht.\n\nGarn zieht den Betrieb nicht einseitig zum Rohstoff. Gegenbegriff: Gewichtsverlustmaterial.",
+      "umgekehrt": {
+        "frage": "Rohstoff, der mit seiner vollen Masse in das fertige Produkt eingeht.",
+        "antwort": "Reingewichtsmaterial"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek9-industriestandorte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k049",
+      "frage": "Gewichtsverlustmaterial",
+      "antwort": "Rohstoff, dessen Masse nur teilweise oder gar nicht in das fertige Produkt eingeht.\n\nErz, Kohle. Er zieht den Betrieb zum Fundort.",
+      "umgekehrt": {
+        "frage": "Rohstoff, dessen Masse nur teilweise oder gar nicht in das fertige Produkt eingeht.",
+        "antwort": "Gewichtsverlustmaterial"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek9-industriestandorte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k050",
+      "frage": "Ubiquitäten",
+      "antwort": "Materialien, die überall vorkommen und deshalb nicht transportiert werden müssen.\n\nWasser, Luft. Gehen sie ins Produkt ein, ziehen sie den Betrieb zum Absatzmarkt.",
+      "umgekehrt": {
+        "frage": "Materialien, die überall vorkommen und deshalb nicht transportiert werden müssen.",
+        "antwort": "Ubiquitäten"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek9-industriestandorte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k051",
+      "frage": "Produktlebenszyklus",
+      "antwort": "Modell, nach dem eine Ware Einführung, Wachstum, Reife und Schrumpfung durchläuft und dabei den günstigsten Standort wechselt.\n\nVom Ballungsraum über das Umland ins Niedriglohnland. Butler überträgt den Gedanken auf Ferienorte.",
+      "umgekehrt": {
+        "frage": "Modell, nach dem eine Ware Einführung, Wachstum, Reife und Schrumpfung durchläuft und dabei den günstigsten Standort wechselt.",
+        "antwort": "Produktlebenszyklus"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek9-industriestandorte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k052",
+      "frage": "Nutzwertanalyse",
+      "antwort": "Punktverfahren zur Entscheidung zwischen Alternativen: Kriterien werden gewichtet, die Möglichkeiten bewertet und die Summen verglichen.\n\nWahl zwischen zwei Gewerbegebieten. Die Gewichte bleiben subjektiv.",
+      "umgekehrt": {
+        "frage": "Punktverfahren zur Entscheidung zwischen Alternativen: Kriterien werden gewichtet, die Möglichkeiten bewertet und die Summen verglichen.",
+        "antwort": "Nutzwertanalyse"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek9-industriestandorte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k053",
+      "frage": "Persistenz",
+      "antwort": "Verharren von Betrieben oder Strukturen an einem Ort, obwohl die ursprünglichen Standortvorteile weggefallen sind.\n\nGründe: teure Anlagen, ortsgebundene Fachkräfte.",
+      "umgekehrt": {
+        "frage": "Verharren von Betrieben oder Strukturen an einem Ort, obwohl die ursprünglichen Standortvorteile weggefallen sind.",
+        "antwort": "Persistenz"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek9-industriestandorte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 8"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k054",
+      "frage": "Relaunch",
+      "antwort": "Erneuerung und Neueinführung einer Ware, deren Verkauf zurückgeht.\n\nHandlungsmöglichkeit in der Schrumpfungsphase des Produktlebenszyklus.",
+      "umgekehrt": {
+        "frage": "Erneuerung und Neueinführung einer Ware, deren Verkauf zurückgeht.",
+        "antwort": "Relaunch"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek9-industriestandorte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 8"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k055",
+      "frage": "Montanindustrie",
+      "antwort": "Bergbau sowie Eisen- und Stahlerzeugung zusammen mit ihren Zulieferern und Abnehmern.\n\nPrägte das Ruhrgebiet und das Saarland.",
+      "umgekehrt": {
+        "frage": "Bergbau sowie Eisen- und Stahlerzeugung zusammen mit ihren Zulieferern und Abnehmern.",
+        "antwort": "Montanindustrie"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek10-altindustrie"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k056",
+      "frage": "Verbundwirtschaft",
+      "antwort": "Räumliche und technische Zusammenlegung aufeinanderfolgender Produktionsstufen, um Transport und Energie zu sparen.\n\nRoheisen kommt noch flüssig ins Stahlwerk. Die vertikale Integration betrifft dagegen das Eigentum.",
+      "umgekehrt": {
+        "frage": "Räumliche und technische Zusammenlegung aufeinanderfolgender Produktionsstufen, um Transport und Energie zu sparen.",
+        "antwort": "Verbundwirtschaft"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek10-altindustrie"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k057",
+      "frage": "Monostruktur",
+      "antwort": "Einseitige Ausrichtung einer Region auf einen einzigen Wirtschaftszweig.\n\nRuhrgebiet (Kohle, Stahl), Kanaren (Tourismus). Eine Krise trifft dann den ganzen Raum.",
+      "umgekehrt": {
+        "frage": "Einseitige Ausrichtung einer Region auf einen einzigen Wirtschaftszweig.",
+        "antwort": "Monostruktur"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek10-altindustrie"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k058",
+      "frage": "Kohlekrise",
+      "antwort": "Absatzeinbruch der europäischen Zechen ab 1957, weil Erdöl und billige Importe ihren Brennstoff verdrängten.\n\nFolge: Zechensterben im Ruhrgebiet.",
+      "umgekehrt": {
+        "frage": "Absatzeinbruch der europäischen Zechen ab 1957, weil Erdöl und billige Importe ihren Brennstoff verdrängten.",
+        "antwort": "Kohlekrise"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek10-altindustrie"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k059",
+      "frage": "Stahlkrise",
+      "antwort": "Weltweiter Einbruch der Hüttenindustrie ab 1974 durch Überproduktion, Preisverfall und neue Konkurrenz aus Schwellenländern.\n\nFolge: Stilllegung ganzer Werke im Ruhrgebiet.",
+      "umgekehrt": {
+        "frage": "Weltweiter Einbruch der Hüttenindustrie ab 1974 durch Überproduktion, Preisverfall und neue Konkurrenz aus Schwellenländern.",
+        "antwort": "Stahlkrise"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek10-altindustrie"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k060",
+      "frage": "Subvention",
+      "antwort": "Finanzielle Hilfe oder Steuervergünstigung des Staates für Unternehmen oder Haushalte ohne direkte Gegenleistung.\n\nFörderung von Steinkohle oder Solaranlagen.",
+      "umgekehrt": {
+        "frage": "Finanzielle Hilfe oder Steuervergünstigung des Staates für Unternehmen oder Haushalte ohne direkte Gegenleistung.",
+        "antwort": "Subvention"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek10-altindustrie"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k061",
+      "frage": "Erhaltungssubvention",
+      "antwort": "Staatliche Finanzhilfe, die eine schrumpfende Branche künstlich am Leben hält.\n\nSichert kurzfristig Arbeitsplätze, verzögert aber den Strukturwandel.",
+      "umgekehrt": {
+        "frage": "Staatliche Finanzhilfe, die eine schrumpfende Branche künstlich am Leben hält.",
+        "antwort": "Erhaltungssubvention"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek10-altindustrie"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 6 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k062",
+      "frage": "Deindustrialisierung",
+      "antwort": "Abbau von Arbeitsplätzen und Betrieben der Fertigung durch Schließung oder Verlagerung.\n\nPittsburgh, Ruhrgebiet. Gegenbewegung: Reindustrialisierung.",
+      "umgekehrt": {
+        "frage": "Abbau von Arbeitsplätzen und Betrieben der Fertigung durch Schließung oder Verlagerung.",
+        "antwort": "Deindustrialisierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek10-altindustrie"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k063",
+      "frage": "Reindustrialisierung",
+      "antwort": "Ansiedlung neuer, moderner Fertigungsbetriebe in einem Raum, der seine alten Fabriken verloren hat.\n\nMikrosystemtechnik in Dortmund.",
+      "umgekehrt": {
+        "frage": "Ansiedlung neuer, moderner Fertigungsbetriebe in einem Raum, der seine alten Fabriken verloren hat.",
+        "antwort": "Reindustrialisierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek10-altindustrie"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k064",
+      "frage": "Diversifizierung",
+      "antwort": "Verbreiterung auf mehrere Produkte, Branchen oder Einkommensquellen, um das Risiko zu streuen.\n\nGarnelenzucht im Schweinestall, neue Branchen im Ruhrgebiet. Gegenteil: Monostruktur.",
+      "umgekehrt": {
+        "frage": "Verbreiterung auf mehrere Produkte, Branchen oder Einkommensquellen, um das Risiko zu streuen.",
+        "antwort": "Diversifizierung\n\nauch: Diversifikation"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek10-altindustrie"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k065",
+      "frage": "nasse Hütte",
+      "antwort": "Stahlwerk an der Küste oder einer Wasserstraße, das seine Rohstoffe per Schiff erhält.\n\nBremen, Duisburg, Dünkirchen.",
+      "umgekehrt": {
+        "frage": "Stahlwerk an der Küste oder einer Wasserstraße, das seine Rohstoffe per Schiff erhält.",
+        "antwort": "nasse Hütte"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek10-altindustrie"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k066",
+      "frage": "Brachfläche",
+      "antwort": "Ehemals bebautes oder gewerblich genutztes Gelände, das leer steht und auf eine neue Nutzung wartet.\n\nNach einer Umnutzung spricht man von einer Konversionsfläche.",
+      "umgekehrt": {
+        "frage": "Ehemals bebautes oder gewerblich genutztes Gelände, das leer steht und auf eine neue Nutzung wartet.",
+        "antwort": "Brachfläche\n\nauch: Industriebrache"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek10-altindustrie"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 5 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k067",
+      "frage": "Industriekultur",
+      "antwort": "Bewahrte Bauten und Technik alter Fabriken und Zechen, die als Denkmal, Museum oder Reiseziel dienen.\n\nZeche Zollverein, Völklinger Hütte.",
+      "umgekehrt": {
+        "frage": "Bewahrte Bauten und Technik alter Fabriken und Zechen, die als Denkmal, Museum oder Reiseziel dienen.",
+        "antwort": "Industriekultur"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek10-altindustrie"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 6 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k068",
+      "frage": "Textilindustrie",
+      "antwort": "Wirtschaftszweig, der durch Spinnen, Weben und Veredeln Garne und Stoffe herstellt.\n\nEher kapitalintensiv. Aus den Stoffen näht die Bekleidungsindustrie Kleider.",
+      "umgekehrt": {
+        "frage": "Wirtschaftszweig, der durch Spinnen, Weben und Veredeln Garne und Stoffe herstellt.",
+        "antwort": "Textilindustrie"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek10-altindustrie"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k069",
+      "frage": "Bekleidungsindustrie",
+      "antwort": "Wirtschaftszweig, der Stoffe durch Zuschneiden, Nähen und Bügeln zu Hosen, Hemden und Ähnlichem verarbeitet.\n\nArbeitsintensiv, deshalb früh nach Asien verlagert.",
+      "umgekehrt": {
+        "frage": "Wirtschaftszweig, der Stoffe durch Zuschneiden, Nähen und Bügeln zu Hosen, Hemden und Ähnlichem verarbeitet.",
+        "antwort": "Bekleidungsindustrie"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek10-altindustrie"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k070",
+      "frage": "technische Textilien",
+      "antwort": "Stoffe, bei denen Funktion statt Mode zählt.\n\nAirbags, Filter, Schutzkleidung. Nische, in der deutsche Firmen wettbewerbsfähig bleiben.",
+      "umgekehrt": {
+        "frage": "Stoffe, bei denen Funktion statt Mode zählt.",
+        "antwort": "technische Textilien"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek10-altindustrie"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k071",
+      "frage": "Strukturpolitik",
+      "antwort": "Staatliche Maßnahmen, die den wirtschaftlichen Umbau einer Region oder Branche lenken und abfedern.\n\n„dortmund-projekt“, GRW-Förderung.",
+      "umgekehrt": {
+        "frage": "Staatliche Maßnahmen, die den wirtschaftlichen Umbau einer Region oder Branche lenken und abfedern.",
+        "antwort": "Strukturpolitik\n\nauch: regionale Wirtschaftspolitik"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek10-altindustrie"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 8"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k072",
+      "frage": "Technologiepark",
+      "antwort": "Gewerbegebiet für forschungsnahe Firmen, meist neben einer Hochschule.\n\nDortmund seit 1985.",
+      "umgekehrt": {
+        "frage": "Gewerbegebiet für forschungsnahe Firmen, meist neben einer Hochschule.",
+        "antwort": "Technologiepark"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek10-altindustrie"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 8"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k073",
+      "frage": "Innovation",
+      "antwort": "Neuerung bei Produkten, Verfahren oder Organisation, die sich am Markt durchsetzt.\n\nDie Erfindung allein (Invention) genügt nicht.",
+      "umgekehrt": {
+        "frage": "Neuerung bei Produkten, Verfahren oder Organisation, die sich am Markt durchsetzt.",
+        "antwort": "Innovation"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 10"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k074",
+      "frage": "Produktinnovation",
+      "antwort": "Neue oder deutlich verbesserte Ware, die sich am Markt durchsetzt.\n\nE-Auto. Ein neues Verfahren ist dagegen eine Prozessinnovation.",
+      "umgekehrt": {
+        "frage": "Neue oder deutlich verbesserte Ware, die sich am Markt durchsetzt.",
+        "antwort": "Produktinnovation"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 10"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k075",
+      "frage": "Prozessinnovation",
+      "antwort": "Neues oder verbessertes Herstellungsverfahren oder eine neue Organisation, die sich durchsetzt.\n\nFließband. Die Ware selbst muss nicht neu sein.",
+      "umgekehrt": {
+        "frage": "Neues oder verbessertes Herstellungsverfahren oder eine neue Organisation, die sich durchsetzt.",
+        "antwort": "Prozessinnovation\n\nauch: Verfahrensinnovation"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 10"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k076",
+      "frage": "Basisinnovation",
+      "antwort": "Grundlegende Neuerung, die fast alle Wirtschaftsbereiche durchdringt und einen jahrzehntelangen Aufschwung auslöst.\n\nDampfmaschine, Elektrizität, Computer.",
+      "umgekehrt": {
+        "frage": "Grundlegende Neuerung, die fast alle Wirtschaftsbereiche durchdringt und einen jahrzehntelangen Aufschwung auslöst.",
+        "antwort": "Basisinnovation"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 10"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k077",
+      "frage": "Kondratjew-Welle",
+      "antwort": "Einzelner Auf- und Abschwung der Weltwirtschaft, der zusammen 40 bis 60 Jahre dauert.\n\nDie Konjunktur schwankt dagegen in wenigen Jahren.",
+      "umgekehrt": {
+        "frage": "Einzelner Auf- und Abschwung der Weltwirtschaft, der zusammen 40 bis 60 Jahre dauert.",
+        "antwort": "Kondratjew-Welle\n\nauch: Kondratieff-Zyklus"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 10"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k078",
+      "frage": "Theorie der langen Wellen",
+      "antwort": "Modell, nach dem grundlegende Neuerungen alle 40 bis 60 Jahre einen neuen Auf- und Abschwung auslösen und Wirtschaftszentren verschieben.\n\nVon Kondratjew. Grenze: Zyklen sind erst im Rückblick sicher abzugrenzen.",
+      "umgekehrt": {
+        "frage": "Modell, nach dem grundlegende Neuerungen alle 40 bis 60 Jahre einen neuen Auf- und Abschwung auslösen und Wirtschaftszentren verschieben.",
+        "antwort": "Theorie der langen Wellen"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 10"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k079",
+      "frage": "Fordismus",
+      "antwort": "Massenfertigung weniger, einheitlicher Güter am Fließband in Großbetrieben mit hoher Fertigungstiefe.\n\nNiedrige Stückkosten, aber starr. Nachfolger: Postfordismus.",
+      "umgekehrt": {
+        "frage": "Massenfertigung weniger, einheitlicher Güter am Fließband in Großbetrieben mit hoher Fertigungstiefe.",
+        "antwort": "Fordismus"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 10"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k080",
+      "frage": "Postfordismus",
+      "antwort": "Seit den 1970er-Jahren verbreitete, computergesteuerte Fertigung vieler Varianten in Netzwerken mit Zulieferern.\n\nJust in time, geringe Fertigungstiefe, Gruppenarbeit.",
+      "umgekehrt": {
+        "frage": "Seit den 1970er-Jahren verbreitete, computergesteuerte Fertigung vieler Varianten in Netzwerken mit Zulieferern.",
+        "antwort": "Postfordismus\n\nauch: flexible Produktion"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 11"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k081",
+      "frage": "Plattformstrategie",
+      "antwort": "Verwendung derselben Grundbauteile für verschiedene Modelle eines Herstellers.\n\nGleiche Achsen und Motoren im VW-Konzern.",
+      "umgekehrt": {
+        "frage": "Verwendung derselben Grundbauteile für verschiedene Modelle eines Herstellers.",
+        "antwort": "Plattformstrategie"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 11"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k082",
+      "frage": "Fertigungstiefe",
+      "antwort": "Anteil an der gesamten Herstellung eines Produkts, den ein Unternehmen selbst erbringt.\n\nOutsourcing senkt ihn. In der deutschen Autoindustrie liegt er bei 20 bis 30 %.",
+      "umgekehrt": {
+        "frage": "Anteil an der gesamten Herstellung eines Produkts, den ein Unternehmen selbst erbringt.",
+        "antwort": "Fertigungstiefe\n\nauch: Leistungstiefe, Wertschöpfungstiefe"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 11"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k083",
+      "frage": "just in time",
+      "antwort": "Lieferprinzip, bei dem Teile genau dann eintreffen, wenn sie in der Produktion gebraucht werden, sodass Lager entfallen.\n\nStöranfällig, das Lager rollt auf der Autobahn.",
+      "umgekehrt": {
+        "frage": "Lieferprinzip, bei dem Teile genau dann eintreffen, wenn sie in der Produktion gebraucht werden, sodass Lager entfallen.",
+        "antwort": "just in time"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 11"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k084",
+      "frage": "just in sequence",
+      "antwort": "Lieferprinzip, bei dem Teile nicht nur pünktlich, sondern auch in der Reihenfolge der Montage direkt am Einbauort ankommen.\n\nDer blaue Sitz kommt genau zum blauen Auto. Weiterentwicklung von just in time.",
+      "umgekehrt": {
+        "frage": "Lieferprinzip, bei dem Teile nicht nur pünktlich, sondern auch in der Reihenfolge der Montage direkt am Einbauort ankommen.",
+        "antwort": "just in sequence"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 11"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k085",
+      "frage": "Lean Production",
+      "antwort": "Fertigungskonzept, bei dem alles Entbehrliche wie Lager, Umwege und Fehler wegfällt, bei hoher Qualität und Vielfalt.\n\nVerbindet Outsourcing, Just-in-time und Gruppenarbeit.",
+      "umgekehrt": {
+        "frage": "Fertigungskonzept, bei dem alles Entbehrliche wie Lager, Umwege und Fehler wegfällt, bei hoher Qualität und Vielfalt.",
+        "antwort": "Lean Production\n\nauch: schlanke Produktion"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 11"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k086",
+      "frage": "Lean Management",
+      "antwort": "Übertragung des Prinzips der Verschlankung auf die Führung eines Unternehmens, also weniger Hierarchieebenen.\n\nIn der Verwaltung heißt es Lean Administration.",
+      "umgekehrt": {
+        "frage": "Übertragung des Prinzips der Verschlankung auf die Führung eines Unternehmens, also weniger Hierarchieebenen.",
+        "antwort": "Lean Management"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 11"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k087",
+      "frage": "Lean Administration",
+      "antwort": "Übertragung des Prinzips der Verschlankung auf die Verwaltung eines Unternehmens, also weniger Bürokratie und Schreibarbeit.\n\nIn der Führung heißt es Lean Management.",
+      "umgekehrt": {
+        "frage": "Übertragung des Prinzips der Verschlankung auf die Verwaltung eines Unternehmens, also weniger Bürokratie und Schreibarbeit.",
+        "antwort": "Lean Administration"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 11"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k088",
+      "frage": "Industrie 4.0",
+      "antwort": "Digitale Vernetzung von Maschinen, Produkten und Logistik, die sich weitgehend selbst steuern.\n\nGilt als vierte Stufe nach Dampfkraft, Fließband und Computer.",
+      "umgekehrt": {
+        "frage": "Digitale Vernetzung von Maschinen, Produkten und Logistik, die sich weitgehend selbst steuern.",
+        "antwort": "Industrie 4.0"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 11"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k089",
+      "frage": "Smart Factory",
+      "antwort": "Fertigungsstätte, in der digital vernetzte Maschinen, Produkte und Transportmittel sich selbst steuern.\n\nDer konkrete Ort, an dem Industrie 4.0 umgesetzt ist.",
+      "umgekehrt": {
+        "frage": "Fertigungsstätte, in der digital vernetzte Maschinen, Produkte und Transportmittel sich selbst steuern.",
+        "antwort": "Smart Factory"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 11 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k090",
+      "frage": "Systemlieferant",
+      "antwort": "Unternehmen, das für einen Hersteller ganze einbaufertige Baugruppen statt einzelner Teile entwickelt und bereitstellt.\n\nKompletter Autositz oder ganzes Cockpit.",
+      "umgekehrt": {
+        "frage": "Unternehmen, das für einen Hersteller ganze einbaufertige Baugruppen statt einzelner Teile entwickelt und bereitstellt.",
+        "antwort": "Systemlieferant\n\nauch: Modullieferant"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 11 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k091",
+      "frage": "Grüner Deal",
+      "antwort": "Programm der EU, um bis 2050 klimaneutral zu werden und die Wirtschaft entsprechend umzubauen.\n\nZielkonflikt: neue Märkte, aber höhere Kosten im Wettbewerb.",
+      "umgekehrt": {
+        "frage": "Programm der EU, um bis 2050 klimaneutral zu werden und die Wirtschaft entsprechend umzubauen.",
+        "antwort": "Grüner Deal\n\nauch: European Green Deal"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 11"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k092",
+      "frage": "Multi-Level-Perspektive",
+      "antwort": "Modell, nach dem nachhaltiger Wandel nur gelingt, wenn sich Technik, Märkte, Politik und Verhalten auf mehreren Ebenen gemeinsam ändern.\n\nNeue Technik allein reicht nicht.",
+      "umgekehrt": {
+        "frage": "Modell, nach dem nachhaltiger Wandel nur gelingt, wenn sich Technik, Märkte, Politik und Verhalten auf mehreren Ebenen gemeinsam ändern.",
+        "antwort": "Multi-Level-Perspektive"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 11"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k093",
+      "frage": "Cluster",
+      "antwort": "Räumliche Ballung vernetzter Firmen, Zulieferer und Institutionen einer Branche, die zugleich zusammenarbeiten und konkurrieren.\n\nFehlt die Vernetzung, ist es nur eine Agglomeration von Betrieben.",
+      "umgekehrt": {
+        "frage": "Räumliche Ballung vernetzter Firmen, Zulieferer und Institutionen einer Branche, die zugleich zusammenarbeiten und konkurrieren.",
+        "antwort": "Cluster\n\nauch: räumliches Verbundsystem"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k094",
+      "frage": "Clustermodell nach Porter",
+      "antwort": "Theorie, die erklärt, wie Konkurrenz, Austausch, Zulieferer und Neugründungen die Ballung einer Branche immer weiter verstärken.\n\nGrenze: Der Vorgang lässt sich politisch kaum erzwingen, und es droht eine Monostruktur.",
+      "umgekehrt": {
+        "frage": "Theorie, die erklärt, wie Konkurrenz, Austausch, Zulieferer und Neugründungen die Ballung einer Branche immer weiter verstärken.",
+        "antwort": "Clustermodell nach Porter"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k095",
+      "frage": "Spin-off",
+      "antwort": "Firma, die frühere Mitarbeiter aus einer Hochschule oder einem bestehenden Unternehmen heraus gründen.\n\nEntscheidend ist die Herkunft. Ein Start-up kann auch ganz neu entstehen.",
+      "umgekehrt": {
+        "frage": "Firma, die frühere Mitarbeiter aus einer Hochschule oder einem bestehenden Unternehmen heraus gründen.",
+        "antwort": "Spin-off\n\nauch: Ausgründung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k096",
+      "frage": "Start-up",
+      "antwort": "Junge Firma mit innovativer Idee, wenig eigenem Kapital und hohem Wachstumsziel.\n\nSie finanziert sich oft durch Risikokapital.",
+      "umgekehrt": {
+        "frage": "Junge Firma mit innovativer Idee, wenig eigenem Kapital und hohem Wachstumsziel.",
+        "antwort": "Start-up"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k097",
+      "frage": "Global Sourcing",
+      "antwort": "Weltweite Beschaffung von Teilen, Rohstoffen und Leistungen dort, wo sie am günstigsten sind.\n\nEs geht um Einkauf und nicht um eigene Werke im Ausland.",
+      "umgekehrt": {
+        "frage": "Weltweite Beschaffung von Teilen, Rohstoffen und Leistungen dort, wo sie am günstigsten sind.",
+        "antwort": "Global Sourcing"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k098",
+      "frage": "Global Player",
+      "antwort": "Umgangssprachliche Bezeichnung für einen weltweit tätigen Konzern mit großer Marktmacht.\n\nOberbegriff für multinationale und transnationale Unternehmen.",
+      "umgekehrt": {
+        "frage": "Umgangssprachliche Bezeichnung für einen weltweit tätigen Konzern mit großer Marktmacht.",
+        "antwort": "Global Player"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k099",
+      "frage": "multinationales Unternehmen (MNU)",
+      "antwort": "Konzern mit Werken in vielen Ländern, der zentral aus dem Heimatland gesteuert wird.\n\nMerke: Hier steuert die Zentrale, beim transnationalen das Netzwerk.",
+      "umgekehrt": {
+        "frage": "Konzern mit Werken in vielen Ländern, der zentral aus dem Heimatland gesteuert wird.",
+        "antwort": "multinationales Unternehmen (MNU)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 27"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k100",
+      "frage": "transnationales Unternehmen (TNU)",
+      "antwort": "Weltweiter Konzernverbund, dessen Teile weitgehend dezentral und ohne beherrschende Zentrale im Heimatland gesteuert werden.\n\nSelten in Reinform. Oft mit dem multinationalen gleichgesetzt.",
+      "umgekehrt": {
+        "frage": "Weltweiter Konzernverbund, dessen Teile weitgehend dezentral und ohne beherrschende Zentrale im Heimatland gesteuert werden.",
+        "antwort": "transnationales Unternehmen (TNU)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 27"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k101",
+      "frage": "ausländische Direktinvestitionen (ADI)",
+      "antwort": "Kapital, mit dem eine Firma in einem anderen Staat Betriebe gründet, kauft oder sich beteiligt, um dort langfristig Einfluss zu nehmen.\n\nPortfolioinvestitionen zielen dagegen nur auf Zinsen und Kursgewinne.",
+      "umgekehrt": {
+        "frage": "Kapital, mit dem eine Firma in einem anderen Staat Betriebe gründet, kauft oder sich beteiligt, um dort langfristig Einfluss zu nehmen.",
+        "antwort": "ausländische Direktinvestitionen (ADI)\n\nauch: FDI"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k102",
+      "frage": "Joint Venture",
+      "antwort": "Firma, die zwei oder mehr selbstständige Partner zusammen gründen, oft aus In- und Ausland.\n\nDie eine Seite bringt Technik, die andere den Marktzugang.",
+      "umgekehrt": {
+        "frage": "Firma, die zwei oder mehr selbstständige Partner zusammen gründen, oft aus In- und Ausland.",
+        "antwort": "Joint Venture\n\nauch: Gemeinschaftsunternehmen"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k103",
+      "frage": "verlängerte Werkbank",
+      "antwort": "Zweigbetrieb für einfache, arbeitsintensive Schritte, während Entscheidungen und Entwicklung in der Zentrale bleiben.\n\nBringt der Region Jobs, aber wenig Know-how.",
+      "umgekehrt": {
+        "frage": "Zweigbetrieb für einfache, arbeitsintensive Schritte, während Entscheidungen und Entwicklung in der Zentrale bleiben.",
+        "antwort": "verlängerte Werkbank"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k104",
+      "frage": "Sonderwirtschaftszone (SWZ)",
+      "antwort": "Abgegrenztes Gebiet mit Vergünstigungen bei Steuern, Zöllen und Auflagen, um Investoren anzuziehen.\n\nPudong in Shanghai. Produziert man dort nur für die Ausfuhr, heißt sie Exportproduktionszone.",
+      "umgekehrt": {
+        "frage": "Abgegrenztes Gebiet mit Vergünstigungen bei Steuern, Zöllen und Auflagen, um Investoren anzuziehen.",
+        "antwort": "Sonderwirtschaftszone (SWZ)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k105",
+      "frage": "Exportproduktionszone (EPZ)",
+      "antwort": "Abgegrenztes Gebiet mit Steuer- und Zollvorteilen, in dem Firmen fast nur Waren für das Ausland fertigen.\n\nSpezialform der Sonderwirtschaftszone, z. B. mit Textilfabriken.",
+      "umgekehrt": {
+        "frage": "Abgegrenztes Gebiet mit Steuer- und Zollvorteilen, in dem Firmen fast nur Waren für das Ausland fertigen.",
+        "antwort": "Exportproduktionszone (EPZ)\n\nauch: Freie Produktionszone"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k106",
+      "frage": "virtuelles Unternehmen",
+      "antwort": "Zeitlich begrenztes Netzwerk selbstständiger Firmen, das online zusammenarbeitet und nach außen als Einheit auftritt.\n\nLöst sich nach dem Auftrag auf, anders als ein Joint Venture.",
+      "umgekehrt": {
+        "frage": "Zeitlich begrenztes Netzwerk selbstständiger Firmen, das online zusammenarbeitet und nach außen als Einheit auftritt.",
+        "antwort": "virtuelles Unternehmen"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k107",
+      "frage": "Humankapital",
+      "antwort": "Wissen, Fähigkeiten und Erfahrungen der Menschen, die wirtschaftlich genutzt werden können.\n\nWächst durch Bildung und geht durch Braindrain verloren.",
+      "umgekehrt": {
+        "frage": "Wissen, Fähigkeiten und Erfahrungen der Menschen, die wirtschaftlich genutzt werden können.",
+        "antwort": "Humankapital"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 5"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k108",
+      "frage": "Hightechindustrie",
+      "antwort": "Forschungsintensive Branchen mit sehr hohem Entwicklungsaufwand.\n\nHalbleiter, Biotechnologie, Luft- und Raumfahrt.",
+      "umgekehrt": {
+        "frage": "Forschungsintensive Branchen mit sehr hohem Entwicklungsaufwand.",
+        "antwort": "Hightechindustrie\n\nauch: Spitzentechnologiebranche"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 13"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k109",
+      "frage": "kreatives Milieu",
+      "antwort": "Soziales Umfeld in einer Region, in dem Offenheit, Vertrauen und persönliche Kontakte neue Ideen fördern.\n\nSilicon Valley. Es ist ein Bestandteil erfolgreicher Cluster.",
+      "umgekehrt": {
+        "frage": "Soziales Umfeld in einer Region, in dem Offenheit, Vertrauen und persönliche Kontakte neue Ideen fördern.",
+        "antwort": "kreatives Milieu\n\nauch: innovatives Milieu"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 13"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k110",
+      "frage": "Risikokapital",
+      "antwort": "Geld für junge Firmen mit großer Ausfallgefahr, aber hohen Gewinnchancen.\n\nWichtig für Start-ups, die keinen Bankkredit bekommen.",
+      "umgekehrt": {
+        "frage": "Geld für junge Firmen mit großer Ausfallgefahr, aber hohen Gewinnchancen.",
+        "antwort": "Risikokapital\n\nauch: Venture Capital"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek11-innovation-cluster"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 13"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k111",
+      "frage": "unternehmensorientierte Dienstleistungen",
+      "antwort": "Tertiäre Angebote, die vor allem von Firmen nachgefragt werden.\n\nWerbung, Beratung, Logistik. Gegenbegriff: personenbezogene.",
+      "umgekehrt": {
+        "frage": "Tertiäre Angebote, die vor allem von Firmen nachgefragt werden.",
+        "antwort": "unternehmensorientierte Dienstleistungen\n\nauch: produktionsnahe Dienste"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek12-dienstleistungen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 14"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k112",
+      "frage": "personenbezogene Dienstleistungen",
+      "antwort": "Tertiäre Angebote, die einzelne Menschen für sich in Anspruch nehmen.\n\nFriseur, Arzt, Schule. Sie brauchen die Nähe zum Kunden.",
+      "umgekehrt": {
+        "frage": "Tertiäre Angebote, die einzelne Menschen für sich in Anspruch nehmen.",
+        "antwort": "personenbezogene Dienstleistungen\n\nauch: haushaltsorientierte Dienste"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek12-dienstleistungen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 14"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k113",
+      "frage": "Digitalisierung",
+      "antwort": "Durchdringung von Wirtschaft und Alltag mit vernetzter Informationstechnik.\n\nOnlinebanking. Dienste werden dadurch weniger ortsgebunden.",
+      "umgekehrt": {
+        "frage": "Durchdringung von Wirtschaft und Alltag mit vernetzter Informationstechnik.",
+        "antwort": "Digitalisierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek12-dienstleistungen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 14"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k114",
+      "frage": "Crowdsourcing",
+      "antwort": "Vergabe einzelner Aufgaben über das Internet an viele Freie, die sich darauf bewerben können.\n\nForm des Outsourcings ohne feste Anstellung.",
+      "umgekehrt": {
+        "frage": "Vergabe einzelner Aufgaben über das Internet an viele Freie, die sich darauf bewerben können.",
+        "antwort": "Crowdsourcing"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek12-dienstleistungen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 14"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k115",
+      "frage": "Homeoffice",
+      "antwort": "Erwerbsarbeit in der eigenen Wohnung mit digitaler Technik.\n\nWeniger Pendeln, aber ständige Erreichbarkeit.",
+      "umgekehrt": {
+        "frage": "Erwerbsarbeit in der eigenen Wohnung mit digitaler Technik.",
+        "antwort": "Homeoffice\n\nauch: Telearbeit"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek12-dienstleistungen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 14"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k116",
+      "frage": "Niedriglohnsektor",
+      "antwort": "Gesamtheit der Arbeitsplätze, die mit weniger als zwei Dritteln des mittleren Bruttostundenverdienstes bezahlt werden.\n\nHäufig im Gastgewerbe und im Handel.",
+      "umgekehrt": {
+        "frage": "Gesamtheit der Arbeitsplätze, die mit weniger als zwei Dritteln des mittleren Bruttostundenverdienstes bezahlt werden.",
+        "antwort": "Niedriglohnsektor"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek12-dienstleistungen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 14"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k117",
+      "frage": "Einzugsbereich",
+      "antwort": "Gebiet, aus dem die Kunden oder Besucher eines Geschäfts oder einer Einrichtung kommen.\n\nBeim Bäcker klein, beim Klavierhändler groß.",
+      "umgekehrt": {
+        "frage": "Gebiet, aus dem die Kunden oder Besucher eines Geschäfts oder einer Einrichtung kommen.",
+        "antwort": "Einzugsbereich"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek12-dienstleistungen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 15"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k118",
+      "frage": "Konkurrenzanziehung",
+      "antwort": "Ansiedlung gleichartiger Läden nebeneinander, weil sie zusammen mehr Kunden anlocken.\n\nBoutiquen in der Fußgängerzone. Gegenbegriff: Konkurrenzmeidung.",
+      "umgekehrt": {
+        "frage": "Ansiedlung gleichartiger Läden nebeneinander, weil sie zusammen mehr Kunden anlocken.",
+        "antwort": "Konkurrenzanziehung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek12-dienstleistungen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 15"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k119",
+      "frage": "Konkurrenzmeidung",
+      "antwort": "Ansiedlung eines Ladens mit bewusstem Abstand zu gleichartigen Anbietern, um sich Kunden nicht zu teilen.\n\nBäckereien im Wohngebiet.",
+      "umgekehrt": {
+        "frage": "Ansiedlung eines Ladens mit bewusstem Abstand zu gleichartigen Anbietern, um sich Kunden nicht zu teilen.",
+        "antwort": "Konkurrenzmeidung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek12-dienstleistungen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 15"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k120",
+      "frage": "Netzmuster",
+      "antwort": "Räumliche Verteilung vieler gleichartiger Dienstleister gleichmäßig überall dort, wo Menschen wohnen.\n\nBäckerei, Apotheke.",
+      "umgekehrt": {
+        "frage": "Räumliche Verteilung vieler gleichartiger Dienstleister gleichmäßig überall dort, wo Menschen wohnen.",
+        "antwort": "Netzmuster"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek12-dienstleistungen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 15"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k121",
+      "frage": "Hierarchiemuster",
+      "antwort": "Räumliche Verteilung von Dienstleistern in Stufen: Alltägliches gibt es überall, Spezielles nur in Großstädten.\n\nFolgt dem System der zentralen Orte.",
+      "umgekehrt": {
+        "frage": "Räumliche Verteilung von Dienstleistern in Stufen: Alltägliches gibt es überall, Spezielles nur in Großstädten.",
+        "antwort": "Hierarchiemuster"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek12-dienstleistungen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 15"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k122",
+      "frage": "Clustermuster",
+      "antwort": "Räumliche Verteilung, bei der sich vernetzte Dienstleister einer Branche an wenigen Orten ballen.\n\nMedien in Köln, Finanzen in Frankfurt.",
+      "umgekehrt": {
+        "frage": "Räumliche Verteilung, bei der sich vernetzte Dienstleister einer Branche an wenigen Orten ballen.",
+        "antwort": "Clustermuster"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek12-dienstleistungen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 15"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k123",
+      "frage": "Urbanisation Economies",
+      "antwort": "Vorteile für Betriebe aus der Größe, Vielfalt und Infrastruktur einer Großstadt, unabhängig von der Branche.\n\nFlughafen, Hochschulen, Kultur. Gegenstück: Localisation Economies.",
+      "umgekehrt": {
+        "frage": "Vorteile für Betriebe aus der Größe, Vielfalt und Infrastruktur einer Großstadt, unabhängig von der Branche.",
+        "antwort": "Urbanisation Economies\n\nauch: Urbanisationsvorteile, Verstädterungsvorteile"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek12-dienstleistungen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 16"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k124",
+      "frage": "Localisation Economies",
+      "antwort": "Vorteile für Betriebe aus der Nähe zu anderen Betrieben derselben Branche.\n\nGemeinsamer Pool an Fachkräften. Gegenstück: Urbanisation Economies.",
+      "umgekehrt": {
+        "frage": "Vorteile für Betriebe aus der Nähe zu anderen Betrieben derselben Branche.",
+        "antwort": "Localisation Economies\n\nauch: Lokalisationsvorteile, Lokalisierungsvorteile"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek12-dienstleistungen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 16"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k125",
+      "frage": "Face-to-Face-Kontakt",
+      "antwort": "Persönliches Treffen von Geschäftspartnern vor Ort statt über digitale Medien.\n\nSchafft Vertrauen und erklärt, warum hochwertige Dienste trotz Internet in Städten bleiben.",
+      "umgekehrt": {
+        "frage": "Persönliches Treffen von Geschäftspartnern vor Ort statt über digitale Medien.",
+        "antwort": "Face-to-Face-Kontakt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek12-dienstleistungen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 16"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k126",
+      "frage": "neoliberale Reformen",
+      "antwort": "Politik, die mehr Markt und weniger Staat anstrebt, etwa durch Privatisierung, Deregulierung und niedrigere Steuern.\n\nGroßbritannien ab 1979 unter der Regierung Thatcher.",
+      "umgekehrt": {
+        "frage": "Politik, die mehr Markt und weniger Staat anstrebt, etwa durch Privatisierung, Deregulierung und niedrigere Steuern.",
+        "antwort": "neoliberale Reformen"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek12-dienstleistungen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 16"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k127",
+      "frage": "Privatisierung",
+      "antwort": "Verkauf oder Übertragung staatlicher Betriebe und Aufgaben an nichtstaatliche Eigentümer.\n\nBahn, Post, Wasserversorgung.",
+      "umgekehrt": {
+        "frage": "Verkauf oder Übertragung staatlicher Betriebe und Aufgaben an nichtstaatliche Eigentümer.",
+        "antwort": "Privatisierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek12-dienstleistungen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 16 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k128",
+      "frage": "Deregulierung",
+      "antwort": "Abbau staatlicher Vorschriften, damit Unternehmen freier handeln können.\n\nÖffnung der Finanzmärkte in London.",
+      "umgekehrt": {
+        "frage": "Abbau staatlicher Vorschriften, damit Unternehmen freier handeln können.",
+        "antwort": "Deregulierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek12-dienstleistungen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 16 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k129",
+      "frage": "Brexit",
+      "antwort": "Austritt des Vereinigten Königreichs aus der EU.\n\nReferendum 2016, vollzogen 2020. Er erschwert London den Zugang zum EU-Markt.",
+      "umgekehrt": {
+        "frage": "Austritt des Vereinigten Königreichs aus der EU.",
+        "antwort": "Brexit"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek12-dienstleistungen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 16"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k130",
+      "frage": "Filialisierung",
+      "antwort": "Ausbreitung großer Ketten mit einheitlichen Läden, die inhabergeführte Geschäfte verdrängen.\n\nInnenstädte werden dadurch austauschbar.",
+      "umgekehrt": {
+        "frage": "Ausbreitung großer Ketten mit einheitlichen Läden, die inhabergeführte Geschäfte verdrängen.",
+        "antwort": "Filialisierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek13-handel-global-cities"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 18"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k131",
+      "frage": "Shopping Mall",
+      "antwort": "Überdachter, einheitlich geplanter und gemanagter Komplex aus vielen Geschäften, Gastronomie und Freizeitangeboten.\n\nKann in der Innenstadt oder am Stadtrand liegen.",
+      "umgekehrt": {
+        "frage": "Überdachter, einheitlich geplanter und gemanagter Komplex aus vielen Geschäften, Gastronomie und Freizeitangeboten.",
+        "antwort": "Shopping Mall\n\nauch: Einkaufszentrum"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek13-handel-global-cities"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 18"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k132",
+      "frage": "Onlinehandel",
+      "antwort": "Verkauf von Waren über das Internet.\n\nGegensatz: stationärer Handel.",
+      "umgekehrt": {
+        "frage": "Verkauf von Waren über das Internet.",
+        "antwort": "Onlinehandel\n\nauch: E-Commerce"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek13-handel-global-cities"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 18"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k133",
+      "frage": "stationärer Handel",
+      "antwort": "Verkauf von Waren in Läden vor Ort.\n\nGegensatz: Onlinehandel.",
+      "umgekehrt": {
+        "frage": "Verkauf von Waren in Läden vor Ort.",
+        "antwort": "stationärer Handel"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek13-handel-global-cities"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 18"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k134",
+      "frage": "nicht integrierter Standort",
+      "antwort": "Lage eines Geschäfts außerhalb gewachsener Zentren, vor allem mit dem Auto erreichbar.\n\nMöbelhaus an der Autobahn. Problem: Kaufkraft fließt aus der Innenstadt ab.",
+      "umgekehrt": {
+        "frage": "Lage eines Geschäfts außerhalb gewachsener Zentren, vor allem mit dem Auto erreichbar.",
+        "antwort": "nicht integrierter Standort\n\nauch: „grüne Wiese“"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek13-handel-global-cities"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 18"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k135",
+      "frage": "Betriebsform",
+      "antwort": "Typ eines Einzelhandelsgeschäfts nach Fläche, Preisniveau, Bedienung und Sortiment.\n\nDiscounter, Fachgeschäft, Verbrauchermarkt.",
+      "umgekehrt": {
+        "frage": "Typ eines Einzelhandelsgeschäfts nach Fläche, Preisniveau, Bedienung und Sortiment.",
+        "antwort": "Betriebsform"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek13-handel-global-cities"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 18"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k136",
+      "frage": "Discounter",
+      "antwort": "Laden mit Selbstbedienung, begrenztem Sortiment, einfacher Ausstattung und sehr niedrigen Preisen.\n\nGegenstück: Fachgeschäft mit Beratung.",
+      "umgekehrt": {
+        "frage": "Laden mit Selbstbedienung, begrenztem Sortiment, einfacher Ausstattung und sehr niedrigen Preisen.",
+        "antwort": "Discounter"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek13-handel-global-cities"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 18"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k137",
+      "frage": "Größenvorteile",
+      "antwort": "Kostenersparnis je Stück, weil in hoher Stückzahl produziert oder eingekauft wird.\n\nHandelsketten und Massenproduktion. Agglomerationsvorteile entstehen dagegen durch Nähe.",
+      "umgekehrt": {
+        "frage": "Kostenersparnis je Stück, weil in hoher Stückzahl produziert oder eingekauft wird.",
+        "antwort": "Größenvorteile\n\nauch: Skaleneffekte, Economies of Scale"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek13-handel-global-cities"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 18 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k138",
+      "frage": "Global City",
+      "antwort": "Stadt, in der die Steuerung der Weltwirtschaft zusammenläuft: Konzernzentralen, Finanzströme, spezialisierte Dienste.\n\nNew York, London, Tokio. Eine Megastadt ist dagegen nur durch ihre Einwohnerzahl bestimmt.",
+      "umgekehrt": {
+        "frage": "Stadt, in der die Steuerung der Weltwirtschaft zusammenläuft: Konzernzentralen, Finanzströme, spezialisierte Dienste.",
+        "antwort": "Global City"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek13-handel-global-cities"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 19"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k139",
+      "frage": "Modell der Global Cities nach Bronger",
+      "antwort": "Rangliste von Metropolen, die acht Indikatoren aus Wirtschaft, Finanzen, Verkehr und Internationalität mit Punkten bewertet.\n\nÜber 300 von 800 Punkten: volle Kommandofunktion. Grenze: Die Auswahl der Indikatoren bestimmt das Ergebnis.",
+      "umgekehrt": {
+        "frage": "Rangliste von Metropolen, die acht Indikatoren aus Wirtschaft, Finanzen, Verkehr und Internationalität mit Punkten bewertet.",
+        "antwort": "Modell der Global Cities nach Bronger"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek13-handel-global-cities"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 19"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k140",
+      "frage": "Kommandofunktion",
+      "antwort": "Fähigkeit einer Stadt, wirtschaftliche Entscheidungen mit weltweiter Wirkung zu treffen.\n\nSitz von Konzernzentralen, Banken und Börse.",
+      "umgekehrt": {
+        "frage": "Fähigkeit einer Stadt, wirtschaftliche Entscheidungen mit weltweiter Wirkung zu treffen.",
+        "antwort": "Kommandofunktion\n\nauch: Steuerungsfunktion"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek13-handel-global-cities"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 19"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k141",
+      "frage": "Front Office",
+      "antwort": "Unternehmensbereich mit direktem Kundenkontakt und Handel, meist in repräsentativer Citylage.\n\nGegenbegriff: Back Office.",
+      "umgekehrt": {
+        "frage": "Unternehmensbereich mit direktem Kundenkontakt und Handel, meist in repräsentativer Citylage.",
+        "antwort": "Front Office"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek13-handel-global-cities"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 19"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k142",
+      "frage": "Back Office",
+      "antwort": "Unternehmensbereich, der Geschäfte ohne Kundenkontakt im Hintergrund abwickelt, oft an billigeren Standorten am Stadtrand.\n\nBuchhaltung, IT. Gegenbegriff: Front Office.",
+      "umgekehrt": {
+        "frage": "Unternehmensbereich, der Geschäfte ohne Kundenkontakt im Hintergrund abwickelt, oft an billigeren Standorten am Stadtrand.",
+        "antwort": "Back Office"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek13-handel-global-cities"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 19"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k143",
+      "frage": "Tourismus",
+      "antwort": "Reisen an Orte außerhalb der gewohnten Umgebung für begrenzte Zeit, aus privaten oder geschäftlichen Gründen.\n\nIm Gegensatz zur Migration wird der Wohnort nicht verlegt.",
+      "umgekehrt": {
+        "frage": "Reisen an Orte außerhalb der gewohnten Umgebung für begrenzte Zeit, aus privaten oder geschäftlichen Gründen.",
+        "antwort": "Tourismus\n\nauch: Fremdenverkehr"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek14-tourismus"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 21"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k144",
+      "frage": "Tourismusart",
+      "antwort": "Einteilung von Reisen nach dem Warum, also nach Motiv und Inhalt.\n\nBade-, Bildungs-, Geschäftsreise. Die Tourismusform fragt nach dem Wie.",
+      "umgekehrt": {
+        "frage": "Einteilung von Reisen nach dem Warum, also nach Motiv und Inhalt.",
+        "antwort": "Tourismusart"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek14-tourismus"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 21"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k145",
+      "frage": "Tourismusform",
+      "antwort": "Einteilung von Reisen nach dem Wie, also nach Dauer, Verkehrsmittel, Organisation und Teilnehmerzahl.\n\nKurzreise, Gruppenreise. Die Tourismusart fragt nach dem Warum.",
+      "umgekehrt": {
+        "frage": "Einteilung von Reisen nach dem Wie, also nach Dauer, Verkehrsmittel, Organisation und Teilnehmerzahl.",
+        "antwort": "Tourismusform"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek14-tourismus"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 21"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k146",
+      "frage": "Massentourismus",
+      "antwort": "Reisen großer Teile der Bevölkerung mit standardisierten, preiswerten Angeboten in dieselben Zielgebiete.\n\nGegensatz: Individualtourismus.",
+      "umgekehrt": {
+        "frage": "Reisen großer Teile der Bevölkerung mit standardisierten, preiswerten Angeboten in dieselben Zielgebiete.",
+        "antwort": "Massentourismus"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek14-tourismus"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 21"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k147",
+      "frage": "Individualtourismus",
+      "antwort": "Selbst organisiertes Reisen ohne vorgefertigtes Paket eines Veranstalters.\n\nRucksackreise. Gegensatz: Massentourismus.",
+      "umgekehrt": {
+        "frage": "Selbst organisiertes Reisen ohne vorgefertigtes Paket eines Veranstalters.",
+        "antwort": "Individualtourismus"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek14-tourismus"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 21 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k148",
+      "frage": "Pioniertourismus",
+      "antwort": "Reisen weniger, abenteuerlustiger Gäste in noch kaum erschlossene Gebiete.\n\nErste Phase im Butler-Modell. Später folgt oft die Masse.",
+      "umgekehrt": {
+        "frage": "Reisen weniger, abenteuerlustiger Gäste in noch kaum erschlossene Gebiete.",
+        "antwort": "Pioniertourismus"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek14-tourismus"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 21 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k149",
+      "frage": "Pauschalreise",
+      "antwort": "Vom Veranstalter geschnürtes Paket aus Fahrt, Unterkunft und oft Verpflegung zu einem Gesamtpreis.\n\nDie Fahrt von Thomas Cook 1841 war noch ein Tagesausflug ohne Unterkunft.",
+      "umgekehrt": {
+        "frage": "Vom Veranstalter geschnürtes Paket aus Fahrt, Unterkunft und oft Verpflegung zu einem Gesamtpreis.",
+        "antwort": "Pauschalreise"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek14-tourismus"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 21"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k150",
+      "frage": "Quellregion",
+      "antwort": "Gebiet, aus dem die Touristen kommen.\n\nDeutschland, China, USA. Gegenbegriff: Zielregion.",
+      "umgekehrt": {
+        "frage": "Gebiet, aus dem die Touristen kommen.",
+        "antwort": "Quellregion\n\nauch: Entsendegebiet"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek14-tourismus"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 21"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k151",
+      "frage": "Zielregion",
+      "antwort": "Gebiet, in dem sich die Touristen aufhalten.\n\nKanaren. Gegenbegriff: Quellregion.",
+      "umgekehrt": {
+        "frage": "Gebiet, in dem sich die Touristen aufhalten.",
+        "antwort": "Zielregion\n\nauch: Destination"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek14-tourismus"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 21"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k152",
+      "frage": "Overtourism",
+      "antwort": "Überlastung eines Ortes durch zu viele Besucher, unter der Einwohner, Umwelt und auch die Gäste leiden.\n\nVenedig, Barcelona. Die Tragfähigkeit ist dann überschritten.",
+      "umgekehrt": {
+        "frage": "Überlastung eines Ortes durch zu viele Besucher, unter der Einwohner, Umwelt und auch die Gäste leiden.",
+        "antwort": "Overtourism\n\nauch: Übertourismus"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek14-tourismus"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 21"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k153",
+      "frage": "direkte Effekte",
+      "antwort": "Einnahmen, die unmittelbar bei Betrieben entstehen, in denen Touristen bezahlen.\n\nHotel, Taxi. Der nächste Schritt sind indirekte Effekte.",
+      "umgekehrt": {
+        "frage": "Einnahmen, die unmittelbar bei Betrieben entstehen, in denen Touristen bezahlen.",
+        "antwort": "direkte Effekte"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek14-tourismus"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 22"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k154",
+      "frage": "indirekte Effekte",
+      "antwort": "Einnahmen bei Zulieferern der Betriebe, in denen Touristen bezahlen.\n\nDer Bäcker beliefert das Hotel.",
+      "umgekehrt": {
+        "frage": "Einnahmen bei Zulieferern der Betriebe, in denen Touristen bezahlen.",
+        "antwort": "indirekte Effekte"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek14-tourismus"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 22"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k155",
+      "frage": "induzierte Effekte",
+      "antwort": "Einnahmen, die entstehen, weil Beschäftigte ihren im Tourismus verdienten Lohn vor Ort ausgeben.\n\nDie Hotelangestellte geht zum Friseur.",
+      "umgekehrt": {
+        "frage": "Einnahmen, die entstehen, weil Beschäftigte ihren im Tourismus verdienten Lohn vor Ort ausgeben.",
+        "antwort": "induzierte Effekte"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek14-tourismus"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 22"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k156",
+      "frage": "katalytische Effekte",
+      "antwort": "Folgen des Tourismus, bei denen Bekanntheit und gute Verkehrsanbindung weitere Aktivitäten anziehen oder abschrecken.\n\nEin Flughafen lockt andere Firmen an.",
+      "umgekehrt": {
+        "frage": "Folgen des Tourismus, bei denen Bekanntheit und gute Verkehrsanbindung weitere Aktivitäten anziehen oder abschrecken.",
+        "antwort": "katalytische Effekte"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek14-tourismus"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 22"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k157",
+      "frage": "Devisen",
+      "antwort": "Zahlungsmittel in ausländischer Währung, die ein Land durch Exporte oder Touristen einnimmt.\n\nNötig, um Importe zu bezahlen.",
+      "umgekehrt": {
+        "frage": "Zahlungsmittel in ausländischer Währung, die ein Land durch Exporte oder Touristen einnimmt.",
+        "antwort": "Devisen"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek14-tourismus"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 22"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k158",
+      "frage": "Sickerrate",
+      "antwort": "Anteil der Tourismuseinnahmen, der aus der Zielregion wieder abfließt.\n\nAn ausländische Hotelketten oder für importierte Lebensmittel. In armen Regionen besonders hoch.",
+      "umgekehrt": {
+        "frage": "Anteil der Tourismuseinnahmen, der aus der Zielregion wieder abfließt.",
+        "antwort": "Sickerrate\n\nauch: Leakage"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek14-tourismus"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 22"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k159",
+      "frage": "Akkulturation",
+      "antwort": "Übernahme fremder Lebensweisen, Werte und Gewohnheiten durch den Kontakt mit einer anderen Bevölkerungsgruppe.\n\nJugendliche ahmen den Konsum der Touristen nach.",
+      "umgekehrt": {
+        "frage": "Übernahme fremder Lebensweisen, Werte und Gewohnheiten durch den Kontakt mit einer anderen Bevölkerungsgruppe.",
+        "antwort": "Akkulturation"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek14-tourismus"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 22"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k160",
+      "frage": "touristische Tragfähigkeit",
+      "antwort": "Höchste Zahl an Gästen, die ein Reiseziel ökologisch und sozial dauerhaft verkraftet.\n\nWird sie überschritten, beginnt im Butler-Modell die Stagnation.",
+      "umgekehrt": {
+        "frage": "Höchste Zahl an Gästen, die ein Reiseziel ökologisch und sozial dauerhaft verkraftet.",
+        "antwort": "touristische Tragfähigkeit"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek14-tourismus"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 22"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k161",
+      "frage": "Reisestern",
+      "antwort": "Diagramm mit fünf Zacken, das einen Urlaub anhand von fünf Fragen bewertet. Kurze Zacken stehen für geringe Belastung.\n\nNepal schneidet vor allem wegen des Flugs schlecht ab.",
+      "umgekehrt": {
+        "frage": "Diagramm mit fünf Zacken, das einen Urlaub anhand von fünf Fragen bewertet. Kurze Zacken stehen für geringe Belastung.",
+        "antwort": "Reisestern"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek14-tourismus"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 22"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k162",
+      "frage": "Lebenszyklus eines Tourismusstandortes nach Butler",
+      "antwort": "Schema der Entwicklung eines Urlaubsziels: Erkundung, Erschließung, Entwicklung, Konsolidierung, Stagnation und danach Erneuerung oder Niedergang.\n\nIm Original sechs Phasen. Aussage: Erfolg zerstört ohne Gegensteuern seine Grundlage.",
+      "umgekehrt": {
+        "frage": "Schema der Entwicklung eines Urlaubsziels: Erkundung, Erschließung, Entwicklung, Konsolidierung, Stagnation und danach Erneuerung oder Niedergang.",
+        "antwort": "Lebenszyklus eines Tourismusstandortes nach Butler\n\nauch: Butler-Modell, Destinationslebenszyklus"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek14-tourismus"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 23"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k163",
+      "frage": "touristische Intensität",
+      "antwort": "Zahl der Gäste oder Übernachtungen im Verhältnis zur Zahl der Einwohner.\n\nMeist Übernachtungen je 100 Einwohner. Sie zeigt die Belastung besser als absolute Zahlen.",
+      "umgekehrt": {
+        "frage": "Zahl der Gäste oder Übernachtungen im Verhältnis zur Zahl der Einwohner.",
+        "antwort": "touristische Intensität"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek14-tourismus"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 23"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k164",
+      "frage": "Peripherie",
+      "antwort": "Randgebiet, das weit von wirtschaftlichen Zentren entfernt und schlecht an Verkehrsachsen angebunden ist.\n\nKanaren in Spanien, Teile Nordostdeutschlands. Gegenbegriff: Zentrum.",
+      "umgekehrt": {
+        "frage": "Randgebiet, das weit von wirtschaftlichen Zentren entfernt und schlecht an Verkehrsachsen angebunden ist.",
+        "antwort": "Peripherie\n\nauch: periphere Lage"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek14-tourismus"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 23"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k165",
+      "frage": "Globalisierung",
+      "antwort": "Prozess, in dem wirtschaftliche, soziale und kulturelle Beziehungen über Staatsgrenzen hinweg weltweit zunehmen und sich beschleunigen.\n\nInternationalisierung meint nur mehr Austausch zwischen Staaten.",
+      "umgekehrt": {
+        "frage": "Prozess, in dem wirtschaftliche, soziale und kulturelle Beziehungen über Staatsgrenzen hinweg weltweit zunehmen und sich beschleunigen.",
+        "antwort": "Globalisierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 24"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k166",
+      "frage": "Internationalisierung",
+      "antwort": "Zunahme von Handel und Austausch zwischen einzelnen Staaten, die dabei getrennte Einheiten bleiben.\n\nVorstufe der Globalisierung, in der die Verflechtung weltweit und tiefer ist.",
+      "umgekehrt": {
+        "frage": "Zunahme von Handel und Austausch zwischen einzelnen Staaten, die dabei getrennte Einheiten bleiben.",
+        "antwort": "Internationalisierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 24"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k167",
+      "frage": "Portfolioinvestitionen",
+      "antwort": "Geldanlage im Ausland in Aktien oder Anleihen, um Zinsen und Kursgewinne zu erzielen, ohne Einfluss auf das Unternehmen.\n\nSchnell abziehbar. Direktinvestitionen zielen dagegen auf Einfluss.",
+      "umgekehrt": {
+        "frage": "Geldanlage im Ausland in Aktien oder Anleihen, um Zinsen und Kursgewinne zu erzielen, ohne Einfluss auf das Unternehmen.",
+        "antwort": "Portfolioinvestitionen"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 24"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k168",
+      "frage": "Finanzialisierung",
+      "antwort": "Wachsende Bedeutung von Banken, Börsen und Fonds gegenüber der Herstellung von Gütern.\n\nFinanzkrise ab 2007.",
+      "umgekehrt": {
+        "frage": "Wachsende Bedeutung von Banken, Börsen und Fonds gegenüber der Herstellung von Gütern.",
+        "antwort": "Finanzialisierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 24"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k169",
+      "frage": "Realwirtschaft",
+      "antwort": "Alle Betriebe, die Güter und Dienste herstellen, im Unterschied zu Banken und Börsen.\n\nGegenbegriff: Finanzsektor.",
+      "umgekehrt": {
+        "frage": "Alle Betriebe, die Güter und Dienste herstellen, im Unterschied zu Banken und Börsen.",
+        "antwort": "Realwirtschaft"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 24"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k170",
+      "frage": "Container",
+      "antwort": "Genormter Transportbehälter, der ohne Umladen des Inhalts von Schiff auf Bahn oder Lkw wechselt.\n\nSenkte die Transportkosten drastisch und ermöglichte weltweite Arbeitsteilung.",
+      "umgekehrt": {
+        "frage": "Genormter Transportbehälter, der ohne Umladen des Inhalts von Schiff auf Bahn oder Lkw wechselt.",
+        "antwort": "Container"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 24"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k171",
+      "frage": "Hub-and-Spoke-System",
+      "antwort": "Verkehrsnetz, das Ströme über wenige große Knoten bündelt, während kleinere Orte über Zubringer angebunden sind.\n\nFlughafen Frankfurt, gut ausgelastet, aber störanfällig. Gegenstück: Point-to-Point.",
+      "umgekehrt": {
+        "frage": "Verkehrsnetz, das Ströme über wenige große Knoten bündelt, während kleinere Orte über Zubringer angebunden sind.",
+        "antwort": "Hub-and-Spoke-System"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 24"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k172",
+      "frage": "Point-to-Point-System",
+      "antwort": "Verkehrsnetz aus vielen Direktverbindungen zwischen einzelnen Orten ohne zentrale Knoten.\n\nBilligflieger. Gegenstück: Hub-and-Spoke.",
+      "umgekehrt": {
+        "frage": "Verkehrsnetz aus vielen Direktverbindungen zwischen einzelnen Orten ohne zentrale Knoten.",
+        "antwort": "Point-to-Point-System"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 25"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k173",
+      "frage": "Freihandel",
+      "antwort": "Grenzüberschreitender Austausch von Waren ohne Zölle und andere Hemmnisse.\n\nGegensatz: Protektionismus.",
+      "umgekehrt": {
+        "frage": "Grenzüberschreitender Austausch von Waren ohne Zölle und andere Hemmnisse.",
+        "antwort": "Freihandel"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 25"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k174",
+      "frage": "Protektionismus",
+      "antwort": "Politik, die die eigene Wirtschaft durch Zölle, Quoten oder Auflagen vor ausländischer Konkurrenz schützt.\n\nGegensatz: Freihandel.",
+      "umgekehrt": {
+        "frage": "Politik, die die eigene Wirtschaft durch Zölle, Quoten oder Auflagen vor ausländischer Konkurrenz schützt.",
+        "antwort": "Protektionismus"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 25"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k175",
+      "frage": "Welthandelsorganisation (WTO)",
+      "antwort": "Internationale Einrichtung, die Regeln für den Austausch von Waren und Diensten setzt, Streit schlichtet und Zölle abbauen will.\n\nHervorgegangen aus dem GATT. Kritik: Kleinbauern leiden unter Billigimporten.",
+      "umgekehrt": {
+        "frage": "Internationale Einrichtung, die Regeln für den Austausch von Waren und Diensten setzt, Streit schlichtet und Zölle abbauen will.",
+        "antwort": "Welthandelsorganisation (WTO)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 25"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k176",
+      "frage": "GATT",
+      "antwort": "1947 geschlossener Vertrag zum Abbau von Handelsschranken, der bis heute eine Grundlage des Welthandelsrechts bildet.\n\n1995 ging daraus die WTO hervor.",
+      "umgekehrt": {
+        "frage": "1947 geschlossener Vertrag zum Abbau von Handelsschranken, der bis heute eine Grundlage des Welthandelsrechts bildet.",
+        "antwort": "GATT\n\nauch: Allgemeines Zoll- und Handelsabkommen"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 25 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k177",
+      "frage": "Weltbank",
+      "antwort": "Internationale Einrichtung in Washington, die ärmeren Ländern langfristige Kredite für Entwicklungsprojekte gibt.\n\nDer IWF hilft dagegen bei Zahlungskrisen.",
+      "umgekehrt": {
+        "frage": "Internationale Einrichtung in Washington, die ärmeren Ländern langfristige Kredite für Entwicklungsprojekte gibt.",
+        "antwort": "Weltbank"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 25 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k178",
+      "frage": "Internationaler Währungsfonds (IWF)",
+      "antwort": "Einrichtung der Vereinten Nationen, die Staaten bei akuten Zahlungsschwierigkeiten Kredite gibt und dafür meist Reformen verlangt.\n\nDie Weltbank finanziert dagegen langfristige Projekte.",
+      "umgekehrt": {
+        "frage": "Einrichtung der Vereinten Nationen, die Staaten bei akuten Zahlungsschwierigkeiten Kredite gibt und dafür meist Reformen verlangt.",
+        "antwort": "Internationaler Währungsfonds (IWF)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 25 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k179",
+      "frage": "Freihandelszone",
+      "antwort": "Zusammenschluss von Staaten, die untereinander Zölle abschaffen, gegenüber Dritten aber eigene Zölle behalten.\n\nUSMCA. Der Binnenmarkt geht deutlich weiter.",
+      "umgekehrt": {
+        "frage": "Zusammenschluss von Staaten, die untereinander Zölle abschaffen, gegenüber Dritten aber eigene Zölle behalten.",
+        "antwort": "Freihandelszone"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 25"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k180",
+      "frage": "Binnenmarkt",
+      "antwort": "Wirtschaftsraum mehrerer Staaten mit freiem Verkehr von Waren, Personen, Dienstleistungen und Kapital.\n\nEU. Eine Freihandelszone schafft nur die Zölle untereinander ab.",
+      "umgekehrt": {
+        "frage": "Wirtschaftsraum mehrerer Staaten mit freiem Verkehr von Waren, Personen, Dienstleistungen und Kapital.",
+        "antwort": "Binnenmarkt\n\nauch: europäischer Binnenmarkt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 25"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k181",
+      "frage": "Globaler Süden",
+      "antwort": "Sammelbegriff für Länder, die in der Weltwirtschaft und Weltpolitik strukturell benachteiligt sind.\n\nGemeint ist die soziale und wirtschaftliche Lage und nicht der Breitengrad.",
+      "umgekehrt": {
+        "frage": "Sammelbegriff für Länder, die in der Weltwirtschaft und Weltpolitik strukturell benachteiligt sind.",
+        "antwort": "Globaler Süden\n\nauch: früher: Entwicklungsländer, Dritte Welt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k182",
+      "frage": "Triade",
+      "antwort": "Die drei Zentren der Weltwirtschaft: EU, Nordamerika sowie Ost- und Südostasien.\n\nZusammen über vier Fünftel des Welthandels.",
+      "umgekehrt": {
+        "frage": "Die drei Zentren der Weltwirtschaft: EU, Nordamerika sowie Ost- und Südostasien.",
+        "antwort": "Triade"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 25"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k183",
+      "frage": "BRICS-Staaten",
+      "antwort": "Bündnis großer Schwellenländer um Brasilien, Russland, Indien, China und Südafrika.\n\nInzwischen gehören auch Iran, Ägypten, Äthiopien, die VAE und Indonesien dazu.",
+      "umgekehrt": {
+        "frage": "Bündnis großer Schwellenländer um Brasilien, Russland, Indien, China und Südafrika.",
+        "antwort": "BRICS-Staaten"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 25"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k184",
+      "frage": "Schwellenland",
+      "antwort": "Staat, der sich wirtschaftlich zwischen Entwicklungs- und Industriestaat befindet und meist rasch industrialisiert.\n\nIndien, Brasilien, Türkei.",
+      "umgekehrt": {
+        "frage": "Staat, der sich wirtschaftlich zwischen Entwicklungs- und Industriestaat befindet und meist rasch industrialisiert.",
+        "antwort": "Schwellenland"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 25 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k185",
+      "frage": "Next Eleven",
+      "antwort": "Elf bevölkerungsreiche Staaten, denen man zutraut, den BRICS wirtschaftlich zu folgen.\n\nBangladesch, Indonesien, Türkei, Vietnam.",
+      "umgekehrt": {
+        "frage": "Elf bevölkerungsreiche Staaten, denen man zutraut, den BRICS wirtschaftlich zu folgen.",
+        "antwort": "Next Eleven\n\nauch: N-11"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 25"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k186",
+      "frage": "Ricardo-Theorem",
+      "antwort": "Lehrsatz, nach dem Handel zwei Ländern nützt, auch wenn eines alle Waren billiger herstellt, sofern sich jedes auf seine relative Stärke spezialisiert.\n\nGrenze: Transportkosten, Macht und Umwelt fehlen.",
+      "umgekehrt": {
+        "frage": "Lehrsatz, nach dem Handel zwei Ländern nützt, auch wenn eines alle Waren billiger herstellt, sofern sich jedes auf seine relative Stärke spezialisiert.",
+        "antwort": "Ricardo-Theorem\n\nauch: Theorie der komparativen Kosten"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 25"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k187",
+      "frage": "komparativer Kostenvorteil",
+      "antwort": "Relativer Vorsprung: Ein Land stellt ein Gut im Vergleich zu seinen anderen Gütern am günstigsten her.\n\nPortugal beim Wein. Der absolute Vorteil vergleicht nur, wer ein Gut insgesamt billiger herstellt.",
+      "umgekehrt": {
+        "frage": "Relativer Vorsprung: Ein Land stellt ein Gut im Vergleich zu seinen anderen Gütern am günstigsten her.",
+        "antwort": "komparativer Kostenvorteil"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 26"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k188",
+      "frage": "absoluter Kostenvorteil",
+      "antwort": "Vorsprung eines Landes, das ein Gut insgesamt mit weniger Aufwand herstellt als ein anderes.\n\nGrundgedanke von Adam Smith. Laut Ricardo ist er für lohnenden Handel nicht nötig.",
+      "umgekehrt": {
+        "frage": "Vorsprung eines Landes, das ein Gut insgesamt mit weniger Aufwand herstellt als ein anderes.",
+        "antwort": "absoluter Kostenvorteil"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 26"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k189",
+      "frage": "Faktorausstattung",
+      "antwort": "Vorrat eines Landes an Arbeit, Kapital, Boden, Rohstoffen und Wissen.\n\nErklärt, warum arbeitsreiche Länder Kleidung exportieren.",
+      "umgekehrt": {
+        "frage": "Vorrat eines Landes an Arbeit, Kapital, Boden, Rohstoffen und Wissen.",
+        "antwort": "Faktorausstattung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 26 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k190",
+      "frage": "Terms of Trade",
+      "antwort": "Verhältnis der Exportpreise eines Landes zu seinen Importpreisen, multipliziert mit 100.\n\nSinken sie, muss das Land für dieselben Importe mehr exportieren.",
+      "umgekehrt": {
+        "frage": "Verhältnis der Exportpreise eines Landes zu seinen Importpreisen, multipliziert mit 100.",
+        "antwort": "Terms of Trade\n\nauch: ToT, reales Austauschverhältnis"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 26"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k191",
+      "frage": "Warenkette",
+      "antwort": "Weg eines Produkts vom Rohstoff bis zum Verkauf, verteilt auf viele Firmen und Länder, mit Blick darauf, wer die Macht hat.\n\nJeans. Die Wertschöpfungskette betont dagegen den Zuwachs an Wert je Stufe.",
+      "umgekehrt": {
+        "frage": "Weg eines Produkts vom Rohstoff bis zum Verkauf, verteilt auf viele Firmen und Länder, mit Blick darauf, wer die Macht hat.",
+        "antwort": "Warenkette\n\nauch: globale Warenkette"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 27"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k192",
+      "frage": "Lead Firm",
+      "antwort": "Führendes Unternehmen, das Preise, Qualität und Lieferzeiten in einer globalen Kette vorgibt, ohne alles selbst herzustellen.\n\nModemarke, Autokonzern.",
+      "umgekehrt": {
+        "frage": "Führendes Unternehmen, das Preise, Qualität und Lieferzeiten in einer globalen Kette vorgibt, ohne alles selbst herzustellen.",
+        "antwort": "Lead Firm"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 27"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k193",
+      "frage": "produzentendominierte Warenkette",
+      "antwort": "Globales Liefernetz, das ein Hersteller durch Technik und Kapital steuert.\n\nAuto. Bei Mode bestimmen dagegen die Käufer.",
+      "umgekehrt": {
+        "frage": "Globales Liefernetz, das ein Hersteller durch Technik und Kapital steuert.",
+        "antwort": "produzentendominierte Warenkette"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 27"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k194",
+      "frage": "käuferdominierte Warenkette",
+      "antwort": "Globales Liefernetz, das Marken und Händler durch Design und Absatz steuern, während austauschbare Fabriken fertigen.\n\nKleidung aus Bangladesch.",
+      "umgekehrt": {
+        "frage": "Globales Liefernetz, das Marken und Händler durch Design und Absatz steuern, während austauschbare Fabriken fertigen.",
+        "antwort": "käuferdominierte Warenkette"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 27"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k195",
+      "frage": "race to the bottom",
+      "antwort": "Gegenseitiges Unterbieten von Staaten und Lieferanten bei Löhnen, Preisen und Auflagen, um Aufträge zu gewinnen.\n\nFolge: schlechte Arbeits- und Umweltbedingungen.",
+      "umgekehrt": {
+        "frage": "Gegenseitiges Unterbieten von Staaten und Lieferanten bei Löhnen, Preisen und Auflagen, um Aufträge zu gewinnen.",
+        "antwort": "race to the bottom\n\nauch: Wettlauf nach unten"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 27"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k196",
+      "frage": "Lieferkettengesetz",
+      "antwort": "Deutsche Vorschrift von 2021, nach der große Firmen auf Menschenrechte und Umweltstandards bei ihren Produzenten im Ausland achten müssen.\n\nGilt ab 1000 Beschäftigten. Anlass unter anderem: Einsturz von Rana Plaza 2013.",
+      "umgekehrt": {
+        "frage": "Deutsche Vorschrift von 2021, nach der große Firmen auf Menschenrechte und Umweltstandards bei ihren Produzenten im Ausland achten müssen.",
+        "antwort": "Lieferkettengesetz\n\nauch: Lieferkettensorgfaltspflichtengesetz"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 28"
+    },
+    {
+      "id": "ek-wirtschaft-fachbegriffe-k197",
+      "frage": "Least Developed Countries (LDC)",
+      "antwort": "Gruppe der ärmsten Staaten der Welt nach einer Liste der UN, die Handelsvorteile wie zollfreien EU-Zugang erhalten.\n\nBangladesch. Kriterien: Einkommen, Bildung und Gesundheit, Verwundbarkeit.",
+      "umgekehrt": {
+        "frage": "Gruppe der ärmsten Staaten der Welt nach einer Liste der UN, die Handelsvorteile wie zollfreien EU-Zugang erhalten.",
+        "antwort": "Least Developed Countries (LDC)\n\nauch: am wenigsten entwickelte Länder"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek15-globalisierung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 28"
+    }
+  ],
+  "aufgaben": []
+}

@@ -21,11 +21,35 @@
 
 ## Umfang und Arbeitsweise
 
-- Höchstens 20 Karten pro Thema und etwa 230 pro Fach. Vokabelkarten extra, höchstens 25 pro Thema.
+- Höchstens 20 Karten pro Thema und etwa 230 pro Fach. Die Themen "Fachbegriffe" zählen nicht dazu und haben keine Obergrenze.
 - Aufgaben kommen in ein eigenes Thema "Aufgaben im Abiturstil" pro Baustein.
 - Noch offen: Bausteine, Pflichtthemen und Prüfungsformat, sie kommen aus meinen Unterlagen.
 - Sparsam arbeiten: nur die angegebenen Seiten lesen, keine Unteragenten, build einmal pro Thema,
   am Ende eine gezielte Prüfung auf Fehler und doppelte Karten.
+
+## Fachbegriffe
+
+Pro Baustein fragt ein eigenes Thema nur die Fachbegriffe ab, wie Vokabeln in beide Richtungen. Es steht in `meta.json`
+direkt vor den Abituraufgaben des Bausteins und hat in `themenoptik.ts` die Farbe des Bausteins und das Icon `BookOpen`.
+
+| Thema | Karten |
+|---|---|
+| `ek-ressourcen-fachbegriffe` | 265 |
+| `ek-wirtschaft-fachbegriffe` | 197 |
+| `ek-bevoelkerung-fachbegriffe` | 85 |
+| `ek-stadt-land-fachbegriffe` | 237 |
+| `ek-raumplanung-fachbegriffe` | 102 |
+
+- Vollständigkeit geht vor: alle Begriffe der Lernzettel, auch Modelle. Keine Städte, Firmen, Personen, Jahreszahlen, Alltagswörter.
+- Diese Karten zählen nicht zur Obergrenze des Fachs, und die Grenze von 25 Vokabelkarten pro Thema gilt nicht.
+- Jeder Begriff kommt in Erdkunde nur einmal vor, im Baustein, in dem er am wichtigsten ist. Vor neuen Karten alle fünf Themen durchsuchen.
+- `frage`: nur der Begriff. `antwort`: Definition in ein bis zwei Sätzen, nach einer Leerzeile ein Beispiel oder eine Abgrenzung.
+- `umgekehrt.frage`: die Definition ohne den Begriff, seine Teile und Abkürzungen, eindeutig für genau einen Begriff.
+- `umgekehrt.antwort`: der Begriff, nach einer Leerzeile gleichwertige Bezeichnungen ("auch: ...").
+- `tags`: "Fachbegriff" und das passende Unterthema, z. B. `ek6-metalle-syndrome`.
+- Geänderte Namen: den heutigen abfragen, den alten in der Antwort nennen (z. B. Raumverträglichkeitsprüfung, bis 2023 Raumordnungsverfahren).
+- Fehlt die Definition im Lernzettel, endet `quelle` auf "(Fachwissen ergänzt)".
+- "Tragfähigkeit" gibt es viermal mit eigenem Namen: ökologische, touristische, die der Bevölkerung und die eines Angebots.
 
 ## Baustein "Ressourcen"
 
