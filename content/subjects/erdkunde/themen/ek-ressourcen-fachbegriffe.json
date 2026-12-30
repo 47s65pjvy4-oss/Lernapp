@@ -1,0 +1,3719 @@
+{
+  "id": "ek-ressourcen-fachbegriffe",
+  "titel": "Fachbegriffe: Ressourcen",
+  "bereich": "Ressourcen",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-ressourcen-fachbegriffe-k001",
+      "frage": "Ernährungssystem",
+      "antwort": "Gesamtheit aller eng verflochtenen Stufen, die Lebensmittel durchlaufen: Anbau, Verarbeitung, Vertrieb, Verbrauch und Entsorgung.\n\nJede Änderung auf einer Stufe wirkt auf das Ganze.",
+      "umgekehrt": {
+        "frage": "Gesamtheit aller eng verflochtenen Stufen, die Lebensmittel durchlaufen: Anbau, Verarbeitung, Vertrieb, Verbrauch und Entsorgung.",
+        "antwort": "Ernährungssystem"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 2"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k002",
+      "frage": "Landwirtschaft",
+      "antwort": "Planmäßiger Anbau von Pflanzen und Haltung von Nutztieren, um Nahrung, Futter und gewerbliche Rohstoffe zu erzeugen.\n\nNicht dazu gehören Wald (Forstwirtschaft) und Fischerei.",
+      "umgekehrt": {
+        "frage": "Planmäßiger Anbau von Pflanzen und Haltung von Nutztieren, um Nahrung, Futter und gewerbliche Rohstoffe zu erzeugen.",
+        "antwort": "Landwirtschaft\n\nauch: Agrarwirtschaft"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 2"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k003",
+      "frage": "Produktionsfaktoren",
+      "antwort": "Alle Mittel, die zur Herstellung eines Gutes eingesetzt werden müssen, vor allem Boden, Arbeit, Kapital und Wissen.\n\nIn der Landwirtschaft kommen Wasser, Nutzpflanzen und Nutztiere dazu.",
+      "umgekehrt": {
+        "frage": "Alle Mittel, die zur Herstellung eines Gutes eingesetzt werden müssen, vor allem Boden, Arbeit, Kapital und Wissen.",
+        "antwort": "Produktionsfaktoren"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 2"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k004",
+      "frage": "neolithische Revolution",
+      "antwort": "Übergang vom Sammeln, Jagen und Fischen zu Ackerbau und Viehhaltung vor rund 12 000 Jahren. Er machte die Menschen sesshaft.\n\nNicht verwechseln mit der Grünen Revolution im 20. Jahrhundert.",
+      "umgekehrt": {
+        "frage": "Übergang vom Sammeln, Jagen und Fischen zu Ackerbau und Viehhaltung vor rund 12 000 Jahren. Er machte die Menschen sesshaft.",
+        "antwort": "neolithische Revolution\n\nauch: Agrarrevolution"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 2"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k005",
+      "frage": "Kulturlandschaft",
+      "antwort": "Raum, dessen Aussehen vor allem durch menschliche Nutzung geprägt ist, etwa durch Felder, Weiden und Siedlungen.\n\nGegenbegriff: Naturlandschaft.",
+      "umgekehrt": {
+        "frage": "Raum, dessen Aussehen vor allem durch menschliche Nutzung geprägt ist, etwa durch Felder, Weiden und Siedlungen.",
+        "antwort": "Kulturlandschaft"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 2"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k006",
+      "frage": "Naturlandschaft",
+      "antwort": "Raum, der vom Menschen nicht oder kaum verändert wurde und nur durch Klima, Boden, Relief und Vegetation geprägt ist.\n\nGegenbegriff: Kulturlandschaft.",
+      "umgekehrt": {
+        "frage": "Raum, der vom Menschen nicht oder kaum verändert wurde und nur durch Klima, Boden, Relief und Vegetation geprägt ist.",
+        "antwort": "Naturlandschaft"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 2 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k007",
+      "frage": "landwirtschaftliche Nutzfläche",
+      "antwort": "Gesamter Boden, der dem Anbau und der Viehhaltung dient: Äcker, Wiesen, Weiden und mehrjährige Bestände wie Reben.\n\nIn Deutschland knapp die Hälfte des Landes.",
+      "umgekehrt": {
+        "frage": "Gesamter Boden, der dem Anbau und der Viehhaltung dient: Äcker, Wiesen, Weiden und mehrjährige Bestände wie Reben.",
+        "antwort": "landwirtschaftliche Nutzfläche"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 2"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k008",
+      "frage": "Dauerkultur",
+      "antwort": "Anbau von Pflanzen, die viele Jahre auf demselben Feld stehen und wiederholt Ernten liefern.\n\nWein, Hopfen, Obstbäume oder Ölpalmen. Weizen wird dagegen jedes Jahr neu gesät.",
+      "umgekehrt": {
+        "frage": "Anbau von Pflanzen, die viele Jahre auf demselben Feld stehen und wiederholt Ernten liefern.",
+        "antwort": "Dauerkultur"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 2 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k009",
+      "frage": "Ökosystemleistung",
+      "antwort": "Nutzen, den der Mensch kostenlos aus der Natur zieht.\n\nSauberes Wasser, Bestäubung oder die Bindung von Kohlenstoff.",
+      "umgekehrt": {
+        "frage": "Nutzen, den der Mensch kostenlos aus der Natur zieht.",
+        "antwort": "Ökosystemleistung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 2"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k010",
+      "frage": "Produktivität",
+      "antwort": "Verhältnis zwischen dem Ertrag und den dafür eingesetzten Mitteln, z. B. Ernte je Hektar.\n\nRechnet man je Arbeitskraft oder Arbeitsstunde, heißt sie Arbeitsproduktivität.",
+      "umgekehrt": {
+        "frage": "Verhältnis zwischen dem Ertrag und den dafür eingesetzten Mitteln, z. B. Ernte je Hektar.",
+        "antwort": "Produktivität"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 3"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k011",
+      "frage": "Rationalisierung",
+      "antwort": "Umgestaltung von Arbeitsabläufen mit dem Ziel, Zeit, Personal und Kosten zu sparen.\n\nOberbegriff: Mechanisierung und Automatisierung sind zwei Wege dahin.",
+      "umgekehrt": {
+        "frage": "Umgestaltung von Arbeitsabläufen mit dem Ziel, Zeit, Personal und Kosten zu sparen.",
+        "antwort": "Rationalisierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 3"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k012",
+      "frage": "Mechanisierung",
+      "antwort": "Ersatz menschlicher und tierischer Körperkraft durch Maschinen, die noch von Menschen bedient werden.\n\nTraktor und Mähdrescher. Bei der Automatisierung läuft der Vorgang selbstständig ab.",
+      "umgekehrt": {
+        "frage": "Ersatz menschlicher und tierischer Körperkraft durch Maschinen, die noch von Menschen bedient werden.",
+        "antwort": "Mechanisierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 3"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k013",
+      "frage": "Agrarstrukturwandel",
+      "antwort": "Langfristige Veränderung der Landwirtschaft hin zu weniger, größeren und stärker spezialisierten Betrieben mit weniger Arbeitskräften.\n\nIn Deutschland sank die Zahl der Betriebe von 1970 bis 2020 von gut 1 Mio. auf rund 263 000.",
+      "umgekehrt": {
+        "frage": "Langfristige Veränderung der Landwirtschaft hin zu weniger, größeren und stärker spezialisierten Betrieben mit weniger Arbeitskräften.",
+        "antwort": "Agrarstrukturwandel"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 3"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k014",
+      "frage": "Gunstraum",
+      "antwort": "Gebiet, dessen natürliche Bedingungen (Boden, Klima, Relief) eine bestimmte Nutzung erleichtern.\n\nLössbörde für Weizen und Zuckerrüben. Die Bewertung hängt immer von der Nutzung ab.",
+      "umgekehrt": {
+        "frage": "Gebiet, dessen natürliche Bedingungen (Boden, Klima, Relief) eine bestimmte Nutzung erleichtern.",
+        "antwort": "Gunstraum"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 3"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k015",
+      "frage": "Ungunstraum",
+      "antwort": "Gebiet, in dem Boden, Klima oder Relief eine bestimmte Nutzung deutlich erschweren.\n\nSandige Geest für den Ackerbau. Technik und Kapital können den Nachteil teilweise ausgleichen.",
+      "umgekehrt": {
+        "frage": "Gebiet, in dem Boden, Klima oder Relief eine bestimmte Nutzung deutlich erschweren.",
+        "antwort": "Ungunstraum"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 3"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k016",
+      "frage": "Monokultur",
+      "antwort": "Großflächiger Anbau nur einer einzigen Pflanzenart, oft über mehrere Jahre auf demselben Feld.\n\nEr spart Kosten, laugt aber den Boden aus und ist anfällig für Schädlinge. Gegenbegriff: Polykultur.",
+      "umgekehrt": {
+        "frage": "Großflächiger Anbau nur einer einzigen Pflanzenart, oft über mehrere Jahre auf demselben Feld.",
+        "antwort": "Monokultur"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 3"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k017",
+      "frage": "Polykultur",
+      "antwort": "Gleichzeitiger Anbau mehrerer Pflanzenarten auf derselben Fläche.\n\nSenkt das Risiko eines Totalausfalls. Gegenbegriff: Monokultur.",
+      "umgekehrt": {
+        "frage": "Gleichzeitiger Anbau mehrerer Pflanzenarten auf derselben Fläche.",
+        "antwort": "Polykultur"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 3"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k018",
+      "frage": "Minimumgesetz",
+      "antwort": "Regel, nach der das Pflanzenwachstum vom knappsten Nährstoff oder Wachstumsfaktor begrenzt wird.\n\nFehlt Wasser, bringt mehr Dünger keinen höheren Ertrag.",
+      "umgekehrt": {
+        "frage": "Regel, nach der das Pflanzenwachstum vom knappsten Nährstoff oder Wachstumsfaktor begrenzt wird.",
+        "antwort": "Minimumgesetz"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 3"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k019",
+      "frage": "Vegetationsperiode",
+      "antwort": "Zeitraum im Jahr, in dem es warm und feucht genug ist, damit Pflanzen wachsen können.\n\nIn den Tropen begrenzt sie meist das Wasser, in Mitteleuropa die Temperatur.",
+      "umgekehrt": {
+        "frage": "Zeitraum im Jahr, in dem es warm und feucht genug ist, damit Pflanzen wachsen können.",
+        "antwort": "Vegetationsperiode\n\nauch: Wachstumszeit"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 3"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k020",
+      "frage": "humid",
+      "antwort": "Bezeichnung für ein Klima, in dem mehr Niederschlag fällt, als verdunsten kann.\n\nÜberschüssiges Wasser versickert oder fließt ab. Gegenbegriff: arid.",
+      "umgekehrt": {
+        "frage": "Bezeichnung für ein Klima, in dem mehr Niederschlag fällt, als verdunsten kann.",
+        "antwort": "humid"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 3"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k021",
+      "frage": "arid",
+      "antwort": "Bezeichnung für ein Klima, in dem ganzjährig mehr Wasser verdunsten könnte, als Niederschlag fällt.\n\nWüsten. Gegenbegriff: humid, Übergangsform: semiarid.",
+      "umgekehrt": {
+        "frage": "Bezeichnung für ein Klima, in dem ganzjährig mehr Wasser verdunsten könnte, als Niederschlag fällt.",
+        "antwort": "arid"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 3"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k022",
+      "frage": "Bodenart",
+      "antwort": "Einteilung des Erdreichs nach der Korngröße in Sand, Schluff, Ton und deren Mischung (Lehm).\n\nNicht verwechseln mit dem Bodentyp, der die Entstehung beschreibt.",
+      "umgekehrt": {
+        "frage": "Einteilung des Erdreichs nach der Korngröße in Sand, Schluff, Ton und deren Mischung (Lehm).",
+        "antwort": "Bodenart"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 3"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k023",
+      "frage": "Bodentyp",
+      "antwort": "Einteilung des Erdreichs nach seiner Entstehung und der typischen Abfolge von Schichten (Horizonten).\n\nPodsol, Schwarzerde, Parabraunerde, Ferralsol. Die Bodenart meint dagegen nur die Korngröße.",
+      "umgekehrt": {
+        "frage": "Einteilung des Erdreichs nach seiner Entstehung und der typischen Abfolge von Schichten (Horizonten).",
+        "antwort": "Bodentyp"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 3"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k024",
+      "frage": "Podsol",
+      "antwort": "Saurer, nährstoffarmer Boden in kühl-feuchtem Klima, aus dessen hellem Oberboden Nährstoffe und Humus ausgewaschen sind.\n\nTypisch für die Sandflächen der Geest.",
+      "umgekehrt": {
+        "frage": "Saurer, nährstoffarmer Boden in kühl-feuchtem Klima, aus dessen hellem Oberboden Nährstoffe und Humus ausgewaschen sind.",
+        "antwort": "Podsol\n\nauch: Bleicherde"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 3"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k025",
+      "frage": "Schwarzerde",
+      "antwort": "Sehr fruchtbarer Boden mit mächtiger, dunkler und humusreicher oberer Schicht, meist auf Löss entstanden.\n\nMagdeburger Börde, Ukraine.",
+      "umgekehrt": {
+        "frage": "Sehr fruchtbarer Boden mit mächtiger, dunkler und humusreicher oberer Schicht, meist auf Löss entstanden.",
+        "antwort": "Schwarzerde\n\nauch: Tschernosem"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 3 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k026",
+      "frage": "Parabraunerde",
+      "antwort": "Fruchtbarer, meist auf Löss entwickelter Boden, bei dem Ton aus dem Oberboden in den Unterboden verlagert wurde.\n\nVerbreitet in den deutschen Lössbörden, etwas weniger ertragreich als Schwarzerde.",
+      "umgekehrt": {
+        "frage": "Fruchtbarer, meist auf Löss entwickelter Boden, bei dem Ton aus dem Oberboden in den Unterboden verlagert wurde.",
+        "antwort": "Parabraunerde"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 3 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k027",
+      "frage": "Löss",
+      "antwort": "Vom Wind in der Kaltzeit abgelagerter, feiner und kalkhaltiger Staub, vor allem aus Schluff. Er speichert Wasser und Nährstoffe gut.\n\nAusgangsmaterial der fruchtbaren Börden.",
+      "umgekehrt": {
+        "frage": "Vom Wind in der Kaltzeit abgelagerter, feiner und kalkhaltiger Staub, vor allem aus Schluff. Er speichert Wasser und Nährstoffe gut.",
+        "antwort": "Löss"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 3 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k028",
+      "frage": "Geest",
+      "antwort": "Höher gelegene, sandige und nährstoffarme Landschaft in Norddeutschland, die aus eiszeitlichen Ablagerungen besteht.\n\nOldenburger Münsterland. Gegensatz: die fruchtbare, tief liegende Marsch.",
+      "umgekehrt": {
+        "frage": "Höher gelegene, sandige und nährstoffarme Landschaft in Norddeutschland, die aus eiszeitlichen Ablagerungen besteht.",
+        "antwort": "Geest"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 3 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k029",
+      "frage": "Nitratauswaschung",
+      "antwort": "Vorgang, bei dem Sickerwasser gelöste Stickstoffverbindungen aus überdüngtem Boden ins Grundwasser trägt.\n\nBesonders stark auf sandigen Böden mit hohem Gülleeinsatz.",
+      "umgekehrt": {
+        "frage": "Vorgang, bei dem Sickerwasser gelöste Stickstoffverbindungen aus überdüngtem Boden ins Grundwasser trägt.",
+        "antwort": "Nitratauswaschung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 3"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k030",
+      "frage": "Thünensche Ringe",
+      "antwort": "Modell, nach dem sich um einen zentralen Marktort kreisförmige Zonen unterschiedlicher Agrarnutzung bilden, weil die Transportkosten mit der Entfernung steigen.\n\nGemüse und Milch liegen marktnah. Voraussetzung ist unter anderem eine homogene Fläche.",
+      "umgekehrt": {
+        "frage": "Modell, nach dem sich um einen zentralen Marktort kreisförmige Zonen unterschiedlicher Agrarnutzung bilden, weil die Transportkosten mit der Entfernung steigen.",
+        "antwort": "Thünensche Ringe\n\nauch: Modell der Landnutzungszonen nach Thünen"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 4"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k031",
+      "frage": "Lagerente",
+      "antwort": "Reinertrag je Fläche, der nach Abzug der Produktions- und Transportkosten vom Marktpreis übrig bleibt.\n\nSie sinkt mit der Entfernung zum Markt. An jedem Ort setzt sich das Produkt mit der höchsten durch.",
+      "umgekehrt": {
+        "frage": "Reinertrag je Fläche, der nach Abzug der Produktions- und Transportkosten vom Marktpreis übrig bleibt.",
+        "antwort": "Lagerente"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 4"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k032",
+      "frage": "Homo oeconomicus",
+      "antwort": "Modellmensch, der vollständig informiert ist, rein rational entscheidet und nur seinen eigenen wirtschaftlichen Nutzen maximiert.\n\nAnnahme bei Thünen und Christaller. Echte Menschen entscheiden auch nach Gewohnheit und Gefühl.",
+      "umgekehrt": {
+        "frage": "Modellmensch, der vollständig informiert ist, rein rational entscheidet und nur seinen eigenen wirtschaftlichen Nutzen maximiert.",
+        "antwort": "Homo oeconomicus"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 4"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k033",
+      "frage": "homogene Fläche",
+      "antwort": "Modellannahme eines Raumes, in dem Boden, Klima, Relief und Verkehrswege überall gleich sind.\n\nVoraussetzung bei Thünen und Christaller, in der Wirklichkeit kaum zu finden.",
+      "umgekehrt": {
+        "frage": "Modellannahme eines Raumes, in dem Boden, Klima, Relief und Verkehrswege überall gleich sind.",
+        "antwort": "homogene Fläche"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 4"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k034",
+      "frage": "Wachse oder weiche",
+      "antwort": "Schlagwort für den Druck auf landwirtschaftliche Betriebe, sich zu vergrößern oder aufzugeben, weil teure Technik nur bei großen Mengen rentabel ist.\n\nDer Weltagrarbericht widerspricht diesem Leitsatz.",
+      "umgekehrt": {
+        "frage": "Schlagwort für den Druck auf landwirtschaftliche Betriebe, sich zu vergrößern oder aufzugeben, weil teure Technik nur bei großen Mengen rentabel ist.",
+        "antwort": "Wachse oder weiche"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 4"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k035",
+      "frage": "Haupterwerbsbetrieb",
+      "antwort": "Bauernhof, dessen Inhaber mindestens die Hälfte des Einkommens aus der Landwirtschaft bezieht.\n\nGegenbegriff: Nebenerwerbsbetrieb.",
+      "umgekehrt": {
+        "frage": "Bauernhof, dessen Inhaber mindestens die Hälfte des Einkommens aus der Landwirtschaft bezieht.",
+        "antwort": "Haupterwerbsbetrieb"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 5"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k036",
+      "frage": "Nebenerwerbsbetrieb",
+      "antwort": "Bauernhof, dessen Inhaber weniger als die Hälfte des Einkommens aus der Landwirtschaft bezieht und vor allem von anderer Arbeit lebt.\n\nIn Deutschland die Mehrheit der Höfe.",
+      "umgekehrt": {
+        "frage": "Bauernhof, dessen Inhaber weniger als die Hälfte des Einkommens aus der Landwirtschaft bezieht und vor allem von anderer Arbeit lebt.",
+        "antwort": "Nebenerwerbsbetrieb"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 5"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k037",
+      "frage": "intensive Landwirtschaft",
+      "antwort": "Agrarproduktion mit hohem Einsatz von Kapital, Maschinen, Dünger, Futter und Pflanzenschutz, um je Fläche oder Tier möglichst viel zu ernten.\n\nGeflügelmast oder Gemüse im Gewächshaus. Gegenbegriff: extensive Landwirtschaft.",
+      "umgekehrt": {
+        "frage": "Agrarproduktion mit hohem Einsatz von Kapital, Maschinen, Dünger, Futter und Pflanzenschutz, um je Fläche oder Tier möglichst viel zu ernten.",
+        "antwort": "intensive Landwirtschaft"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 5"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k038",
+      "frage": "extensive Landwirtschaft",
+      "antwort": "Agrarproduktion mit geringem Einsatz von Kapital, Arbeit und Betriebsmitteln je Fläche, die trotz niedriger Hektarerträge rentabel sein kann.\n\nWeidewirtschaft auf sehr großen Flächen. Gegenbegriff: intensive Landwirtschaft.",
+      "umgekehrt": {
+        "frage": "Agrarproduktion mit geringem Einsatz von Kapital, Arbeit und Betriebsmitteln je Fläche, die trotz niedriger Hektarerträge rentabel sein kann.",
+        "antwort": "extensive Landwirtschaft"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 5"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k039",
+      "frage": "Agrobusiness",
+      "antwort": "Weit verzweigtes Produktionssystem der Lebensmittelwirtschaft, das alle Sektoren vom Futter- und Maschinenhersteller bis zum Einzelhandel verbindet.\n\nDer Hof ist darin nur ein Glied und hängt von Preisen auf beiden Seiten ab.",
+      "umgekehrt": {
+        "frage": "Weit verzweigtes Produktionssystem der Lebensmittelwirtschaft, das alle Sektoren vom Futter- und Maschinenhersteller bis zum Einzelhandel verbindet.",
+        "antwort": "Agrobusiness\n\nauch: Agribusiness"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 5"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k040",
+      "frage": "Subsistenzwirtschaft",
+      "antwort": "Anbau und Viehhaltung, die ganz oder fast nur den Eigenbedarf der Familie decken, ohne Markt und Gewinn.\n\nSelten rein: Ein Teil der Ernte wird verkauft, um andere Güter zu kaufen.",
+      "umgekehrt": {
+        "frage": "Anbau und Viehhaltung, die ganz oder fast nur den Eigenbedarf der Familie decken, ohne Markt und Gewinn.",
+        "antwort": "Subsistenzwirtschaft\n\nauch: Selbstversorgungslandwirtschaft"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 5"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k041",
+      "frage": "konventionelle Landwirtschaft",
+      "antwort": "Agrarproduktion, die alle zugelassenen technischen und chemischen Mittel nutzt und ein offenes System mit zugekauftem Futter und Dünger bildet.\n\nGegenbegriff: ökologische Landwirtschaft.",
+      "umgekehrt": {
+        "frage": "Agrarproduktion, die alle zugelassenen technischen und chemischen Mittel nutzt und ein offenes System mit zugekauftem Futter und Dünger bildet.",
+        "antwort": "konventionelle Landwirtschaft"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 5"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k042",
+      "frage": "ökologische Landwirtschaft",
+      "antwort": "Agrarproduktion ohne chemisch-synthetische Pflanzenschutzmittel, Mineralstickstoff und Gentechnik, die den Hof als möglichst geschlossenes System aus Natur und Nutzung versteht.\n\nSchont Boden und Wasser, bringt aber niedrigere Erträge je Hektar.",
+      "umgekehrt": {
+        "frage": "Agrarproduktion ohne chemisch-synthetische Pflanzenschutzmittel, Mineralstickstoff und Gentechnik, die den Hof als möglichst geschlossenes System aus Natur und Nutzung versteht.",
+        "antwort": "ökologische Landwirtschaft\n\nauch: biologische Landwirtschaft, Ökolandbau"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 5"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k043",
+      "frage": "geschlossener Stoffkreislauf",
+      "antwort": "Prinzip, nach dem Futter und Dünger aus dem eigenen Betrieb stammen: Pflanzen ernähren die Tiere, deren Mist ernährt den Boden.\n\nDie eigene Fläche begrenzt so die Tierzahl. Gegenteil: offenes System mit Zukauf.",
+      "umgekehrt": {
+        "frage": "Prinzip, nach dem Futter und Dünger aus dem eigenen Betrieb stammen: Pflanzen ernähren die Tiere, deren Mist ernährt den Boden.",
+        "antwort": "geschlossener Stoffkreislauf\n\nauch: geschlossener Betriebskreislauf"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 5"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k044",
+      "frage": "integrierte Landwirtschaft",
+      "antwort": "Agrarproduktion, die ein Gleichgewicht zwischen Umweltverträglichkeit und Ertrag sucht und Chemie nur einsetzt, wenn andere Mittel nicht reichen.\n\nMittelweg zwischen konventionell und ökologisch.",
+      "umgekehrt": {
+        "frage": "Agrarproduktion, die ein Gleichgewicht zwischen Umweltverträglichkeit und Ertrag sucht und Chemie nur einsetzt, wenn andere Mittel nicht reichen.",
+        "antwort": "integrierte Landwirtschaft"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 5"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k045",
+      "frage": "industrialisierte Landwirtschaft",
+      "antwort": "Hoch spezialisierte Agrarproduktion mit viel Technik und Kapital, die wie eine Fabrik standardisierte Massenware erzeugt.\n\nMastanlagen mit Zehntausenden Tieren.",
+      "umgekehrt": {
+        "frage": "Hoch spezialisierte Agrarproduktion mit viel Technik und Kapital, die wie eine Fabrik standardisierte Massenware erzeugt.",
+        "antwort": "industrialisierte Landwirtschaft"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 5"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k046",
+      "frage": "vorgelagerte Bereiche",
+      "antwort": "Wirtschaftszweige, die Landwirte mit Betriebsmitteln wie Futter, Saatgut, Dünger und Maschinen beliefern.\n\nGegenbegriff: nachgelagerte Bereiche.",
+      "umgekehrt": {
+        "frage": "Wirtschaftszweige, die Landwirte mit Betriebsmitteln wie Futter, Saatgut, Dünger und Maschinen beliefern.",
+        "antwort": "vorgelagerte Bereiche"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 5"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k047",
+      "frage": "nachgelagerte Bereiche",
+      "antwort": "Wirtschaftszweige, die Erzeugnisse der Landwirtschaft abnehmen, verarbeiten und verkaufen.\n\nSchlachthof, Molkerei, Handel. Gegenbegriff: vorgelagerte Bereiche.",
+      "umgekehrt": {
+        "frage": "Wirtschaftszweige, die Erzeugnisse der Landwirtschaft abnehmen, verarbeiten und verkaufen.",
+        "antwort": "nachgelagerte Bereiche"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek1-agrarstruktur"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 5"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k048",
+      "frage": "Agrarpolitik",
+      "antwort": "Alle staatlichen Maßnahmen, die Rahmenbedingungen und Wirtschaften in der Landwirtschaft lenken.\n\nSubventionen, Zölle, Umweltauflagen.",
+      "umgekehrt": {
+        "frage": "Alle staatlichen Maßnahmen, die Rahmenbedingungen und Wirtschaften in der Landwirtschaft lenken.",
+        "antwort": "Agrarpolitik"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 6"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k049",
+      "frage": "Gemeinsame Agrarpolitik (GAP)",
+      "antwort": "Regelwerk, mit dem die EU die Landwirtschaft aller Mitgliedstaaten fördert und lenkt. Es stützt Einkommen und fördert die Entwicklung ländlicher Räume.\n\nZwei Säulen: Flächenzahlungen und ländliche Entwicklung.",
+      "umgekehrt": {
+        "frage": "Regelwerk, mit dem die EU die Landwirtschaft aller Mitgliedstaaten fördert und lenkt. Es stützt Einkommen und fördert die Entwicklung ländlicher Räume.",
+        "antwort": "Gemeinsame Agrarpolitik (GAP)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 6"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k050",
+      "frage": "erste Säule der GAP",
+      "antwort": "Größerer Teil der EU-Agrarförderung, der die Einkommen der Betriebe vor allem durch Zahlungen je Hektar stützt.\n\nRund 80 % der Mittel. Kritik: Große Betriebe erhalten am meisten.",
+      "umgekehrt": {
+        "frage": "Größerer Teil der EU-Agrarförderung, der die Einkommen der Betriebe vor allem durch Zahlungen je Hektar stützt.",
+        "antwort": "erste Säule der GAP"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 6"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k051",
+      "frage": "zweite Säule der GAP",
+      "antwort": "Kleinerer Teil der EU-Agrarförderung, der die Entwicklung ländlicher Räume, Umweltprogramme und Ökolandbau bezahlt.\n\nRund 20 % der Mittel.",
+      "umgekehrt": {
+        "frage": "Kleinerer Teil der EU-Agrarförderung, der die Entwicklung ländlicher Räume, Umweltprogramme und Ökolandbau bezahlt.",
+        "antwort": "zweite Säule der GAP"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 6"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k052",
+      "frage": "Garantiepreis",
+      "antwort": "Staatlich zugesicherter Mindesterlös, zu dem die Europäische Gemeinschaft unverkäufliche Agrarprodukte abnahm.\n\nFolge waren Überschüsse wie Butterberge und Milchseen.",
+      "umgekehrt": {
+        "frage": "Staatlich zugesicherter Mindesterlös, zu dem die Europäische Gemeinschaft unverkäufliche Agrarprodukte abnahm.",
+        "antwort": "Garantiepreis"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 6"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k053",
+      "frage": "Direktzahlung",
+      "antwort": "Geldleistung der EU unmittelbar an Landwirte, die sich nach der bewirtschafteten Fläche und nicht nach der erzeugten Menge richtet.\n\nLöste die Garantiepreise ab.",
+      "umgekehrt": {
+        "frage": "Geldleistung der EU unmittelbar an Landwirte, die sich nach der bewirtschafteten Fläche und nicht nach der erzeugten Menge richtet.",
+        "antwort": "Direktzahlung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 6"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k054",
+      "frage": "Greening",
+      "antwort": "Frühere EU-Regel (2015–2022), die einen Teil der Flächenprämien an Umweltauflagen wie Anbauvielfalt und den Erhalt von Dauergrünland band.\n\nSeit 2023 ersetzt durch Konditionalität und Öko-Regelungen.",
+      "umgekehrt": {
+        "frage": "Frühere EU-Regel (2015–2022), die einen Teil der Flächenprämien an Umweltauflagen wie Anbauvielfalt und den Erhalt von Dauergrünland band.",
+        "antwort": "Greening"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 6"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k055",
+      "frage": "Konditionalität",
+      "antwort": "Seit 2023 geltende Pflicht für Landwirte, bestimmte Umwelt- und Tierschutzstandards einzuhalten, um EU-Flächenprämien in voller Höhe zu bekommen.\n\nNachfolgerin des Greenings. Die Öko-Regelungen sind dagegen freiwillig.",
+      "umgekehrt": {
+        "frage": "Seit 2023 geltende Pflicht für Landwirte, bestimmte Umwelt- und Tierschutzstandards einzuhalten, um EU-Flächenprämien in voller Höhe zu bekommen.",
+        "antwort": "Konditionalität"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 6"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k056",
+      "frage": "Öko-Regelungen",
+      "antwort": "Seit 2023 von der EU zusätzlich bezahlte, freiwillige Umweltleistungen von Landwirten in der ersten Säule.\n\nBlühstreifen oder vielfältige Kulturen. Die Konditionalität ist dagegen Pflicht.",
+      "umgekehrt": {
+        "frage": "Seit 2023 von der EU zusätzlich bezahlte, freiwillige Umweltleistungen von Landwirten in der ersten Säule.",
+        "antwort": "Öko-Regelungen\n\nauch: Eco-Schemes"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 6"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k057",
+      "frage": "Intensivierung",
+      "antwort": "Steigerung der Agrarproduktion auf gleicher Fläche durch mehr Dünger, Technik, Bewässerung oder besseres Saatgut.\n\nGegenstück: Ausweitung der Anbaufläche.",
+      "umgekehrt": {
+        "frage": "Steigerung der Agrarproduktion auf gleicher Fläche durch mehr Dünger, Technik, Bewässerung oder besseres Saatgut.",
+        "antwort": "Intensivierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 6"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k058",
+      "frage": "Ausweitung der Anbaufläche",
+      "antwort": "Steigerung der Agrarproduktion durch neu erschlossenes Land, etwa nach Rodung, Trockenlegung oder Bewässerung.\n\nGegenstück: Intensivierung auf gleicher Fläche.",
+      "umgekehrt": {
+        "frage": "Steigerung der Agrarproduktion durch neu erschlossenes Land, etwa nach Rodung, Trockenlegung oder Bewässerung.",
+        "antwort": "Ausweitung der Anbaufläche"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 7"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k059",
+      "frage": "Grüne Revolution",
+      "antwort": "Ertragssteigerung in Entwicklungsländern seit den 1960er-Jahren durch Hochertragssorten, Mineraldünger, Pestizide und Bewässerung, um den Hunger zu bekämpfen.\n\nReis und Weizen in Indien. Arme Kleinbauern konnten sich das Paket oft nicht leisten.",
+      "umgekehrt": {
+        "frage": "Ertragssteigerung in Entwicklungsländern seit den 1960er-Jahren durch Hochertragssorten, Mineraldünger, Pestizide und Bewässerung, um den Hunger zu bekämpfen.",
+        "antwort": "Grüne Revolution"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 7"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k060",
+      "frage": "Pestizide",
+      "antwort": "Oberbegriff für Mittel, die Schädlinge, Krankheiten oder Unkraut auf dem Feld bekämpfen.\n\nUntergruppen: Herbizide, Fungizide und Insektizide.",
+      "umgekehrt": {
+        "frage": "Oberbegriff für Mittel, die Schädlinge, Krankheiten oder Unkraut auf dem Feld bekämpfen.",
+        "antwort": "Pestizide\n\nauch: Pflanzenschutzmittel"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 7"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k061",
+      "frage": "Herbizide",
+      "antwort": "Chemische Mittel, die unerwünschte Pflanzen auf dem Feld (Unkraut) abtöten.\n\nGlyphosat. Gegen Pilze wirken Fungizide.",
+      "umgekehrt": {
+        "frage": "Chemische Mittel, die unerwünschte Pflanzen auf dem Feld (Unkraut) abtöten.",
+        "antwort": "Herbizide"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 7"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k062",
+      "frage": "Fungizide",
+      "antwort": "Chemische Mittel, die Nutzpflanzen gegen den Befall mit Pilzen schützen.\n\nGegen Unkraut wirken dagegen Herbizide.",
+      "umgekehrt": {
+        "frage": "Chemische Mittel, die Nutzpflanzen gegen den Befall mit Pilzen schützen.",
+        "antwort": "Fungizide"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 7"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k063",
+      "frage": "Antibiotika-Resistenz",
+      "antwort": "Fähigkeit von Bakterien, ein eigentlich wirksames Medikament zu überleben. Sie breitet sich durch Selektion aus, weil nur unempfindliche Erreger übrig bleiben.\n\nGefördert durch häufige Behandlung in dichten Tierbeständen. Die Erreger werden nicht „immun“.",
+      "umgekehrt": {
+        "frage": "Fähigkeit von Bakterien, ein eigentlich wirksames Medikament zu überleben. Sie breitet sich durch Selektion aus, weil nur unempfindliche Erreger übrig bleiben.",
+        "antwort": "Antibiotika-Resistenz"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 7"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k064",
+      "frage": "Reserve-Antibiotika",
+      "antwort": "Medikamente gegen Bakterien, die nur im Notfall eingesetzt werden sollen, wenn die üblichen Mittel nicht mehr wirken.\n\nIhr Einsatz in der Tiermast ist deshalb umstritten.",
+      "umgekehrt": {
+        "frage": "Medikamente gegen Bakterien, die nur im Notfall eingesetzt werden sollen, wenn die üblichen Mittel nicht mehr wirken.",
+        "antwort": "Reserve-Antibiotika"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 7"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k065",
+      "frage": "grüne Gentechnik",
+      "antwort": "Gezielte Veränderung des Erbguts von Nutzpflanzen für die Landwirtschaft.\n\nMais mit Schutz vor Insektenfraß. Die weiße Variante dient der Industrie.",
+      "umgekehrt": {
+        "frage": "Gezielte Veränderung des Erbguts von Nutzpflanzen für die Landwirtschaft.",
+        "antwort": "grüne Gentechnik"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 7"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k066",
+      "frage": "weiße Gentechnik",
+      "antwort": "Nutzung von Mikroorganismen mit gezielt verändertem Erbgut in der Industrie, etwa um Enzyme und Zusatzstoffe herzustellen.\n\nVitamine oder Waschmittelenzyme. Die grüne Variante betrifft Nutzpflanzen.",
+      "umgekehrt": {
+        "frage": "Nutzung von Mikroorganismen mit gezielt verändertem Erbgut in der Industrie, etwa um Enzyme und Zusatzstoffe herzustellen.",
+        "antwort": "weiße Gentechnik"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 7"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k067",
+      "frage": "transgen",
+      "antwort": "Eigenschaft eines Lebewesens, dem künstlich Erbgut einer fremden Art eingebaut wurde.\n\nBt-Baumwolle enthält ein Bakteriengen gegen Insektenfraß.",
+      "umgekehrt": {
+        "frage": "Eigenschaft eines Lebewesens, dem künstlich Erbgut einer fremden Art eingebaut wurde.",
+        "antwort": "transgen"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 7"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k068",
+      "frage": "CRISPR-Cas9",
+      "antwort": "Verfahren, das die DNA an einer genau bestimmten Stelle schneidet, um sie gezielt zu verändern.\n\nDabei muss kein artfremdes Erbgut eingebaut werden, anders als bei transgenen Pflanzen.",
+      "umgekehrt": {
+        "frage": "Verfahren, das die DNA an einer genau bestimmten Stelle schneidet, um sie gezielt zu verändern.",
+        "antwort": "CRISPR-Cas9\n\nauch: Genschere"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 7"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k069",
+      "frage": "Eutrophierung",
+      "antwort": "Übermäßige Anreicherung eines Gewässers mit Nährstoffen: Algen vermehren sich stark, ihr Abbau verbraucht Sauerstoff, und Fische sterben.\n\nAuslöser sind oft Phosphat und Nitrat aus der Landwirtschaft.",
+      "umgekehrt": {
+        "frage": "Übermäßige Anreicherung eines Gewässers mit Nährstoffen: Algen vermehren sich stark, ihr Abbau verbraucht Sauerstoff, und Fische sterben.",
+        "antwort": "Eutrophierung\n\nauch: Überdüngung von Gewässern"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 7"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k070",
+      "frage": "Bodenverdichtung",
+      "antwort": "Zusammenpressen des Untergrunds durch schwere Maschinen, sodass Poren verschwinden und Wasser schlechter versickert.\n\nMehr Wasser fließt oberirdisch ab und verstärkt die Bodenerosion.",
+      "umgekehrt": {
+        "frage": "Zusammenpressen des Untergrunds durch schwere Maschinen, sodass Poren verschwinden und Wasser schlechter versickert.",
+        "antwort": "Bodenverdichtung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 7"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k071",
+      "frage": "Bodenerosion",
+      "antwort": "Abtrag der fruchtbaren oberen Erdschicht durch Wasser oder Wind, verstärkt durch fehlende Pflanzendecke.\n\nMan unterscheidet Wassererosion (Löss am Hang) und Winderosion (Sand der Geest).",
+      "umgekehrt": {
+        "frage": "Abtrag der fruchtbaren oberen Erdschicht durch Wasser oder Wind, verstärkt durch fehlende Pflanzendecke.",
+        "antwort": "Bodenerosion"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 7"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k072",
+      "frage": "Biodiversität",
+      "antwort": "Reichtum an Arten, an Erbanlagen innerhalb der Arten und an Lebensräumen.\n\nUmfasst also drei Ebenen und nicht nur die Zahl der Arten.",
+      "umgekehrt": {
+        "frage": "Reichtum an Arten, an Erbanlagen innerhalb der Arten und an Lebensräumen.",
+        "antwort": "Biodiversität\n\nauch: biologische Vielfalt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 7"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k073",
+      "frage": "externe Kosten",
+      "antwort": "Schäden, die beim Wirtschaften entstehen, aber nicht vom Verursacher, sondern von der Allgemeinheit bezahlt werden.\n\nTrinkwasseraufbereitung wegen Nitrat. Der Marktpreis enthält sie nicht.",
+      "umgekehrt": {
+        "frage": "Schäden, die beim Wirtschaften entstehen, aber nicht vom Verursacher, sondern von der Allgemeinheit bezahlt werden.",
+        "antwort": "externe Kosten"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 7"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k074",
+      "frage": "Veredelungswirtschaft",
+      "antwort": "Umwandlung pflanzlichen Futters in höherwertige tierische Produkte wie Fleisch, Milch und Eier.\n\nOldenburger Münsterland mit Schweinen und Geflügel.",
+      "umgekehrt": {
+        "frage": "Umwandlung pflanzlichen Futters in höherwertige tierische Produkte wie Fleisch, Milch und Eier.",
+        "antwort": "Veredelungswirtschaft"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 8"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k075",
+      "frage": "vertikale Integration",
+      "antwort": "Zusammenfassung mehrerer aufeinanderfolgender Produktionsstufen in einem einzigen Unternehmen.\n\nFuttermittelwerk, Mast und Schlachtung in einer Hand.",
+      "umgekehrt": {
+        "frage": "Zusammenfassung mehrerer aufeinanderfolgender Produktionsstufen in einem einzigen Unternehmen.",
+        "antwort": "vertikale Integration"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 8"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k076",
+      "frage": "Problemakkumulation",
+      "antwort": "Häufung mehrerer Schwierigkeiten in einem Raum, die sich gegenseitig verstärken.\n\nOldenburger Münsterland 1980–1992: Gülle, Schweinepest, gesättigter Markt, schlechtes Image.",
+      "umgekehrt": {
+        "frage": "Häufung mehrerer Schwierigkeiten in einem Raum, die sich gegenseitig verstärken.",
+        "antwort": "Problemakkumulation"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 8"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k077",
+      "frage": "touristische Inwertsetzung",
+      "antwort": "Erschließung und Nutzung einer Landschaft für Urlauber und Ausflügler, sodass sie Einkommen bringt.\n\nRadwege im Oldenburger Münsterland.",
+      "umgekehrt": {
+        "frage": "Erschließung und Nutzung einer Landschaft für Urlauber und Ausflügler, sodass sie Einkommen bringt.",
+        "antwort": "touristische Inwertsetzung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek2-intensivierung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 8"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k078",
+      "frage": "Wertschöpfungskette",
+      "antwort": "Abfolge aller Stufen von den Vorleistungen bis zum Verbraucher, bei der ein Produkt auf jeder Stufe teurer und hochwertiger wird.\n\nSaatgut, Anbau, Verarbeitung, Handel. Die Warenkette betont dagegen die Verteilung auf Länder und die Macht der Akteure.",
+      "umgekehrt": {
+        "frage": "Abfolge aller Stufen von den Vorleistungen bis zum Verbraucher, bei der ein Produkt auf jeder Stufe teurer und hochwertiger wird.",
+        "antwort": "Wertschöpfungskette"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 10"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k079",
+      "frage": "Liberalisierung",
+      "antwort": "Abbau von Zöllen, Quoten und anderen staatlichen Beschränkungen, damit Märkte freier funktionieren.\n\nKleinbauern im Globalen Süden leiden oft unter den folgenden Billigimporten.",
+      "umgekehrt": {
+        "frage": "Abbau von Zöllen, Quoten und anderen staatlichen Beschränkungen, damit Märkte freier funktionieren.",
+        "antwort": "Liberalisierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 10"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k080",
+      "frage": "Marktkonzentration",
+      "antwort": "Zustand, in dem wenige große Unternehmen den größten Teil von Angebot oder Nachfrage beherrschen und Preise beeinflussen können.\n\nWenige Agrarkonzerne stehen Millionen Bauern und Konsumenten gegenüber (Sanduhr).",
+      "umgekehrt": {
+        "frage": "Zustand, in dem wenige große Unternehmen den größten Teil von Angebot oder Nachfrage beherrschen und Preise beeinflussen können.",
+        "antwort": "Marktkonzentration"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 10"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k081",
+      "frage": "Cash Crops",
+      "antwort": "Feldfrüchte, die für den Verkauf angebaut werden, meist für den Export.\n\nKaffee, Kakao, Palmöl. Gegenbegriff: Food Crops.",
+      "umgekehrt": {
+        "frage": "Feldfrüchte, die für den Verkauf angebaut werden, meist für den Export.",
+        "antwort": "Cash Crops"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 10"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k082",
+      "frage": "Food Crops",
+      "antwort": "Feldfrüchte, die der Ernährung der eigenen Familie oder der einheimischen Bevölkerung dienen.\n\nHirse, Maniok. Gegenbegriff: Cash Crops.",
+      "umgekehrt": {
+        "frage": "Feldfrüchte, die der Ernährung der eigenen Familie oder der einheimischen Bevölkerung dienen.",
+        "antwort": "Food Crops"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 10"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k083",
+      "frage": "Welthandelsschere",
+      "antwort": "Auseinanderklaffen der Entwicklung, dass die Agrarimporte der ärmsten Länder viel schneller wachsen als ihre Agrarexporte.\n\nSeit etwa 2000 deutlich. Terms of Trade vergleichen dagegen Preise.",
+      "umgekehrt": {
+        "frage": "Auseinanderklaffen der Entwicklung, dass die Agrarimporte der ärmsten Länder viel schneller wachsen als ihre Agrarexporte.",
+        "antwort": "Welthandelsschere"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 10"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k084",
+      "frage": "Biomasse",
+      "antwort": "Organisches Material pflanzlicher oder tierischer Herkunft, das stofflich oder zur Energiegewinnung genutzt werden kann.\n\nHolz, Stroh, Gülle, Mais.",
+      "umgekehrt": {
+        "frage": "Organisches Material pflanzlicher oder tierischer Herkunft, das stofflich oder zur Energiegewinnung genutzt werden kann.",
+        "antwort": "Biomasse"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 11"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k085",
+      "frage": "Bioenergie",
+      "antwort": "Strom, Wärme oder Treibstoff aus organischem Material wie Holz, Mais oder Gülle.\n\nIm Gegensatz zu Wind und Sonne braucht sie viel Anbaufläche.",
+      "umgekehrt": {
+        "frage": "Strom, Wärme oder Treibstoff aus organischem Material wie Holz, Mais oder Gülle.",
+        "antwort": "Bioenergie"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 11"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k086",
+      "frage": "Agrartreibstoff",
+      "antwort": "Aus Pflanzen gewonnene flüssige Energie für Motoren.\n\nEthanol aus Zuckerrohr, Diesel aus Raps. Die Klimabilanz kann schlechter sein als bei fossilem Kraftstoff, wenn Wald gerodet wird.",
+      "umgekehrt": {
+        "frage": "Aus Pflanzen gewonnene flüssige Energie für Motoren.",
+        "antwort": "Agrartreibstoff\n\nauch: Biokraftstoff, Biosprit"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 11"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k087",
+      "frage": "Energiepflanzen",
+      "antwort": "Gewächse, die nicht als Nahrung oder Futter, sondern für Strom, Wärme oder Kraftstoff angebaut werden.\n\nRaps, Silomais.",
+      "umgekehrt": {
+        "frage": "Gewächse, die nicht als Nahrung oder Futter, sondern für Strom, Wärme oder Kraftstoff angebaut werden.",
+        "antwort": "Energiepflanzen"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 11"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k088",
+      "frage": "Agrartreibstoffe der zweiten Generation",
+      "antwort": "Pflanzliche Energie für Motoren aus Algen, Stroh, Gras oder Holz statt aus essbaren Feldfrüchten.\n\nSie konkurrieren weniger mit der Ernährung, brauchen aber teils auch Fläche und Wasser.",
+      "umgekehrt": {
+        "frage": "Pflanzliche Energie für Motoren aus Algen, Stroh, Gras oder Holz statt aus essbaren Feldfrüchten.",
+        "antwort": "Agrartreibstoffe der zweiten Generation"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 11"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k089",
+      "frage": "Teller-Trog-Tank-Konflikt",
+      "antwort": "Streit darüber, ob Ackerland der menschlichen Ernährung, der Tierhaltung oder der Kraftstofferzeugung dienen soll.\n\nSonderfall des Flächennutzungskonflikts.",
+      "umgekehrt": {
+        "frage": "Streit darüber, ob Ackerland der menschlichen Ernährung, der Tierhaltung oder der Kraftstofferzeugung dienen soll.",
+        "antwort": "Teller-Trog-Tank-Konflikt\n\nauch: „Teller, Trog oder Tank“"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 11"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k090",
+      "frage": "Warenterminbörse",
+      "antwort": "Handelsplatz für Verträge über künftige Rohstofflieferungen zu heute festgelegten Preisen.\n\nDort lassen sich Preisrisiken absichern, aber auch Wetten abschließen.",
+      "umgekehrt": {
+        "frage": "Handelsplatz für Verträge über künftige Rohstofflieferungen zu heute festgelegten Preisen.",
+        "antwort": "Warenterminbörse"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 12"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k091",
+      "frage": "Warentermingeschäft",
+      "antwort": "Einzelner Vertrag, in dem Menge, Preis und Zeitpunkt einer späteren Rohstofflieferung im Voraus festgelegt sind.\n\nSchützt Bauern und Käufer vor Preisschwankungen.",
+      "umgekehrt": {
+        "frage": "Einzelner Vertrag, in dem Menge, Preis und Zeitpunkt einer späteren Rohstofflieferung im Voraus festgelegt sind.",
+        "antwort": "Warentermingeschäft\n\nauch: Future"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 12"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k092",
+      "frage": "Spekulation",
+      "antwort": "Kauf oder Verkauf mit dem einzigen Ziel, an Preisänderungen zu verdienen, ohne Interesse am Gut selbst.\n\nKann Preissprünge bei Getreide verstärken. Wie stark, ist umstritten.",
+      "umgekehrt": {
+        "frage": "Kauf oder Verkauf mit dem einzigen Ziel, an Preisänderungen zu verdienen, ohne Interesse am Gut selbst.",
+        "antwort": "Spekulation"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 12"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k093",
+      "frage": "Agrarpreiskrise",
+      "antwort": "Phase, in der sich Getreide und andere Grundnahrungsmittel auf dem Weltmarkt sprunghaft verteuern.\n\n2008 und 2022 (russischer Überfall auf die Ukraine). Sie trifft arme Haushalte am härtesten.",
+      "umgekehrt": {
+        "frage": "Phase, in der sich Getreide und andere Grundnahrungsmittel auf dem Weltmarkt sprunghaft verteuern.",
+        "antwort": "Agrarpreiskrise"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 12"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k094",
+      "frage": "Landgrabbing",
+      "antwort": "Erwerb riesiger Agrarflächen durch in- oder ausländische Investoren, rechtmäßig oder unrechtmäßig, als Kauf oder langfristige Pacht.\n\nKleinbauern ohne Urkunden verlieren dabei oft ihre Existenzgrundlage.",
+      "umgekehrt": {
+        "frage": "Erwerb riesiger Agrarflächen durch in- oder ausländische Investoren, rechtmäßig oder unrechtmäßig, als Kauf oder langfristige Pacht.",
+        "antwort": "Landgrabbing\n\nauch: Landnahme"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 12"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k095",
+      "frage": "Pacht",
+      "antwort": "Zeitlich befristete Überlassung von Boden oder Betrieben gegen regelmäßige Zahlung, wobei der Nutzer die Erträge behalten darf.\n\nBei der Miete darf man eine Sache nur gebrauchen.",
+      "umgekehrt": {
+        "frage": "Zeitlich befristete Überlassung von Boden oder Betrieben gegen regelmäßige Zahlung, wobei der Nutzer die Erträge behalten darf.",
+        "antwort": "Pacht"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 12"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k096",
+      "frage": "Investor",
+      "antwort": "Person oder Unternehmen, die Geld in ein Projekt oder Gut steckt, um daraus später Gewinn zu erzielen.\n\nFonds, die Ackerland als sichere Anlage kaufen.",
+      "umgekehrt": {
+        "frage": "Person oder Unternehmen, die Geld in ein Projekt oder Gut steckt, um daraus später Gewinn zu erzielen.",
+        "antwort": "Investor\n\nauch: Kapitalgeber"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 12"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k097",
+      "frage": "informelle Landrechte",
+      "antwort": "Gewohnheitsmäßige Nutzung von Boden ohne amtliche Urkunde oder Grundbucheintrag.\n\nBei Landgrabbing sind die Nutzer deshalb kaum geschützt.",
+      "umgekehrt": {
+        "frage": "Gewohnheitsmäßige Nutzung von Boden ohne amtliche Urkunde oder Grundbucheintrag.",
+        "antwort": "informelle Landrechte"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 12"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k098",
+      "frage": "Primärwald",
+      "antwort": "Ursprünglicher, vom Menschen nicht oder kaum veränderter Baumbestand.\n\nNach Rodung entsteht höchstens artenärmerer Sekundärwald.",
+      "umgekehrt": {
+        "frage": "Ursprünglicher, vom Menschen nicht oder kaum veränderter Baumbestand.",
+        "antwort": "Primärwald\n\nauch: Urwald"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 12"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k099",
+      "frage": "Plantage",
+      "antwort": "Landwirtschaftlicher Großbetrieb, meist in den Tropen, der ein mehrjähriges Gewächs in Monokultur für den Weltmarkt anbaut.\n\nÖlpalmen in Indonesien.",
+      "umgekehrt": {
+        "frage": "Landwirtschaftlicher Großbetrieb, meist in den Tropen, der ein mehrjähriges Gewächs in Monokultur für den Weltmarkt anbaut.",
+        "antwort": "Plantage"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 13"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k100",
+      "frage": "Konzession",
+      "antwort": "Staatliche Erlaubnis, eine Fläche oder einen Rohstoff für bestimmte Zeit wirtschaftlich zu nutzen.\n\nÖlpalmen oder Bergbau in Indonesien. Das Eigentum geht dabei nicht über.",
+      "umgekehrt": {
+        "frage": "Staatliche Erlaubnis, eine Fläche oder einen Rohstoff für bestimmte Zeit wirtschaftlich zu nutzen.",
+        "antwort": "Konzession\n\nauch: Lizenz"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 13"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k101",
+      "frage": "Versorgungsbilanz",
+      "antwort": "Gegenüberstellung von Produktion, Verbrauch, Importen und Exporten eines Gutes in einem Land.\n\nZeigt, ob ein Land sich mit einem Gut selbst decken kann.",
+      "umgekehrt": {
+        "frage": "Gegenüberstellung von Produktion, Verbrauch, Importen und Exporten eines Gutes in einem Land.",
+        "antwort": "Versorgungsbilanz"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 13"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k102",
+      "frage": "immerfeuchte Tropen",
+      "antwort": "Klimazone am Äquator, die ganzjährig heiß und niederschlagsreich ist und keine Trockenzeit hat.\n\nSumatra. Bei den wechselfeuchten Tropen gibt es eine Trockenzeit.",
+      "umgekehrt": {
+        "frage": "Klimazone am Äquator, die ganzjährig heiß und niederschlagsreich ist und keine Trockenzeit hat.",
+        "antwort": "immerfeuchte Tropen\n\nauch: innere Tropen"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 13"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k103",
+      "frage": "tropischer Regenwald",
+      "antwort": "Immergrüne, sehr artenreiche Vegetation in ganzjährig heißen und nassen Gebieten am Äquator, mit mehreren Stockwerken von Bäumen.\n\nSeine Nährstoffe stecken in den Pflanzen, nicht im Boden.",
+      "umgekehrt": {
+        "frage": "Immergrüne, sehr artenreiche Vegetation in ganzjährig heißen und nassen Gebieten am Äquator, mit mehreren Stockwerken von Bäumen.",
+        "antwort": "tropischer Regenwald"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 13 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k104",
+      "frage": "Ferralsol",
+      "antwort": "Tief verwitterter, rötlicher und nährstoffarmer Boden der feuchten Tropen, der Nährstoffe kaum festhalten kann.\n\nUnter Regenwald verbreitet, nach Rodung schnell erschöpft.",
+      "umgekehrt": {
+        "frage": "Tief verwitterter, rötlicher und nährstoffarmer Boden der feuchten Tropen, der Nährstoffe kaum festhalten kann.",
+        "antwort": "Ferralsol\n\nauch: Latosol"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 13"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k105",
+      "frage": "kurzgeschlossener Nährstoffkreislauf",
+      "antwort": "Eigenschaft des tropischen Regenwalds, dass Laub sehr schnell zersetzt und das Freigesetzte sofort wieder von Wurzeln aufgenommen wird.\n\nIm Boden bleibt fast nichts zurück. Die Rodung unterbricht das System.",
+      "umgekehrt": {
+        "frage": "Eigenschaft des tropischen Regenwalds, dass Laub sehr schnell zersetzt und das Freigesetzte sofort wieder von Wurzeln aufgenommen wird.",
+        "antwort": "kurzgeschlossener Nährstoffkreislauf"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 13"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k106",
+      "frage": "Moorboden",
+      "antwort": "Nasser Untergrund aus unvollständig zersetzten Pflanzenresten (Torf), der sehr viel Kohlenstoff speichert.\n\nWird er entwässert, entweicht viel CO₂ und die Oberfläche sackt ab.",
+      "umgekehrt": {
+        "frage": "Nasser Untergrund aus unvollständig zersetzten Pflanzenresten (Torf), der sehr viel Kohlenstoff speichert.",
+        "antwort": "Moorboden"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 13 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k107",
+      "frage": "RSPO",
+      "antwort": "Zertifikat und Verband für nachhaltig erzeugtes Palmöl, dessen Glaubwürdigkeit stark umstritten ist.\n\nGreenpeace stuft es als nicht vertrauenswürdig ein, ist aber selbst Interessenvertreter.",
+      "umgekehrt": {
+        "frage": "Zertifikat und Verband für nachhaltig erzeugtes Palmöl, dessen Glaubwürdigkeit stark umstritten ist.",
+        "antwort": "RSPO\n\nauch: Roundtable on Sustainable Palm Oil"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 13"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k108",
+      "frage": "EU-Entwaldungsverordnung",
+      "antwort": "Europäische Regel, nach der Palmöl, Soja, Kaffee und andere Rohstoffe nur verkauft werden dürfen, wenn dafür seit Ende 2020 kein Wald gerodet wurde.\n\nSie wirkt nicht auf den Verbrauch in den Anbauländern selbst.",
+      "umgekehrt": {
+        "frage": "Europäische Regel, nach der Palmöl, Soja, Kaffee und andere Rohstoffe nur verkauft werden dürfen, wenn dafür seit Ende 2020 kein Wald gerodet wurde.",
+        "antwort": "EU-Entwaldungsverordnung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek3-agrarhandel"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 14"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k109",
+      "frage": "Nachhaltigkeit",
+      "antwort": "Prinzip, heutige Bedürfnisse zu decken, ohne die Möglichkeiten künftiger Generationen einzuschränken.\n\nDrei Dimensionen: Ökologie, Ökonomie und Soziales.",
+      "umgekehrt": {
+        "frage": "Prinzip, heutige Bedürfnisse zu decken, ohne die Möglichkeiten künftiger Generationen einzuschränken.",
+        "antwort": "Nachhaltigkeit\n\nauch: nachhaltige Entwicklung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 15"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k110",
+      "frage": "Rückkopplung",
+      "antwort": "Wirkung einer Folge auf ihre eigene Ursache, die einen Vorgang verstärkt oder dämpft.\n\nVerstärkend: Klimawandel, mehr Kühlung, mehr Emissionen.",
+      "umgekehrt": {
+        "frage": "Wirkung einer Folge auf ihre eigene Ursache, die einen Vorgang verstärkt oder dämpft.",
+        "antwort": "Rückkopplung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 15"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k111",
+      "frage": "ökologische Tragfähigkeit",
+      "antwort": "Belastung durch menschliche Nutzung, die ein Naturraum dauerhaft aushält, ohne Schaden zu nehmen.\n\nDie Tragfähigkeit der Bevölkerungsgeographie zählt dagegen, wie viele Menschen ein Raum versorgen kann.",
+      "umgekehrt": {
+        "frage": "Belastung durch menschliche Nutzung, die ein Naturraum dauerhaft aushält, ohne Schaden zu nehmen.",
+        "antwort": "ökologische Tragfähigkeit"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 15"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k112",
+      "frage": "anthropogener Treibhauseffekt",
+      "antwort": "Vom Menschen verursachte zusätzliche Erwärmung der Atmosphäre durch Gase wie CO₂, Methan und Lachgas.\n\nDer natürliche Anteil macht die Erde erst bewohnbar.",
+      "umgekehrt": {
+        "frage": "Vom Menschen verursachte zusätzliche Erwärmung der Atmosphäre durch Gase wie CO₂, Methan und Lachgas.",
+        "antwort": "anthropogener Treibhauseffekt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 15"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k113",
+      "frage": "Resilienz",
+      "antwort": "Fähigkeit eines Systems, Störungen wie Dürren, Schädlinge oder Preisstürze zu verkraften und weiter zu funktionieren.\n\nVielfältige Höfe besitzen mehr davon als Monokulturen.",
+      "umgekehrt": {
+        "frage": "Fähigkeit eines Systems, Störungen wie Dürren, Schädlinge oder Preisstürze zu verkraften und weiter zu funktionieren.",
+        "antwort": "Resilienz\n\nauch: resilient (widerstandsfähig)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 15"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k114",
+      "frage": "kleinbäuerliche Wirtschaftsformen",
+      "antwort": "Arbeitsintensive, vielfältige Bodennutzung und Viehhaltung auf wenig Fläche, meist als Familienbetrieb.\n\nSie erzeugt auf 12 % der Fläche rund 35 % der Lebensmittel.",
+      "umgekehrt": {
+        "frage": "Arbeitsintensive, vielfältige Bodennutzung und Viehhaltung auf wenig Fläche, meist als Familienbetrieb.",
+        "antwort": "kleinbäuerliche Wirtschaftsformen"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 15"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k115",
+      "frage": "Weltagrarbericht",
+      "antwort": "Studie von über 400 Fachleuten zur Zukunft der globalen Ernährung mit dem Kernsatz „Weiter wie bisher ist keine Option“.\n\nSetzt auf Kleinbauern und angepasste Methoden statt nur auf Großbetriebe.",
+      "umgekehrt": {
+        "frage": "Studie von über 400 Fachleuten zur Zukunft der globalen Ernährung mit dem Kernsatz „Weiter wie bisher ist keine Option“.",
+        "antwort": "Weltagrarbericht\n\nauch: IAASTD-Bericht"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 16"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k116",
+      "frage": "Sustainable Development Goals (SDGs)",
+      "antwort": "Siebzehn von der UNO im Jahr 2015 beschlossene Vorgaben, mit denen bis 2030 Armut, Hunger und Umweltzerstörung bekämpft werden sollen.\n\nSie gelten für arme und reiche Länder.",
+      "umgekehrt": {
+        "frage": "Siebzehn von der UNO im Jahr 2015 beschlossene Vorgaben, mit denen bis 2030 Armut, Hunger und Umweltzerstörung bekämpft werden sollen.",
+        "antwort": "Sustainable Development Goals (SDGs)\n\nauch: 17 Nachhaltigkeitsziele, Ziele der Agenda 2030"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 16"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k117",
+      "frage": "Low-Input-System",
+      "antwort": "Anbau mit wenig Dünger, Pestiziden, Kapital und Technik, typisch für traditionelle Kleinbauern.\n\nGeringe Umweltbelastung, aber meist niedrige Erträge.",
+      "umgekehrt": {
+        "frage": "Anbau mit wenig Dünger, Pestiziden, Kapital und Technik, typisch für traditionelle Kleinbauern.",
+        "antwort": "Low-Input-System"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 16"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k118",
+      "frage": "agrarökologisches System",
+      "antwort": "Anbauweise, die Dünger und Pestizide durch natürliche Prozesse, Vielfalt und lokales Wissen ersetzt und dabei ertragreich sein soll.\n\nIm Modell das Ziel für konventionelle und traditionelle Betriebe.",
+      "umgekehrt": {
+        "frage": "Anbauweise, die Dünger und Pestizide durch natürliche Prozesse, Vielfalt und lokales Wissen ersetzt und dabei ertragreich sein soll.",
+        "antwort": "agrarökologisches System"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 16"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k119",
+      "frage": "Entwicklungsmodell der Anbausysteme",
+      "antwort": "Schaubild mit den Achsen Produktivität und Nachhaltigkeit, nach dem sich konventionelle und traditionelle Landwirtschaft auf ein gemeinsames agrarökologisches Ziel zubewegen.\n\nGrenze: Es nennt keine Zahlen und verschweigt Ertragseinbußen in der Umstellungszeit.",
+      "umgekehrt": {
+        "frage": "Schaubild mit den Achsen Produktivität und Nachhaltigkeit, nach dem sich konventionelle und traditionelle Landwirtschaft auf ein gemeinsames agrarökologisches Ziel zubewegen.",
+        "antwort": "Entwicklungsmodell der Anbausysteme"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 16"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k120",
+      "frage": "Fruchtfolge",
+      "antwort": "Geplanter zeitlicher Wechsel der angebauten Pflanzen auf demselben Feld.\n\nErhält die Bodenfruchtbarkeit und bremst Schädlinge. Beim Intercropping stehen die Pflanzen gleichzeitig.",
+      "umgekehrt": {
+        "frage": "Geplanter zeitlicher Wechsel der angebauten Pflanzen auf demselben Feld.",
+        "antwort": "Fruchtfolge"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 16"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k121",
+      "frage": "Leguminosen",
+      "antwort": "Pflanzen wie Klee, Lupine und Bohnen, die mithilfe von Bakterien Stickstoff aus der Luft binden.\n\nSie ersetzen Mineraldünger im Ökolandbau.",
+      "umgekehrt": {
+        "frage": "Pflanzen wie Klee, Lupine und Bohnen, die mithilfe von Bakterien Stickstoff aus der Luft binden.",
+        "antwort": "Leguminosen\n\nauch: Hülsenfrüchtler"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 16"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k122",
+      "frage": "flächengebundene Tierhaltung",
+      "antwort": "Prinzip, nur so viel Vieh zu halten, wie der eigene Boden ernähren und dessen Mist aufnehmen kann.\n\nVerhindert Gülleüberschüsse, anders als im Oldenburger Münsterland.",
+      "umgekehrt": {
+        "frage": "Prinzip, nur so viel Vieh zu halten, wie der eigene Boden ernähren und dessen Mist aufnehmen kann.",
+        "antwort": "flächengebundene Tierhaltung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 16"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k123",
+      "frage": "Fünf-Punkte-Plan nach Foley",
+      "antwort": "Konzept zur Welternährung: keine neuen Äcker, höhere Erträge auf vorhandenen, effizienter Einsatz von Wasser und Dünger, andere Ernährung, weniger Abfall.\n\nVerbindet Effizienz und Suffizienz.",
+      "umgekehrt": {
+        "frage": "Konzept zur Welternährung: keine neuen Äcker, höhere Erträge auf vorhandenen, effizienter Einsatz von Wasser und Dünger, andere Ernährung, weniger Abfall.",
+        "antwort": "Fünf-Punkte-Plan nach Foley"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 16"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k124",
+      "frage": "Precision Farming",
+      "antwort": "Teilflächengenaue Bewirtschaftung, bei der Sensoren, GPS und Satelliten Dünger, Saat und Pflanzenschutz steuern.\n\nSmart Farming geht weiter und vernetzt alle Daten des Betriebs.",
+      "umgekehrt": {
+        "frage": "Teilflächengenaue Bewirtschaftung, bei der Sensoren, GPS und Satelliten Dünger, Saat und Pflanzenschutz steuern.",
+        "antwort": "Precision Farming\n\nauch: Präzisionslandwirtschaft"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 17"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k125",
+      "frage": "Smart Farming",
+      "antwort": "Vernetzung und Auswertung aller Daten eines Agrarbetriebs, auf deren Grundlage Roboter und Drohnen selbstständig arbeiten.\n\nBaut auf Precision Farming auf. Teuer, begünstigt Großbetriebe.",
+      "umgekehrt": {
+        "frage": "Vernetzung und Auswertung aller Daten eines Agrarbetriebs, auf deren Grundlage Roboter und Drohnen selbstständig arbeiten.",
+        "antwort": "Smart Farming"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 17"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k126",
+      "frage": "Vertical Farming",
+      "antwort": "Anbau von Pflanzen übereinander in Etagen oder an Wänden, oft in Gebäuden und unabhängig von Wetter und Jahreszeit.\n\nSpart Fläche, braucht aber viel Strom.",
+      "umgekehrt": {
+        "frage": "Anbau von Pflanzen übereinander in Etagen oder an Wänden, oft in Gebäuden und unabhängig von Wetter und Jahreszeit.",
+        "antwort": "Vertical Farming"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 17"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k127",
+      "frage": "Hydroponik",
+      "antwort": "Anbau von Pflanzen in Nährlösung statt in Erde.\n\nKommt Fischzucht dazu, spricht man von Aquaponik.",
+      "umgekehrt": {
+        "frage": "Anbau von Pflanzen in Nährlösung statt in Erde.",
+        "antwort": "Hydroponik"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 17"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k128",
+      "frage": "Aquaponik",
+      "antwort": "Kreislauf aus Fischzucht und erdlosem Pflanzenanbau, in dem Bakterien den Fischkot in Pflanzennährstoffe umwandeln.\n\nDas gereinigte Wasser fließt zu den Fischen zurück.",
+      "umgekehrt": {
+        "frage": "Kreislauf aus Fischzucht und erdlosem Pflanzenanbau, in dem Bakterien den Fischkot in Pflanzennährstoffe umwandeln.",
+        "antwort": "Aquaponik"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 17"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k129",
+      "frage": "Zaï-Methode",
+      "antwort": "Traditionelle Technik im Sahel, bei der Pflanzlöcher mit Mist Termiten anlocken, die verkrusteten Boden lockern.\n\nBillig und wirksam, aber viel Handarbeit.",
+      "umgekehrt": {
+        "frage": "Traditionelle Technik im Sahel, bei der Pflanzlöcher mit Mist Termiten anlocken, die verkrusteten Boden lockern.",
+        "antwort": "Zaï-Methode\n\nauch: Zaï-Technik"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 17"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k130",
+      "frage": "Zertifizierung",
+      "antwort": "Prüfung und Bestätigung durch eine unabhängige Stelle, dass ein Produkt festgelegte Standards einhält, meist sichtbar durch ein Siegel.\n\nDemeter, Fairtrade.",
+      "umgekehrt": {
+        "frage": "Prüfung und Bestätigung durch eine unabhängige Stelle, dass ein Produkt festgelegte Standards einhält, meist sichtbar durch ein Siegel.",
+        "antwort": "Zertifizierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 17"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k131",
+      "frage": "Effizienz",
+      "antwort": "Nachhaltigkeitsstrategie, denselben Ertrag mit weniger Material, Energie oder Fläche zu erreichen.\n\nPrecision Farming. Wächst der Verbrauch weiter, reicht sie allein nicht.",
+      "umgekehrt": {
+        "frage": "Nachhaltigkeitsstrategie, denselben Ertrag mit weniger Material, Energie oder Fläche zu erreichen.",
+        "antwort": "Effizienz"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 17"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k132",
+      "frage": "Konsistenz",
+      "antwort": "Nachhaltigkeitsstrategie, Stoffkreisläufe zu schließen und naturverträgliche Verfahren zu nutzen.\n\nÖkolandbau, Aquaponik, Cradle to Cradle.",
+      "umgekehrt": {
+        "frage": "Nachhaltigkeitsstrategie, Stoffkreisläufe zu schließen und naturverträgliche Verfahren zu nutzen.",
+        "antwort": "Konsistenz"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 17"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k133",
+      "frage": "Suffizienz",
+      "antwort": "Nachhaltigkeitsstrategie, den Konsum zu verringern und sich mit weniger zu begnügen.\n\nWeniger Fleisch essen, weniger wegwerfen.",
+      "umgekehrt": {
+        "frage": "Nachhaltigkeitsstrategie, den Konsum zu verringern und sich mit weniger zu begnügen.",
+        "antwort": "Suffizienz"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 17"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k134",
+      "frage": "Ecofarming",
+      "antwort": "An den Standort angepasste Landwirtschaft im Globalen Süden, die natürliche Kreisläufe nutzt, den Boden schont und einfache Technik einsetzt.\n\nChololo in Tansania mit Sanddamm und Intercropping.",
+      "umgekehrt": {
+        "frage": "An den Standort angepasste Landwirtschaft im Globalen Süden, die natürliche Kreisläufe nutzt, den Boden schont und einfache Technik einsetzt.",
+        "antwort": "Ecofarming"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 19"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k135",
+      "frage": "wechselfeuchte Tropen",
+      "antwort": "Ganzjährig warme Klimazone mit einer Regenzeit und einer Trockenzeit.\n\nSavannen in Tansania. In den immerfeuchten Tropen fehlt die Trockenzeit.",
+      "umgekehrt": {
+        "frage": "Ganzjährig warme Klimazone mit einer Regenzeit und einer Trockenzeit.",
+        "antwort": "wechselfeuchte Tropen\n\nauch: Savannenklima"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 19"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k136",
+      "frage": "Trockensavanne",
+      "antwort": "Vegetation aus Gras und einzelnen laubabwerfenden Bäumen in Gebieten mit etwa fünf bis sieben Monaten ohne ausreichenden Regen.\n\nFeuchter als die Dornsavanne, trockener als die Feuchtsavanne.",
+      "umgekehrt": {
+        "frage": "Vegetation aus Gras und einzelnen laubabwerfenden Bäumen in Gebieten mit etwa fünf bis sieben Monaten ohne ausreichenden Regen.",
+        "antwort": "Trockensavanne"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 20 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k137",
+      "frage": "Dornsavanne",
+      "antwort": "Lückige Vegetation aus kurzem Gras und stacheligen Sträuchern in Gebieten mit etwa siebeneinhalb bis zehn regenarmen Monaten.\n\nSahel. Ackerbau ohne Bewässerung ist dort sehr riskant.",
+      "umgekehrt": {
+        "frage": "Lückige Vegetation aus kurzem Gras und stacheligen Sträuchern in Gebieten mit etwa siebeneinhalb bis zehn regenarmen Monaten.",
+        "antwort": "Dornsavanne"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 19 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k138",
+      "frage": "semiarid",
+      "antwort": "Bezeichnung für ein Klima, in dem in den meisten, aber nicht allen Monaten mehr verdunstet, als Niederschlag fällt.\n\nZwischenform von humid und arid.",
+      "umgekehrt": {
+        "frage": "Bezeichnung für ein Klima, in dem in den meisten, aber nicht allen Monaten mehr verdunstet, als Niederschlag fällt.",
+        "antwort": "semiarid\n\nauch: halbtrocken"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 19"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k139",
+      "frage": "agronomische Trockengrenze",
+      "antwort": "Linie, jenseits derer Ackerbau ohne künstliche Bewässerung nicht mehr sicher möglich ist.\n\nRegenfeldbau ist in ihrer Nähe sehr riskant.",
+      "umgekehrt": {
+        "frage": "Linie, jenseits derer Ackerbau ohne künstliche Bewässerung nicht mehr sicher möglich ist.",
+        "antwort": "agronomische Trockengrenze"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 19"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k140",
+      "frage": "Regenfeldbau",
+      "antwort": "Ackerbau, der seinen Wasserbedarf allein aus dem natürlichen Niederschlag deckt.\n\nGegenbegriff: Bewässerungsfeldbau.",
+      "umgekehrt": {
+        "frage": "Ackerbau, der seinen Wasserbedarf allein aus dem natürlichen Niederschlag deckt.",
+        "antwort": "Regenfeldbau"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 19 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k141",
+      "frage": "Desertifikation",
+      "antwort": "Verschlechterung von Böden und Vegetation in Trockengebieten durch Übernutzung und Klimaeinflüsse.\n\nÜberweidung und Abholzung im Sahel.",
+      "umgekehrt": {
+        "frage": "Verschlechterung von Böden und Vegetation in Trockengebieten durch Übernutzung und Klimaeinflüsse.",
+        "antwort": "Desertifikation\n\nauch: Wüstenbildung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 19"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k142",
+      "frage": "Intercropping",
+      "antwort": "Gleichzeitiger, aufeinander abgestimmter Anbau mehrerer sich ergänzender Pflanzen auf einem Feld, z. B. Getreide mit stickstoffbindenden Bohnen.\n\nKonkrete Technik der Polykultur. Bei der Fruchtfolge wechseln die Pflanzen nacheinander.",
+      "umgekehrt": {
+        "frage": "Gleichzeitiger, aufeinander abgestimmter Anbau mehrerer sich ergänzender Pflanzen auf einem Feld, z. B. Getreide mit stickstoffbindenden Bohnen.",
+        "antwort": "Intercropping\n\nauch: Mischanbau"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 19"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k143",
+      "frage": "Sanddamm",
+      "antwort": "Mauer in einem zeitweise trockenen Flussbett, hinter der sich körniges Sediment sammelt, in dessen Poren Wasser verdunstungsgeschützt bleibt.\n\nChololo: Das Wasser wird in der Trockenzeit hochgepumpt.",
+      "umgekehrt": {
+        "frage": "Mauer in einem zeitweise trockenen Flussbett, hinter der sich körniges Sediment sammelt, in dessen Poren Wasser verdunstungsgeschützt bleibt.",
+        "antwort": "Sanddamm"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 19"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k144",
+      "frage": "Biogasanlage",
+      "antwort": "Einrichtung, in der Gülle, Pflanzen oder Abfälle ohne Luft vergären. Der dabei entstehende Brennstoff liefert Strom, Wärme oder Licht.\n\nDie Gärreste dienen als Dünger.",
+      "umgekehrt": {
+        "frage": "Einrichtung, in der Gülle, Pflanzen oder Abfälle ohne Luft vergären. Der dabei entstehende Brennstoff liefert Strom, Wärme oder Licht.",
+        "antwort": "Biogasanlage"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek4-zukunft-landwirtschaft"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 19"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k145",
+      "frage": "Primärrohstoff",
+      "antwort": "Material, das direkt aus der Natur gewonnen und noch nicht verwendet wurde.\n\nErz, Sand, Holz. Gegenbegriff: Sekundärrohstoff.",
+      "umgekehrt": {
+        "frage": "Material, das direkt aus der Natur gewonnen und noch nicht verwendet wurde.",
+        "antwort": "Primärrohstoff"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 21"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k146",
+      "frage": "Sekundärrohstoff",
+      "antwort": "Material, das aus Abfällen zurückgewonnen und erneut in der Produktion eingesetzt wird.\n\nSchrott, Altpapier. Gegenbegriff: Primärrohstoff.",
+      "umgekehrt": {
+        "frage": "Material, das aus Abfällen zurückgewonnen und erneut in der Produktion eingesetzt wird.",
+        "antwort": "Sekundärrohstoff\n\nauch: Recyclingmaterial"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 21"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k147",
+      "frage": "Recycling",
+      "antwort": "Aufbereitung von Abfällen, damit ihre Stoffe erneut genutzt werden können.\n\nCradle to Cradle plant die Wiederverwertung schon beim Entwurf ein.",
+      "umgekehrt": {
+        "frage": "Aufbereitung von Abfällen, damit ihre Stoffe erneut genutzt werden können.",
+        "antwort": "Recycling"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 21 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k148",
+      "frage": "regenerierbarer Rohstoff",
+      "antwort": "Material, das sich in menschlichen Zeiträumen von selbst wieder bildet.\n\nHolz, Baumwolle. Gegenbegriff: nicht regenerierbar.",
+      "umgekehrt": {
+        "frage": "Material, das sich in menschlichen Zeiträumen von selbst wieder bildet.",
+        "antwort": "regenerierbarer Rohstoff\n\nauch: nachwachsender Rohstoff"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 21"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k149",
+      "frage": "nicht regenerierbarer Rohstoff",
+      "antwort": "Material, das in menschlichen Zeiträumen nicht neu entsteht und deshalb nur begrenzt vorhanden ist.\n\nErze, Kohle, Erdöl, Sand.",
+      "umgekehrt": {
+        "frage": "Material, das in menschlichen Zeiträumen nicht neu entsteht und deshalb nur begrenzt vorhanden ist.",
+        "antwort": "nicht regenerierbarer Rohstoff\n\nauch: endlicher Rohstoff"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 21"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k150",
+      "frage": "Lagerstätte",
+      "antwort": "Natürliche Anhäufung nutzbarer Minerale oder Energieträger in der Erdkruste, deren Abbau sich lohnt oder lohnen könnte.\n\nNicht jedes Vorkommen ist also eine.",
+      "umgekehrt": {
+        "frage": "Natürliche Anhäufung nutzbarer Minerale oder Energieträger in der Erdkruste, deren Abbau sich lohnt oder lohnen könnte.",
+        "antwort": "Lagerstätte"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 21"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k151",
+      "frage": "Reserven",
+      "antwort": "Nachgewiesene Vorkommen eines Rohstoffs, die mit heutiger Technik und zu heutigen Preisen rentabel gewonnen werden können.\n\nSteigt der Preis, wächst ihre Menge, weil bisherige Ressourcen dazukommen.",
+      "umgekehrt": {
+        "frage": "Nachgewiesene Vorkommen eines Rohstoffs, die mit heutiger Technik und zu heutigen Preisen rentabel gewonnen werden können.",
+        "antwort": "Reserven"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 21"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k152",
+      "frage": "Ressourcen",
+      "antwort": "Nachgewiesene oder vermutete Vorkommen eines Rohstoffs, deren Gewinnung sich technisch oder wirtschaftlich noch nicht lohnt.\n\nSie können zu Reserven werden, wenn der Preis steigt oder die Technik billiger wird.",
+      "umgekehrt": {
+        "frage": "Nachgewiesene oder vermutete Vorkommen eines Rohstoffs, deren Gewinnung sich technisch oder wirtschaftlich noch nicht lohnt.",
+        "antwort": "Ressourcen"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 21"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k153",
+      "frage": "Gesamtressourcen",
+      "antwort": "Summe aus den heute rentabel gewinnbaren und den derzeit noch nicht lohnenden Vorkommen eines Rohstoffs.\n\nReserven plus Ressourcen.",
+      "umgekehrt": {
+        "frage": "Summe aus den heute rentabel gewinnbaren und den derzeit noch nicht lohnenden Vorkommen eines Rohstoffs.",
+        "antwort": "Gesamtressourcen"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 21"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k154",
+      "frage": "konventionelle Lagerstätte",
+      "antwort": "Rohstoffvorkommen, das mit herkömmlicher, vergleichsweise billiger Technik gefördert werden kann.\n\nErdöl, das durch Eigendruck aufsteigt. Gegenbegriff: unkonventionelle Lagerstätte.",
+      "umgekehrt": {
+        "frage": "Rohstoffvorkommen, das mit herkömmlicher, vergleichsweise billiger Technik gefördert werden kann.",
+        "antwort": "konventionelle Lagerstätte"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 21"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k155",
+      "frage": "unkonventionelle Lagerstätte",
+      "antwort": "Rohstoffvorkommen, das nur mit aufwendiger, teurer Technik erschlossen werden kann.\n\nÖlsand, Schiefergas. Lohnt sich nur bei hohen Preisen.",
+      "umgekehrt": {
+        "frage": "Rohstoffvorkommen, das nur mit aufwendiger, teurer Technik erschlossen werden kann.",
+        "antwort": "unkonventionelle Lagerstätte"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 21"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k156",
+      "frage": "Cradle to Cradle",
+      "antwort": "Konzept, Produkte von Anfang an so zu gestalten, dass alle Stoffe nach dem Gebrauch vollständig in Produktion oder Natur zurückkehren.\n\nRecycling setzt dagegen meist erst beim Abfall an.",
+      "umgekehrt": {
+        "frage": "Konzept, Produkte von Anfang an so zu gestalten, dass alle Stoffe nach dem Gebrauch vollständig in Produktion oder Natur zurückkehren.",
+        "antwort": "Cradle to Cradle\n\nauch: von der Wiege zur Wiege"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 21"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k157",
+      "frage": "Hubbert-Kurve",
+      "antwort": "Modell, das die Förderung eines endlichen Rohstoffs im Zeitverlauf als Glocke darstellt: Anstieg, Maximum, Rückgang.\n\nGrenze: Preis und neue Technik wie Fracking bleiben unberücksichtigt.",
+      "umgekehrt": {
+        "frage": "Modell, das die Förderung eines endlichen Rohstoffs im Zeitverlauf als Glocke darstellt: Anstieg, Maximum, Rückgang.",
+        "antwort": "Hubbert-Kurve"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 22"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k158",
+      "frage": "depletion mid-point",
+      "antwort": "Zeitpunkt des Fördermaximums eines beliebigen Rohstoffs, an dem etwa die Hälfte der gewinnbaren Menge verbraucht ist.\n\nBei Erdöl heißt er Peak Oil.",
+      "umgekehrt": {
+        "frage": "Zeitpunkt des Fördermaximums eines beliebigen Rohstoffs, an dem etwa die Hälfte der gewinnbaren Menge verbraucht ist.",
+        "antwort": "depletion mid-point"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 22"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k159",
+      "frage": "Peak Oil",
+      "antwort": "Zeitpunkt, an dem die Erdölförderung ihr Maximum erreicht und danach zurückgeht.\n\nSpezialfall des depletion mid-point. Heute diskutiert man auch ein Maximum der Nachfrage.",
+      "umgekehrt": {
+        "frage": "Zeitpunkt, an dem die Erdölförderung ihr Maximum erreicht und danach zurückgeht.",
+        "antwort": "Peak Oil\n\nauch: Hubbert Peak"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 22"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k160",
+      "frage": "Plateauphase",
+      "antwort": "Zeitraum rund um das Fördermaximum eines Rohstoffs, in dem die Fördermenge kaum schwankt.\n\nTeil der Hubbert-Kurve.",
+      "umgekehrt": {
+        "frage": "Zeitraum rund um das Fördermaximum eines Rohstoffs, in dem die Fördermenge kaum schwankt.",
+        "antwort": "Plateauphase"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 22"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k161",
+      "frage": "fossiler Energieträger",
+      "antwort": "Endlicher Brennstoff, der vor Millionen Jahren aus abgestorbenen Pflanzen und Tieren entstanden ist.\n\nKohle, Erdöl, Erdgas. Uran gehört nicht dazu.",
+      "umgekehrt": {
+        "frage": "Endlicher Brennstoff, der vor Millionen Jahren aus abgestorbenen Pflanzen und Tieren entstanden ist.",
+        "antwort": "fossiler Energieträger"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 22"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k162",
+      "frage": "Inkohlung",
+      "antwort": "Umwandlung von Pflanzenresten unter Luftabschluss, Druck und Wärme über Torf bis zu hartem, energiereichem Brennstoff.\n\nMit jeder Stufe sinkt der Wassergehalt und steigt der Brennwert.",
+      "umgekehrt": {
+        "frage": "Umwandlung von Pflanzenresten unter Luftabschluss, Druck und Wärme über Torf bis zu hartem, energiereichem Brennstoff.",
+        "antwort": "Inkohlung\n\nauch: Inkohlungsprozess"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 22"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k163",
+      "frage": "Torf",
+      "antwort": "Erste Stufe der Kohlebildung: weiches, wasserreiches Material aus unvollständig zersetzten Pflanzen in Mooren.\n\nUnter Druck und Wärme wird daraus Braunkohle.",
+      "umgekehrt": {
+        "frage": "Erste Stufe der Kohlebildung: weiches, wasserreiches Material aus unvollständig zersetzten Pflanzen in Mooren.",
+        "antwort": "Torf"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 22 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k164",
+      "frage": "Braunkohle",
+      "antwort": "Junger, weicher und wasserreicher fossiler Brennstoff mit niedrigem Heizwert, der meist oberflächennah im Tagebau gewonnen wird.\n\nRheinisches Revier. Steinkohle ist älter und energiereicher.",
+      "umgekehrt": {
+        "frage": "Junger, weicher und wasserreicher fossiler Brennstoff mit niedrigem Heizwert, der meist oberflächennah im Tagebau gewonnen wird.",
+        "antwort": "Braunkohle"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 23 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k165",
+      "frage": "Steinkohle",
+      "antwort": "Alter, harter fossiler Brennstoff aus Pflanzenresten mit hohem Heizwert, der oft tief unter der Erde liegt und auch in der Stahlindustrie genutzt wird.\n\nRuhrgebiet. Braunkohle ist jünger und wasserreicher.",
+      "umgekehrt": {
+        "frage": "Alter, harter fossiler Brennstoff aus Pflanzenresten mit hohem Heizwert, der oft tief unter der Erde liegt und auch in der Stahlindustrie genutzt wird.",
+        "antwort": "Steinkohle"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 23 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k166",
+      "frage": "Karbon",
+      "antwort": "Erdzeitalter vor etwa 359 bis 299 Millionen Jahren, in dem aus Sumpfwäldern viele Kohlelager entstanden.\n\nDaraus stammt die Steinkohle des Ruhrgebiets.",
+      "umgekehrt": {
+        "frage": "Erdzeitalter vor etwa 359 bis 299 Millionen Jahren, in dem aus Sumpfwäldern viele Kohlelager entstanden.",
+        "antwort": "Karbon"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 22"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k167",
+      "frage": "Flöz",
+      "antwort": "Schicht im Gestein, die Kohle oder ein anderes nutzbares Mineral enthält.\n\nLiegt sie flach, lohnt sich Tagebau, liegt sie tief, Untertagebau.",
+      "umgekehrt": {
+        "frage": "Schicht im Gestein, die Kohle oder ein anderes nutzbares Mineral enthält.",
+        "antwort": "Flöz"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 23"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k168",
+      "frage": "Tagebau",
+      "antwort": "Gewinnung von Rohstoffen an der Erdoberfläche in einer offenen Grube.\n\nBillig, zerstört aber Landschaft und Dörfer. Gegenbegriff: Untertagebau.",
+      "umgekehrt": {
+        "frage": "Gewinnung von Rohstoffen an der Erdoberfläche in einer offenen Grube.",
+        "antwort": "Tagebau"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 23"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k169",
+      "frage": "Untertagebau",
+      "antwort": "Gewinnung von Rohstoffen in einem Bergwerk mit Schächten und Stollen.\n\nTeurer, braucht aber weniger Fläche. Gegenbegriff: Tagebau.",
+      "umgekehrt": {
+        "frage": "Gewinnung von Rohstoffen in einem Bergwerk mit Schächten und Stollen.",
+        "antwort": "Untertagebau\n\nauch: Tiefbau"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 23"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k170",
+      "frage": "Rekultivierung",
+      "antwort": "Wiederherstellung einer nutzbaren Landschaft, nachdem der Rohstoffabbau beendet ist.\n\nAus einer Braunkohlegrube wird ein See, Wald oder Acker.",
+      "umgekehrt": {
+        "frage": "Wiederherstellung einer nutzbaren Landschaft, nachdem der Rohstoffabbau beendet ist.",
+        "antwort": "Rekultivierung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 23"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k171",
+      "frage": "Kohleausstieg",
+      "antwort": "Politisch beschlossenes schrittweises Ende der Stromerzeugung aus dem klimaschädlichsten fossilen Brennstoff in Deutschland, spätestens 2038.\n\nIm Rheinischen Revier schon 2030.",
+      "umgekehrt": {
+        "frage": "Politisch beschlossenes schrittweises Ende der Stromerzeugung aus dem klimaschädlichsten fossilen Brennstoff in Deutschland, spätestens 2038.",
+        "antwort": "Kohleausstieg"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 23"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k172",
+      "frage": "Erdöl",
+      "antwort": "Flüssiger fossiler Brennstoff aus vielen Kohlenwasserstoffen, der aus abgestorbenen Meeresorganismen entstanden ist.\n\nKohle stammt dagegen aus Landpflanzen.",
+      "umgekehrt": {
+        "frage": "Flüssiger fossiler Brennstoff aus vielen Kohlenwasserstoffen, der aus abgestorbenen Meeresorganismen entstanden ist.",
+        "antwort": "Erdöl"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 23"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k173",
+      "frage": "Faulschlamm",
+      "antwort": "Ablagerung abgestorbener Meeresorganismen am Grund sauerstoffarmer Gewässer, aus der später Öl und Gas entstehen.\n\nOhne Sauerstoff zersetzen sich die Reste nicht vollständig.",
+      "umgekehrt": {
+        "frage": "Ablagerung abgestorbener Meeresorganismen am Grund sauerstoffarmer Gewässer, aus der später Öl und Gas entstehen.",
+        "antwort": "Faulschlamm\n\nauch: Sapropel"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 23"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k174",
+      "frage": "Speichergestein",
+      "antwort": "Poröse Schicht im Untergrund, in deren Hohlräumen sich Öl und Gas sammeln.\n\nDarüber muss eine undurchlässige Schicht liegen, sonst entweichen sie.",
+      "umgekehrt": {
+        "frage": "Poröse Schicht im Untergrund, in deren Hohlräumen sich Öl und Gas sammeln.",
+        "antwort": "Speichergestein"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 23"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k175",
+      "frage": "Viskosität",
+      "antwort": "Maß für die Zähflüssigkeit einer Flüssigkeit.\n\nDünnflüssiges Öl ist billiger zu fördern als zähes Bitumen.",
+      "umgekehrt": {
+        "frage": "Maß für die Zähflüssigkeit einer Flüssigkeit.",
+        "antwort": "Viskosität"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 23"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k176",
+      "frage": "onshore",
+      "antwort": "Lagebezeichnung für Rohstoffförderung oder Windräder auf dem Festland.\n\nGegenbegriff: offshore.",
+      "umgekehrt": {
+        "frage": "Lagebezeichnung für Rohstoffförderung oder Windräder auf dem Festland.",
+        "antwort": "onshore"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 23"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k177",
+      "frage": "offshore",
+      "antwort": "Lagebezeichnung für Rohstoffförderung oder Windräder im Meer vor der Küste.\n\nTeurer und riskanter als an Land. Gegenbegriff: onshore.",
+      "umgekehrt": {
+        "frage": "Lagebezeichnung für Rohstoffförderung oder Windräder im Meer vor der Küste.",
+        "antwort": "offshore"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 23"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k178",
+      "frage": "OPEC",
+      "antwort": "1960 gegründeter Zusammenschluss von Förderstaaten, der Fördermengen abspricht, um den Ölpreis zu beeinflussen.\n\nDrosselt sie die Förderung, steigt der Preis.",
+      "umgekehrt": {
+        "frage": "1960 gegründeter Zusammenschluss von Förderstaaten, der Fördermengen abspricht, um den Ölpreis zu beeinflussen.",
+        "antwort": "OPEC\n\nauch: Organisation Erdöl exportierender Länder"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 23"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k179",
+      "frage": "Fracking",
+      "antwort": "Verfahren, bei dem Flüssigkeit unter hohem Druck in dichtes Gestein gepresst wird, damit Risse entstehen und Gas oder Öl austritt.\n\nIn deutschem Schiefergestein seit 2017 verboten.",
+      "umgekehrt": {
+        "frage": "Verfahren, bei dem Flüssigkeit unter hohem Druck in dichtes Gestein gepresst wird, damit Risse entstehen und Gas oder Öl austritt.",
+        "antwort": "Fracking\n\nauch: Hydraulic Fracturing"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 24"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k180",
+      "frage": "Frack-Fluid",
+      "antwort": "Gemisch aus Wasser, Quarzsand und Chemikalien, das zum Aufbrechen dichten Gesteins in ein Bohrloch gepresst wird.\n\nDer Sand hält die Risse offen, die Chemikalien können Grundwasser gefährden.",
+      "umgekehrt": {
+        "frage": "Gemisch aus Wasser, Quarzsand und Chemikalien, das zum Aufbrechen dichten Gesteins in ein Bohrloch gepresst wird.",
+        "antwort": "Frack-Fluid"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 24"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k181",
+      "frage": "light tight oil",
+      "antwort": "Leichtes, flüssiges Erdölprodukt, das in kaum durchlässigem Gestein gebunden ist und nur durch Fracking gewonnen wird.\n\nDas Gegenstück in Gasform heißt Schiefergas.",
+      "umgekehrt": {
+        "frage": "Leichtes, flüssiges Erdölprodukt, das in kaum durchlässigem Gestein gebunden ist und nur durch Fracking gewonnen wird.",
+        "antwort": "light tight oil\n\nauch: Schieferöl"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 24"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k182",
+      "frage": "Schiefergas",
+      "antwort": "Methanreicher Brennstoff, der in kaum durchlässigem Tongestein eingeschlossen ist und nur durch Fracking gewonnen wird.\n\nDas flüssige Gegenstück heißt light tight oil.",
+      "umgekehrt": {
+        "frage": "Methanreicher Brennstoff, der in kaum durchlässigem Tongestein eingeschlossen ist und nur durch Fracking gewonnen wird.",
+        "antwort": "Schiefergas\n\nauch: Shale Gas"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 24"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k183",
+      "frage": "Barrel",
+      "antwort": "Maßeinheit für die Menge von Rohöl, die 159 Litern entspricht.\n\nDer Ölpreis wird in US-Dollar je Einheit angegeben.",
+      "umgekehrt": {
+        "frage": "Maßeinheit für die Menge von Rohöl, die 159 Litern entspricht.",
+        "antwort": "Barrel\n\nauch: Fass"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 24"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k184",
+      "frage": "Ölsand",
+      "antwort": "Lockeres, körniges Sediment mit rund 10 % Bitumen, das meist im Tagebau gewonnen wird.\n\nAlberta in Kanada. Hoher Wasserverbrauch und viele Klimagase.",
+      "umgekehrt": {
+        "frage": "Lockeres, körniges Sediment mit rund 10 % Bitumen, das meist im Tagebau gewonnen wird.",
+        "antwort": "Ölsand\n\nauch: Teersand"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 24"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k185",
+      "frage": "Bitumen",
+      "antwort": "Zähe, schwere Form des Erdöls, die erst chemisch umgewandelt werden muss, bevor sie als Öl nutzbar ist.\n\nBestandteil von Ölsand.",
+      "umgekehrt": {
+        "frage": "Zähe, schwere Form des Erdöls, die erst chemisch umgewandelt werden muss, bevor sie als Öl nutzbar ist.",
+        "antwort": "Bitumen"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 24"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k186",
+      "frage": "Kohlenstoffsenke",
+      "antwort": "Ökosystem oder Speicher, der mehr CO₂ aufnimmt, als er abgibt.\n\nWachsender Wald, intaktes Moor. Gegenteil: Kohlenstoffquelle.",
+      "umgekehrt": {
+        "frage": "Ökosystem oder Speicher, der mehr CO₂ aufnimmt, als er abgibt.",
+        "antwort": "Kohlenstoffsenke\n\nauch: CO₂-Senke"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek5-fossile-rohstoffe"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 24"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k187",
+      "frage": "Erz",
+      "antwort": "Mineral oder Mineralgemenge, aus dem mit wirtschaftlichem Gewinn Metall hergestellt wird.\n\nBauxit für Aluminium.",
+      "umgekehrt": {
+        "frage": "Mineral oder Mineralgemenge, aus dem mit wirtschaftlichem Gewinn Metall hergestellt wird.",
+        "antwort": "Erz"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek6-metalle-syndrome"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 25"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k188",
+      "frage": "Leichtmetalle",
+      "antwort": "Gruppe chemischer Elemente wie Aluminium und Lithium mit geringer Dichte (unter etwa 5 g/cm³).\n\nWichtig für Akkus und Fahrzeugbau.",
+      "umgekehrt": {
+        "frage": "Gruppe chemischer Elemente wie Aluminium und Lithium mit geringer Dichte (unter etwa 5 g/cm³).",
+        "antwort": "Leichtmetalle"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek6-metalle-syndrome"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 25"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k189",
+      "frage": "Schwermetalle",
+      "antwort": "Gruppe chemischer Elemente wie Blei und Kupfer mit hoher Dichte (über etwa 5 g/cm³).\n\nManche sind giftig, etwa Blei.",
+      "umgekehrt": {
+        "frage": "Gruppe chemischer Elemente wie Blei und Kupfer mit hoher Dichte (über etwa 5 g/cm³).",
+        "antwort": "Schwermetalle"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek6-metalle-syndrome"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 25"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k190",
+      "frage": "Edelmetalle",
+      "antwort": "Seltene chemische Elemente wie Gold, Silber und Platin, die kaum rosten und sehr wertvoll sind.\n\nDienen als Schmuck, Geldanlage und in der Elektronik.",
+      "umgekehrt": {
+        "frage": "Seltene chemische Elemente wie Gold, Silber und Platin, die kaum rosten und sehr wertvoll sind.",
+        "antwort": "Edelmetalle"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek6-metalle-syndrome"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 25"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k191",
+      "frage": "primäre Lagerstätte",
+      "antwort": "Rohstoffvorkommen, das an seinem Entstehungsort beim Erstarren von Gesteinsschmelze gebildet wurde.\n\nErzgänge in Gesteinsspalten.",
+      "umgekehrt": {
+        "frage": "Rohstoffvorkommen, das an seinem Entstehungsort beim Erstarren von Gesteinsschmelze gebildet wurde.",
+        "antwort": "primäre Lagerstätte\n\nauch: magmatische Lagerstätte"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek6-metalle-syndrome"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 25"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k192",
+      "frage": "sekundäre Lagerstätte",
+      "antwort": "Rohstoffvorkommen, das entstand, weil verwittertes Material von Flüssen transportiert und an anderer Stelle angehäuft wurde.\n\nFlussgold.",
+      "umgekehrt": {
+        "frage": "Rohstoffvorkommen, das entstand, weil verwittertes Material von Flüssen transportiert und an anderer Stelle angehäuft wurde.",
+        "antwort": "sekundäre Lagerstätte\n\nauch: sedimentäre Lagerstätte"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek6-metalle-syndrome"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 25"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k193",
+      "frage": "seltene Erden",
+      "antwort": "Gruppe von 17 Metallen, die für Hightechprodukte wie Smartphones, Elektromotoren und Windräder unverzichtbar sind.\n\nChina beherrscht Abbau und Verarbeitung. Sie sind weniger knapp als schwer zu gewinnen.",
+      "umgekehrt": {
+        "frage": "Gruppe von 17 Metallen, die für Hightechprodukte wie Smartphones, Elektromotoren und Windräder unverzichtbar sind.",
+        "antwort": "seltene Erden"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek6-metalle-syndrome"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 25"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k194",
+      "frage": "Konfliktrohstoffe",
+      "antwort": "Minerale, mit deren Verkauf Kriege und bewaffnete Gruppen finanziert werden.\n\nColtan aus der Demokratischen Republik Kongo.",
+      "umgekehrt": {
+        "frage": "Minerale, mit deren Verkauf Kriege und bewaffnete Gruppen finanziert werden.",
+        "antwort": "Konfliktrohstoffe"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek6-metalle-syndrome"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 25"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k195",
+      "frage": "Substitution",
+      "antwort": "Ersatz eines knappen oder teuren Rohstoffs durch einen anderen.\n\nGlasfaser statt Kupferkabel, Kunststoff statt Stahl.",
+      "umgekehrt": {
+        "frage": "Ersatz eines knappen oder teuren Rohstoffs durch einen anderen.",
+        "antwort": "Substitution"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek6-metalle-syndrome"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 25"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k196",
+      "frage": "Manganknollen",
+      "antwort": "Kartoffelgroße, metallreiche Klumpen auf dem Tiefseeboden, die auch Nickel, Kupfer und Kobalt enthalten.\n\nAbbau bisher ohne vollständiges internationales Regelwerk.",
+      "umgekehrt": {
+        "frage": "Kartoffelgroße, metallreiche Klumpen auf dem Tiefseeboden, die auch Nickel, Kupfer und Kobalt enthalten.",
+        "antwort": "Manganknollen"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek6-metalle-syndrome"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 25"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k197",
+      "frage": "Schwarze Raucher",
+      "antwort": "Heiße Quellen am Meeresgrund, an denen sich Metall-Schwefel-Verbindungen als Schlote ablagern.\n\nMögliche Metallquelle, zugleich besonderer Lebensraum.",
+      "umgekehrt": {
+        "frage": "Heiße Quellen am Meeresgrund, an denen sich Metall-Schwefel-Verbindungen als Schlote ablagern.",
+        "antwort": "Schwarze Raucher\n\nauch: Black Smoker"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek6-metalle-syndrome"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 25"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k198",
+      "frage": "Tiefseebergbau",
+      "antwort": "Gewinnung von Rohstoffen wie Kobalt, Nickel und Kupfer vom Grund der Ozeane in mehreren tausend Metern Wassertiefe.\n\nDie Folgen für das Ökosystem sind kaum abschätzbar.",
+      "umgekehrt": {
+        "frage": "Gewinnung von Rohstoffen wie Kobalt, Nickel und Kupfer vom Grund der Ozeane in mehreren tausend Metern Wassertiefe.",
+        "antwort": "Tiefseebergbau"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek6-metalle-syndrome"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 26"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k199",
+      "frage": "Syndromkonzept",
+      "antwort": "Modell, das nicht nachhaltige Umweltveränderungen wie Krankheitsbilder beschreibt und ihre Ursachen und Wechselwirkungen in neun Bereichen vernetzt.\n\nGrenze: Die Stärke der Wirkungen wird nicht gemessen.",
+      "umgekehrt": {
+        "frage": "Modell, das nicht nachhaltige Umweltveränderungen wie Krankheitsbilder beschreibt und ihre Ursachen und Wechselwirkungen in neun Bereichen vernetzt.",
+        "antwort": "Syndromkonzept"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek6-metalle-syndrome"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 26"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k200",
+      "frage": "Syndrom",
+      "antwort": "Typische Kombination von Anzeichen, die gemeinsam auftreten und auf ein Krankheitsbild der Erde hinweisen.\n\nRaubbau-, Katanga- oder Sahel-Muster.",
+      "umgekehrt": {
+        "frage": "Typische Kombination von Anzeichen, die gemeinsam auftreten und auf ein Krankheitsbild der Erde hinweisen.",
+        "antwort": "Syndrom"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek6-metalle-syndrome"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 26"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k201",
+      "frage": "WBGU",
+      "antwort": "Gremium aus Fachleuten, das die deutsche Regierung zu weltweiten ökologischen Problemen berät und die Einteilung in Krankheitsbilder der Erde entwickelt hat.\n\nEs legt Gutachten vor, beschließt aber keine Gesetze.",
+      "umgekehrt": {
+        "frage": "Gremium aus Fachleuten, das die deutsche Regierung zu weltweiten ökologischen Problemen berät und die Einteilung in Krankheitsbilder der Erde entwickelt hat.",
+        "antwort": "WBGU\n\nauch: Wissenschaftlicher Beirat der Bundesregierung Globale Umweltveränderungen"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek6-metalle-syndrome"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 26"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k202",
+      "frage": "Sphäre",
+      "antwort": "Einer von neun Teilbereichen im Syndromkonzept, denen Symptome zugeordnet werden, z. B. Boden, Wirtschaft oder Bevölkerung.\n\nPfeile zeigen, wie sie aufeinander wirken.",
+      "umgekehrt": {
+        "frage": "Einer von neun Teilbereichen im Syndromkonzept, denen Symptome zugeordnet werden, z. B. Boden, Wirtschaft oder Bevölkerung.",
+        "antwort": "Sphäre"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek6-metalle-syndrome"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 26"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k203",
+      "frage": "Hydrosphäre",
+      "antwort": "Teilbereich der Erde, der alles Wasser umfasst: Meere, Flüsse, Seen, Eis und Grundwasser.\n\nDie Pedosphäre meint den Boden.",
+      "umgekehrt": {
+        "frage": "Teilbereich der Erde, der alles Wasser umfasst: Meere, Flüsse, Seen, Eis und Grundwasser.",
+        "antwort": "Hydrosphäre"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek6-metalle-syndrome"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 26"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k204",
+      "frage": "Pedosphäre",
+      "antwort": "Teilbereich der Erde, der den Boden umfasst.\n\nBodenerosion und Versalzung sind Symptome in diesem Bereich.",
+      "umgekehrt": {
+        "frage": "Teilbereich der Erde, der den Boden umfasst.",
+        "antwort": "Pedosphäre"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek6-metalle-syndrome"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 26"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k205",
+      "frage": "Biosphäre",
+      "antwort": "Teilbereich der Erde, der alle Lebewesen und ihre Lebensräume umfasst.\n\nKern des Raubbausyndroms.",
+      "umgekehrt": {
+        "frage": "Teilbereich der Erde, der alle Lebewesen und ihre Lebensräume umfasst.",
+        "antwort": "Biosphäre"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek6-metalle-syndrome"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 26"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k206",
+      "frage": "Atmosphäre",
+      "antwort": "Gashülle der Erde, in der sich Wetter und Klima abspielen.\n\nTreibhausgase reichern sich hier an.",
+      "umgekehrt": {
+        "frage": "Gashülle der Erde, in der sich Wetter und Klima abspielen.",
+        "antwort": "Atmosphäre"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek6-metalle-syndrome"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 26 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k207",
+      "frage": "Raubbausyndrom",
+      "antwort": "Krankheitsbild im Modell des WBGU, bei dem natürliche Ökosysteme wie Wälder oder Fischbestände stärker genutzt werden, als sie nachwachsen.\n\nRegenwaldrodung, Überfischung. Bergbau passt dagegen zum Katanga-Syndrom.",
+      "umgekehrt": {
+        "frage": "Krankheitsbild im Modell des WBGU, bei dem natürliche Ökosysteme wie Wälder oder Fischbestände stärker genutzt werden, als sie nachwachsen.",
+        "antwort": "Raubbausyndrom"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek6-metalle-syndrome"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 26"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k208",
+      "frage": "Katanga-Syndrom",
+      "antwort": "Krankheitsbild im Modell des WBGU, bei dem der Abbau nicht erneuerbarer Rohstoffe Umwelt und Landschaft schädigt.\n\nEisenerztagebau in Australien. Das Raubbausyndrom betrifft dagegen lebende Bestände.",
+      "umgekehrt": {
+        "frage": "Krankheitsbild im Modell des WBGU, bei dem der Abbau nicht erneuerbarer Rohstoffe Umwelt und Landschaft schädigt.",
+        "antwort": "Katanga-Syndrom"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek6-metalle-syndrome"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 26 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k209",
+      "frage": "Fernpendler",
+      "antwort": "Beschäftigte, die für einige Wochen zu einem entlegenen Arbeitsort reisen und danach wieder nach Hause zurückkehren.\n\nMinen in Australien. Vor Ort entsteht kaum dauerhafte Siedlung.",
+      "umgekehrt": {
+        "frage": "Beschäftigte, die für einige Wochen zu einem entlegenen Arbeitsort reisen und danach wieder nach Hause zurückkehren.",
+        "antwort": "Fernpendler\n\nauch: Fly-in-fly-out-Beschäftigte"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek6-metalle-syndrome"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 27"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k210",
+      "frage": "company town",
+      "antwort": "Siedlung, die ein einzelnes Unternehmen, oft im Bergbau, für seine Beschäftigten gebaut hat und weitgehend finanziert.\n\nSchließt die Mine, verliert der Ort seine Grundlage.",
+      "umgekehrt": {
+        "frage": "Siedlung, die ein einzelnes Unternehmen, oft im Bergbau, für seine Beschäftigten gebaut hat und weitgehend finanziert.",
+        "antwort": "company town"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek6-metalle-syndrome"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 27"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k211",
+      "frage": "montanindustrieller Cluster",
+      "antwort": "Räumliche Ballung eng verflochtener Betriebe aus Bergbau, Stahl- und Metallverarbeitung.\n\nSpezialfall des Clusters.",
+      "umgekehrt": {
+        "frage": "Räumliche Ballung eng verflochtener Betriebe aus Bergbau, Stahl- und Metallverarbeitung.",
+        "antwort": "montanindustrieller Cluster"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek6-metalle-syndrome"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 27"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k212",
+      "frage": "Handelsbeschränkung",
+      "antwort": "Staatliche Hürde für den Im- oder Export von Waren, z. B. Zoll, Quote oder Einfuhrverbot.\n\nChina gegen Australien. Die Haltung dahinter heißt Protektionismus.",
+      "umgekehrt": {
+        "frage": "Staatliche Hürde für den Im- oder Export von Waren, z. B. Zoll, Quote oder Einfuhrverbot.",
+        "antwort": "Handelsbeschränkung\n\nauch: Handelshemmnis"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek6-metalle-syndrome"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 27"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k213",
+      "frage": "Holländische Krankheit",
+      "antwort": "Wirkungskette, bei der hohe Rohstoffexporte die eigene Währung verteuern, sodass andere Exportbranchen nicht mehr konkurrenzfähig sind und schrumpfen.\n\nBenannt nach den Folgen der Erdgasfunde in den Niederlanden.",
+      "umgekehrt": {
+        "frage": "Wirkungskette, bei der hohe Rohstoffexporte die eigene Währung verteuern, sodass andere Exportbranchen nicht mehr konkurrenzfähig sind und schrumpfen.",
+        "antwort": "Holländische Krankheit\n\nauch: Dutch Disease"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek6-metalle-syndrome"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 27"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k214",
+      "frage": "Energieträger",
+      "antwort": "Stoff oder Naturkraft, aus der sich Strom, Wärme oder Bewegung gewinnen lässt.\n\nKohle, Uran, Wind, Sonne.",
+      "umgekehrt": {
+        "frage": "Stoff oder Naturkraft, aus der sich Strom, Wärme oder Bewegung gewinnen lässt.",
+        "antwort": "Energieträger"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 29"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k215",
+      "frage": "Primärenergie",
+      "antwort": "Arbeitsvermögen in der Form, in der es in der Natur vorliegt, vor jeder Umwandlung.\n\nChemisch in Kohle gebunden oder als Bewegung im Wind. Nächste Stufe: Sekundärenergie.",
+      "umgekehrt": {
+        "frage": "Arbeitsvermögen in der Form, in der es in der Natur vorliegt, vor jeder Umwandlung.",
+        "antwort": "Primärenergie"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 29"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k216",
+      "frage": "Sekundärenergie",
+      "antwort": "Durch technische Umwandlung aus natürlichen Trägern gewonnene, gut transportierbare Form wie Strom, Benzin oder Wasserstoff.\n\nSie entsteht z. B. im Kraftwerk. Beim Verbraucher angekommen heißt sie Endenergie.",
+      "umgekehrt": {
+        "frage": "Durch technische Umwandlung aus natürlichen Trägern gewonnene, gut transportierbare Form wie Strom, Benzin oder Wasserstoff.",
+        "antwort": "Sekundärenergie"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 29"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k217",
+      "frage": "Endenergie",
+      "antwort": "Der Teil des Stroms, Gases oder Heizöls, der nach Umwandlung und Transport beim Verbraucher ankommt und abgerechnet wird.\n\nStrom aus der Steckdose. Was die Lampe daraus als Licht macht, ist Nutzenergie.",
+      "umgekehrt": {
+        "frage": "Der Teil des Stroms, Gases oder Heizöls, der nach Umwandlung und Transport beim Verbraucher ankommt und abgerechnet wird.",
+        "antwort": "Endenergie"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 29"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k218",
+      "frage": "Nutzenergie",
+      "antwort": "Das, was der Verbraucher nach der letzten Umwandlung im Gerät tatsächlich verwendet, etwa Licht, Heizwärme oder Bewegung.\n\nDer Rest wird zu nicht verwertbarer Abwärme.",
+      "umgekehrt": {
+        "frage": "Das, was der Verbraucher nach der letzten Umwandlung im Gerät tatsächlich verwendet, etwa Licht, Heizwärme oder Bewegung.",
+        "antwort": "Nutzenergie"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 29"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k219",
+      "frage": "Wirkungsgrad",
+      "antwort": "Anteil der eingesetzten Energie, der nach einer Umwandlung nutzbar ist, angegeben in Prozent.\n\nEnergie geht nicht verloren, der Rest wird zu Abwärme.",
+      "umgekehrt": {
+        "frage": "Anteil der eingesetzten Energie, der nach einer Umwandlung nutzbar ist, angegeben in Prozent.",
+        "antwort": "Wirkungsgrad"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 29"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k220",
+      "frage": "Wärmekraftwerk",
+      "antwort": "Anlage, in der ein Brennstoff Wasser erhitzt, dessen Dampf eine Turbine mit Generator antreibt und so Strom erzeugt.\n\nKohle-, Gas- und Kernkraftwerke.",
+      "umgekehrt": {
+        "frage": "Anlage, in der ein Brennstoff Wasser erhitzt, dessen Dampf eine Turbine mit Generator antreibt und so Strom erzeugt.",
+        "antwort": "Wärmekraftwerk\n\nauch: thermisches Kraftwerk"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 29"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k221",
+      "frage": "Primärenergieverbrauch",
+      "antwort": "Gesamtmenge an Kohle, Öl, Gas, Uran, Wind, Sonne und anderen natürlichen Quellen, die ein Land oder die Welt in einem Jahr einsetzt, einschließlich der Umwandlungsverluste.\n\nPro Kopf gerechnet lassen sich Länder besser vergleichen.",
+      "umgekehrt": {
+        "frage": "Gesamtmenge an Kohle, Öl, Gas, Uran, Wind, Sonne und anderen natürlichen Quellen, die ein Land oder die Welt in einem Jahr einsetzt, einschließlich der Umwandlungsverluste.",
+        "antwort": "Primärenergieverbrauch"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 29"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k222",
+      "frage": "Pro-Kopf-Verbrauch",
+      "antwort": "Eingesetzte Menge eines Gutes geteilt durch die Einwohnerzahl.\n\nMacht verschieden große Länder vergleichbar, verdeckt aber Unterschiede innerhalb eines Landes.",
+      "umgekehrt": {
+        "frage": "Eingesetzte Menge eines Gutes geteilt durch die Einwohnerzahl.",
+        "antwort": "Pro-Kopf-Verbrauch"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 29"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k223",
+      "frage": "Gigajoule",
+      "antwort": "Einheit für Energie, die einer Milliarde (10⁹) der Grundeinheit J entspricht, passend für den Verbrauch einzelner Personen.\n\nFür ganze Länder nutzt man Exajoule.",
+      "umgekehrt": {
+        "frage": "Einheit für Energie, die einer Milliarde (10⁹) der Grundeinheit J entspricht, passend für den Verbrauch einzelner Personen.",
+        "antwort": "Gigajoule"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 29"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k224",
+      "frage": "Exajoule",
+      "antwort": "Einheit für Energie, die einer Trillion (10¹⁸) der Grundeinheit J entspricht, passend für den Verbrauch ganzer Länder.\n\nFür Personen nutzt man Gigajoule.",
+      "umgekehrt": {
+        "frage": "Einheit für Energie, die einer Trillion (10¹⁸) der Grundeinheit J entspricht, passend für den Verbrauch ganzer Länder.",
+        "antwort": "Exajoule"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 29"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k225",
+      "frage": "Internationale Energieagentur (IEA)",
+      "antwort": "Organisation der Industrieländer, die Daten und Prognosen zu Öl, Strom und Klimaschutz liefert und Krisenvorräte abstimmt.\n\nVertritt eher Verbraucherländer, die OPEC dagegen Förderländer.",
+      "umgekehrt": {
+        "frage": "Organisation der Industrieländer, die Daten und Prognosen zu Öl, Strom und Klimaschutz liefert und Krisenvorräte abstimmt.",
+        "antwort": "Internationale Energieagentur (IEA)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 30"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k226",
+      "frage": "Versorgungssicherheit",
+      "antwort": "Zustand, in dem Energie jederzeit in ausreichender Menge und zu tragbaren Preisen verfügbar ist.\n\nGefährdet durch Abhängigkeit von wenigen Lieferländern.",
+      "umgekehrt": {
+        "frage": "Zustand, in dem Energie jederzeit in ausreichender Menge und zu tragbaren Preisen verfügbar ist.",
+        "antwort": "Versorgungssicherheit"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 30"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k227",
+      "frage": "erneuerbare Energien",
+      "antwort": "Quellen für Strom und Wärme, die sich ständig neu bilden: Sonne, Wind, Wasser, Biomasse, Erdwärme.\n\nGegenbegriff: fossile und nukleare Energieträger.",
+      "umgekehrt": {
+        "frage": "Quellen für Strom und Wärme, die sich ständig neu bilden: Sonne, Wind, Wasser, Biomasse, Erdwärme.",
+        "antwort": "erneuerbare Energien\n\nauch: regenerative Energien"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 30"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k228",
+      "frage": "Energiewende",
+      "antwort": "Umbau der Versorgung mit Strom, Wärme und Kraftstoff von fossilen und nuklearen auf erneuerbare Träger.\n\nIn Deutschland 2011 nach Fukushima beschleunigt.",
+      "umgekehrt": {
+        "frage": "Umbau der Versorgung mit Strom, Wärme und Kraftstoff von fossilen und nuklearen auf erneuerbare Träger.",
+        "antwort": "Energiewende"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 30"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k229",
+      "frage": "Supraleiter",
+      "antwort": "Material, das elektrischen Strom bei sehr tiefer Temperatur ohne Widerstand transportiert.\n\nMuss auf etwa −196 °C gekühlt werden.",
+      "umgekehrt": {
+        "frage": "Material, das elektrischen Strom bei sehr tiefer Temperatur ohne Widerstand transportiert.",
+        "antwort": "Supraleiter"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 30"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k230",
+      "frage": "Erdkabel",
+      "antwort": "Unterirdisch verlegte Stromleitung.\n\nStört die Landschaft weniger als Freileitungen, ist aber teurer und schwerer zu warten.",
+      "umgekehrt": {
+        "frage": "Unterirdisch verlegte Stromleitung.",
+        "antwort": "Erdkabel"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 30"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k231",
+      "frage": "Speicherwasserkraftwerk",
+      "antwort": "Anlage, die einen Fluss hinter einer Talsperre staut und Strom aus der Lageenergie des herabstürzenden Sees gewinnt.\n\nAnders als beim Pumpspeicherkraftwerk wird nichts hinaufbefördert.",
+      "umgekehrt": {
+        "frage": "Anlage, die einen Fluss hinter einer Talsperre staut und Strom aus der Lageenergie des herabstürzenden Sees gewinnt.",
+        "antwort": "Speicherwasserkraftwerk"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 30"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k232",
+      "frage": "Pumpspeicherkraftwerk",
+      "antwort": "Anlage, die mit überschüssigem Strom Wasser in ein höher gelegenes Becken befördert und es bei Bedarf durch Turbinen wieder herablässt.\n\nDient als Stromspeicher und nicht als eigentliche Energiequelle.",
+      "umgekehrt": {
+        "frage": "Anlage, die mit überschüssigem Strom Wasser in ein höher gelegenes Becken befördert und es bei Bedarf durch Turbinen wieder herablässt.",
+        "antwort": "Pumpspeicherkraftwerk"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 30"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k233",
+      "frage": "Laufwasserkraftwerk",
+      "antwort": "Anlage, die die ständige Strömung eines Flusses oder Kanals ohne großen Stausee zur Stromerzeugung nutzt.\n\nLiefert gleichmäßig Strom, solange der Fluss genug führt.",
+      "umgekehrt": {
+        "frage": "Anlage, die die ständige Strömung eines Flusses oder Kanals ohne großen Stausee zur Stromerzeugung nutzt.",
+        "antwort": "Laufwasserkraftwerk"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 30"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k234",
+      "frage": "Fotovoltaik",
+      "antwort": "Direkte Umwandlung von Sonnenlicht in elektrischen Strom mithilfe von Solarzellen.\n\nSolarthermie erzeugt dagegen Wärme.",
+      "umgekehrt": {
+        "frage": "Direkte Umwandlung von Sonnenlicht in elektrischen Strom mithilfe von Solarzellen.",
+        "antwort": "Fotovoltaik\n\nauch: Photovoltaik"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 30"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k235",
+      "frage": "Solarthermie",
+      "antwort": "Nutzung der Sonnenstrahlung zur Erzeugung von Wärme mithilfe von Kollektoren.\n\nWarmwasser auf dem Hausdach. Fotovoltaik erzeugt dagegen Strom.",
+      "umgekehrt": {
+        "frage": "Nutzung der Sonnenstrahlung zur Erzeugung von Wärme mithilfe von Kollektoren.",
+        "antwort": "Solarthermie"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 30"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k236",
+      "frage": "Parabolrinnenkraftwerk",
+      "antwort": "Anlage, in der lange, gewölbte Spiegel das Sonnenlicht auf ein Rohr bündeln. Mit der Hitze wird Dampf und daraus Strom erzeugt.\n\nBeim Solarturmkraftwerk zielen die Spiegel auf einen einzigen Punkt.",
+      "umgekehrt": {
+        "frage": "Anlage, in der lange, gewölbte Spiegel das Sonnenlicht auf ein Rohr bündeln. Mit der Hitze wird Dampf und daraus Strom erzeugt.",
+        "antwort": "Parabolrinnenkraftwerk"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 30"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k237",
+      "frage": "Solarturmkraftwerk",
+      "antwort": "Anlage, in der viele bewegliche Spiegel das Sonnenlicht auf die Spitze eines hohen Bauwerks bündeln, wo Hitze für Dampf und Strom entsteht.\n\nBeim Parabolrinnenkraftwerk wird ein Rohr erhitzt.",
+      "umgekehrt": {
+        "frage": "Anlage, in der viele bewegliche Spiegel das Sonnenlicht auf die Spitze eines hohen Bauwerks bündeln, wo Hitze für Dampf und Strom entsteht.",
+        "antwort": "Solarturmkraftwerk"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 30"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k238",
+      "frage": "intelligentes Umspannwerk",
+      "antwort": "Knotenpunkt im Stromnetz, der zwischen Hoch- und Niedervolt umwandelt, den Stromfluss digital steuert und Daten mit dem Netz austauscht.\n\nBaustein eines Smart Grids.",
+      "umgekehrt": {
+        "frage": "Knotenpunkt im Stromnetz, der zwischen Hoch- und Niedervolt umwandelt, den Stromfluss digital steuert und Daten mit dem Netz austauscht.",
+        "antwort": "intelligentes Umspannwerk"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 30"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k239",
+      "frage": "Windkraftwerk",
+      "antwort": "Anlage, die die Bewegung der Luft über Rotorblätter in elektrischen Strom umwandelt.\n\nOnshore an Land, offshore auf See.",
+      "umgekehrt": {
+        "frage": "Anlage, die die Bewegung der Luft über Rotorblätter in elektrischen Strom umwandelt.",
+        "antwort": "Windkraftwerk\n\nauch: Windenergieanlage, Windrad"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 31"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k240",
+      "frage": "Wellenkraftwerk",
+      "antwort": "Anlage, die das Auf und Ab der Meeresoberfläche zur Stromerzeugung nutzt.\n\nEin Gezeitenkraftwerk nutzt dagegen Ebbe und Flut.",
+      "umgekehrt": {
+        "frage": "Anlage, die das Auf und Ab der Meeresoberfläche zur Stromerzeugung nutzt.",
+        "antwort": "Wellenkraftwerk"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 31"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k241",
+      "frage": "Gezeitenkraftwerk",
+      "antwort": "Anlage, die den Wechsel von Ebbe und Flut zur Stromerzeugung nutzt.\n\nZwei Bauarten: Staudamm und In-Flow.",
+      "umgekehrt": {
+        "frage": "Anlage, die den Wechsel von Ebbe und Flut zur Stromerzeugung nutzt.",
+        "antwort": "Gezeitenkraftwerk"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 31"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k242",
+      "frage": "Geothermiekraftwerk",
+      "antwort": "Anlage, die Erdwärme aus der Tiefe zur Erzeugung von Strom und Heizwärme nutzt.\n\nVulkangebiete wie Island sind besonders geeignet.",
+      "umgekehrt": {
+        "frage": "Anlage, die Erdwärme aus der Tiefe zur Erzeugung von Strom und Heizwärme nutzt.",
+        "antwort": "Geothermiekraftwerk"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 31"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k243",
+      "frage": "Hot-Dry-Rock-Verfahren",
+      "antwort": "Technik, bei der kaltes Wasser in heißes, trockenes Gestein in der Tiefe gepresst wird und erhitzt an die Oberfläche zurückkommt.\n\nMacht Geothermie auch ohne heiße Quellen möglich.",
+      "umgekehrt": {
+        "frage": "Technik, bei der kaltes Wasser in heißes, trockenes Gestein in der Tiefe gepresst wird und erhitzt an die Oberfläche zurückkommt.",
+        "antwort": "Hot-Dry-Rock-Verfahren"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 31"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k244",
+      "frage": "Stromtrasse",
+      "antwort": "Verlauf einer Hochspannungsleitung, die elektrische Energie über weite Strecken in Regionen mit großem Bedarf bringt.\n\nNord-Süd-Verbindungen für Windstrom. Häufig Anlass für Bürgerproteste.",
+      "umgekehrt": {
+        "frage": "Verlauf einer Hochspannungsleitung, die elektrische Energie über weite Strecken in Regionen mit großem Bedarf bringt.",
+        "antwort": "Stromtrasse"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 31"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k245",
+      "frage": "Wasserstoff-Pipeline",
+      "antwort": "Rohrleitung, die ein durch Elektrolyse gewonnenes, brennbares Gas zu Industrie und Kraftwerken transportiert.\n\nErgänzt Stromleitungen beim Transport erneuerbarer Energie.",
+      "umgekehrt": {
+        "frage": "Rohrleitung, die ein durch Elektrolyse gewonnenes, brennbares Gas zu Industrie und Kraftwerken transportiert.",
+        "antwort": "Wasserstoff-Pipeline"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 31"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k246",
+      "frage": "Stromspeicher",
+      "antwort": "Oberbegriff für Anlagen, die überschüssige elektrische Energie aufnehmen und bei Bedarf wieder abgeben.\n\nPumpspeicherkraftwerk, Batterie oder Umwandlung in Wasserstoff.",
+      "umgekehrt": {
+        "frage": "Oberbegriff für Anlagen, die überschüssige elektrische Energie aufnehmen und bei Bedarf wieder abgeben.",
+        "antwort": "Stromspeicher\n\nauch: Energiespeicher"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 31"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k247",
+      "frage": "Elektrifizierungsrate",
+      "antwort": "Anteil der Bevölkerung mit Zugang zu Strom.\n\nSüdlich der Sahara am niedrigsten.",
+      "umgekehrt": {
+        "frage": "Anteil der Bevölkerung mit Zugang zu Strom.",
+        "antwort": "Elektrifizierungsrate"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 32"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k248",
+      "frage": "Off-Grid-Lösung",
+      "antwort": "Versorgung einzelner Haushalte oder Dörfer mit Strom ohne Anschluss an das öffentliche Leitungssystem.\n\nSolaranlage auf dem Hausdach in einem abgelegenen Dorf.",
+      "umgekehrt": {
+        "frage": "Versorgung einzelner Haushalte oder Dörfer mit Strom ohne Anschluss an das öffentliche Leitungssystem.",
+        "antwort": "Off-Grid-Lösung\n\nauch: netzferne Versorgung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 32"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k249",
+      "frage": "dezentrale Versorgung",
+      "antwort": "Bereitstellung von Energie durch viele kleine Erzeuger nahe am Verbraucher statt durch wenige Großkraftwerke.\n\nSolardächer, kleine Windparks.",
+      "umgekehrt": {
+        "frage": "Bereitstellung von Energie durch viele kleine Erzeuger nahe am Verbraucher statt durch wenige Großkraftwerke.",
+        "antwort": "dezentrale Versorgung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 32"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k250",
+      "frage": "Inselnetz",
+      "antwort": "Kleines, eigenständiges Stromsystem für einen Ort oder Betrieb, das nicht mit dem großen Verbundsystem gekoppelt ist.\n\nDorf mit eigener Solaranlage und Batterie.",
+      "umgekehrt": {
+        "frage": "Kleines, eigenständiges Stromsystem für einen Ort oder Betrieb, das nicht mit dem großen Verbundsystem gekoppelt ist.",
+        "antwort": "Inselnetz"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 32"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k251",
+      "frage": "Energieeffizienz",
+      "antwort": "Verhältnis von Nutzen zu eingesetztem Strom oder Brennstoff. Sie steigt, wenn man dasselbe Ergebnis mit weniger Verbrauch erreicht.\n\nLED statt Glühlampe. Verzicht zählt dagegen zur Suffizienz.",
+      "umgekehrt": {
+        "frage": "Verhältnis von Nutzen zu eingesetztem Strom oder Brennstoff. Sie steigt, wenn man dasselbe Ergebnis mit weniger Verbrauch erreicht.",
+        "antwort": "Energieeffizienz"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 32"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k252",
+      "frage": "Kraft-Wärme-Kopplung",
+      "antwort": "Gleichzeitige Erzeugung von Strom und Nutzung der dabei frei werdenden Hitze zum Heizen in derselben Anlage.\n\nDer Wirkungsgrad steigt dadurch deutlich.",
+      "umgekehrt": {
+        "frage": "Gleichzeitige Erzeugung von Strom und Nutzung der dabei frei werdenden Hitze zum Heizen in derselben Anlage.",
+        "antwort": "Kraft-Wärme-Kopplung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 32"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k253",
+      "frage": "Brennstoffzelle",
+      "antwort": "Gerät, das elektrischen Strom erzeugt, indem Wasserstoff oder Methan mit Sauerstoff reagiert.\n\nUmkehrung der Elektrolyse.",
+      "umgekehrt": {
+        "frage": "Gerät, das elektrischen Strom erzeugt, indem Wasserstoff oder Methan mit Sauerstoff reagiert.",
+        "antwort": "Brennstoffzelle"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 32"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k254",
+      "frage": "Elektrolyse",
+      "antwort": "Verfahren, bei dem Strom Wasser in Wasserstoff und Sauerstoff spaltet.\n\nUmgekehrt arbeitet die Brennstoffzelle.",
+      "umgekehrt": {
+        "frage": "Verfahren, bei dem Strom Wasser in Wasserstoff und Sauerstoff spaltet.",
+        "antwort": "Elektrolyse"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 32"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k255",
+      "frage": "grüner Wasserstoff",
+      "antwort": "Brennbares Gas, das durch Elektrolyse mit Strom aus erneuerbaren Quellen hergestellt wird.\n\nGrauer stammt dagegen aus Erdgas und verursacht CO₂.",
+      "umgekehrt": {
+        "frage": "Brennbares Gas, das durch Elektrolyse mit Strom aus erneuerbaren Quellen hergestellt wird.",
+        "antwort": "grüner Wasserstoff"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 32"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k256",
+      "frage": "Passivhaus",
+      "antwort": "Sehr gut gedämmtes Gebäude mit Wärmerückgewinnung, das kaum Heizenergie braucht.\n\nEs nutzt vor allem Sonne und Abwärme der Bewohner.",
+      "umgekehrt": {
+        "frage": "Sehr gut gedämmtes Gebäude mit Wärmerückgewinnung, das kaum Heizenergie braucht.",
+        "antwort": "Passivhaus"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 32"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k257",
+      "frage": "Smart Grid",
+      "antwort": "Leitungssystem für elektrische Energie, das viele kleine Erzeuger, Speicher und Verbraucher über Daten aufeinander abstimmt.\n\nRisiken: Datenschutz und Cyberangriffe.",
+      "umgekehrt": {
+        "frage": "Leitungssystem für elektrische Energie, das viele kleine Erzeuger, Speicher und Verbraucher über Daten aufeinander abstimmt.",
+        "antwort": "Smart Grid\n\nauch: intelligentes Stromnetz"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 32"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k258",
+      "frage": "Energiearmut",
+      "antwort": "Lage von Menschen, die keinen Zugang zu Strom und sauberen Brennstoffen haben oder sie nicht bezahlen können.\n\nDünn besiedelte Gebiete südlich der Sahara.",
+      "umgekehrt": {
+        "frage": "Lage von Menschen, die keinen Zugang zu Strom und sauberen Brennstoffen haben oder sie nicht bezahlen können.",
+        "antwort": "Energiearmut"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 32 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k259",
+      "frage": "Tidenhub",
+      "antwort": "Höhenunterschied zwischen Niedrig- und Hochwasser.\n\nGezeitenkraftwerke lohnen sich erst ab mehr als sechs Metern.",
+      "umgekehrt": {
+        "frage": "Höhenunterschied zwischen Niedrig- und Hochwasser.",
+        "antwort": "Tidenhub"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 33"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k260",
+      "frage": "Gezeitenstrom",
+      "antwort": "Bewegung des Meerwassers bei Ebbe und Flut, also die Strömung, nicht elektrische Energie.\n\nWird von In-Flow-Anlagen genutzt.",
+      "umgekehrt": {
+        "frage": "Bewegung des Meerwassers bei Ebbe und Flut, also die Strömung, nicht elektrische Energie.",
+        "antwort": "Gezeitenstrom"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 33"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k261",
+      "frage": "Staudamm-Gezeitenkraftwerk",
+      "antwort": "Anlage in einer Bucht oder Flussmündung, deren Turbinen in einer Mauer bei Flut in die eine und bei Ebbe in die andere Richtung laufen.\n\nRance in Frankreich. Greift stark in das Ökosystem ein.",
+      "umgekehrt": {
+        "frage": "Anlage in einer Bucht oder Flussmündung, deren Turbinen in einer Mauer bei Flut in die eine und bei Ebbe in die andere Richtung laufen.",
+        "antwort": "Staudamm-Gezeitenkraftwerk"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 33"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k262",
+      "frage": "In-Flow-Gezeitenkraftwerk",
+      "antwort": "Anlage, deren Turbinen frei an einem Mast in der Meeresströmung stehen, ohne die Bucht abzusperren.\n\nSchadet Tieren und Pflanzen weniger als ein Staudamm.",
+      "umgekehrt": {
+        "frage": "Anlage, deren Turbinen frei an einem Mast in der Meeresströmung stehen, ohne die Bucht abzusperren.",
+        "antwort": "In-Flow-Gezeitenkraftwerk"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 33"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k263",
+      "frage": "Offshore-Windpark",
+      "antwort": "Große Gruppe von Rotoranlagen im Meer, die per Kabel mit dem Festland verbunden sind.\n\nNordsee. Mehr Ertrag als an Land, aber teurer Bau.",
+      "umgekehrt": {
+        "frage": "Große Gruppe von Rotoranlagen im Meer, die per Kabel mit dem Festland verbunden sind.",
+        "antwort": "Offshore-Windpark"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 33"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k264",
+      "frage": "Gigawatt",
+      "antwort": "Einheit für Leistung, die einer Milliarde W entspricht, etwa einem großen Kraftwerksblock.\n\nGigajoule misst dagegen Energie, also Leistung mal Zeit.",
+      "umgekehrt": {
+        "frage": "Einheit für Leistung, die einer Milliarde W entspricht, etwa einem großen Kraftwerksblock.",
+        "antwort": "Gigawatt"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 33"
+    },
+    {
+      "id": "ek-ressourcen-fachbegriffe-k265",
+      "frage": "Schelfmeer",
+      "antwort": "Flacher Teil des Ozeans auf dem überfluteten Rand eines Kontinents, bis etwa 200 Meter tief.\n\nDie Nordsee. Wegen der geringen Tiefe gut für Windparks geeignet.",
+      "umgekehrt": {
+        "frage": "Flacher Teil des Ozeans auf dem überfluteten Rand eines Kontinents, bis etwa 200 Meter tief.",
+        "antwort": "Schelfmeer"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek7-energie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 33"
+    }
+  ],
+  "aufgaben": []
+}
