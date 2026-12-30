@@ -1,0 +1,1437 @@
+{
+  "id": "ek-raumplanung-fachbegriffe",
+  "titel": "Fachbegriffe: Raumplanung",
+  "bereich": "Raumplanung",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-raumplanung-fachbegriffe-k001",
+      "frage": "Raumplanung",
+      "antwort": "Koordination der Frage, wie Menschen ein Gebiet nutzen, schützen und entwickeln, auf allen Ebenen vom Staat bis zur Gemeinde.\n\nOberbegriff. Die Raumordnung ist nur der überörtliche, fachübergreifende Teil.",
+      "umgekehrt": {
+        "frage": "Koordination der Frage, wie Menschen ein Gebiet nutzen, schützen und entwickeln, auf allen Ebenen vom Staat bis zur Gemeinde.",
+        "antwort": "Raumplanung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k002",
+      "frage": "Raumordnung",
+      "antwort": "Überörtliche und fachübergreifende Festlegung von Zielen und Grundsätzen für die Entwicklung eines Gebiets.\n\nDie Bauleitplanung der Gemeinden gehört nicht dazu, sie ist örtlich.",
+      "umgekehrt": {
+        "frage": "Überörtliche und fachübergreifende Festlegung von Zielen und Grundsätzen für die Entwicklung eines Gebiets.",
+        "antwort": "Raumordnung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k003",
+      "frage": "Flächennutzungskonflikt",
+      "antwort": "Unvereinbare Ansprüche verschiedener Gruppen an denselben Boden.\n\nWindpark gegen Wohnen und Artenschutz.",
+      "umgekehrt": {
+        "frage": "Unvereinbare Ansprüche verschiedener Gruppen an denselben Boden.",
+        "antwort": "Flächennutzungskonflikt\n\nauch: Nutzungskonflikt, Flächenkonkurrenz"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k004",
+      "frage": "Leitbild",
+      "antwort": "Vorstellung davon, wie ein Gebiet oder eine Stadt in Zukunft aussehen soll.\n\nVier davon hat die deutsche Raumordnung, z. B. „Daseinsvorsorge sichern“. Es ist unverbindlicher als ein Ziel der Raumordnung.",
+      "umgekehrt": {
+        "frage": "Vorstellung davon, wie ein Gebiet oder eine Stadt in Zukunft aussehen soll.",
+        "antwort": "Leitbild"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k005",
+      "frage": "Daseinsvorsorge",
+      "antwort": "Sicherung grundlegender Angebote wie Schule, Arzt, Wasser und Nahverkehr für alle in zumutbarer Entfernung.\n\nAufgabe von Staat und Gemeinden. Schwierig in schrumpfenden Regionen.",
+      "umgekehrt": {
+        "frage": "Sicherung grundlegender Angebote wie Schule, Arzt, Wasser und Nahverkehr für alle in zumutbarer Entfernung.",
+        "antwort": "Daseinsvorsorge"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 1"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k006",
+      "frage": "räumliche Disparitäten",
+      "antwort": "Ungleiche Lebens- und Wirtschaftsbedingungen zwischen Teilgebieten, etwa bei Einkommen oder Erreichbarkeit.\n\nLondon und Nordengland. Verschärfen sie sich, spricht man von Polarisierung.",
+      "umgekehrt": {
+        "frage": "Ungleiche Lebens- und Wirtschaftsbedingungen zwischen Teilgebieten, etwa bei Einkommen oder Erreichbarkeit.",
+        "antwort": "räumliche Disparitäten\n\nauch: regionale Disparitäten"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k007",
+      "frage": "gleichwertige Lebensverhältnisse",
+      "antwort": "Planungsziel, nach dem Menschen in allen Teilen des Landes ähnlich gute Chancen und Zugang zu wichtigen Angeboten haben.\n\nDas heißt nicht gleichartig: Der Rufbus darf die Buslinie ersetzen.",
+      "umgekehrt": {
+        "frage": "Planungsziel, nach dem Menschen in allen Teilen des Landes ähnlich gute Chancen und Zugang zu wichtigen Angeboten haben.",
+        "antwort": "gleichwertige Lebensverhältnisse"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k008",
+      "frage": "vorausschauendes Bestandsmanagement",
+      "antwort": "Frühzeitige Prüfung, welche Gebäude und Netze einer schrumpfenden Region modernisiert, umgenutzt, zusammengelegt oder abgerissen werden.\n\nSchule wird zum Gemeindehaus.",
+      "umgekehrt": {
+        "frage": "Frühzeitige Prüfung, welche Gebäude und Netze einer schrumpfenden Region modernisiert, umgenutzt, zusammengelegt oder abgerissen werden.",
+        "antwort": "vorausschauendes Bestandsmanagement"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k009",
+      "frage": "Klimaanpassung",
+      "antwort": "Maßnahmen, die Schäden durch Erderwärmung, Hitze, Dürre und Hochwasser mindern.\n\nRückhalteräume, Schatten. Klimaschutz bekämpft dagegen die Ursache.",
+      "umgekehrt": {
+        "frage": "Maßnahmen, die Schäden durch Erderwärmung, Hitze, Dürre und Hochwasser mindern.",
+        "antwort": "Klimaanpassung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k010",
+      "frage": "Klimaschutz",
+      "antwort": "Maßnahmen, die den Ausstoß von Treibhausgasen senken und damit die Ursache der Erderwärmung bekämpfen.\n\nWindkraft, Dämmung. Klimaanpassung mindert dagegen nur die Folgen.",
+      "umgekehrt": {
+        "frage": "Maßnahmen, die den Ausstoß von Treibhausgasen senken und damit die Ursache der Erderwärmung bekämpfen.",
+        "antwort": "Klimaschutz"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k011",
+      "frage": "Schrumpfungsspirale",
+      "antwort": "Sich selbst verstärkender Kreislauf: Weniger Einwohner führen zu schlecht ausgelasteten Angeboten, Schließungen und noch mehr Abwanderung.\n\nTeile Nordostdeutschlands.",
+      "umgekehrt": {
+        "frage": "Sich selbst verstärkender Kreislauf: Weniger Einwohner führen zu schlecht ausgelasteten Angeboten, Schließungen und noch mehr Abwanderung.",
+        "antwort": "Schrumpfungsspirale"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k012",
+      "frage": "Tragfähigkeit eines Angebots",
+      "antwort": "Voraussetzung, dass genug Nutzer vorhanden sind, damit sich Laden, Schule oder Buslinie dauerhaft lohnt.\n\nSinkt mit der Einwohnerzahl. Die Tragfähigkeit eines Raumes meint dagegen seine höchste verkraftbare Einwohnerzahl.",
+      "umgekehrt": {
+        "frage": "Voraussetzung, dass genug Nutzer vorhanden sind, damit sich Laden, Schule oder Buslinie dauerhaft lohnt.",
+        "antwort": "Tragfähigkeit eines Angebots"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 4"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k013",
+      "frage": "Rufbus",
+      "antwort": "Öffentliches Verkehrsmittel, das nur nach Bestellung fährt.\n\nSichert Mobilität in dünn besiedelten Räumen.",
+      "umgekehrt": {
+        "frage": "Öffentliches Verkehrsmittel, das nur nach Bestellung fährt.",
+        "antwort": "Rufbus\n\nauch: Anrufbus"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 3 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k014",
+      "frage": "Bürgerforum",
+      "antwort": "Form der Beteiligung, bei der Einwohner ihre Meinungen zu einem Vorhaben austauschen, oft auf einer Onlineplattform.\n\nBei der Mediation vermittelt dagegen eine neutrale Person in einem Konflikt.",
+      "umgekehrt": {
+        "frage": "Form der Beteiligung, bei der Einwohner ihre Meinungen zu einem Vorhaben austauschen, oft auf einer Onlineplattform.",
+        "antwort": "Bürgerforum"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 3"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k015",
+      "frage": "Geoinformationssystem (GIS)",
+      "antwort": "Software, die raumbezogene Daten speichert, verknüpft und als digitale Karten darstellt.\n\nBürger tragen Hinweise zu Gefahrenstellen ein.",
+      "umgekehrt": {
+        "frage": "Software, die raumbezogene Daten speichert, verknüpft und als digitale Karten darstellt.",
+        "antwort": "Geoinformationssystem (GIS)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 3 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k016",
+      "frage": "BürgerJoker",
+      "antwort": "Webbasierte Plattform, auf der Einwohner, Politik und Verwaltung diskutieren und die laufend ein Stimmungsbild zeigt.\n\nDient als Frühwarnsystem für Unmut.",
+      "umgekehrt": {
+        "frage": "Webbasierte Plattform, auf der Einwohner, Politik und Verwaltung diskutieren und die laufend ein Stimmungsbild zeigt.",
+        "antwort": "BürgerJoker"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 3"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k017",
+      "frage": "aktivierende Befragung",
+      "antwort": "Persönliche Interviews, die auch zurückhaltende Einwohner erreichen und sie zum Mitmachen anregen.\n\nHebt sich vom Bürgerforum ab, zu dem man selbst kommen muss.",
+      "umgekehrt": {
+        "frage": "Persönliche Interviews, die auch zurückhaltende Einwohner erreichen und sie zum Mitmachen anregen.",
+        "antwort": "aktivierende Befragung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 3"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k018",
+      "frage": "Mediation",
+      "antwort": "Freiwilliger Weg, auf dem eine neutrale Person zwischen Streitparteien vermittelt, bis eine gemeinsame Einigung gefunden ist.\n\nAnders als ein Gericht entscheidet sie nicht selbst.",
+      "umgekehrt": {
+        "frage": "Freiwilliger Weg, auf dem eine neutrale Person zwischen Streitparteien vermittelt, bis eine gemeinsame Einigung gefunden ist.",
+        "antwort": "Mediation"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 3"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k019",
+      "frage": "gemeinsame Landesplanung",
+      "antwort": "Zusammenarbeit von Berlin und Brandenburg seit 1996, die für beide Bundesländer einheitliche räumliche Vorgaben macht.\n\nBundesweit eine Besonderheit, obwohl die Fusion scheiterte.",
+      "umgekehrt": {
+        "frage": "Zusammenarbeit von Berlin und Brandenburg seit 1996, die für beide Bundesländer einheitliche räumliche Vorgaben macht.",
+        "antwort": "gemeinsame Landesplanung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 4"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k020",
+      "frage": "Landesentwicklungsplan Hauptstadtregion (LEP HR)",
+      "antwort": "Strategie von Berlin und Brandenburg bis 2030, die neue Wohngebiete auf Bahnachsen lenkt und Zwischenräume freihält.\n\nGrundlage für die Pläne der Gemeinden dort.",
+      "umgekehrt": {
+        "frage": "Strategie von Berlin und Brandenburg bis 2030, die neue Wohngebiete auf Bahnachsen lenkt und Zwischenräume freihält.",
+        "antwort": "Landesentwicklungsplan Hauptstadtregion (LEP HR)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 4"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k021",
+      "frage": "Siedlungsstern",
+      "antwort": "Muster, bei dem die Bebauung strahlenförmig entlang der Bahnlinien aus der Großstadt hinauswächst und dazwischen Freiräume bleiben.\n\nBerlin. Verhindert Zersiedelung.",
+      "umgekehrt": {
+        "frage": "Muster, bei dem die Bebauung strahlenförmig entlang der Bahnlinien aus der Großstadt hinauswächst und dazwischen Freiräume bleiben.",
+        "antwort": "Siedlungsstern"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 4"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k022",
+      "frage": "kommunale Planungshoheit",
+      "antwort": "Recht der Gemeinden, ihre bauliche Entwicklung selbst zu steuern.\n\nDurch die Ziele der Raumordnung begrenzt.",
+      "umgekehrt": {
+        "frage": "Recht der Gemeinden, ihre bauliche Entwicklung selbst zu steuern.",
+        "antwort": "kommunale Planungshoheit"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k023",
+      "frage": "Föderalismus",
+      "antwort": "Staatsaufbau, bei dem Aufgaben zwischen Bund und Ländern verteilt sind.\n\nDeshalb gibt es mehrere Planungsebenen.",
+      "umgekehrt": {
+        "frage": "Staatsaufbau, bei dem Aufgaben zwischen Bund und Ländern verteilt sind.",
+        "antwort": "Föderalismus"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k024",
+      "frage": "Gegenstromprinzip",
+      "antwort": "Regel, nach der übergeordnete und untergeordnete Planungsebenen sich gegenseitig beeinflussen und berücksichtigen.\n\nVerbindet Top-down und Bottom-up.",
+      "umgekehrt": {
+        "frage": "Regel, nach der übergeordnete und untergeordnete Planungsebenen sich gegenseitig beeinflussen und berücksichtigen.",
+        "antwort": "Gegenstromprinzip"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k025",
+      "frage": "Top-down-Planung",
+      "antwort": "Vorgehen, bei dem die oberen Ebenen den Rahmen setzen und die unteren ihn ausfüllen.\n\nBund, Land, Region, Gemeinde. Gegenrichtung: Bottom-up.",
+      "umgekehrt": {
+        "frage": "Vorgehen, bei dem die oberen Ebenen den Rahmen setzen und die unteren ihn ausfüllen.",
+        "antwort": "Top-down-Planung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k026",
+      "frage": "Bottom-up-Planung",
+      "antwort": "Vorgehen, bei dem Gemeinden und Bürger Bedarf und Vorschläge an die höheren Ebenen melden.\n\nGegenrichtung: Top-down.",
+      "umgekehrt": {
+        "frage": "Vorgehen, bei dem Gemeinden und Bürger Bedarf und Vorschläge an die höheren Ebenen melden.",
+        "antwort": "Bottom-up-Planung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k027",
+      "frage": "Ziele der Raumordnung",
+      "antwort": "Verbindliche überörtliche Vorgaben, an die sich alle folgenden Planungen halten müssen.\n\nGrundsätze müssen nur in der Abwägung berücksichtigt werden.",
+      "umgekehrt": {
+        "frage": "Verbindliche überörtliche Vorgaben, an die sich alle folgenden Planungen halten müssen.",
+        "antwort": "Ziele der Raumordnung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k028",
+      "frage": "Grundsätze der Raumordnung",
+      "antwort": "Überörtliche Leitlinien, die nachfolgende Planungen in der Abwägung berücksichtigen müssen, aber überwinden dürfen.\n\nZiele sind dagegen strikt bindend.",
+      "umgekehrt": {
+        "frage": "Überörtliche Leitlinien, die nachfolgende Planungen in der Abwägung berücksichtigen müssen, aber überwinden dürfen.",
+        "antwort": "Grundsätze der Raumordnung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k029",
+      "frage": "Raumordnungsgesetz (ROG)",
+      "antwort": "Bundesrecht, das Aufgaben, Grundsätze und Verfahren der überörtlichen Planung regelt.\n\nDie Länder dürfen davon abweichen. Für das Bauen in Gemeinden gilt das BauGB.",
+      "umgekehrt": {
+        "frage": "Bundesrecht, das Aufgaben, Grundsätze und Verfahren der überörtlichen Planung regelt.",
+        "antwort": "Raumordnungsgesetz (ROG)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek28-bund-eu-foerderung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k030",
+      "frage": "konkurrierende Gesetzgebung",
+      "antwort": "Kompetenzverteilung, bei der die Länder nur Recht setzen dürfen, soweit der Bund es nicht getan hat.\n\nBei der Raumordnung dürfen die Länder seit 2006 zusätzlich vom Bundesrecht abweichen.",
+      "umgekehrt": {
+        "frage": "Kompetenzverteilung, bei der die Länder nur Recht setzen dürfen, soweit der Bund es nicht getan hat.",
+        "antwort": "konkurrierende Gesetzgebung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek28-bund-eu-foerderung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 7 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k031",
+      "frage": "Ministerkonferenz für Raumordnung (MKRO)",
+      "antwort": "Treffen der zuständigen Regierungsmitglieder von Bund und Ländern, die gemeinsame Leitbilder für die Entwicklung Deutschlands abstimmen.\n\nVon ihr stammen die vier Leitbilder.",
+      "umgekehrt": {
+        "frage": "Treffen der zuständigen Regierungsmitglieder von Bund und Ländern, die gemeinsame Leitbilder für die Entwicklung Deutschlands abstimmen.",
+        "antwort": "Ministerkonferenz für Raumordnung (MKRO)\n\nauch: heute: Raumentwicklungsministerkonferenz (RMK)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek28-bund-eu-foerderung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k032",
+      "frage": "Gemeinschaftsaufgaben",
+      "antwort": "Bereiche nach dem Grundgesetz, die Bund und Länder zusammen planen und bezahlen.\n\nAgrarstruktur, Küstenschutz und GRW.",
+      "umgekehrt": {
+        "frage": "Bereiche nach dem Grundgesetz, die Bund und Länder zusammen planen und bezahlen.",
+        "antwort": "Gemeinschaftsaufgaben"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek28-bund-eu-foerderung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k033",
+      "frage": "GRW",
+      "antwort": "Programm von Bund und Ländern, das Investitionen von Betrieben und Gemeinden in schwachen Gebieten Deutschlands bezuschusst.\n\nDer EFRE ist das Gegenstück der EU.",
+      "umgekehrt": {
+        "frage": "Programm von Bund und Ländern, das Investitionen von Betrieben und Gemeinden in schwachen Gebieten Deutschlands bezuschusst.",
+        "antwort": "GRW\n\nauch: Gemeinschaftsaufgabe „Verbesserung der regionalen Wirtschaftsstruktur“"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek28-bund-eu-foerderung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k034",
+      "frage": "Städtebauförderung",
+      "antwort": "Geld von Bund, Ländern und Gemeinden, um benachteiligte Quartiere und Ortskerne aufzuwerten.\n\nSanierung von Altbauten, Plätzen und Grünflächen.",
+      "umgekehrt": {
+        "frage": "Geld von Bund, Ländern und Gemeinden, um benachteiligte Quartiere und Ortskerne aufzuwerten.",
+        "antwort": "Städtebauförderung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek28-bund-eu-foerderung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k035",
+      "frage": "Bundesverkehrswegeplanung",
+      "antwort": "Festlegung, welche Autobahnen, Bahnstrecken und Wasserstraßen deutschlandweit nach welcher Dringlichkeit gebaut werden.\n\nOrdnet Projekte in Bedarfsstufen.",
+      "umgekehrt": {
+        "frage": "Festlegung, welche Autobahnen, Bahnstrecken und Wasserstraßen deutschlandweit nach welcher Dringlichkeit gebaut werden.",
+        "antwort": "Bundesverkehrswegeplanung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek28-bund-eu-foerderung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k036",
+      "frage": "Kohäsionspolitik",
+      "antwort": "Förderung der EU, die den wirtschaftlichen, sozialen und territorialen Zusammenhalt der Regionen stärken soll.\n\nInstrumente: EFRE, Kohäsionsfonds, INTERREG.",
+      "umgekehrt": {
+        "frage": "Förderung der EU, die den wirtschaftlichen, sozialen und territorialen Zusammenhalt der Regionen stärken soll.",
+        "antwort": "Kohäsionspolitik\n\nauch: EU-Regionalpolitik"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek28-bund-eu-foerderung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 9"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k037",
+      "frage": "territoriale Kohäsion",
+      "antwort": "Räumlicher Zusammenhalt der EU als Ziel im Vertrag von Lissabon.\n\nDie Kohäsionspolitik ist das Mittel dazu.",
+      "umgekehrt": {
+        "frage": "Räumlicher Zusammenhalt der EU als Ziel im Vertrag von Lissabon.",
+        "antwort": "territoriale Kohäsion"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek28-bund-eu-foerderung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k038",
+      "frage": "EFRE",
+      "antwort": "Wichtigster Geldtopf der EU, aus dem alle Gebiete Projekte zu Innovation, Klima und Vernetzung bezahlen können.\n\nDer Kohäsionsfonds geht nur an ärmere Mitgliedstaaten.",
+      "umgekehrt": {
+        "frage": "Wichtigster Geldtopf der EU, aus dem alle Gebiete Projekte zu Innovation, Klima und Vernetzung bezahlen können.",
+        "antwort": "EFRE\n\nauch: Europäischer Fonds für regionale Entwicklung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek28-bund-eu-foerderung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 9"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k039",
+      "frage": "Kohäsionsfonds",
+      "antwort": "Geldtopf der EU für Umwelt- und Verkehrsprojekte, der nur Mitgliedstaaten mit niedrigem Nationaleinkommen offensteht.\n\nDeutschland erhält daraus nichts, anders als beim EFRE.",
+      "umgekehrt": {
+        "frage": "Geldtopf der EU für Umwelt- und Verkehrsprojekte, der nur Mitgliedstaaten mit niedrigem Nationaleinkommen offensteht.",
+        "antwort": "Kohäsionsfonds"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek28-bund-eu-foerderung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 9"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k040",
+      "frage": "INTERREG",
+      "antwort": "EU-Programm für die Zusammenarbeit von Gebieten über Staatsgrenzen hinweg.\n\nDonauraum, Oberrhein. Bezahlt aus dem EFRE.",
+      "umgekehrt": {
+        "frage": "EU-Programm für die Zusammenarbeit von Gebieten über Staatsgrenzen hinweg.",
+        "antwort": "INTERREG"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek28-bund-eu-foerderung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 10"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k041",
+      "frage": "Euregio",
+      "antwort": "Zusammenschluss benachbarter Grenzräume verschiedener Staaten zu gemeinsamen Projekten.\n\nSaarLorLux. INTERREG ist das Förderprogramm, sie die Organisation.",
+      "umgekehrt": {
+        "frage": "Zusammenschluss benachbarter Grenzräume verschiedener Staaten zu gemeinsamen Projekten.",
+        "antwort": "Euregio\n\nauch: Europaregion"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek28-bund-eu-foerderung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 2"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k042",
+      "frage": "Transeuropäisches Verkehrsnetz",
+      "antwort": "Von der EU geförderte Hauptachsen für Bahn, Straße und Wasserwege, die Lücken zwischen den Staaten schließen.\n\nStrecke Hamburg–Kopenhagen.",
+      "umgekehrt": {
+        "frage": "Von der EU geförderte Hauptachsen für Bahn, Straße und Wasserwege, die Lücken zwischen den Staaten schließen.",
+        "antwort": "Transeuropäisches Verkehrsnetz\n\nauch: TEN-V"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek28-bund-eu-foerderung"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 10"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k043",
+      "frage": "Landesentwicklungsplan",
+      "antwort": "Gesamtkonzept, in dem ein Bundesland seine räumlichen Ziele festlegt.\n\nRheinland-Pfalz: LEP IV. Der Regionalplan macht daraus genauere Vorgaben für Teilräume.",
+      "umgekehrt": {
+        "frage": "Gesamtkonzept, in dem ein Bundesland seine räumlichen Ziele festlegt.",
+        "antwort": "Landesentwicklungsplan\n\nauch: Landesentwicklungsprogramm (LEP)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek29-land-region-gemeinde"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 8"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k044",
+      "frage": "Regionalplan",
+      "antwort": "Konzept, das die Ziele des Bundeslandes in genauere Festlegungen für einen Teilraum mit mehreren Kreisen übersetzt.\n\nSteht zwischen Landesentwicklungsplan und Flächennutzungsplan.",
+      "umgekehrt": {
+        "frage": "Konzept, das die Ziele des Bundeslandes in genauere Festlegungen für einen Teilraum mit mehreren Kreisen übersetzt.",
+        "antwort": "Regionalplan"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek29-land-region-gemeinde"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 8"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k045",
+      "frage": "regionale Planungsgemeinschaft",
+      "antwort": "Zusammenschluss von Kreisen und Städten in Rheinland-Pfalz, der das räumliche Konzept für das eigene Teilgebiet des Landes erarbeitet.\n\nSie genehmigt keine Bauleitpläne, sondern gibt Ziele vor und nimmt Stellung.",
+      "umgekehrt": {
+        "frage": "Zusammenschluss von Kreisen und Städten in Rheinland-Pfalz, der das räumliche Konzept für das eigene Teilgebiet des Landes erarbeitet.",
+        "antwort": "regionale Planungsgemeinschaft"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek29-land-region-gemeinde"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 8"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k046",
+      "frage": "regionaler Flächennutzungsplan",
+      "antwort": "Gemeinsames Konzept mehrerer Städte, das überörtliche Festlegungen mit der vorbereitenden Bauleitplanung verbindet.\n\nSechs Städte im Ruhrgebiet seit 2010.",
+      "umgekehrt": {
+        "frage": "Gemeinsames Konzept mehrerer Städte, das überörtliche Festlegungen mit der vorbereitenden Bauleitplanung verbindet.",
+        "antwort": "regionaler Flächennutzungsplan"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek29-land-region-gemeinde"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 8"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k047",
+      "frage": "Bauleitplanung",
+      "antwort": "Zweistufiges Verfahren, mit dem eine Gemeinde die Nutzung ihres Bodens regelt.\n\nStufe 1: Flächennutzungsplan, Stufe 2: Bebauungsplan.",
+      "umgekehrt": {
+        "frage": "Zweistufiges Verfahren, mit dem eine Gemeinde die Nutzung ihres Bodens regelt.",
+        "antwort": "Bauleitplanung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek29-land-region-gemeinde"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 8"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k048",
+      "frage": "Baugesetzbuch (BauGB)",
+      "antwort": "Bundesrecht, das regelt, wie Gemeinden planen und wo Häuser errichtet werden dürfen.\n\nDas ROG regelt dagegen die überörtliche Ebene.",
+      "umgekehrt": {
+        "frage": "Bundesrecht, das regelt, wie Gemeinden planen und wo Häuser errichtet werden dürfen.",
+        "antwort": "Baugesetzbuch (BauGB)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek29-land-region-gemeinde"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 8 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k049",
+      "frage": "Flächennutzungsplan (FNP)",
+      "antwort": "Darstellung der beabsichtigten Verwendung des Bodens für das ganze Gemeindegebiet in Grundzügen, verbindlich nur für Behörden.\n\nSchafft kein Baurecht. Das tut erst der Bebauungsplan.",
+      "umgekehrt": {
+        "frage": "Darstellung der beabsichtigten Verwendung des Bodens für das ganze Gemeindegebiet in Grundzügen, verbindlich nur für Behörden.",
+        "antwort": "Flächennutzungsplan (FNP)\n\nauch: vorbereitender Bauleitplan"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek29-land-region-gemeinde"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 8"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k050",
+      "frage": "Bebauungsplan (B-Plan)",
+      "antwort": "Rechtlich bindende Festlegung für ein Teilgebiet der Gemeinde, was und wie dort errichtet werden darf.\n\nAus dem Flächennutzungsplan entwickelt, gilt für alle Eigentümer.",
+      "umgekehrt": {
+        "frage": "Rechtlich bindende Festlegung für ein Teilgebiet der Gemeinde, was und wie dort errichtet werden darf.",
+        "antwort": "Bebauungsplan (B-Plan)\n\nauch: verbindlicher Bauleitplan"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek29-land-region-gemeinde"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 9"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k051",
+      "frage": "Satzung",
+      "antwort": "Rechtsvorschrift, die eine Gemeinde für ihr eigenes Gebiet beschließt.\n\nDer Bebauungsplan wird so beschlossen.",
+      "umgekehrt": {
+        "frage": "Rechtsvorschrift, die eine Gemeinde für ihr eigenes Gebiet beschließt.",
+        "antwort": "Satzung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek29-land-region-gemeinde"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 9 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k052",
+      "frage": "Grundflächenzahl (GRZ)",
+      "antwort": "Anteil der Parzelle, der von Gebäuden überdeckt werden darf.\n\n0,4 bei 600 m² ergibt 240 m². Die Geschossflächenzahl zählt alle Stockwerke zusammen.",
+      "umgekehrt": {
+        "frage": "Anteil der Parzelle, der von Gebäuden überdeckt werden darf.",
+        "antwort": "Grundflächenzahl (GRZ)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek29-land-region-gemeinde"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 9"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k053",
+      "frage": "Geschossflächenzahl (GFZ)",
+      "antwort": "Erlaubte Summe der Quadratmeter aller Stockwerke im Verhältnis zur Größe des Grundstücks.\n\n0,8 bei 600 m² ergibt 480 m², z. B. zwei Stockwerke mit je 240 m².",
+      "umgekehrt": {
+        "frage": "Erlaubte Summe der Quadratmeter aller Stockwerke im Verhältnis zur Größe des Grundstücks.",
+        "antwort": "Geschossflächenzahl (GFZ)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek29-land-region-gemeinde"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 9"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k054",
+      "frage": "Vollgeschoss",
+      "antwort": "Stockwerk, das nach Landesrecht eine Mindesthöhe erreicht und deshalb bei der erlaubten Baumasse mitzählt.\n\nKeller und kleine Dachräume zählen meist nicht.",
+      "umgekehrt": {
+        "frage": "Stockwerk, das nach Landesrecht eine Mindesthöhe erreicht und deshalb bei der erlaubten Baumasse mitzählt.",
+        "antwort": "Vollgeschoss"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek29-land-region-gemeinde"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 9 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k055",
+      "frage": "Baulinie",
+      "antwort": "Festsetzung im Plan, auf der die Hauswand genau stehen muss.\n\nEine Baugrenze darf dagegen nur nicht überschritten werden.",
+      "umgekehrt": {
+        "frage": "Festsetzung im Plan, auf der die Hauswand genau stehen muss.",
+        "antwort": "Baulinie"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek29-land-region-gemeinde"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 9"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k056",
+      "frage": "Baugrenze",
+      "antwort": "Festsetzung im Plan, die Gebäude nicht überschreiten dürfen, hinter der sie aber zurückbleiben können.\n\nAuf einer Baulinie muss dagegen genau gebaut werden.",
+      "umgekehrt": {
+        "frage": "Festsetzung im Plan, die Gebäude nicht überschreiten dürfen, hinter der sie aber zurückbleiben können.",
+        "antwort": "Baugrenze"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek29-land-region-gemeinde"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 9"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k057",
+      "frage": "offene Bauweise",
+      "antwort": "Anordnung von Häusern mit seitlichem Abstand zum Nachbargrundstück.\n\nZeichen „o“ im Bebauungsplan. Gegenteil: geschlossene Bauweise.",
+      "umgekehrt": {
+        "frage": "Anordnung von Häusern mit seitlichem Abstand zum Nachbargrundstück.",
+        "antwort": "offene Bauweise"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek29-land-region-gemeinde"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 9 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k058",
+      "frage": "Stadtentwicklungsplanung",
+      "antwort": "Langfristiges Konzept einer Gemeinde für Wohnen, Verkehr, Wirtschaft und Grün, rechtlich nicht bindend.\n\nGibt Linien vor, die Bauleitpläne umsetzen.",
+      "umgekehrt": {
+        "frage": "Langfristiges Konzept einer Gemeinde für Wohnen, Verkehr, Wirtschaft und Grün, rechtlich nicht bindend.",
+        "antwort": "Stadtentwicklungsplanung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek29-land-region-gemeinde"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 9"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k059",
+      "frage": "Sanierungsplanung",
+      "antwort": "Konzept einer Gemeinde zur Verbesserung von Altbaugebieten mit baulichen Mängeln.\n\nOrtskern mit veralteten Häusern.",
+      "umgekehrt": {
+        "frage": "Konzept einer Gemeinde zur Verbesserung von Altbaugebieten mit baulichen Mängeln.",
+        "antwort": "Sanierungsplanung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek29-land-region-gemeinde"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 9"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k060",
+      "frage": "Raumverträglichkeitsprüfung",
+      "antwort": "Frühe Untersuchung, ob ein Großvorhaben mit den Zielen der überörtlichen Planung und der Umwelt vereinbar ist.\n\nBis 2023 hieß sie Raumordnungsverfahren. Sie empfiehlt nur, die Genehmigung folgt später.",
+      "umgekehrt": {
+        "frage": "Frühe Untersuchung, ob ein Großvorhaben mit den Zielen der überörtlichen Planung und der Umwelt vereinbar ist.",
+        "antwort": "Raumverträglichkeitsprüfung\n\nauch: bis 2023: Raumordnungsverfahren (ROV)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek30-grossprojekte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k061",
+      "frage": "landesplanerische Feststellung",
+      "antwort": "Abschließendes Ergebnis des früheren Raumordnungsverfahrens, ob ein Großvorhaben mit den überörtlichen Zielen vereinbar ist.\n\nHeute gutachterliche Stellungnahme. Sie genehmigt nichts, muss aber berücksichtigt werden.",
+      "umgekehrt": {
+        "frage": "Abschließendes Ergebnis des früheren Raumordnungsverfahrens, ob ein Großvorhaben mit den überörtlichen Zielen vereinbar ist.",
+        "antwort": "landesplanerische Feststellung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek30-grossprojekte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k062",
+      "frage": "strategische Umweltprüfung (SUP)",
+      "antwort": "Frühe Untersuchung der ökologischen Folgen von Plänen und Programmen samt ihren Alternativen.\n\nDie UVP untersucht dagegen ein konkretes Projekt.",
+      "umgekehrt": {
+        "frage": "Frühe Untersuchung der ökologischen Folgen von Plänen und Programmen samt ihren Alternativen.",
+        "antwort": "strategische Umweltprüfung (SUP)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek30-grossprojekte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k063",
+      "frage": "Umweltverträglichkeitsprüfung (UVP)",
+      "antwort": "Untersuchung der Folgen eines konkreten Bauprojekts für Menschen, Tiere, Pflanzen, Boden, Wasser, Luft und Kulturgüter.\n\nDie SUP untersucht dagegen Pläne und Programme.",
+      "umgekehrt": {
+        "frage": "Untersuchung der Folgen eines konkreten Bauprojekts für Menschen, Tiere, Pflanzen, Boden, Wasser, Luft und Kulturgüter.",
+        "antwort": "Umweltverträglichkeitsprüfung (UVP)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek30-grossprojekte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k064",
+      "frage": "Träger öffentlicher Belange (TÖB)",
+      "antwort": "Behörden und Versorger, die Aufgaben für die Allgemeinheit erfüllen und bei Planungen angehört werden müssen.\n\nUmweltamt, Wasserwerk, Denkmalpflege.",
+      "umgekehrt": {
+        "frage": "Behörden und Versorger, die Aufgaben für die Allgemeinheit erfüllen und bei Planungen angehört werden müssen.",
+        "antwort": "Träger öffentlicher Belange (TÖB)"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek30-grossprojekte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 7"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k065",
+      "frage": "Planfeststellungsbeschluss",
+      "antwort": "Behördliche Genehmigung eines großen Bauvorhabens, die alle anderen nötigen Erlaubnisse einschließt.\n\nFehmarnbelttunnel. Die Raumverträglichkeitsprüfung davor gibt nur eine Empfehlung.",
+      "umgekehrt": {
+        "frage": "Behördliche Genehmigung eines großen Bauvorhabens, die alle anderen nötigen Erlaubnisse einschließt.",
+        "antwort": "Planfeststellungsbeschluss"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek30-grossprojekte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 10"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k066",
+      "frage": "Hinterlandanbindung",
+      "antwort": "Zufahrten auf dem Land, die ein Großprojekt oder einen Hafen mit dem übrigen Verkehrsnetz verbinden.\n\nBahnstrecke Lübeck–Puttgarden zum Fehmarnbelttunnel.",
+      "umgekehrt": {
+        "frage": "Zufahrten auf dem Land, die ein Großprojekt oder einen Hafen mit dem übrigen Verkehrsnetz verbinden.",
+        "antwort": "Hinterlandanbindung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek30-grossprojekte"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 10"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k067",
+      "frage": "zentraler Ort",
+      "antwort": "Siedlung, die mit Gütern und Diensten nicht nur sich selbst, sondern auch ihr Umland versorgt.\n\nDrei Stufen: Unter-, Mittel- und Oberzentrum.",
+      "umgekehrt": {
+        "frage": "Siedlung, die mit Gütern und Diensten nicht nur sich selbst, sondern auch ihr Umland versorgt.",
+        "antwort": "zentraler Ort"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k068",
+      "frage": "Zentralität",
+      "antwort": "Maß dafür, wie viel mehr ein Ort anbietet, als seine eigenen Einwohner brauchen.\n\nKleine Stadt mit Krankenhaus: hoch trotz weniger Einwohner.",
+      "umgekehrt": {
+        "frage": "Maß dafür, wie viel mehr ein Ort anbietet, als seine eigenen Einwohner brauchen.",
+        "antwort": "Zentralität\n\nauch: Bedeutungsüberschuss"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k069",
+      "frage": "Modell der zentralen Orte",
+      "antwort": "Theorie von Christaller, nach der Siedlungen mit Versorgungsaufgaben in Stufen ein lückenloses Netz aus Sechsecken bilden.\n\nAnnahmen: ebener Raum, gleiche Kaufkraft, rationale Kunden. Bis heute Grundlage der Raumordnung.",
+      "umgekehrt": {
+        "frage": "Theorie von Christaller, nach der Siedlungen mit Versorgungsaufgaben in Stufen ein lückenloses Netz aus Sechsecken bilden.",
+        "antwort": "Modell der zentralen Orte"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k070",
+      "frage": "untere Reichweite",
+      "antwort": "Umkreis mit so vielen Kunden, wie ein Betrieb mindestens zum Überleben braucht.\n\nBeim Bäcker klein. Die obere ist dagegen die größte Entfernung, die Kunden zurücklegen.",
+      "umgekehrt": {
+        "frage": "Umkreis mit so vielen Kunden, wie ein Betrieb mindestens zum Überleben braucht.",
+        "antwort": "untere Reichweite"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k071",
+      "frage": "obere Reichweite",
+      "antwort": "Größte Entfernung, die Kunden für ein bestimmtes Angebot noch zurücklegen.\n\nFür Brot kurz. Die untere ist dagegen der Umkreis mit der Mindestnachfrage.",
+      "umgekehrt": {
+        "frage": "Größte Entfernung, die Kunden für ein bestimmtes Angebot noch zurücklegen.",
+        "antwort": "obere Reichweite"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k072",
+      "frage": "Ergänzungsgebiet",
+      "antwort": "Umland, das von einem Versorgungsstandort mitbedient wird.\n\nIm Modell sechseckig, bei höheren Zentren größer.",
+      "umgekehrt": {
+        "frage": "Umland, das von einem Versorgungsstandort mitbedient wird.",
+        "antwort": "Ergänzungsgebiet\n\nauch: Komplementärgebiet"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k073",
+      "frage": "Unterzentrum",
+      "antwort": "Niedrigste Stufe der Versorgungsstandorte, für den täglichen Bedarf.\n\nLebensmittel, Grundschule, Hausarzt.",
+      "umgekehrt": {
+        "frage": "Niedrigste Stufe der Versorgungsstandorte, für den täglichen Bedarf.",
+        "antwort": "Unterzentrum\n\nauch: Grundzentrum"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 13"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k074",
+      "frage": "Mittelzentrum",
+      "antwort": "Zweite Stufe der Versorgungsstandorte, für den gehobenen, periodischen Bedarf.\n\nGymnasium, Fachgeschäfte, Krankenhaus.",
+      "umgekehrt": {
+        "frage": "Zweite Stufe der Versorgungsstandorte, für den gehobenen, periodischen Bedarf.",
+        "antwort": "Mittelzentrum"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 13"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k075",
+      "frage": "Oberzentrum",
+      "antwort": "Höchste Stufe der Versorgungsstandorte, für den seltenen, spezialisierten Bedarf.\n\nUniversität, Spezialklinik, Theater. Mainz, Koblenz, Trier.",
+      "umgekehrt": {
+        "frage": "Höchste Stufe der Versorgungsstandorte, für den seltenen, spezialisierten Bedarf.",
+        "antwort": "Oberzentrum"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 13"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k076",
+      "frage": "Entwicklungsachse",
+      "antwort": "Band aus Verkehrs- und Kommunikationswegen, das Versorgungsstandorte verbindet und an dem Siedlung und Wirtschaft gebündelt werden.\n\nICE-Strecke Köln–Rhein/Main.",
+      "umgekehrt": {
+        "frage": "Band aus Verkehrs- und Kommunikationswegen, das Versorgungsstandorte verbindet und an dem Siedlung und Wirtschaft gebündelt werden.",
+        "antwort": "Entwicklungsachse"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 12"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k077",
+      "frage": "Factory Outlet Center (FOC)",
+      "antwort": "Ansammlung von Läden, in denen Hersteller ihre Markenware direkt und verbilligt anbieten, meist verkehrsgünstig am Stadtrand.\n\nMontabaur. Eine Shopping Mall hat dagegen normale Einzelhändler.",
+      "umgekehrt": {
+        "frage": "Ansammlung von Läden, in denen Hersteller ihre Markenware direkt und verbilligt anbieten, meist verkehrsgünstig am Stadtrand.",
+        "antwort": "Factory Outlet Center (FOC)\n\nauch: Fabrikverkaufszentrum"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 13 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k078",
+      "frage": "Kaufkraftabfluss",
+      "antwort": "Verlust von Umsatz einer Stadt, weil ihre Einwohner anderswo einkaufen.\n\nBefürchtung von Koblenz und Limburg wegen des FOC Montabaur.",
+      "umgekehrt": {
+        "frage": "Verlust von Umsatz einer Stadt, weil ihre Einwohner anderswo einkaufen.",
+        "antwort": "Kaufkraftabfluss"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 13 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k079",
+      "frage": "Gießkannenprinzip",
+      "antwort": "Verteilung staatlicher Zuschüsse in kleinen Beträgen gleichmäßig auf alle Orte.\n\nGegenteil: Schwerpunktförderung.",
+      "umgekehrt": {
+        "frage": "Verteilung staatlicher Zuschüsse in kleinen Beträgen gleichmäßig auf alle Orte.",
+        "antwort": "Gießkannenprinzip"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 13 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k080",
+      "frage": "Schwerpunktförderung",
+      "antwort": "Bündelung staatlicher Zuschüsse auf wenige ausgewählte Orte mit guten Aussichten.\n\nGegenteil: Gießkannenprinzip.",
+      "umgekehrt": {
+        "frage": "Bündelung staatlicher Zuschüsse auf wenige ausgewählte Orte mit guten Aussichten.",
+        "antwort": "Schwerpunktförderung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 13 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k081",
+      "frage": "Polarisationstheorie",
+      "antwort": "Erklärung, nach der sich ungleiches Wachstum zwischen Regionen selbst verstärkt, weil starke Orte immer mehr Betriebe und Menschen anziehen.\n\nFolgen: Ausbreitungs- und Entzugseffekte.",
+      "umgekehrt": {
+        "frage": "Erklärung, nach der sich ungleiches Wachstum zwischen Regionen selbst verstärkt, weil starke Orte immer mehr Betriebe und Menschen anziehen.",
+        "antwort": "Polarisationstheorie"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 13"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k082",
+      "frage": "Wachstumspol",
+      "antwort": "Standort mit dynamischen Branchen, der weitere Betriebe anzieht und deshalb gezielt gefördert wird.\n\nZentrale Orte sollen dagegen ausgleichen.",
+      "umgekehrt": {
+        "frage": "Standort mit dynamischen Branchen, der weitere Betriebe anzieht und deshalb gezielt gefördert wird.",
+        "antwort": "Wachstumspol"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 13"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k083",
+      "frage": "Ausbreitungseffekte",
+      "antwort": "Positive Wirkungen eines starken Zentrums auf sein Umland durch Aufträge, Wissen und Einkommen.\n\nGegenteil: Entzugseffekte.",
+      "umgekehrt": {
+        "frage": "Positive Wirkungen eines starken Zentrums auf sein Umland durch Aufträge, Wissen und Einkommen.",
+        "antwort": "Ausbreitungseffekte\n\nauch: Spread-Effekte, Ausstrahlungseffekte"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 14"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k084",
+      "frage": "Entzugseffekte",
+      "antwort": "Negative Wirkungen eines starken Zentrums auf die Peripherie, weil Kapital, Fachkräfte und Kaufkraft abwandern.\n\nGegenteil: Ausbreitungseffekte.",
+      "umgekehrt": {
+        "frage": "Negative Wirkungen eines starken Zentrums auf die Peripherie, weil Kapital, Fachkräfte und Kaufkraft abwandern.",
+        "antwort": "Entzugseffekte\n\nauch: Backwash-Effekte"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 14"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k085",
+      "frage": "Enterprise Zone",
+      "antwort": "Fördergebiet in Großbritannien, das Firmen mit Steuervorteilen und einfachen Regeln in Krisenräume lockt.\n\nLondon Docklands. Verwandt mit der Sonderwirtschaftszone.",
+      "umgekehrt": {
+        "frage": "Fördergebiet in Großbritannien, das Firmen mit Steuervorteilen und einfachen Regeln in Krisenräume lockt.",
+        "antwort": "Enterprise Zone"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 14 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k086",
+      "frage": "Metropolregion",
+      "antwort": "Großer Verflechtungsraum um ein oder mehrere bedeutende Zentren mit internationalen Aufgaben, der als Motor der Entwicklung gilt.\n\nElf in Deutschland, z. B. Rhein-Neckar. Eine Agglomeration ist nur der dicht bebaute Kernraum.",
+      "umgekehrt": {
+        "frage": "Großer Verflechtungsraum um ein oder mehrere bedeutende Zentren mit internationalen Aufgaben, der als Motor der Entwicklung gilt.",
+        "antwort": "Metropolregion"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 14"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k087",
+      "frage": "metropolitane Grenzregion",
+      "antwort": "Mehrere Länder übergreifender Verflechtungsraum, der als Wirtschafts- und Innovationsstandort gestärkt wird.\n\nEntlang der deutschen Westgrenze. Eine Euregio ist dagegen eine Organisation für Zusammenarbeit.",
+      "umgekehrt": {
+        "frage": "Mehrere Länder übergreifender Verflechtungsraum, der als Wirtschafts- und Innovationsstandort gestärkt wird.",
+        "antwort": "metropolitane Grenzregion"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 14"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k088",
+      "frage": "endogene Regionalentwicklung",
+      "antwort": "Strategie, bei der ein Gebiet aus seinen eigenen Stärken heraus wächst statt durch Betriebe von außen.\n\nNaturtourismus im Hunsrück.",
+      "umgekehrt": {
+        "frage": "Strategie, bei der ein Gebiet aus seinen eigenen Stärken heraus wächst statt durch Betriebe von außen.",
+        "antwort": "endogene Regionalentwicklung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 14"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k089",
+      "frage": "endogenes Potenzial",
+      "antwort": "Eigene Stärken eines Gebiets, die sich wirtschaftlich nutzen lassen, etwa Landschaft, Kultur, Handwerk und Netzwerke.\n\nNutzt man sie gezielt, ist das endogene Regionalentwicklung.",
+      "umgekehrt": {
+        "frage": "Eigene Stärken eines Gebiets, die sich wirtschaftlich nutzen lassen, etwa Landschaft, Kultur, Handwerk und Netzwerke.",
+        "antwort": "endogenes Potenzial"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 17"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k090",
+      "frage": "regionales Standortmarketing",
+      "antwort": "Gemeinsame Werbung eines Gebiets mit einheitlichem Profil, um Betriebe, Fachkräfte und Gäste zu gewinnen.\n\nLogo von Mittelsachsen. Ohne echte Angebote unglaubwürdig.",
+      "umgekehrt": {
+        "frage": "Gemeinsame Werbung eines Gebiets mit einheitlichem Profil, um Betriebe, Fachkräfte und Gäste zu gewinnen.",
+        "antwort": "regionales Standortmarketing"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 14"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k091",
+      "frage": "Vorranggebiet",
+      "antwort": "Bereich, in dem eine bestimmte Nutzung Priorität hat und damit unvereinbare ausgeschlossen sind.\n\nFür Windkraft oder Landwirtschaft.",
+      "umgekehrt": {
+        "frage": "Bereich, in dem eine bestimmte Nutzung Priorität hat und damit unvereinbare ausgeschlossen sind.",
+        "antwort": "Vorranggebiet"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 15"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k092",
+      "frage": "Freiraumverbund",
+      "antwort": "Zusammenhängendes Netz unbebauter Bereiche, das Tieren und Pflanzen Wanderwege bietet.\n\nVerhindert, dass Lebensräume zerschnitten werden.",
+      "umgekehrt": {
+        "frage": "Zusammenhängendes Netz unbebauter Bereiche, das Tieren und Pflanzen Wanderwege bietet.",
+        "antwort": "Freiraumverbund"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 15"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k093",
+      "frage": "Innenentwicklung",
+      "antwort": "Bauen auf vorhandenen Siedlungsflächen wie Baulücken und Brachen statt am Ortsrand.\n\nNachverdichtung ist eine Form davon.",
+      "umgekehrt": {
+        "frage": "Bauen auf vorhandenen Siedlungsflächen wie Baulücken und Brachen statt am Ortsrand.",
+        "antwort": "Innenentwicklung"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 15"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k094",
+      "frage": "Retentionsraum",
+      "antwort": "Gebiet am Fluss, das bei Hochwasser überflutet werden darf und so Orte flussabwärts schützt.\n\nAuen, Polder am Rhein.",
+      "umgekehrt": {
+        "frage": "Gebiet am Fluss, das bei Hochwasser überflutet werden darf und so Orte flussabwärts schützt.",
+        "antwort": "Retentionsraum\n\nauch: Rückhalteraum, Überschwemmungsfläche"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 16"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k095",
+      "frage": "Planungszyklus zur Klimaanpassung",
+      "antwort": "Kreislauf aus fünf Schritten: Betroffenheit verstehen, Gefahren bewerten, Maßnahmen entwickeln, umsetzen und überprüfen.\n\nBleibt die Belastung hoch, beginnt er von vorn.",
+      "umgekehrt": {
+        "frage": "Kreislauf aus fünf Schritten: Betroffenheit verstehen, Gefahren bewerten, Maßnahmen entwickeln, umsetzen und überprüfen.",
+        "antwort": "Planungszyklus zur Klimaanpassung\n\nauch: Planungs- und Politikzyklus"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 16"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k096",
+      "frage": "Prozessschutz",
+      "antwort": "Strategie, bei der natürliche Abläufe ohne Eingriff des Menschen ablaufen.\n\n„Natur Natur sein lassen“: Totholz bleibt liegen.",
+      "umgekehrt": {
+        "frage": "Strategie, bei der natürliche Abläufe ohne Eingriff des Menschen ablaufen.",
+        "antwort": "Prozessschutz"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 17"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k097",
+      "frage": "Naturschutzgebiet",
+      "antwort": "Streng gesichertes, oft kleines Areal für bestimmte Arten und Lebensräume, in dem jede schädigende Veränderung verboten ist.\n\nEin Nationalpark ist viel größer.",
+      "umgekehrt": {
+        "frage": "Streng gesichertes, oft kleines Areal für bestimmte Arten und Lebensräume, in dem jede schädigende Veränderung verboten ist.",
+        "antwort": "Naturschutzgebiet"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 17"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k098",
+      "frage": "Nationalpark",
+      "antwort": "Großräumiges Areal, in dem sich die Natur auf dem überwiegenden Teil ungestört entwickeln soll.\n\nHunsrück-Hochwald seit 2015. Ein Naturpark dient auch Erholung und Tourismus.",
+      "umgekehrt": {
+        "frage": "Großräumiges Areal, in dem sich die Natur auf dem überwiegenden Teil ungestört entwickeln soll.",
+        "antwort": "Nationalpark"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 17"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k099",
+      "frage": "Biosphärenreservat",
+      "antwort": "Modellregion, die Natur und alte Kulturlandschaft bewahrt und nachhaltiges Wirtschaften des Menschen erprobt.\n\nPfälzerwald.",
+      "umgekehrt": {
+        "frage": "Modellregion, die Natur und alte Kulturlandschaft bewahrt und nachhaltiges Wirtschaften des Menschen erprobt.",
+        "antwort": "Biosphärenreservat"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 17"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k100",
+      "frage": "Landschaftsschutzgebiet",
+      "antwort": "Areal, in dem das Bild der Umgebung, der Naturhaushalt und der Erholungswert erhalten werden, verträgliche Nutzung aber erlaubt ist.\n\nWeniger streng als ein Naturschutzgebiet.",
+      "umgekehrt": {
+        "frage": "Areal, in dem das Bild der Umgebung, der Naturhaushalt und der Erholungswert erhalten werden, verträgliche Nutzung aber erlaubt ist.",
+        "antwort": "Landschaftsschutzgebiet"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 17"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k101",
+      "frage": "Naturpark",
+      "antwort": "Großräumige Kulturlandschaft, die Artenvielfalt mit Erholung und nachhaltigem Tourismus verbindet.\n\nSchwächster Schutz. Ein Nationalpark lässt die Natur dagegen ungestört.",
+      "umgekehrt": {
+        "frage": "Großräumige Kulturlandschaft, die Artenvielfalt mit Erholung und nachhaltigem Tourismus verbindet.",
+        "antwort": "Naturpark"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 17"
+    },
+    {
+      "id": "ek-raumplanung-fachbegriffe-k102",
+      "frage": "Natura 2000",
+      "antwort": "EU-weites Netz von Schutzgebieten für bedrohte Arten und Lebensräume.\n\nGrundlage: FFH- und Vogelschutzrichtlinie.",
+      "umgekehrt": {
+        "frage": "EU-weites Netz von Schutzgebieten für bedrohte Arten und Lebensräume.",
+        "antwort": "Natura 2000"
+      },
+      "tags": [
+        "Fachbegriff",
+        "ek27-planung-grundlagen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 17"
+    }
+  ],
+  "aufgaben": []
+}
