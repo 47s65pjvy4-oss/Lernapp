@@ -122,6 +122,7 @@ const OPTIK: Record<string, [Sachgebiet, LucideIcon]> = {
   'ek5-fossile-rohstoffe': [RES, Fuel],
   'ek6-metalle-syndrome': [RES, Pickaxe],
   'ek7-energie': [RES, Wind],
+  'ek-ressourcen-fachbegriffe': [RES, BookOpen],
   'ek-ressourcen-abituraufgaben': [RES, ClipboardList],
 
   'ek8-sektoren-strukturwandel': [WIR, ChartPie],
@@ -132,6 +133,7 @@ const OPTIK: Record<string, [Sachgebiet, LucideIcon]> = {
   'ek13-handel-global-cities': [WIR, Store],
   'ek14-tourismus': [WIR, Plane],
   'ek15-globalisierung': [WIR, Ship],
+  'ek-wirtschaft-fachbegriffe': [WIR, BookOpen],
   'ek-wirtschaft-abituraufgaben': [WIR, ClipboardList],
 
   'ek16-demographischer-uebergang': [BEV, ChartLine],
@@ -139,6 +141,7 @@ const OPTIK: Record<string, [Sachgebiet, LucideIcon]> = {
   'ek18-tragfaehigkeit': [BEV, Scale],
   'ek19-migration-ursachen': [BEV, Route],
   'ek20-migration-folgen': [BEV, HandCoins],
+  'ek-bevoelkerung-fachbegriffe': [BEV, BookOpen],
   'ek-bevoelkerung-abituraufgaben': [BEV, ClipboardList],
 
   'ek21-verstaedterung': [STL, Building2],
@@ -147,12 +150,14 @@ const OPTIK: Record<string, [Sachgebiet, LucideIcon]> = {
   'ek24-segregation-gentrifizierung': [STL, KeyRound],
   'ek25-laendlicher-raum': [STL, House],
   'ek26-nachhaltige-stadt': [STL, Trees],
+  'ek-stadt-land-fachbegriffe': [STL, BookOpen],
   'ek-stadt-land-abituraufgaben': [STL, ClipboardList],
 
   'ek27-planung-grundlagen': [RPL, Compass],
   'ek28-bund-eu-foerderung': [RPL, Landmark],
   'ek29-land-region-gemeinde': [RPL, MapPinned],
   'ek30-grossprojekte': [RPL, Construction],
+  'ek-raumplanung-fachbegriffe': [RPL, BookOpen],
   'ek-raumplanung-abituraufgaben': [RPL, ClipboardList],
 
   'en1-identity': [TOP, Fingerprint],
