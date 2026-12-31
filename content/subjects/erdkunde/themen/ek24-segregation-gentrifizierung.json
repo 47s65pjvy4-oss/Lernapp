@@ -75,7 +75,136 @@
         "Chicago"
       ],
       "quelle": "Stadt_und_Land_komplett.pdf, S. 26, 33 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek24-segregation-gentrifizierung-k08",
+      "frage": "Zeichne das Modell „Phasenmodell der Gentrifizierung“ aus dem Kopf und beschrifte es.",
+      "antwort": "• Achsen: Phasen I bis VI und Anteil in Prozent\n• untere soziale Schichten: Anteil fällt\n• andere bisherige Bewohner: Anteil fällt\n• Pioniere: Gipfel um Phase III\n• Gentrifier: Gipfel um Phase V\n• Supergentrifier: Anstieg am Ende",
+      "modell": "ek24-segregation-gentrifizierung-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 28–29 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek24-segregation-gentrifizierung-k09",
+      "frage": "Erkläre das Modell „Phasenmodell der Gentrifizierung“ Schritt für Schritt.",
+      "antwort": "1. Phase I und II: Pioniere wie Studierende und Kunstschaffende ziehen ein, weil die Mieten niedrig und die Räume groß sind.\n2. Sie renovieren und eröffnen Cafés und Ateliers. Dadurch wird das Viertel bekannt und beliebt.\n3. Phase III und IV: Gentrifier mit mehr Geld kommen, weil das Risiko jetzt geringer und der Ruf besser ist.\n4. Investoren modernisieren, weil höhere Mieten möglich sind. Bisherige Bewohner und bald auch Pioniere können sich das Viertel oft nicht mehr leisten.\n5. Phase V und VI: Luxussanierungen treiben die Preise weiter. Supergentrifier ziehen zu und setzen sogar die Gentrifier unter Druck.\n6. Verdrängte Pioniere suchen das nächste günstige Viertel. Dort kann der Prozess von vorn beginnen.",
+      "modell": "ek24-segregation-gentrifizierung-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 28–29 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek24-segregation-gentrifizierung-k10",
+      "frage": "Zeichne das Modell „Fragmentierte Stadt“ aus dem Kopf und beschrifte es.",
+      "antwort": "• formell geplante Fläche\n• informelle Siedlungen\n• Gated Communities als Inseln\n• Pfeile: Wachstum ins Umland\n• Doppelpfeil: Umzüge innerhalb der Stadt\n• Konflikte in der Stadt und mit dem Umland\n• Legende",
+      "modell": "ek24-segregation-gentrifizierung-m02",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 27 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek24-segregation-gentrifizierung-k11",
+      "frage": "Erkläre das Modell „Fragmentierte Stadt“ Schritt für Schritt.",
+      "antwort": "1. Die Stadt wächst durch Zuzug und Geburten, deshalb steigt die Nachfrage nach Wohnraum.\n2. Weil geplante Wohnungen fehlen oder zu teuer sind, entstehen informelle Siedlungen, oft an Hängen oder Gewässern, die sonst niemand bebaut.\n3. Wohlhabende ziehen sich in bewachte Wohnanlagen zurück, weil sie Sicherheit und gute Versorgung suchen.\n4. Diese Anlagen liegen auch direkt neben armen Vierteln, denn entscheidend sind freie Flächen und Straßenanschluss, nicht die Nähe zum Zentrum.\n5. Mauern und private Versorgung trennen die Gruppen. Weil Reiche öffentliche Netze weniger brauchen, sinkt ihr Interesse an gemeinsamen Lösungen.\n6. Es kommt zu Konflikten um Wasser, Flächen und Verkehr, in der Stadt und mit dem Umland.",
+      "modell": "ek24-segregation-gentrifizierung-m02",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 27 (Fachwissen ergänzt)"
     }
   ],
-  "aufgaben": []
+  "aufgaben": [],
+  "modelle": [
+    {
+      "id": "ek24-segregation-gentrifizierung-m01",
+      "titel": "Phasenmodell der Gentrifizierung",
+      "frage": "Wie wird aus einem billigen Altbauviertel ein teures Viertel, und wer muss gehen?",
+      "aufbau": [
+        "Waagerechte Achse: Phasen I bis VI. Senkrechte Achse: Anteil an den Bewohnern in Prozent.",
+        "Fallende Kurven: untere soziale Schichten und andere bisherige Bewohner.",
+        "Pioniere: Gipfel um Phase III.",
+        "Gentrifier: steigen ab Phase III, Gipfel um Phase V. Supergentrifier: steigen am Ende."
+      ],
+      "ablauf": [
+        "Phase I und II: Pioniere wie Studierende und Kunstschaffende ziehen ein, weil die Mieten niedrig und die Räume groß sind.",
+        "Sie renovieren und eröffnen Cafés und Ateliers. Dadurch wird das Viertel bekannt und beliebt.",
+        "Phase III und IV: Gentrifier mit mehr Geld kommen, weil das Risiko jetzt geringer und der Ruf besser ist.",
+        "Investoren modernisieren, weil höhere Mieten möglich sind. Bisherige Bewohner und bald auch Pioniere können sich das Viertel oft nicht mehr leisten.",
+        "Phase V und VI: Luxussanierungen treiben die Preise weiter. Supergentrifier ziehen zu und setzen sogar die Gentrifier unter Druck.",
+        "Verdrängte Pioniere suchen das nächste günstige Viertel. Dort kann der Prozess von vorn beginnen."
+      ],
+      "kernaussage": "Jede Gruppe macht das Viertel attraktiver für die nächste, die mehr zahlen kann, und wird am Ende selbst verdrängt.",
+      "annahmen": [
+        "Mieten können frei steigen. Mieterschutz würde den Ablauf bremsen.",
+        "Das Viertel hat Potenzial, z. B. Altbauten und eine zentrale Lage. Sonst kämen keine Pioniere."
+      ],
+      "grenzen": [
+        "Die Phasen können sich überschneiden oder ausbleiben, weil Politik und Wohnungsmarkt überall anders sind.",
+        "Sinkende Anteile beweisen keine Verdrängung. Man müsste wissen, ob und warum Menschen fortziehen."
+      ],
+      "anwendung": [
+        "Suche Hinweise: Mieten, Sanierung, neue Läden, Einkommen, Fortzüge.",
+        "Bestimme, welche Gruppe gerade zuzieht.",
+        "Ordne die Phase zu und nenne fehlende Daten.",
+        "Beurteile Gewinner, Verlierer und Gegenmaßnahmen wie Milieuschutz."
+      ],
+      "checkliste": [
+        "Achsen: Phasen I bis VI und Anteil in Prozent",
+        "untere soziale Schichten: Anteil fällt",
+        "andere bisherige Bewohner: Anteil fällt",
+        "Pioniere: Gipfel um Phase III",
+        "Gentrifier: Gipfel um Phase V",
+        "Supergentrifier: Anstieg am Ende"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 28–29 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek24-segregation-gentrifizierung-m02",
+      "titel": "Fragmentierte Stadt",
+      "frage": "Warum liegen in vielen Metropolen reiche und arme Viertel Mauer an Mauer?",
+      "aufbau": [
+        "Grün: formell geplante Bereiche. Gelb: informell entstandene Bereiche.",
+        "Blaue Sechsecke: abgeschlossene Wohnanlagen (Gated Communities).",
+        "Großer Stern: Konflikte in der Stadt. Kleine Sterne: Konflikte mit dem Umland.",
+        "Schwarze Pfeile: Wachstum ins Umland. Grauer Doppelpfeil: Umzüge innerhalb der Stadt."
+      ],
+      "ablauf": [
+        "Die Stadt wächst durch Zuzug und Geburten, deshalb steigt die Nachfrage nach Wohnraum.",
+        "Weil geplante Wohnungen fehlen oder zu teuer sind, entstehen informelle Siedlungen, oft an Hängen oder Gewässern, die sonst niemand bebaut.",
+        "Wohlhabende ziehen sich in bewachte Wohnanlagen zurück, weil sie Sicherheit und gute Versorgung suchen.",
+        "Diese Anlagen liegen auch direkt neben armen Vierteln, denn entscheidend sind freie Flächen und Straßenanschluss, nicht die Nähe zum Zentrum.",
+        "Mauern und private Versorgung trennen die Gruppen. Weil Reiche öffentliche Netze weniger brauchen, sinkt ihr Interesse an gemeinsamen Lösungen.",
+        "Es kommt zu Konflikten um Wasser, Flächen und Verkehr, in der Stadt und mit dem Umland."
+      ],
+      "kernaussage": "Die Stadt zerfällt in getrennte Inseln: Arm und Reich leben nah beieinander, aber nicht miteinander.",
+      "annahmen": [
+        "Formell und informell lassen sich klar unterscheiden, damit man sie farbig trennen kann.",
+        "Ungleichheit und Angst vor Kriminalität treiben die Abschottung an."
+      ],
+      "grenzen": [
+        "Übergänge fehlen: Informelle Siedlungen können sich festigen und anerkannt werden.",
+        "Das Modell zeigt keine Zahlen, also auch nicht, wie viele Menschen in welchem Teil leben."
+      ],
+      "anwendung": [
+        "Suche formelle, informelle und abgeschlossene Bereiche auf Karte oder Bild.",
+        "Beschreibe, wo sie direkt aneinandergrenzen.",
+        "Erkläre das Muster mit Zuzug, Bodenmarkt und Ungleichheit.",
+        "Beurteile Folgen für Versorgung und Zusammenleben."
+      ],
+      "checkliste": [
+        "formell geplante Fläche",
+        "informelle Siedlungen",
+        "Gated Communities als Inseln",
+        "Pfeile: Wachstum ins Umland",
+        "Doppelpfeil: Umzüge innerhalb der Stadt",
+        "Konflikte in der Stadt und mit dem Umland",
+        "Legende"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 27 (Fachwissen ergänzt)"
+    }
+  ]
 }

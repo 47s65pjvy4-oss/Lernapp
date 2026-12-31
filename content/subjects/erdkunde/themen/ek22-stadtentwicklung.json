@@ -74,7 +74,82 @@
         "Industrialisierung"
       ],
       "quelle": "Stadt_und_Land_komplett.pdf, S. 16 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek22-stadtentwicklung-k08",
+      "frage": "Zeichne das Modell „Phasenmodell der Stadtregion“ aus dem Kopf und beschrifte es.",
+      "antwort": "• Achsen: Zeit und relatives Wachstum\n• Nulllinie zwischen Wachstum und Schrumpfung\n• drei Kurven: Kern, Vororte, Stadtregion\n• Reihenfolge der Maxima: erst Kern, dann Vororte\n• Phasen: Urbanisierung, Suburbanisierung, Desurbanisierung\n• Phasen: Reurbanisierung, Neue Suburbanität",
+      "modell": "ek22-stadtentwicklung-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 16, 31 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek22-stadtentwicklung-k09",
+      "frage": "Erkläre das Modell „Phasenmodell der Stadtregion“ Schritt für Schritt.",
+      "antwort": "1. Urbanisierung: Der Kern wächst am stärksten, weil Industriearbeit viele Menschen anzieht und sie nah am Betrieb wohnen müssen.\n2. Suburbanisierung: Die Vororte wachsen, weil Auto, Bahn und billiges Bauland das Pendeln ermöglichen. Der Kern verliert später Einwohner, die Region wächst aber noch.\n3. Desurbanisierung: Kern und Vororte verlieren, weil Menschen und Betriebe in weiter entfernte Räume ziehen. Deshalb schrumpft die ganze Region.\n4. Reurbanisierung: Der Kern gewinnt als Erster wieder, weil kurze Wege, kleine Haushalte und neue Wohnungen auf alten Gewerbeflächen ihn attraktiv machen.\n5. Neue Suburbanität: Der Zuzug macht Wohnen im Kern knapp und teuer. Deshalb wachsen Stadtrand und nahes Umland erneut.",
+      "modell": "ek22-stadtentwicklung-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 16, 31 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek22-stadtentwicklung-k10",
+      "frage": "Anwendung: In einer fiktiven Stadtregion verändert sich die Bevölkerung so: 1990 bis 2000 Kern −6 %, Vororte +9 %, Region +2 %. 2010 bis 2020 Kern +7 %, Vororte +1 %, Region +4 %. Ordne beide Zeiträume dem Phasenmodell der Stadtregion zu und erkläre den Wechsel.",
+      "antwort": "1. 1990 bis 2000: Der Kern verliert, die Vororte gewinnen, die Region wächst insgesamt. Das ist Suburbanisierung.\n2. 2010 bis 2020: Der Kern wächst am stärksten, die Vororte kaum noch. Das spricht für Reurbanisierung.\n3. Eine Desurbanisierung ist nicht zu sehen, denn dafür müsste die ganze Region schrumpfen. Das Modell läuft also nicht immer vollständig ab. Der Zeitraum 2000 bis 2010 fehlt allerdings.\n4. Mögliche Gründe für den Wechsel: neue Wohnungen auf alten Gewerbeflächen, kurze Wege, kleinere Haushalte und Zuzug junger Menschen.\n5. Ausblick: Steigen die Mieten im Kern weiter, kann neue Suburbanität folgen.\n6. Prüfen: Wurden in der Zeit Orte eingemeindet? Dann wäre der Kern auch ohne Umzüge gewachsen.",
+      "modell": "ek22-stadtentwicklung-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 16, 31, fiktives Beispiel (Fachwissen ergänzt)"
     }
   ],
-  "aufgaben": []
+  "aufgaben": [],
+  "modelle": [
+    {
+      "id": "ek22-stadtentwicklung-m01",
+      "titel": "Phasenmodell der Stadtregion",
+      "frage": "Wie verlagert sich die Bevölkerung zwischen Kernstadt und Umland im Lauf der Zeit?",
+      "aufbau": [
+        "Waagerechte Achse: Zeit mit fünf Phasen. Senkrechte Achse: relatives Bevölkerungswachstum mit einer Nulllinie.",
+        "Drei Kurven: Kern (rot), Vororte (blau), gesamte Stadtregion (grün).",
+        "Über der Nulllinie wächst die Bevölkerung, darunter schrumpft sie.",
+        "Gestrichelte Abschnitte sind Prognosen."
+      ],
+      "ablauf": [
+        "Urbanisierung: Der Kern wächst am stärksten, weil Industriearbeit viele Menschen anzieht und sie nah am Betrieb wohnen müssen.",
+        "Suburbanisierung: Die Vororte wachsen, weil Auto, Bahn und billiges Bauland das Pendeln ermöglichen. Der Kern verliert später Einwohner, die Region wächst aber noch.",
+        "Desurbanisierung: Kern und Vororte verlieren, weil Menschen und Betriebe in weiter entfernte Räume ziehen. Deshalb schrumpft die ganze Region.",
+        "Reurbanisierung: Der Kern gewinnt als Erster wieder, weil kurze Wege, kleine Haushalte und neue Wohnungen auf alten Gewerbeflächen ihn attraktiv machen.",
+        "Neue Suburbanität: Der Zuzug macht Wohnen im Kern knapp und teuer. Deshalb wachsen Stadtrand und nahes Umland erneut."
+      ],
+      "kernaussage": "Das Wachstum wandert vom Kern nach außen und wieder zurück. Jede Phase schafft Probleme, die die nächste auslösen.",
+      "annahmen": [
+        "Die Stadtregion lässt sich in Kern und Vororte trennen, sonst könnte man keine Kurven vergleichen.",
+        "Verkehr, Wohnkosten und Arbeitsplätze steuern die Umzüge. Deshalb wechselt die Richtung mit ihnen."
+      ],
+      "grenzen": [
+        "Die Phasen überlappen sich und laufen nicht überall ab. In vielen deutschen Regionen gab es kaum echte Desurbanisierung.",
+        "Die Kurven zeigen das Wachstum, nicht die Einwohnerzahl. Eine fallende Kurve über null bedeutet nur langsameres Wachstum.",
+        "Eingemeindungen verändern die Zahlen, ohne dass jemand umzieht."
+      ],
+      "anwendung": [
+        "Lies die Veränderung von Kern und Umland mit Zeitraum ab.",
+        "Bestimme die Vorzeichen für Kern, Vororte und Region.",
+        "Ordne die Phase zu und begründe sie mit Verkehr, Mieten und Arbeitsplätzen.",
+        "Beurteile Folgen, z. B. Pendelverkehr, Flächenverbrauch und Steuern."
+      ],
+      "checkliste": [
+        "Achsen: Zeit und relatives Wachstum",
+        "Nulllinie zwischen Wachstum und Schrumpfung",
+        "drei Kurven: Kern, Vororte, Stadtregion",
+        "Reihenfolge der Maxima: erst Kern, dann Vororte",
+        "Phasen: Urbanisierung, Suburbanisierung, Desurbanisierung",
+        "Phasen: Reurbanisierung, Neue Suburbanität"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 16, 31 (Fachwissen ergänzt)"
+    }
+  ]
 }
