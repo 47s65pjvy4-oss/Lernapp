@@ -90,7 +90,84 @@
         "Perspektiven"
       ],
       "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 3"
+    },
+    {
+      "id": "ek8-sektoren-strukturwandel-k09",
+      "frage": "Zeichne das Modell „Sektorenmodell nach Fourastié“ aus dem Kopf und beschrifte es.",
+      "antwort": "• Achsen: Zeit und Anteil der Beschäftigten (0 bis 100 %)\n• Agrar-, Industrie- und Dienstleistungsgesellschaft auf der Zeitachse\n• primärer Sektor fällt von 80 auf etwa 7 %\n• sekundärer Sektor mit Gipfel in der Mitte\n• tertiärer Sektor wächst von 10 auf etwa 78 %\n• die drei Anteile ergeben immer zusammen 100 %",
+      "modell": "ek8-sektoren-strukturwandel-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 1–2 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek8-sektoren-strukturwandel-k10",
+      "frage": "Erkläre das Modell „Sektorenmodell nach Fourastié“ Schritt für Schritt.",
+      "antwort": "1. In der Agrargesellschaft arbeiten die meisten Menschen in der Landwirtschaft, weil ohne Maschinen viele Hände nötig sind.\n2. Maschinen steigern dort die Arbeitsproduktivität. Weniger Menschen erzeugen genug Nahrung, deshalb werden Arbeitskräfte frei.\n3. Sie wechseln in die Industrie, weil die Nachfrage nach Waren wächst. Der sekundäre Sektor erreicht seinen Höhepunkt.\n4. Auch in der Industrie ersetzen Maschinen und Automaten Arbeit. Dazu ist der Bedarf an vielen Waren irgendwann gedeckt.\n5. Mit Einkommen und Freizeit steigt die Nachfrage nach Dienstleistungen. Weil deren Produktivität laut Fourastié kaum wächst, braucht dieser Sektor immer mehr Menschen.\n6. Zusätzlich macht die Arbeitsteilung mehr Koordination nötig, etwa durch Handel, Banken und Verwaltung. So entsteht die Dienstleistungsgesellschaft.",
+      "modell": "ek8-sektoren-strukturwandel-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 1–2 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek8-sektoren-strukturwandel-k11",
+      "frage": "Anwendung: In einem fiktiven Land arbeiten 1990 70 % der Menschen im primären, 8 % im sekundären und 22 % im tertiären Sektor. 2020 sind es 42 %, 12 % und 46 %. Ordne das Land mit dem Modell von Fourastié ein und erkläre die Abweichung.",
+      "antwort": "1. 1990 ist das Land eine Agrargesellschaft, denn der primäre Sektor überwiegt deutlich.\n2. Bis 2020 sinkt der primäre und wächst der tertiäre Sektor. Diese Richtung passt zum Modell.\n3. Abweichung: Der sekundäre Sektor steigt nur auf 12 % statt auf etwa 40 %. Die Industriephase wird fast übersprungen.\n4. Mögliche Gründe: Importwaren verdrängen eigene Industrie, und viele Menschen wechseln vom Land direkt in einfache, oft informelle Dienste.\n5. Beurteilung: Der hohe tertiäre Anteil bedeutet hier nicht automatisch Wohlstand. Das müsste man mit dem BIP je Sektor prüfen.",
+      "modell": "ek8-sektoren-strukturwandel-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 1–2, fiktives Beispiel (Fachwissen ergänzt)"
     }
   ],
-  "aufgaben": []
+  "aufgaben": [],
+  "modelle": [
+    {
+      "id": "ek8-sektoren-strukturwandel-m01",
+      "titel": "Sektorenmodell nach Fourastié",
+      "frage": "Wie verschiebt sich die Beschäftigung zwischen den Wirtschaftssektoren, wenn sich ein Land entwickelt?",
+      "aufbau": [
+        "Waagerechte Achse: Zeit mit drei Stufen, nämlich Agrar-, Industrie- und Dienstleistungsgesellschaft. Senkrechte Achse: Anteil an den Beschäftigten in Prozent.",
+        "Primärer Sektor (Rohstoffe): fällt von etwa 80 % auf etwa 7 %.",
+        "Sekundärer Sektor (Verarbeitung): steigt von 10 % auf höchstens etwa 40 % und fällt dann auf etwa 15 %.",
+        "Tertiärer Sektor (Dienstleistungen): wächst von 10 % auf etwa 78 %."
+      ],
+      "ablauf": [
+        "In der Agrargesellschaft arbeiten die meisten Menschen in der Landwirtschaft, weil ohne Maschinen viele Hände nötig sind.",
+        "Maschinen steigern dort die Arbeitsproduktivität. Weniger Menschen erzeugen genug Nahrung, deshalb werden Arbeitskräfte frei.",
+        "Sie wechseln in die Industrie, weil die Nachfrage nach Waren wächst. Der sekundäre Sektor erreicht seinen Höhepunkt.",
+        "Auch in der Industrie ersetzen Maschinen und Automaten Arbeit. Dazu ist der Bedarf an vielen Waren irgendwann gedeckt.",
+        "Mit Einkommen und Freizeit steigt die Nachfrage nach Dienstleistungen. Weil deren Produktivität laut Fourastié kaum wächst, braucht dieser Sektor immer mehr Menschen.",
+        "Zusätzlich macht die Arbeitsteilung mehr Koordination nötig, etwa durch Handel, Banken und Verwaltung. So entsteht die Dienstleistungsgesellschaft."
+      ],
+      "kernaussage": "Steigende Produktivität setzt Arbeitskräfte frei, und die steigende Nachfrage nach Diensten nimmt sie auf.",
+      "annahmen": [
+        "Alle Länder durchlaufen dieselbe Abfolge. Nur dann kann man aus der Phase auf die Zukunft schließen.",
+        "Dienstleistungen lassen sich kaum rationalisieren. Deshalb wächst dieser Sektor im Modell immer weiter."
+      ],
+      "grenzen": [
+        "Digitale Technik macht auch Dienstleistungen produktiver, z. B. in Banken. Die zweite Annahme gilt also nur eingeschränkt.",
+        "Im Globalen Süden wird die Industriephase oft fast übersprungen, weil viele Menschen direkt in einfache oder informelle Dienste wechseln.",
+        "Welthandel und Staat fehlen, obwohl Verlagerungen und Förderung die Anteile stark verändern."
+      ],
+      "anwendung": [
+        "Lies die Anteile der drei Sektoren ab, möglichst für mehrere Jahre.",
+        "Ordne das Land einer der drei Gesellschaften zu.",
+        "Nenne Abweichungen vom Modell, z. B. eine schwache Industriephase.",
+        "Erkläre sie mit Produktivität, Nachfrage, Welthandel oder informeller Arbeit."
+      ],
+      "checkliste": [
+        "Achsen: Zeit und Anteil der Beschäftigten (0 bis 100 %)",
+        "Agrar-, Industrie- und Dienstleistungsgesellschaft auf der Zeitachse",
+        "primärer Sektor fällt von 80 auf etwa 7 %",
+        "sekundärer Sektor mit Gipfel in der Mitte",
+        "tertiärer Sektor wächst von 10 auf etwa 78 %",
+        "die drei Anteile ergeben immer zusammen 100 %"
+      ],
+      "bild": "erdkunde/modelle/ek8-m01-fourastie.png",
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 1–2 (Fachwissen ergänzt)"
+    }
+  ]
 }

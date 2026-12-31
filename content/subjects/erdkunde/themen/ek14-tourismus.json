@@ -78,7 +78,84 @@
         "Monostruktur"
       ],
       "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 23"
+    },
+    {
+      "id": "ek14-tourismus-k08",
+      "frage": "Zeichne das Modell „Lebenszyklus eines Tourismusortes nach Butler“ aus dem Kopf und beschrifte es.",
+      "antwort": "• Achsen: Zeit und Besucherzahlen\n• S-förmige Kurve\n• Phasen: Erkundung, Erschließung, Entwicklung, Konsolidierung, Stagnation\n• kritische Zone der Tragfähigkeit\n• verzweigte Wege am Ende\n• oben Erneuerung, unten Verfall",
+      "modell": "ek14-tourismus-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 23 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek14-tourismus-k09",
+      "frage": "Erkläre das Modell „Lebenszyklus eines Tourismusortes nach Butler“ Schritt für Schritt.",
+      "antwort": "1. 1 Erkundung: Nur wenige Pioniere kommen, weil der Ort kaum bekannt ist und Unterkünfte fehlen.\n2. 2 Erschließung: Einheimische bauen Pensionen und Lokale, weil sie am Tourismus verdienen können.\n3. 3 Entwicklung: Externe Investoren steigen ein, weil hohe Gewinne winken. Die Zahlen steigen stark, und Einheimische verlieren an Einfluss.\n4. 4 Konsolidierung: Die Zahlen sind hoch, wachsen aber langsamer, weil Platz und Angebot weitgehend ausgeschöpft sind.\n5. 5 Stagnation: Die Tragfähigkeit ist erreicht. Lärm, Enge und Umweltschäden machen den Ort weniger attraktiv.\n6. 6 und 7 Danach entscheidet die Reaktion des Ortes: Neue Angebote können Erneuerung bringen. Ohne Gegensteuern bleiben Gäste weg, und es folgt der Niedergang.",
+      "modell": "ek14-tourismus-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 23 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek14-tourismus-k10",
+      "frage": "Anwendung: Auf einer fiktiven Insel stiegen die Gästezahlen in 20 Jahren von 5 000 auf 900 000. Seit drei Jahren bleiben sie gleich. Hotelketten besitzen die meisten Betten, das Trinkwasser wird knapp, Einheimische protestieren. Bestimme die Phase nach Butler und schlage Maßnahmen vor.",
+      "antwort": "1. Die Insel hat Erkundung, Erschließung und Entwicklung hinter sich, das zeigt der starke Anstieg mit externen Investoren.\n2. Die Zahlen stagnieren seit drei Jahren auf hohem Niveau. Das spricht für die Stagnation, Phase 5.\n3. Wasserknappheit und Proteste zeigen, dass die Tragfähigkeit ökologisch und sozial erreicht ist.\n4. Ohne Gegensteuern droht der Niedergang, weil die Attraktivität sinkt.\n5. Maßnahmen: Bettenobergrenze, Wassersparen, weniger Masse und mehr Qualität, stärkere Beteiligung der Einheimischen.\n6. Unsicher bleibt, ob andere Ursachen die Zahlen bremsen, z. B. eine Wirtschaftskrise.",
+      "modell": "ek14-tourismus-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 23, fiktives Beispiel (Fachwissen ergänzt)"
     }
   ],
-  "aufgaben": []
+  "aufgaben": [],
+  "modelle": [
+    {
+      "id": "ek14-tourismus-m01",
+      "titel": "Lebenszyklus eines Tourismusortes nach Butler",
+      "frage": "Wie entwickelt sich ein Ferienort, und warum kann er an seinem Erfolg scheitern?",
+      "aufbau": [
+        "Waagerechte Achse: Zeit. Senkrechte Achse: Besucherzahlen.",
+        "Die Kurve verläuft wie ein S und ist in nummerierte Phasen geteilt.",
+        "Ein Band zeigt die kritische Zone der Tragfähigkeit.",
+        "Am Ende teilt sich die Kurve in fünf Wege von Erneuerung bis Verfall."
+      ],
+      "ablauf": [
+        "1 Erkundung: Nur wenige Pioniere kommen, weil der Ort kaum bekannt ist und Unterkünfte fehlen.",
+        "2 Erschließung: Einheimische bauen Pensionen und Lokale, weil sie am Tourismus verdienen können.",
+        "3 Entwicklung: Externe Investoren steigen ein, weil hohe Gewinne winken. Die Zahlen steigen stark, und Einheimische verlieren an Einfluss.",
+        "4 Konsolidierung: Die Zahlen sind hoch, wachsen aber langsamer, weil Platz und Angebot weitgehend ausgeschöpft sind.",
+        "5 Stagnation: Die Tragfähigkeit ist erreicht. Lärm, Enge und Umweltschäden machen den Ort weniger attraktiv.",
+        "6 und 7 Danach entscheidet die Reaktion des Ortes: Neue Angebote können Erneuerung bringen. Ohne Gegensteuern bleiben Gäste weg, und es folgt der Niedergang."
+      ],
+      "kernaussage": "Erfolgreicher Tourismus gefährdet seine eigene Grundlage, wenn er die Tragfähigkeit überschreitet.",
+      "annahmen": [
+        "Jeder Ort hat eine Belastungsgrenze. Ohne sie gäbe es keine Stagnation.",
+        "Gäste reagieren auf sinkende Attraktivität und bleiben weg."
+      ],
+      "grenzen": [
+        "Die Phasen sind schwer abzugrenzen, weil die Zahlen auch von Jahr zu Jahr schwanken.",
+        "Krisen, Pandemien und politische Steuerung fehlen, obwohl sie den Verlauf plötzlich ändern können.",
+        "Die Abbildung zählt sieben Phasen. Butler selbst nennt sechs: Neuorientierung ist bei ihm keine eigene Phase, und Erneuerung oder Verfall folgen direkt auf die Stagnation."
+      ],
+      "anwendung": [
+        "Beschreibe die Entwicklung der Besucherzahlen.",
+        "Prüfe, wer investiert und welche Probleme es gibt.",
+        "Bestimme die Phase und begründe sie mit dem Material.",
+        "Leite Maßnahmen ab, z. B. Obergrenzen, Qualität statt Masse oder neue Angebote."
+      ],
+      "checkliste": [
+        "Achsen: Zeit und Besucherzahlen",
+        "S-förmige Kurve",
+        "Phasen: Erkundung, Erschließung, Entwicklung, Konsolidierung, Stagnation",
+        "kritische Zone der Tragfähigkeit",
+        "verzweigte Wege am Ende",
+        "oben Erneuerung, unten Verfall"
+      ],
+      "bild": "erdkunde/modelle/ek14-m01-butler.png",
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 23 (Fachwissen ergänzt)"
+    }
+  ]
 }

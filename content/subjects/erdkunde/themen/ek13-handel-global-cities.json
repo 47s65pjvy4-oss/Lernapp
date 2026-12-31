@@ -58,7 +58,74 @@
         "Grenzen"
       ],
       "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 19–20"
+    },
+    {
+      "id": "ek13-handel-global-cities-k06",
+      "frage": "Zeichne das Modell „Global Cities nach Bronger“ aus dem Kopf und beschrifte es.",
+      "antwort": "• Achse mit Punkten bis höchstens 800\n• Grenze bei 300 Punkten\n• New York und Tokio an der Spitze\n• weitere über 300: Paris, Perlflussdelta, London, Peking\n• Beispiel unter 300: Frankfurt (222)\n• die vier Bereiche der Indikatoren",
+      "modell": "ek13-handel-global-cities-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 19 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek13-handel-global-cities-k07",
+      "frage": "Erkläre das Modell „Global Cities nach Bronger“ Schritt für Schritt.",
+      "antwort": "1. Konzerne arbeiten in vielen Ländern. Deshalb brauchen ihre Zentralen Rechts-, Finanz- und Marketingberatung.\n2. Die Berater ziehen in die Nähe der Zentralen, weil vertrauliche Informationen persönlichen Kontakt brauchen. So ballt sich die Steuerung in wenigen Städten.\n3. Bronger misst diese Macht mit acht Indikatoren aus Wirtschaft, Finanzen, Handel und Verkehr sowie Internationalität, weil ein einzelner Wert zu einseitig wäre.\n4. Die beste Stadt erhält je Indikator 100 Punkte, die anderen anteilig. So werden verschiedene Größen vergleichbar.\n5. Die Punkte werden addiert. Ab 300 gilt eine Stadt als Global City, weil sie dann in mehreren Bereichen stark ist.\n6. Das Ergebnis 2012: New York (531) und Tokio (475) führen. Afrika und Lateinamerika fehlen, weil dort kaum Konzernzentralen sitzen.",
+      "modell": "ek13-handel-global-cities-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 19 (Fachwissen ergänzt)"
     }
   ],
-  "aufgaben": []
+  "aufgaben": [],
+  "modelle": [
+    {
+      "id": "ek13-handel-global-cities-m01",
+      "titel": "Global Cities nach Bronger",
+      "frage": "Welche Städte steuern die Weltwirtschaft, und wie kann man das messen?",
+      "aufbau": [
+        "Balkendiagramm: Städte untereinander, Balkenlänge gleich Punktzahl.",
+        "Höchstwert 800 Punkte aus acht Indikatoren mit je höchstens 100 Punkten.",
+        "Grenzlinie bei 300 Punkten: darüber Global City.",
+        "100 bis 300 Punkte: teilweise globale Kommandofunktion."
+      ],
+      "ablauf": [
+        "Konzerne arbeiten in vielen Ländern. Deshalb brauchen ihre Zentralen Rechts-, Finanz- und Marketingberatung.",
+        "Die Berater ziehen in die Nähe der Zentralen, weil vertrauliche Informationen persönlichen Kontakt brauchen. So ballt sich die Steuerung in wenigen Städten.",
+        "Bronger misst diese Macht mit acht Indikatoren aus Wirtschaft, Finanzen, Handel und Verkehr sowie Internationalität, weil ein einzelner Wert zu einseitig wäre.",
+        "Die beste Stadt erhält je Indikator 100 Punkte, die anderen anteilig. So werden verschiedene Größen vergleichbar.",
+        "Die Punkte werden addiert. Ab 300 gilt eine Stadt als Global City, weil sie dann in mehreren Bereichen stark ist.",
+        "Das Ergebnis 2012: New York (531) und Tokio (475) führen. Afrika und Lateinamerika fehlen, weil dort kaum Konzernzentralen sitzen."
+      ],
+      "kernaussage": "Eine Global City wird durch ihre Macht im weltweiten Netzwerk bestimmt, nicht durch ihre Einwohnerzahl.",
+      "annahmen": [
+        "Die acht Indikatoren bilden Macht gut ab, denn sonst wäre die Summe nicht aussagekräftig.",
+        "Alle Indikatoren sind gleich wichtig, weil jeder höchstens 100 Punkte bringt."
+      ],
+      "grenzen": [
+        "Auswahl und Gewichtung der Indikatoren bestimmen das Ergebnis. Andere Rankings kommen deshalb zu anderen Listen.",
+        "Soziale Probleme und Lebensqualität fehlen, obwohl hohe Mieten viele Bewohner verdrängen.",
+        "Der Lernzettel nennt sie die oberste Stufe der zentralen Orte. Treffender ist ein Netzwerk: Global Cities versorgen nicht nur ein Umland, sondern sind weltweit untereinander verbunden."
+      ],
+      "anwendung": [
+        "Suche im Material Zentralen, Banken, Börse, Flughafen und internationale Organisationen.",
+        "Ordne sie den vier Bereichen zu.",
+        "Schätze ein: Global City, teilweise globale Funktion oder nur Megacity.",
+        "Beurteile Folgen vor Ort, z. B. Arbeitsplätze und Mieten."
+      ],
+      "checkliste": [
+        "Achse mit Punkten bis höchstens 800",
+        "Grenze bei 300 Punkten",
+        "New York und Tokio an der Spitze",
+        "weitere über 300: Paris, Perlflussdelta, London, Peking",
+        "Beispiel unter 300: Frankfurt (222)",
+        "die vier Bereiche der Indikatoren"
+      ],
+      "bild": "erdkunde/modelle/ek13-m01-global-cities.png",
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 19 (Fachwissen ergänzt)"
+    }
+  ]
 }

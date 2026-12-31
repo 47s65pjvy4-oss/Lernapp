@@ -91,7 +91,138 @@
         "Agglomerationsnachteile"
       ],
       "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 13"
+    },
+    {
+      "id": "ek11-innovation-cluster-k09",
+      "frage": "Zeichne das Modell „Lange Wellen nach Kondratjew“ aus dem Kopf und beschrifte es.",
+      "antwort": "• Achsen: Zeit und Wirtschaft\n• fünf Wellen und eine sechste mit Fragezeichen\n• Aufschwung und Abschwung beschriftet\n• ungefährer Beginn: 1800, 1850, 1900, 1950, 1990\n• je Welle eine Basisinnovation\n• Zentren der Wellen, am Anfang England",
+      "modell": "ek11-innovation-cluster-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 10 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek11-innovation-cluster-k10",
+      "frage": "Erkläre das Modell „Lange Wellen nach Kondratjew“ Schritt für Schritt.",
+      "antwort": "1. Eine Basisinnovation setzt sich durch, z. B. die Dampfmaschine. Weil sie fast alle Bereiche verändert, löst sie mehr aus als eine einzelne Erfindung.\n2. Firmen investieren und neue Branchen entstehen, weil sich hohe Gewinne lohnen. Der lange Aufschwung beginnt.\n3. Irgendwann ist der Markt gesättigt, denn die meisten Kunden und Betriebe nutzen die Technik schon.\n4. Gewinne und Investitionen sinken, deshalb folgt der Abschwung.\n5. In der Krise steigt der Druck, Neues zu suchen, weil sich mit der alten Technik kaum noch wachsen lässt. Daraus entsteht die nächste Welle.\n6. Die Zentren verschieben sich, weil die neue Technik andere Standorte braucht und alte Regionen an ihren Strukturen festhalten.",
+      "modell": "ek11-innovation-cluster-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 10 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek11-innovation-cluster-k11",
+      "frage": "Zeichne das Modell „Clustermodell nach Porter“ aus dem Kopf und beschrifte es.",
+      "antwort": "• Unternehmen der Schlüsselbranche\n• Zulieferer und Dienstleister\n• Hochschulen, Verwaltung, Verbände\n• Verbindungslinien und Pfeile nach außen\n• Kreislauf: Ballung → Konkurrenz und Austausch → Kapital und Fachkräfte → neue Betriebe\n• Gefahr: Monostruktur",
+      "modell": "ek11-innovation-cluster-m02",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 12 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek11-innovation-cluster-k12",
+      "frage": "Erkläre das Modell „Clustermodell nach Porter“ Schritt für Schritt.",
+      "antwort": "1. In einer Schlüsselbranche ballen sich Betriebe. Zulieferer folgen, weil sie viele Kunden auf kurzem Weg erreichen.\n2. Die Firmen konkurrieren und tauschen zugleich Wissen aus. Weil jede besser sein will und Ideen sich schnell verbreiten, steigt die Produktivität.\n3. Der Erfolg zieht Kapital und Fachkräfte an, weil es hier Gewinne und viele passende Stellen gibt.\n4. Neue Betriebe entstehen (Spin-offs, Start-ups), weil Wissen, Geld und Kunden schon da sind.\n5. Dadurch wächst die Ballung weiter. Der Kreislauf verstärkt sich selbst.\n6. Hängt die Region nur noch an einer Branche, trifft eine Krise fast alle Betriebe gleichzeitig.",
+      "modell": "ek11-innovation-cluster-m02",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 12 (Fachwissen ergänzt)"
     }
   ],
-  "aufgaben": []
+  "aufgaben": [],
+  "modelle": [
+    {
+      "id": "ek11-innovation-cluster-m01",
+      "titel": "Lange Wellen nach Kondratjew",
+      "frage": "Warum wechseln sich über Jahrzehnte lange Aufschwünge und Krisen ab?",
+      "aufbau": [
+        "Waagerecht: Zeit mit fünf Wellen und einer möglichen sechsten. Senkrecht: Wirtschaft.",
+        "Jede Welle hat Aufschwung und Abschwung.",
+        "Zeile „Innovation“: die Basisinnovation jeder Welle, z. B. Dampfmaschine oder Informationstechnik.",
+        "Zeile „Zentren“: Länder, die in der Welle führen."
+      ],
+      "ablauf": [
+        "Eine Basisinnovation setzt sich durch, z. B. die Dampfmaschine. Weil sie fast alle Bereiche verändert, löst sie mehr aus als eine einzelne Erfindung.",
+        "Firmen investieren und neue Branchen entstehen, weil sich hohe Gewinne lohnen. Der lange Aufschwung beginnt.",
+        "Irgendwann ist der Markt gesättigt, denn die meisten Kunden und Betriebe nutzen die Technik schon.",
+        "Gewinne und Investitionen sinken, deshalb folgt der Abschwung.",
+        "In der Krise steigt der Druck, Neues zu suchen, weil sich mit der alten Technik kaum noch wachsen lässt. Daraus entsteht die nächste Welle.",
+        "Die Zentren verschieben sich, weil die neue Technik andere Standorte braucht und alte Regionen an ihren Strukturen festhalten."
+      ],
+      "kernaussage": "Basisinnovationen lösen Wellen von etwa 40 bis 60 Jahren aus und verschieben dabei die wirtschaftlichen Zentren.",
+      "annahmen": [
+        "Technik ist der wichtigste Motor der Wirtschaft. Deshalb beginnt jede Welle mit einer Basisinnovation.",
+        "Aufschwung und Abschwung wiederholen sich regelmäßig, sonst könnte man nicht von Wellen sprechen."
+      ],
+      "grenzen": [
+        "Die Wellen lassen sich erst im Rückblick abgrenzen, und zuletzt wurden sie kürzer. Prognosen sind also unsicher.",
+        "Kriege, Politik und Ölpreise fehlen, obwohl sie Krisen auslösen können.",
+        "Ob die 6. Welle schon läuft, ist offen. Deshalb steht dort ein Fragezeichen."
+      ],
+      "anwendung": [
+        "Bestimme die Leitbranche der Region.",
+        "Ordne sie einer Welle zu.",
+        "Erkläre damit den Aufstieg oder Abstieg der Region.",
+        "Beurteile, ob die Region an der nächsten Welle teilhat, z. B. durch Hochschulen und neue Firmen."
+      ],
+      "checkliste": [
+        "Achsen: Zeit und Wirtschaft",
+        "fünf Wellen und eine sechste mit Fragezeichen",
+        "Aufschwung und Abschwung beschriftet",
+        "ungefährer Beginn: 1800, 1850, 1900, 1950, 1990",
+        "je Welle eine Basisinnovation",
+        "Zentren der Wellen, am Anfang England"
+      ],
+      "bild": "erdkunde/modelle/ek11-m01-kondratjew.png",
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 10 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek11-innovation-cluster-m02",
+      "titel": "Clustermodell nach Porter",
+      "frage": "Warum sind viele Firmen einer Branche am selben Ort besonders erfolgreich?",
+      "aufbau": [
+        "Links der Aufbau: Unternehmen der Branche (Quadrate), Zulieferer und Dienstleister (Kreise), Hochschulen, Verwaltung und Verbände (Dreiecke).",
+        "Linien dazwischen zeigen die Vernetzung, Pfeile nach außen die Kontakte zu anderen Räumen.",
+        "Rechts der Kreislauf der Selbstverstärkung mit vier Stationen.",
+        "Darunter die Gefahr: einseitige Spezialisierung und Monostruktur."
+      ],
+      "ablauf": [
+        "In einer Schlüsselbranche ballen sich Betriebe. Zulieferer folgen, weil sie viele Kunden auf kurzem Weg erreichen.",
+        "Die Firmen konkurrieren und tauschen zugleich Wissen aus. Weil jede besser sein will und Ideen sich schnell verbreiten, steigt die Produktivität.",
+        "Der Erfolg zieht Kapital und Fachkräfte an, weil es hier Gewinne und viele passende Stellen gibt.",
+        "Neue Betriebe entstehen (Spin-offs, Start-ups), weil Wissen, Geld und Kunden schon da sind.",
+        "Dadurch wächst die Ballung weiter. Der Kreislauf verstärkt sich selbst.",
+        "Hängt die Region nur noch an einer Branche, trifft eine Krise fast alle Betriebe gleichzeitig."
+      ],
+      "kernaussage": "Ein Cluster ist mehr als eine Ballung: Erst Vernetzung, Austausch und Konkurrenz machen ihn stark.",
+      "annahmen": [
+        "Räumliche Nähe erleichtert Vertrauen und Austausch, sonst brächte der gemeinsame Standort keinen Vorteil.",
+        "Die Firmen kooperieren, obwohl sie Konkurrenten sind. Ohne beides fehlt der Antrieb."
+      ],
+      "grenzen": [
+        "Cluster wachsen meist über Jahrzehnte. Die Politik kann sie fördern, aber kaum erzwingen.",
+        "Das Modell betont den Aufstieg. Steigende Mieten, Staus und Krisen durch Monostruktur kommen zu kurz."
+      ],
+      "anwendung": [
+        "Bestimme die Leitbranche und suche Zulieferer, Dienstleister und Hochschulen.",
+        "Prüfe, ob sie wirklich zusammenarbeiten und konkurrieren.",
+        "Suche Zeichen für Selbstverstärkung, z. B. Neugründungen und Zuzug.",
+        "Beurteile die Gefahr der Monostruktur. Fehlt die Vernetzung, ist es nur eine Agglomeration."
+      ],
+      "checkliste": [
+        "Unternehmen der Schlüsselbranche",
+        "Zulieferer und Dienstleister",
+        "Hochschulen, Verwaltung, Verbände",
+        "Verbindungslinien und Pfeile nach außen",
+        "Kreislauf: Ballung → Konkurrenz und Austausch → Kapital und Fachkräfte → neue Betriebe",
+        "Gefahr: Monostruktur"
+      ],
+      "bild": "erdkunde/modelle/ek11-m02-porter.png",
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 12 (Fachwissen ergänzt)"
+    }
+  ]
 }
