@@ -64,7 +64,135 @@
         "Fallbeispiel"
       ],
       "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 6"
+    },
+    {
+      "id": "ek27-planung-grundlagen-k07",
+      "frage": "Zeichne das Modell „Gegenstromprinzip“ aus dem Kopf und beschrifte es.",
+      "antwort": "• vier Ebenen: Bund, Land, Region, Gemeinde\n• Aufgabe je Ebene: Rahmen, Landesziele, Koordination, Baurecht\n• Pfeil Top-down: verbindliche Ziele\n• Pfeil Bottom-up: Bedarf und Konflikte\n• beide Pfeile laufen gegeneinander",
+      "modell": "ek27-planung-grundlagen-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 6 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek27-planung-grundlagen-k08",
+      "frage": "Erkläre das Modell „Gegenstromprinzip“ Schritt für Schritt.",
+      "antwort": "1. Der Bund setzt mit Grundsätzen und Leitbildern den Rahmen, weil manche Fragen das ganze Land betreffen.\n2. Das Land legt Ziele fest, z. B. welche Orte zentrale Orte sind. Sie sind verbindlich, weil sonst jede Gemeinde nur für sich plant.\n3. Die Region stimmt die Ziele genauer ab, weil Verkehr, Wasser und Gewerbe nicht an Gemeindegrenzen enden.\n4. Die Gemeinde schafft mit Flächennutzungs- und Bebauungsplan das Baurecht. Sie darf das, weil sie die Planungshoheit hat, muss sich aber an die Ziele halten.\n5. In Gegenrichtung melden die Gemeinden Bedarf und Konflikte nach oben, denn sie kennen die Lage vor Ort am besten.\n6. Die oberen Ebenen berücksichtigen das und passen ihre Pläne an. So entsteht eine Abstimmung statt eines Befehls.",
+      "modell": "ek27-planung-grundlagen-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 6 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek27-planung-grundlagen-k09",
+      "frage": "Zeichne das Modell „Schrumpfungsspirale“ aus dem Kopf und beschrifte es.",
+      "antwort": "• Schrumpfung: Jüngere ziehen weg, Alterung\n• geringe Auslastung von Schulen, Bussen, Netzen\n• hohe Fixkosten je Einwohner\n• Schließungen von Angeboten\n• längere Wege, sinkende Attraktivität\n• Pfeil zurück: weitere Abwanderung",
+      "modell": "ek27-planung-grundlagen-m02",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 2 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek27-planung-grundlagen-k10",
+      "frage": "Erkläre das Modell „Schrumpfungsspirale“ Schritt für Schritt.",
+      "antwort": "1. Jüngere ziehen weg, weil Ausbildung und Arbeit fehlen. Die Bevölkerung schrumpft und altert.\n2. Schulen, Buslinien und Leitungen werden weniger genutzt, weil es weniger Kinder und Kunden gibt.\n3. Die Fixkosten bleiben fast gleich, denn ein Bus oder Rohrnetz kostet auch halb leer viel. Je Einwohner wird es deshalb teurer.\n4. Gemeinden und Firmen schließen Angebote, weil sie sich nicht mehr rechnen.\n5. Die Wege werden länger, und die Region wird weniger attraktiv.\n6. Deshalb ziehen weitere Menschen weg, und die Spirale beginnt auf niedrigerem Niveau von vorn.",
+      "modell": "ek27-planung-grundlagen-m02",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 2 (Fachwissen ergänzt)"
     }
   ],
-  "aufgaben": []
+  "aufgaben": [],
+  "modelle": [
+    {
+      "id": "ek27-planung-grundlagen-m01",
+      "titel": "Gegenstromprinzip",
+      "frage": "Wie stimmen sich Bund, Land, Region und Gemeinde bei der Planung ab?",
+      "aufbau": [
+        "Vier Kästen nebeneinander: Bund (Rahmen), Land (Landesziele), Region (Koordination), Gemeinde (Baurecht).",
+        "Oberer Pfeil nach rechts: Top-down mit verbindlichen Zielen.",
+        "Unterer Pfeil nach links: Bottom-up mit Bedarf und Konflikten."
+      ],
+      "ablauf": [
+        "Der Bund setzt mit Grundsätzen und Leitbildern den Rahmen, weil manche Fragen das ganze Land betreffen.",
+        "Das Land legt Ziele fest, z. B. welche Orte zentrale Orte sind. Sie sind verbindlich, weil sonst jede Gemeinde nur für sich plant.",
+        "Die Region stimmt die Ziele genauer ab, weil Verkehr, Wasser und Gewerbe nicht an Gemeindegrenzen enden.",
+        "Die Gemeinde schafft mit Flächennutzungs- und Bebauungsplan das Baurecht. Sie darf das, weil sie die Planungshoheit hat, muss sich aber an die Ziele halten.",
+        "In Gegenrichtung melden die Gemeinden Bedarf und Konflikte nach oben, denn sie kennen die Lage vor Ort am besten.",
+        "Die oberen Ebenen berücksichtigen das und passen ihre Pläne an. So entsteht eine Abstimmung statt eines Befehls."
+      ],
+      "kernaussage": "Oben wird der Rahmen gesetzt, unten wird konkret geplant, und beide Seiten beeinflussen sich.",
+      "annahmen": [
+        "Alle Ebenen haben eigene Zuständigkeiten. Das folgt aus Föderalismus und kommunaler Planungshoheit.",
+        "Beide Seiten beteiligen sich wirklich, sonst fließt der Strom nur in eine Richtung."
+      ],
+      "grenzen": [
+        "Die Abstimmung dauert lange, weil viele Stellen beteiligt sind.",
+        "Die Ebenen sind nicht gleich stark: An verbindliche Ziele müssen sich Gemeinden halten.",
+        "Die Abbildung vereinfacht den Bund. Ein verbindliches Gesamtprogramm für Deutschland hat er nicht, und die Region genehmigt keine Bauleitpläne."
+      ],
+      "anwendung": [
+        "Bestimme, welche Ebenen am Vorhaben beteiligt sind.",
+        "Nenne die Vorgaben von oben.",
+        "Nenne Bedarf und Einwände von unten.",
+        "Beurteile, ob beide Richtungen wirken und wo ein Kompromiss möglich ist."
+      ],
+      "checkliste": [
+        "vier Ebenen: Bund, Land, Region, Gemeinde",
+        "Aufgabe je Ebene: Rahmen, Landesziele, Koordination, Baurecht",
+        "Pfeil Top-down: verbindliche Ziele",
+        "Pfeil Bottom-up: Bedarf und Konflikte",
+        "beide Pfeile laufen gegeneinander"
+      ],
+      "bild": "erdkunde/modelle/ek27-m01-gegenstrom.png",
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 6 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek27-planung-grundlagen-m02",
+      "titel": "Schrumpfungsspirale",
+      "frage": "Warum verstärkt sich die Abwanderung aus einer schrumpfenden Region von selbst?",
+      "aufbau": [
+        "Vier Kästen in einer Reihe: Schrumpfung, geringe Auslastung, hohe Fixkosten, Schließungen.",
+        "Darunter: längere Wege, sinkende Attraktivität.",
+        "Ein Pfeil führt zurück zum Anfang: Er löst weitere Abwanderung aus."
+      ],
+      "ablauf": [
+        "Jüngere ziehen weg, weil Ausbildung und Arbeit fehlen. Die Bevölkerung schrumpft und altert.",
+        "Schulen, Buslinien und Leitungen werden weniger genutzt, weil es weniger Kinder und Kunden gibt.",
+        "Die Fixkosten bleiben fast gleich, denn ein Bus oder Rohrnetz kostet auch halb leer viel. Je Einwohner wird es deshalb teurer.",
+        "Gemeinden und Firmen schließen Angebote, weil sie sich nicht mehr rechnen.",
+        "Die Wege werden länger, und die Region wird weniger attraktiv.",
+        "Deshalb ziehen weitere Menschen weg, und die Spirale beginnt auf niedrigerem Niveau von vorn."
+      ],
+      "kernaussage": "Weniger Menschen führen zu weniger Angeboten, und weniger Angebote führen zu noch weniger Menschen.",
+      "annahmen": [
+        "Menschen reagieren auf schlechtere Versorgung mit Wegzug. Wer stark gebunden ist, bleibt aber oft.",
+        "Niemand greift ein, sonst könnte die Spirale unterbrochen werden."
+      ],
+      "grenzen": [
+        "Die Entwicklung ist nicht zwangsläufig. Mobile Angebote, Zuzug oder neue Betriebe können sie bremsen.",
+        "Ursachen von außen fehlen, z. B. die Schließung eines großen Werks als Auslöser."
+      ],
+      "anwendung": [
+        "Belege die Schrumpfung mit Zahlen zu Einwohnern und Alter.",
+        "Suche im Material jede Station der Spirale.",
+        "Bestimme die Stelle, an der man sie am besten unterbrechen kann.",
+        "Beurteile Maßnahmen wie Bündelung, Rufbus oder schnelles Internet."
+      ],
+      "checkliste": [
+        "Schrumpfung: Jüngere ziehen weg, Alterung",
+        "geringe Auslastung von Schulen, Bussen, Netzen",
+        "hohe Fixkosten je Einwohner",
+        "Schließungen von Angeboten",
+        "längere Wege, sinkende Attraktivität",
+        "Pfeil zurück: weitere Abwanderung"
+      ],
+      "bild": "erdkunde/modelle/ek27-m02-schrumpfungsspirale.png",
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 2 (Fachwissen ergänzt)"
+    }
+  ]
 }

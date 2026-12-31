@@ -74,7 +74,75 @@
         "Nationalpark Hunsrück-Hochwald"
       ],
       "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 14–15, 17"
+    },
+    {
+      "id": "ek28-bund-eu-foerderung-k08",
+      "frage": "Zeichne das Modell „Polarisationstheorie (Wachstumspole)“ aus dem Kopf und beschrifte es.",
+      "antwort": "• Auslöser: Ansiedlung eines Betriebs\n• Kreislauf oben: Zulieferer und Fühlungsvorteile\n• Kreislauf Mitte: Arbeitsplätze und Nachfrage\n• Kreislauf unten: Steuern und Infrastruktur\n• Pfeile zurück zum Betrieb\n• ergänzt: Ausbreitungseffekte ins Umland\n• ergänzt: Entzugseffekte aus der Peripherie",
+      "modell": "ek28-bund-eu-foerderung-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 13–14 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek28-bund-eu-foerderung-k09",
+      "frage": "Erkläre das Modell „Polarisationstheorie (Wachstumspole)“ Schritt für Schritt.",
+      "antwort": "1. Ein großer Betrieb siedelt sich an, oft mit staatlicher Förderung. Er ist der Wachstumspol.\n2. Zulieferer folgen, weil kurze Wege und Kontakte Kosten sparen. Die Produktion wird günstiger, der Standort attraktiver.\n3. Neue Arbeitsplätze ziehen Menschen an. Ihr Einkommen erhöht die Nachfrage, deshalb wachsen auch Läden und Dienstleister.\n4. Kommunen und Staat nehmen mehr Steuern ein und bauen Straßen und Schulen aus. Das lockt weitere Betriebe an.\n5. So verstärkt sich das Wachstum selbst. Das Umland profitiert durch Aufträge und Pendlerlöhne (Ausbreitungseffekte).\n6. Zugleich verliert die Peripherie Fachkräfte, Kapital und Kaufkraft, weil diese zum Pol wandern (Entzugseffekte). Sind sie stärker, wachsen die Unterschiede.",
+      "modell": "ek28-bund-eu-foerderung-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 13–14 (Fachwissen ergänzt)"
     }
   ],
-  "aufgaben": []
+  "aufgaben": [],
+  "modelle": [
+    {
+      "id": "ek28-bund-eu-foerderung-m01",
+      "titel": "Polarisationstheorie (Wachstumspole)",
+      "frage": "Warum wachsen starke Regionen weiter, statt dass sich die Unterschiede von selbst ausgleichen?",
+      "aufbau": [
+        "Links der Auslöser: Ansiedlung eines Industriebetriebs.",
+        "Oben: Zulieferer, Fühlungsvorteile, günstigere Produktion.",
+        "Mitte: Arbeitsplätze, mehr Nachfrage, mehr Wohlstand.",
+        "Unten: Steuereinnahmen, öffentliche Investitionen, bessere Infrastruktur. Pfeile führen zurück zum Anfang."
+      ],
+      "ablauf": [
+        "Ein großer Betrieb siedelt sich an, oft mit staatlicher Förderung. Er ist der Wachstumspol.",
+        "Zulieferer folgen, weil kurze Wege und Kontakte Kosten sparen. Die Produktion wird günstiger, der Standort attraktiver.",
+        "Neue Arbeitsplätze ziehen Menschen an. Ihr Einkommen erhöht die Nachfrage, deshalb wachsen auch Läden und Dienstleister.",
+        "Kommunen und Staat nehmen mehr Steuern ein und bauen Straßen und Schulen aus. Das lockt weitere Betriebe an.",
+        "So verstärkt sich das Wachstum selbst. Das Umland profitiert durch Aufträge und Pendlerlöhne (Ausbreitungseffekte).",
+        "Zugleich verliert die Peripherie Fachkräfte, Kapital und Kaufkraft, weil diese zum Pol wandern (Entzugseffekte). Sind sie stärker, wachsen die Unterschiede."
+      ],
+      "kernaussage": "Wachstum verstärkt sich selbst und konzentriert sich. Ob das Umland gewinnt, hängt davon ab, ob Ausbreitungs- oder Entzugseffekte überwiegen.",
+      "annahmen": [
+        "Veränderungen verstärken sich, statt sich auszugleichen. Das ist der Kern der Theorie.",
+        "Der Betrieb ist eng mit der Region verbunden, sonst bleiben Aufträge und Einkommen nicht dort."
+      ],
+      "grenzen": [
+        "Die Abbildung zeigt nur positive Kreisläufe. Entzugseffekte und steigende Bodenpreise am Pol muss man ergänzen.",
+        "Der Kreislauf kann rückwärts laufen: Schließt der Betrieb, sinken Arbeitsplätze, Nachfrage und Steuern.",
+        "Das Modell sagt nicht, wie weit die Ausbreitung reicht und wie lange sie dauert."
+      ],
+      "anwendung": [
+        "Bestimme den Pol und seine Leitbranche.",
+        "Suche Belege für die drei Kreisläufe.",
+        "Stelle Ausbreitungs- und Entzugseffekte für das Umland gegenüber.",
+        "Beurteile, ob die Förderung Unterschiede verringert oder vergrößert."
+      ],
+      "checkliste": [
+        "Auslöser: Ansiedlung eines Betriebs",
+        "Kreislauf oben: Zulieferer und Fühlungsvorteile",
+        "Kreislauf Mitte: Arbeitsplätze und Nachfrage",
+        "Kreislauf unten: Steuern und Infrastruktur",
+        "Pfeile zurück zum Betrieb",
+        "ergänzt: Ausbreitungseffekte ins Umland",
+        "ergänzt: Entzugseffekte aus der Peripherie"
+      ],
+      "bild": "erdkunde/modelle/ek28-m01-polarisation.png",
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 13–14 (Fachwissen ergänzt)"
+    }
+  ]
 }

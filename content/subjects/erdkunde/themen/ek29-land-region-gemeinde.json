@@ -74,7 +74,209 @@
         "Baugesetzbuch"
       ],
       "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 9; § 36a und § 246e BauGB (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek29-land-region-gemeinde-k08",
+      "frage": "Zeichne das Modell „Zentrale Orte nach Christaller“ aus dem Kopf und beschrifte es.",
+      "antwort": "• A-Zentrum in der Mitte eines großen Sechsecks\n• B-Zentren an den Ecken des großen Sechsecks\n• C-Zentren an den Ecken der mittleren Sechsecke\n• Sechsecke in drei Größen\n• Legende: Ober-, Mittel- und Unterzentrum\n• Grenzen der Ergänzungsgebiete beschriftet",
+      "modell": "ek29-land-region-gemeinde-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 12–13 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek29-land-region-gemeinde-k09",
+      "frage": "Erkläre das Modell „Zentrale Orte nach Christaller“ Schritt für Schritt.",
+      "antwort": "1. Ein Betrieb braucht genug Kunden, um zu überleben. Dieses Mindestgebiet heißt untere Reichweite.\n2. Kunden fahren nur bis zu einer bestimmten Entfernung, weil der Weg Zeit und Geld kostet. Das ist die obere Reichweite.\n3. Brot kauft man oft, deshalb reichen wenige Kunden und es gibt viele kleine Zentren. Eine Spezialklinik braucht man selten, deshalb gibt es sie nur in wenigen großen Zentren.\n4. So entsteht eine Rangordnung. Höhere Zentren bieten auch alles an, was die niedrigeren haben, weil ihre Bewohner ebenfalls Alltagsgüter brauchen.\n5. Jedes Zentrum versorgt sein Ergänzungsgebiet. Kreise würden Lücken lassen oder sich überschneiden, deshalb nimmt Christaller Sechsecke.\n6. Die Raumordnung nutzt die Idee: Sie weist zentrale Orte aus und sichert dort Angebote, damit alle sie erreichen.",
+      "modell": "ek29-land-region-gemeinde-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 12–13 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek29-land-region-gemeinde-k10",
+      "frage": "Anwendung: In einem fiktiven Tal liegen die Stadt Aberg (Klinik, Gymnasium, Kaufhaus) und fünf Dörfer mit Bäcker. 12 km entfernt hat Bestadt die gleiche Ausstattung. Das Dorf Cehof liegt hinter einem Bergrücken, die Fahrt nach Aberg dauert 50 Minuten. Bestadt will eine große Fachklinik bauen. Wende das Modell von Christaller an.",
+      "antwort": "1. Aberg und Bestadt sind nach ihrer Ausstattung Mittelzentren, die Dörfer versorgen nur den täglichen Bedarf.\n2. Die Ergänzungsgebiete der beiden Städte überschneiden sich, weil sie nur 12 km auseinander liegen. Beide Kliniken könnten zu wenige Patienten haben, also unter die untere Reichweite rutschen.\n3. Cehof liegt nach Luftlinie im Gebiet von Aberg, ist aber durch den Berg schlecht versorgt. Die Annahme des ebenen Raums ist verletzt.\n4. Die neue Fachklinik braucht einen großen Einzugsbereich und gehört eher in ein Oberzentrum.\n5. Beurteilung: Besser wäre eine Arbeitsteilung der beiden Städte, dazu ein guter Bus oder eine Arztpraxis für Cehof. Das hält die Angebote ausgelastet und erreichbar.",
+      "modell": "ek29-land-region-gemeinde-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 12–13, fiktives Beispiel (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek29-land-region-gemeinde-k11",
+      "frage": "Zeichne das Modell „Entwicklungsachsen“ aus dem Kopf und beschrifte es.",
+      "antwort": "• zentrale Orte als Punkte verschiedener Größe\n• Verbindungslinien als Achsen\n• Schiene und Straße gebündelt\n• Siedlungen an Haltepunkten der Achse\n• Freiräume zwischen den Achsen",
+      "modell": "ek29-land-region-gemeinde-m02",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 12 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek29-land-region-gemeinde-k12",
+      "frage": "Erkläre das Modell „Entwicklungsachsen“ Schritt für Schritt.",
+      "antwort": "1. Zwischen zentralen Orten gibt es viel Verkehr, weil Menschen und Betriebe ihre Angebote nutzen.\n2. Straßen, Schienen und Leitungen werden gebündelt, weil eine gemeinsame Trasse billiger ist und weniger Fläche zerschneidet.\n3. Wohnungen und Gewerbe werden an Haltepunkten der Achse geplant, weil sie dort gut erreichbar sind und Busse und Bahnen ausgelastet werden.\n4. Die Achse zieht weitere Betriebe an, weil gute Erreichbarkeit ein Standortvorteil ist. So können Impulse aus dem Zentrum ins Umland gelangen.\n5. Die Räume zwischen den Achsen bleiben frei, weil sie für Landwirtschaft, Erholung und kühle Luft gebraucht werden.",
+      "modell": "ek29-land-region-gemeinde-m02",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 12 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek29-land-region-gemeinde-k13",
+      "frage": "Zeichne das Modell „Planungs- und Politikzyklus der Klimaanpassung“ aus dem Kopf und beschrifte es.",
+      "antwort": "• 1 Betroffenheit\n• 2 Gefährdung und Vulnerabilität\n• 3 Maßnahmen entwickeln und vergleichen\n• 4 Umsetzung\n• 5 Monitoring\n• Pfeil zurück zu 1 mit neuer Bewertung",
+      "modell": "ek29-land-region-gemeinde-m03",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 16 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek29-land-region-gemeinde-k14",
+      "frage": "Erkläre das Modell „Planungs- und Politikzyklus der Klimaanpassung“ Schritt für Schritt.",
+      "antwort": "1. 1 Betroffenheit: Die Stadt klärt, wie der Klimawandel sie trifft, weil Hitze, Hochwasser und Trockenheit nicht überall gleich stark sind.\n2. 2 Gefährdung: Sie prüft, wer besonders verwundbar ist, z. B. ältere Menschen in heißen Vierteln. So hilft das Geld dort, wo es am nötigsten ist.\n3. 3 Maßnahmen: Sie vergleicht Möglichkeiten wie Bäume, Entsiegelung oder Schatten, weil Kosten und Wirkung verschieden sind.\n4. 4 Umsetzung: Sie klärt Flächen, Zuständigkeit und Geld, denn ohne das bleibt der Plan auf dem Papier.\n5. 5 Monitoring: Sie misst, ob es wirklich kühler oder sicherer wird, weil Annahmen falsch sein können.\n6. Bleibt die Belastung hoch, beginnt der Zyklus neu. Das ist nötig, weil sich auch das Klima weiter verändert.",
+      "modell": "ek29-land-region-gemeinde-m03",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 16 (Fachwissen ergänzt)"
     }
   ],
-  "aufgaben": []
+  "aufgaben": [],
+  "modelle": [
+    {
+      "id": "ek29-land-region-gemeinde-m01",
+      "titel": "Zentrale Orte nach Christaller",
+      "frage": "Wie verteilen sich Städte verschiedener Größe im Raum, damit alle Menschen versorgt werden?",
+      "aufbau": [
+        "Sechsecke in drei Größen, die übereinander liegen.",
+        "A-Zentrum (Oberzentrum) in der Mitte großer grüner Sechsecke.",
+        "B-Zentren (Mittelzentren) an den Ecken der grünen Sechsecke, mit eigenen roten Sechsecken.",
+        "C-Zentren (Unterzentren) an den Ecken der roten Sechsecke, mit kleinen grauen Sechsecken."
+      ],
+      "ablauf": [
+        "Ein Betrieb braucht genug Kunden, um zu überleben. Dieses Mindestgebiet heißt untere Reichweite.",
+        "Kunden fahren nur bis zu einer bestimmten Entfernung, weil der Weg Zeit und Geld kostet. Das ist die obere Reichweite.",
+        "Brot kauft man oft, deshalb reichen wenige Kunden und es gibt viele kleine Zentren. Eine Spezialklinik braucht man selten, deshalb gibt es sie nur in wenigen großen Zentren.",
+        "So entsteht eine Rangordnung. Höhere Zentren bieten auch alles an, was die niedrigeren haben, weil ihre Bewohner ebenfalls Alltagsgüter brauchen.",
+        "Jedes Zentrum versorgt sein Ergänzungsgebiet. Kreise würden Lücken lassen oder sich überschneiden, deshalb nimmt Christaller Sechsecke.",
+        "Die Raumordnung nutzt die Idee: Sie weist zentrale Orte aus und sichert dort Angebote, damit alle sie erreichen."
+      ],
+      "kernaussage": "Je seltener ein Gut gebraucht wird, desto größer sind Einzugsgebiet und Rang des Ortes, der es anbietet.",
+      "annahmen": [
+        "Der Raum ist eben und überall gleich. Nur dann entstehen regelmäßige Sechsecke.",
+        "Bevölkerung und Kaufkraft sind gleichmäßig verteilt, damit jedes Gebiet gleich viel Nachfrage hat.",
+        "Kunden handeln als Homo oeconomicus und wählen immer das nächste Zentrum mit dem Angebot."
+      ],
+      "grenzen": [
+        "Berge, Flüsse und ungleiche Einkommen verzerren das Muster, deshalb findet man es nirgends genau so.",
+        "Auto, Pendeln und Onlinehandel lösen Kunden vom nächsten Ort.",
+        "Manche Orte sind spezialisiert, z. B. ein Kurort mit Klinik. Die feste Rangordnung passt dort nicht."
+      ],
+      "anwendung": [
+        "Ordne die Orte nach ihrer Ausstattung, nicht nur nach ihrer Größe.",
+        "Bestimme ihre Ergänzungsgebiete, z. B. über Fahrzeiten.",
+        "Suche Lücken und Überschneidungen und erkläre sie.",
+        "Beurteile Planungen: Stärken oder schwächen sie das System?"
+      ],
+      "checkliste": [
+        "A-Zentrum in der Mitte eines großen Sechsecks",
+        "B-Zentren an den Ecken des großen Sechsecks",
+        "C-Zentren an den Ecken der mittleren Sechsecke",
+        "Sechsecke in drei Größen",
+        "Legende: Ober-, Mittel- und Unterzentrum",
+        "Grenzen der Ergänzungsgebiete beschriftet"
+      ],
+      "bild": "erdkunde/modelle/ek29-m01-christaller.png",
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 12–13 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek29-land-region-gemeinde-m02",
+      "titel": "Entwicklungsachsen",
+      "frage": "Wie verbindet die Raumplanung zentrale Orte, ohne die ganze Fläche zu bebauen?",
+      "aufbau": [
+        "Punkte: zentrale Orte verschiedener Stufen.",
+        "Linien dazwischen: Achsen aus Schiene, Straße und Kommunikationsnetzen.",
+        "Siedlungen liegen wie Perlen an den Achsen.",
+        "Zwischen den Achsen bleiben Freiräume."
+      ],
+      "ablauf": [
+        "Zwischen zentralen Orten gibt es viel Verkehr, weil Menschen und Betriebe ihre Angebote nutzen.",
+        "Straßen, Schienen und Leitungen werden gebündelt, weil eine gemeinsame Trasse billiger ist und weniger Fläche zerschneidet.",
+        "Wohnungen und Gewerbe werden an Haltepunkten der Achse geplant, weil sie dort gut erreichbar sind und Busse und Bahnen ausgelastet werden.",
+        "Die Achse zieht weitere Betriebe an, weil gute Erreichbarkeit ein Standortvorteil ist. So können Impulse aus dem Zentrum ins Umland gelangen.",
+        "Die Räume zwischen den Achsen bleiben frei, weil sie für Landwirtschaft, Erholung und kühle Luft gebraucht werden."
+      ],
+      "kernaussage": "Achsen bündeln Verkehr und Siedlung und halten dadurch andere Flächen frei.",
+      "annahmen": [
+        "Gute Verkehrsanbindung zieht Entwicklung an, sonst brächte die Achse keinen Vorteil.",
+        "Gemeinden halten sich an die Planung. Bauen sie überall, geht der Freiraum verloren."
+      ],
+      "grenzen": [
+        "Gemeinden abseits der Achsen können zurückfallen, weil Investitionen an ihnen vorbeigehen.",
+        "Eine Achse kann Kaufkraft auch ins große Zentrum abziehen, weil der Weg dorthin kürzer wird.",
+        "Ohne festen Schutz wächst die Bebauung entlang der Achse zu einem Band zusammen."
+      ],
+      "anwendung": [
+        "Suche auf der Karte zentrale Orte und die Verkehrswege zwischen ihnen.",
+        "Prüfe, ob Siedlungen an der Achse liegen und Freiräume bleiben.",
+        "Vergleiche Gemeinden an der Achse mit denen dazwischen.",
+        "Beurteile Vorteile für Verkehr und Fläche und Nachteile für abgelegene Orte."
+      ],
+      "checkliste": [
+        "zentrale Orte als Punkte verschiedener Größe",
+        "Verbindungslinien als Achsen",
+        "Schiene und Straße gebündelt",
+        "Siedlungen an Haltepunkten der Achse",
+        "Freiräume zwischen den Achsen"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 12 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek29-land-region-gemeinde-m03",
+      "titel": "Planungs- und Politikzyklus der Klimaanpassung",
+      "frage": "Wie plant eine Stadt die Anpassung an den Klimawandel, ohne einmal getroffene Entscheidungen zu vergessen?",
+      "aufbau": [
+        "Fünf Kästen in einer Reihe: Betroffenheit, Gefährdung, Maßnahmen, Umsetzung, Monitoring.",
+        "Ein Pfeil führt vom Monitoring zurück zum Anfang."
+      ],
+      "ablauf": [
+        "1 Betroffenheit: Die Stadt klärt, wie der Klimawandel sie trifft, weil Hitze, Hochwasser und Trockenheit nicht überall gleich stark sind.",
+        "2 Gefährdung: Sie prüft, wer besonders verwundbar ist, z. B. ältere Menschen in heißen Vierteln. So hilft das Geld dort, wo es am nötigsten ist.",
+        "3 Maßnahmen: Sie vergleicht Möglichkeiten wie Bäume, Entsiegelung oder Schatten, weil Kosten und Wirkung verschieden sind.",
+        "4 Umsetzung: Sie klärt Flächen, Zuständigkeit und Geld, denn ohne das bleibt der Plan auf dem Papier.",
+        "5 Monitoring: Sie misst, ob es wirklich kühler oder sicherer wird, weil Annahmen falsch sein können.",
+        "Bleibt die Belastung hoch, beginnt der Zyklus neu. Das ist nötig, weil sich auch das Klima weiter verändert."
+      ],
+      "kernaussage": "Klimaanpassung ist keine einmalige Maßnahme, sondern ein Kreislauf aus Planen, Handeln und Überprüfen.",
+      "annahmen": [
+        "Die Wirkung lässt sich messen, sonst wäre das Monitoring sinnlos.",
+        "Politik und Verwaltung sind bereit nachzusteuern, wenn das Ergebnis nicht reicht."
+      ],
+      "grenzen": [
+        "In Wirklichkeit überlappen sich die Schritte, und Wahlen oder Geldmangel unterbrechen sie.",
+        "Konflikte um Flächen fehlen, z. B. zwischen Parkplätzen und Bäumen."
+      ],
+      "anwendung": [
+        "Bestimme das Klimaproblem des Ortes.",
+        "Prüfe, welche Gruppen und Gebiete verwundbar sind.",
+        "Vergleiche passende Maßnahmen und ihre Umsetzung.",
+        "Nenne Messgrößen für das Monitoring und beurteile, ob nachgesteuert werden muss."
+      ],
+      "checkliste": [
+        "1 Betroffenheit",
+        "2 Gefährdung und Vulnerabilität",
+        "3 Maßnahmen entwickeln und vergleichen",
+        "4 Umsetzung",
+        "5 Monitoring",
+        "Pfeil zurück zu 1 mit neuer Bewertung"
+      ],
+      "bild": "erdkunde/modelle/ek29-m03-planungszyklus.png",
+      "quelle": "Erdkunde_Lernzettel_Raumplanung_komplett.pdf, S. 16 (Fachwissen ergänzt)"
+    }
+  ]
 }
