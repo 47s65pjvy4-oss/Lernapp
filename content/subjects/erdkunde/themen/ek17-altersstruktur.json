@@ -84,7 +84,73 @@
         "China"
       ],
       "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 1, 3 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek17-altersstruktur-k09",
+      "frage": "Zeichne das Modell „Grundformen des Altersaufbaus“ aus dem Kopf und beschrifte es.",
+      "antwort": "• Achsen: Alter senkrecht, Männer links, Frauen rechts\n• Pyramide mit breiter Basis und schmaler Spitze\n• Glocke mit fast senkrechten Seiten\n• Urne mit schmaler Basis\n• Altersgrenzen bei 15 und 65 Jahren\n• darunter: wachsend, stabil, schrumpfend",
+      "modell": "ek17-altersstruktur-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 3 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek17-altersstruktur-k10",
+      "frage": "Erkläre das Modell „Grundformen des Altersaufbaus“ Schritt für Schritt.",
+      "antwort": "1. Pyramide: Jeder neue Jahrgang ist größer als der vorige, weil die Geburtenrate hoch ist. Die Spitze ist schmal, weil nur wenige alt werden. Die Bevölkerung wächst stark (Phasen II und III).\n2. Sinkt die Geburtenrate, wird die Basis nicht mehr breiter. Die Jahrgänge werden etwa gleich groß.\n3. Glocke: Geburten und Sterbefälle gleichen sich fast aus, deshalb bleibt die Bevölkerung annähernd stabil (Phase IV).\n4. Bleibt die Geburtenrate lange sehr niedrig, ist jeder neue Jahrgang kleiner als der vorige. Die Basis wird schmal.\n5. Urne: Gleichzeitig werden die Menschen älter, deshalb sind die oberen Gruppen breit. Die Bevölkerung altert und schrumpft ohne Zuwanderung (Phase V).",
+      "modell": "ek17-altersstruktur-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 3 (Fachwissen ergänzt)"
     }
   ],
-  "aufgaben": []
+  "aufgaben": [],
+  "modelle": [
+    {
+      "id": "ek17-altersstruktur-m01",
+      "titel": "Grundformen des Altersaufbaus",
+      "frage": "Was verrät die Form eines Altersdiagramms über Geburten, Sterblichkeit und Zukunft eines Landes?",
+      "aufbau": [
+        "Senkrechte Achse: Alter. Waagerecht: Zahl oder Anteil, links Männer, rechts Frauen.",
+        "Pyramide: breite Basis, schmale Spitze.",
+        "Glocke: junge und mittlere Gruppen ähnlich breit.",
+        "Urne: schmale Basis, breite mittlere und ältere Gruppen.",
+        "Linien bei 15 und 65 Jahren grenzen die Erwerbsfähigen ab."
+      ],
+      "ablauf": [
+        "Pyramide: Jeder neue Jahrgang ist größer als der vorige, weil die Geburtenrate hoch ist. Die Spitze ist schmal, weil nur wenige alt werden. Die Bevölkerung wächst stark (Phasen II und III).",
+        "Sinkt die Geburtenrate, wird die Basis nicht mehr breiter. Die Jahrgänge werden etwa gleich groß.",
+        "Glocke: Geburten und Sterbefälle gleichen sich fast aus, deshalb bleibt die Bevölkerung annähernd stabil (Phase IV).",
+        "Bleibt die Geburtenrate lange sehr niedrig, ist jeder neue Jahrgang kleiner als der vorige. Die Basis wird schmal.",
+        "Urne: Gleichzeitig werden die Menschen älter, deshalb sind die oberen Gruppen breit. Die Bevölkerung altert und schrumpft ohne Zuwanderung (Phase V)."
+      ],
+      "kernaussage": "Die Basis zeigt die Geburten, die Spitze die Lebenserwartung. Zusammen verraten sie, ob eine Bevölkerung wächst, stabil bleibt oder schrumpft.",
+      "annahmen": [
+        "Die Form entsteht vor allem durch Geburten und Sterbefälle. Nur dann passt sie zu einer Phase des Übergangs.",
+        "Veränderungen laufen langsam und gleichmäßig ab, sonst entstünden Einschnitte statt glatter Formen."
+      ],
+      "grenzen": [
+        "Wirkliche Diagramme sind oft Mischformen, weil Kriege, Babyboom oder Zuwanderung einzelne Jahrgänge verändern.",
+        "Anteile in Prozent zeigen nicht, wie viele Menschen es insgesamt sind.",
+        "Die Form zeigt nur, was ist. Warum die Geburten sinken, muss man mit anderem Material erklären."
+      ],
+      "anwendung": [
+        "Beschreibe Raum, Jahr, Einheit und Grundform.",
+        "Vergleiche Basis, Mitte und Spitze sowie Männer und Frauen.",
+        "Erkläre Einschnitte und Ausbuchtungen, z. B. durch Krieg, Babyboom oder Zuwanderung.",
+        "Ordne eine Phase zu und leite Folgen für Schulen, Arbeitsmarkt und Renten ab."
+      ],
+      "checkliste": [
+        "Achsen: Alter senkrecht, Männer links, Frauen rechts",
+        "Pyramide mit breiter Basis und schmaler Spitze",
+        "Glocke mit fast senkrechten Seiten",
+        "Urne mit schmaler Basis",
+        "Altersgrenzen bei 15 und 65 Jahren",
+        "darunter: wachsend, stabil, schrumpfend"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 3 (Fachwissen ergänzt)"
+    }
+  ]
 }

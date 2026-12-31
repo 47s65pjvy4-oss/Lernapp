@@ -104,7 +104,143 @@
         "Typischer Fehler"
       ],
       "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 1 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek16-demographischer-uebergang-k11",
+      "frage": "Zeichne das Modell „Demographischer Übergang“ aus dem Kopf und beschrifte es.",
+      "antwort": "• Achsen: Zeit und Rate in Promille\n• Phasen I bis V\n• Sterberate sinkt zuerst\n• Geburtenrate sinkt später\n• größte Lücke zwischen den Kurven am Übergang von II zu III\n• Wachstumsrate mit Gipfel\n• offenes Ende in Phase V",
+      "modell": "ek16-demographischer-uebergang-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 2 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek16-demographischer-uebergang-k12",
+      "frage": "Erkläre das Modell „Demographischer Übergang“ Schritt für Schritt.",
+      "antwort": "1. Phase I (prätransformativ): Beide Raten sind hoch. Hunger und Seuchen töten viele, deshalb bekommen Familien viele Kinder. Das Wachstum ist gering.\n2. Phase II (frühtransformativ): Die Sterberate sinkt, weil Ernährung, Trinkwasser und Medizin besser werden. Die Geburtenrate bleibt hoch, weil sich Familienbilder langsamer ändern. Die Lücke öffnet sich.\n3. Phase III (hochtransformativ): Das Wachstum erreicht sein Maximum. Danach sinkt auch die Geburtenrate deutlich, weil mehr Kinder überleben, Frauen länger zur Schule gehen und Verhütung verfügbar ist.\n4. Phase IV (spättransformativ): Beide Raten sind niedrig. Sozialstaat und hohe Kosten für Kinder machen kleine Familien normal, das Wachstum ist gering.\n5. Phase V (posttransformativ): Die Geburtenrate ist sehr niedrig. Weil es viele Alte gibt, kann die Sterberate leicht steigen. Ohne Zuwanderung schrumpft die Bevölkerung.",
+      "modell": "ek16-demographischer-uebergang-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 2 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek16-demographischer-uebergang-k13",
+      "frage": "Anwendung: In einem fiktiven Land lag die Geburtenrate 1970 bei 46 ‰ und die Sterberate bei 21 ‰. 2020 sind es 19 ‰ und 6 ‰. Beschreibe den Weg des Landes im Modell des demographischen Übergangs und begründe ihn.",
+      "antwort": "1. 1970 beträgt das natürliche Wachstum 25 ‰, also 2,5 %. Die Geburtenrate ist noch hoch, die Sterberate sinkt schon: Phase II.\n2. 2020 beträgt es 13 ‰, also 1,3 %. Die Geburtenrate ist stark gesunken: späte Phase III.\n3. Die Sterberate sank durch Medizin, sauberes Wasser und bessere Ernährung. Danach sank die Geburtenrate, weil mehr Kinder überleben und Frauen besser gebildet sind.\n4. Die Sterberate von 6 ‰ ist auch deshalb so niedrig, weil die Bevölkerung noch jung ist.\n5. Beurteilung: Der Verlauf passt zum Modell, dauerte aber nur 50 Jahre statt mehrerer Generationen wie in Europa. Ob das Land insgesamt so wuchs, hängt auch von der Migration ab.",
+      "modell": "ek16-demographischer-uebergang-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 2, fiktives Beispiel (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek16-demographischer-uebergang-k14",
+      "frage": "Zeichne das Modell „Demographisches Vergleichsdiagramm“ aus dem Kopf und beschrifte es.",
+      "antwort": "• senkrechte Achse: Geburtenrate in Promille\n• waagerechte Achse: Sterberate, nach links zunehmend\n• Diagonalen mit gleicher Wachstumsrate\n• Punkte mit Jahreszahlen\n• Verbindungslinie je Land\n• Beispiel: Kenia mit hoher, Frankreich mit niedriger Geburtenrate",
+      "modell": "ek16-demographischer-uebergang-m02",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 2 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek16-demographischer-uebergang-k15",
+      "frage": "Erkläre das Modell „Demographisches Vergleichsdiagramm“ Schritt für Schritt.",
+      "antwort": "1. Man trägt für ein Jahr Geburten- und Sterberate als einen Punkt ein, weil so beide Werte zugleich sichtbar sind.\n2. Die Diagonale durch den Punkt zeigt die Wachstumsrate, denn auf ihr ist die Differenz der beiden Raten überall gleich.\n3. Die Punkte mehrerer Jahre werden verbunden. So sieht man den Weg des Landes.\n4. Sinkt nur die Sterberate, wandert die Linie waagerecht nach rechts. Das Wachstum steigt, das entspricht Phase II.\n5. Sinkt danach die Geburtenrate, läuft die Linie nach unten. Das Wachstum nimmt wieder ab, das entspricht den Phasen III und IV.\n6. Liegen zwei Länder an verschiedenen Stellen, sind sie im Übergang verschieden weit.",
+      "modell": "ek16-demographischer-uebergang-m02",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 2 (Fachwissen ergänzt)"
     }
   ],
-  "aufgaben": []
+  "aufgaben": [],
+  "modelle": [
+    {
+      "id": "ek16-demographischer-uebergang-m01",
+      "titel": "Demographischer Übergang",
+      "frage": "Wie verändern sich Geburten, Sterbefälle und Wachstum, wenn sich ein Land industrialisiert?",
+      "aufbau": [
+        "Waagerechte Achse: Zeit mit fünf Phasen. Senkrechte Achse: Raten in Promille (je 1000 Einwohner und Jahr).",
+        "Zwei Kurven: Geburtenrate und Sterberate. Beide beginnen hoch und enden niedrig.",
+        "Der Abstand zwischen den Kurven ist die natürliche Wachstumsrate. Sie bildet eine eigene Kurve mit einem Gipfel.",
+        "Die Zukunft in Phase V ist offen."
+      ],
+      "ablauf": [
+        "Phase I (prätransformativ): Beide Raten sind hoch. Hunger und Seuchen töten viele, deshalb bekommen Familien viele Kinder. Das Wachstum ist gering.",
+        "Phase II (frühtransformativ): Die Sterberate sinkt, weil Ernährung, Trinkwasser und Medizin besser werden. Die Geburtenrate bleibt hoch, weil sich Familienbilder langsamer ändern. Die Lücke öffnet sich.",
+        "Phase III (hochtransformativ): Das Wachstum erreicht sein Maximum. Danach sinkt auch die Geburtenrate deutlich, weil mehr Kinder überleben, Frauen länger zur Schule gehen und Verhütung verfügbar ist.",
+        "Phase IV (spättransformativ): Beide Raten sind niedrig. Sozialstaat und hohe Kosten für Kinder machen kleine Familien normal, das Wachstum ist gering.",
+        "Phase V (posttransformativ): Die Geburtenrate ist sehr niedrig. Weil es viele Alte gibt, kann die Sterberate leicht steigen. Ohne Zuwanderung schrumpft die Bevölkerung."
+      ],
+      "kernaussage": "Erst sinkt die Sterberate, später die Geburtenrate. Die Lücke dazwischen bestimmt das natürliche Wachstum.",
+      "annahmen": [
+        "Entwicklung und Industrialisierung senken beide Raten. Darauf beruht die ganze Abfolge.",
+        "Alle Länder folgen dem Weg Europas, denn aus dessen Geschichte stammt das Modell.",
+        "Migration bleibt außen vor, deshalb zählt nur das natürliche Wachstum."
+      ],
+      "grenzen": [
+        "Dauer und Abfolge sind nicht festgelegt. In vielen Entwicklungsländern sank die Sterberate nach 1950 viel schneller, das Wachstum war deshalb größer.",
+        "Zuwanderung, Kriege, Krankheiten und Politik fehlen, obwohl sie die Raten stark verändern.",
+        "Zur Entstehung: Thompson beschrieb die Idee 1929, Notestein formulierte das Modell erst 1945 (Angabe im Lernzettel korrigiert)."
+      ],
+      "anwendung": [
+        "Lies Geburten- und Sterberate mit Einheit ab und berechne die Differenz.",
+        "Ordne die Phase nach Höhe, Verlauf und Abstand der Raten zu.",
+        "Erkläre die Raten mit Medizin, Bildung, Rolle der Frauen und sozialer Absicherung.",
+        "Nenne Abweichungen, z. B. durch Migration oder Krisen."
+      ],
+      "checkliste": [
+        "Achsen: Zeit und Rate in Promille",
+        "Phasen I bis V",
+        "Sterberate sinkt zuerst",
+        "Geburtenrate sinkt später",
+        "größte Lücke zwischen den Kurven am Übergang von II zu III",
+        "Wachstumsrate mit Gipfel",
+        "offenes Ende in Phase V"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 2 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek16-demographischer-uebergang-m02",
+      "titel": "Demographisches Vergleichsdiagramm",
+      "frage": "Wie kann man den demographischen Übergang mehrerer Länder auf einen Blick vergleichen?",
+      "aufbau": [
+        "Senkrechte Achse: Geburtenrate. Waagerechte Achse: Sterberate, sie nimmt nach links zu.",
+        "Diagonalen zeigen gleiche natürliche Wachstumsraten.",
+        "Jedes Land bekommt je Jahr einen Punkt. Die Punkte eines Landes werden zu einer Linie verbunden."
+      ],
+      "ablauf": [
+        "Man trägt für ein Jahr Geburten- und Sterberate als einen Punkt ein, weil so beide Werte zugleich sichtbar sind.",
+        "Die Diagonale durch den Punkt zeigt die Wachstumsrate, denn auf ihr ist die Differenz der beiden Raten überall gleich.",
+        "Die Punkte mehrerer Jahre werden verbunden. So sieht man den Weg des Landes.",
+        "Sinkt nur die Sterberate, wandert die Linie waagerecht nach rechts. Das Wachstum steigt, das entspricht Phase II.",
+        "Sinkt danach die Geburtenrate, läuft die Linie nach unten. Das Wachstum nimmt wieder ab, das entspricht den Phasen III und IV.",
+        "Liegen zwei Länder an verschiedenen Stellen, sind sie im Übergang verschieden weit."
+      ],
+      "kernaussage": "Die Lage zeigt die Phase, die Diagonale das Wachstum und die Linie den Weg eines Landes durch den Übergang.",
+      "annahmen": [],
+      "grenzen": [
+        "Es gibt keine Zeitachse. Wie schnell sich ein Land verändert, sieht man nur an den Jahreszahlen der Punkte.",
+        "Migration fehlt, deshalb kann ein Land trotz geringer Wachstumsrate wachsen."
+      ],
+      "anwendung": [
+        "Trage Geburten- und Sterberate des Landes als Punkt ein.",
+        "Lies an der Diagonale die Wachstumsrate ab.",
+        "Verbinde mehrere Jahre und beschreibe die Richtung.",
+        "Vergleiche mit einem zweiten Land und ordne beiden eine Phase zu."
+      ],
+      "checkliste": [
+        "senkrechte Achse: Geburtenrate in Promille",
+        "waagerechte Achse: Sterberate, nach links zunehmend",
+        "Diagonalen mit gleicher Wachstumsrate",
+        "Punkte mit Jahreszahlen",
+        "Verbindungslinie je Land",
+        "Beispiel: Kenia mit hoher, Frankreich mit niedriger Geburtenrate"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 2 (Fachwissen ergänzt)"
+    }
+  ]
 }

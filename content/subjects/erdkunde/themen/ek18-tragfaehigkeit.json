@@ -84,7 +84,258 @@
         "Global und regional"
       ],
       "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 5 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek18-tragfaehigkeit-k09",
+      "frage": "Zeichne das Modell „Bevölkerung und Nahrung nach Malthus“ aus dem Kopf und beschrifte es.",
+      "antwort": "• Achsen: Zeit und Menge\n• Nahrung als gerade, linear steigende Linie\n• Bevölkerung als exponentielle, immer steilere Kurve\n• Schnittpunkt als Grenze\n• Bereich danach: Hunger, Krankheiten, Kriege",
+      "modell": "ek18-tragfaehigkeit-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 4 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek18-tragfaehigkeit-k10",
+      "frage": "Erkläre das Modell „Bevölkerung und Nahrung nach Malthus“ Schritt für Schritt.",
+      "antwort": "1. Die Bevölkerung wächst exponentiell, weil mehr Menschen auch mehr Kinder bekommen (z. B. 1, 2, 4, 8).\n2. Die Nahrung wächst nur linear (1, 2, 3, 4), weil Boden knapp ist und neues Ackerland immer schlechter wird.\n3. Anfangs gibt es genug Nahrung, denn die Bevölkerung ist noch klein.\n4. Am Schnittpunkt braucht die Bevölkerung alles, was erzeugt wird.\n5. Danach fehlt Nahrung. Hunger, Krankheiten und Kriege senken laut Malthus die Bevölkerung wieder, weil nicht alle versorgt werden können.",
+      "modell": "ek18-tragfaehigkeit-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 4 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek18-tragfaehigkeit-k11",
+      "frage": "Zeichne das Modell „Grenzen des Wachstums (Meadows)“ aus dem Kopf und beschrifte es.",
+      "antwort": "• Zeitachse 1900 bis 2100\n• Rohstoffe: fallende Kurve\n• Industrie und Nahrung: Anstieg, Gipfel, Rückgang\n• Umweltverschmutzung: später Gipfel\n• Bevölkerung: Gipfel nach Industrie und Nahrung\n• zweites Szenario: Stabilisierung durch Umsteuern",
+      "modell": "ek18-tragfaehigkeit-m02",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 4 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek18-tragfaehigkeit-k12",
+      "frage": "Erkläre das Modell „Grenzen des Wachstums (Meadows)“ Schritt für Schritt.",
+      "antwort": "1. Bevölkerung und Industrie wachsen gemeinsam, weil mehr Industrie mehr Menschen versorgt und mehr Menschen mehr verbrauchen.\n2. Rohstoffe werden knapper und teurer, weil die besten Lager zuerst abgebaut werden. Es fließt mehr Kapital in ihre Förderung.\n3. Für Fabriken und Landwirtschaft bleibt weniger Kapital, deshalb sinken Industrie- und Nahrungsproduktion.\n4. Die Folgen kommen verzögert, weil Umweltschäden und Bevölkerung langsam reagieren. Das System schießt über die Grenze hinaus (Überschwingen).\n5. Danach sinkt auch die Bevölkerung, weil Nahrung und Versorgung fehlen.\n6. Doppelte Rohstoffe verschieben die Krise nur, weil dann die Umweltverschmutzung zur Grenze wird. Erst Effizienz, Umweltschutz und höhere Erträge zusammen führen zur Stabilisierung.",
+      "modell": "ek18-tragfaehigkeit-m02",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 4 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek18-tragfaehigkeit-k13",
+      "frage": "Zeichne das Modell „Earth for All“ aus dem Kopf und beschrifte es.",
+      "antwort": "• zwei Szenarien nebeneinander\n• „Too Little Too Late“: Erwärmung und Spannungen steigen\n• „Giant Leap“: Wohlbefinden steigt\n• Bevölkerung erreicht im „Giant Leap“ früher den Höchststand\n• Kehrtwenden: Armut, Ungleichheit, Frauen\n• Kehrtwenden: Ernährung, Energie",
+      "modell": "ek18-tragfaehigkeit-m03",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 4 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek18-tragfaehigkeit-k14",
+      "frage": "Erkläre das Modell „Earth for All“ Schritt für Schritt.",
+      "antwort": "1. „Too Little Too Late“: Die Welt handelt wie bisher, also zu wenig und zu spät. Die Erwärmung geht weiter, weil fossile Energie lange genutzt wird.\n2. Die Ungleichheit wächst, deshalb nehmen soziale Spannungen zu. Das Vertrauen sinkt, und gemeinsames Handeln wird noch schwerer.\n3. „Giant Leap“: Fünf Kehrtwenden beginnen gleichzeitig, weil sie sich gegenseitig verstärken.\n4. Weniger Armut und mehr Rechte für Frauen senken die Kinderzahl, weil Bildung und Absicherung steigen. Die Bevölkerung erreicht früher ihren Höchststand.\n5. Nachhaltige Ernährung und saubere Energie senken die Belastung der Umwelt, weil weniger Fläche und fossile Brennstoffe nötig sind.\n6. Weniger Ungleichheit schafft Zustimmung für den Umbau. Das Wohlbefinden steigt, Erwärmung und Spannungen bleiben begrenzt.",
+      "modell": "ek18-tragfaehigkeit-m03",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 4 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek18-tragfaehigkeit-k15",
+      "frage": "Zeichne das Modell „Planetare Grenzen“ aus dem Kopf und beschrifte es.",
+      "antwort": "• Kreis mit neun Sektoren\n• grüner Innenkreis als sicherer Bereich\n• Rand des Innenkreises als Grenze\n• gelb und rot für steigendes und hohes Risiko\n• sieben überschritten, darunter Klima, Biosphäre, Süßwasser\n• nicht überschritten: Ozon und Aerosole",
+      "modell": "ek18-tragfaehigkeit-m04",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 4 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek18-tragfaehigkeit-k16",
+      "frage": "Erkläre das Modell „Planetare Grenzen“ Schritt für Schritt.",
+      "antwort": "1. Für jeden der neun Prozesse wählt man eine Messgröße, z. B. CO₂ in der Luft, damit sich die Belastung vergleichen lässt.\n2. Die Grenze wird mit Abstand zu gefährlichen Schwellen festgelegt, weil deren genaue Lage unsicher ist. Sie ist also ein Vorsorgewert.\n3. Die heutige Belastung wird als Sektor eingetragen. Bleibt er im grünen Bereich, ist das Risiko gering.\n4. Ragt er darüber hinaus, steigt das Risiko, dass sich das Erdsystem stark verändert.\n5. Die Prozesse beeinflussen sich gegenseitig: Abholzung schadet auch dem Klima und dem Wasserhaushalt. Deshalb genügt es nicht, nur eine Grenze einzuhalten.\n6. Stand 2026: Sieben von neun Grenzen gelten als überschritten. Nur Ozon und Aerosole liegen weltweit im sicheren Bereich.",
+      "modell": "ek18-tragfaehigkeit-m04",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 4 (Fachwissen ergänzt)"
     }
   ],
-  "aufgaben": []
+  "aufgaben": [],
+  "modelle": [
+    {
+      "id": "ek18-tragfaehigkeit-m01",
+      "titel": "Bevölkerung und Nahrung nach Malthus",
+      "frage": "Kann die Nahrung mit dem Wachstum der Bevölkerung mithalten?",
+      "aufbau": [
+        "Waagerechte Achse: Zeit. Senkrechte Achse: Menge.",
+        "Gerade Linie: Nahrung, sie wächst linear.",
+        "Immer steilere Kurve: Bevölkerung, sie wächst exponentiell.",
+        "Schnittpunkt der Linien: Grenze der Tragfähigkeit."
+      ],
+      "ablauf": [
+        "Die Bevölkerung wächst exponentiell, weil mehr Menschen auch mehr Kinder bekommen (z. B. 1, 2, 4, 8).",
+        "Die Nahrung wächst nur linear (1, 2, 3, 4), weil Boden knapp ist und neues Ackerland immer schlechter wird.",
+        "Anfangs gibt es genug Nahrung, denn die Bevölkerung ist noch klein.",
+        "Am Schnittpunkt braucht die Bevölkerung alles, was erzeugt wird.",
+        "Danach fehlt Nahrung. Hunger, Krankheiten und Kriege senken laut Malthus die Bevölkerung wieder, weil nicht alle versorgt werden können."
+      ],
+      "kernaussage": "Nach Malthus wächst die Bevölkerung schneller als die Nahrung, deshalb führt ungebremstes Wachstum zu Hunger und Krisen.",
+      "annahmen": [
+        "Die Technik verbessert die Erträge kaum, sonst könnte die Nahrung schneller wachsen.",
+        "Mehr Nahrung führt zu mehr Kindern. Dass Wohlstand die Kinderzahl senken kann, war 1798 noch nicht bekannt."
+      ],
+      "grenzen": [
+        "Dünger, Maschinen und neue Sorten steigerten die Erträge stark. Weltweit wuchs die Nahrung deshalb meist schneller als die Bevölkerung.",
+        "Hunger entsteht heute oft durch Armut, Krieg und Verteilung, nicht weil es weltweit zu wenig gibt."
+      ],
+      "anwendung": [
+        "Vergleiche das Wachstum von Bevölkerung und Nahrungserzeugung im Raum.",
+        "Prüfe, ob die Grenze erreicht ist, z. B. durch Importe oder Hunger.",
+        "Suche Gegenkräfte wie Technik, Handel und sinkende Geburtenraten.",
+        "Beurteile, ob Malthus die Lage erklärt oder ob Verteilung wichtiger ist."
+      ],
+      "checkliste": [
+        "Achsen: Zeit und Menge",
+        "Nahrung als gerade, linear steigende Linie",
+        "Bevölkerung als exponentielle, immer steilere Kurve",
+        "Schnittpunkt als Grenze",
+        "Bereich danach: Hunger, Krankheiten, Kriege"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 4 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek18-tragfaehigkeit-m02",
+      "titel": "Grenzen des Wachstums (Meadows)",
+      "frage": "Was geschieht, wenn Bevölkerung und Wirtschaft auf einem begrenzten Planeten immer weiter wachsen?",
+      "aufbau": [
+        "Waagerechte Achse: Zeit von 1900 bis 2100. Senkrecht: Höhe der einzelnen Größen.",
+        "Fünf Größen: Bevölkerung, Rohstoffe, Industrie, Nahrung und Umweltverschmutzung.",
+        "Mehrere Szenarien: weiter wie bisher, doppelte Rohstoffe, Umweltschutz und Effizienz."
+      ],
+      "ablauf": [
+        "Bevölkerung und Industrie wachsen gemeinsam, weil mehr Industrie mehr Menschen versorgt und mehr Menschen mehr verbrauchen.",
+        "Rohstoffe werden knapper und teurer, weil die besten Lager zuerst abgebaut werden. Es fließt mehr Kapital in ihre Förderung.",
+        "Für Fabriken und Landwirtschaft bleibt weniger Kapital, deshalb sinken Industrie- und Nahrungsproduktion.",
+        "Die Folgen kommen verzögert, weil Umweltschäden und Bevölkerung langsam reagieren. Das System schießt über die Grenze hinaus (Überschwingen).",
+        "Danach sinkt auch die Bevölkerung, weil Nahrung und Versorgung fehlen.",
+        "Doppelte Rohstoffe verschieben die Krise nur, weil dann die Umweltverschmutzung zur Grenze wird. Erst Effizienz, Umweltschutz und höhere Erträge zusammen führen zur Stabilisierung."
+      ],
+      "kernaussage": "Nicht ein einzelner Mangel, sondern das Zusammenwirken aller Größen begrenzt das Wachstum. Umsteuern ist möglich.",
+      "annahmen": [
+        "Rohstoffe und Belastbarkeit der Umwelt sind begrenzt, sonst gäbe es kein Überschwingen.",
+        "Die Welt wird als ein einziges System gerechnet. Nur so ließ sich 1972 alles in einem Modell simulieren."
+      ],
+      "grenzen": [
+        "Die Szenarien sind keine Vorhersagen, weil sie von den eingesetzten Annahmen abhängen.",
+        "Unterschiede zwischen armen und reichen Ländern verschwinden im Durchschnitt."
+      ],
+      "anwendung": [
+        "Bestimme im Material die fünf Größen und ihre Entwicklung.",
+        "Suche Rückkopplungen zwischen ihnen.",
+        "Prüfe, welche Grenze zuerst erreicht wird.",
+        "Beurteile, ob eine einzelne Maßnahme genügt oder ein Bündel nötig ist."
+      ],
+      "checkliste": [
+        "Zeitachse 1900 bis 2100",
+        "Rohstoffe: fallende Kurve",
+        "Industrie und Nahrung: Anstieg, Gipfel, Rückgang",
+        "Umweltverschmutzung: später Gipfel",
+        "Bevölkerung: Gipfel nach Industrie und Nahrung",
+        "zweites Szenario: Stabilisierung durch Umsteuern"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 4 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek18-tragfaehigkeit-m03",
+      "titel": "Earth for All",
+      "frage": "Wie kann es allen Menschen gut gehen, ohne die Erde zu überlasten?",
+      "aufbau": [
+        "Zwei Szenarien im Vergleich: „Too Little Too Late“ und „Giant Leap“.",
+        "Kurven bis 2100: Bevölkerung, Wohlbefinden, soziale Spannungen und Erwärmung.",
+        "Fünf Kehrtwenden als Hebel: Armut, Ungleichheit, Frauen, Ernährung, Energie."
+      ],
+      "ablauf": [
+        "„Too Little Too Late“: Die Welt handelt wie bisher, also zu wenig und zu spät. Die Erwärmung geht weiter, weil fossile Energie lange genutzt wird.",
+        "Die Ungleichheit wächst, deshalb nehmen soziale Spannungen zu. Das Vertrauen sinkt, und gemeinsames Handeln wird noch schwerer.",
+        "„Giant Leap“: Fünf Kehrtwenden beginnen gleichzeitig, weil sie sich gegenseitig verstärken.",
+        "Weniger Armut und mehr Rechte für Frauen senken die Kinderzahl, weil Bildung und Absicherung steigen. Die Bevölkerung erreicht früher ihren Höchststand.",
+        "Nachhaltige Ernährung und saubere Energie senken die Belastung der Umwelt, weil weniger Fläche und fossile Brennstoffe nötig sind.",
+        "Weniger Ungleichheit schafft Zustimmung für den Umbau. Das Wohlbefinden steigt, Erwärmung und Spannungen bleiben begrenzt."
+      ],
+      "kernaussage": "Umweltschutz und soziale Gerechtigkeit gehören zusammen: Ohne weniger Ungleichheit gelingt der Umbau nicht.",
+      "annahmen": [
+        "Politik und Gesellschaft können schnell umsteuern. Ohne diese Annahme gäbe es den „Giant Leap“ nicht.",
+        "Soziale Spannungen bremsen den Klimaschutz. Deshalb gehört Ungleichheit überhaupt ins Modell."
+      ],
+      "grenzen": [
+        "Ob die Kehrtwenden politisch durchsetzbar sind, bleibt offen, weil Reiche mehr abgeben müssten.",
+        "Größen wie Wohlbefinden sind schwer zu messen, deshalb hängt das Ergebnis stark von Annahmen ab."
+      ],
+      "anwendung": [
+        "Ordne Maßnahmen im Material den fünf Kehrtwenden zu.",
+        "Prüfe, welche Kehrtwende fehlt.",
+        "Erkläre, wie sich die Maßnahmen gegenseitig verstärken.",
+        "Beurteile, ob der Raum eher „Too Little Too Late“ oder „Giant Leap“ folgt."
+      ],
+      "checkliste": [
+        "zwei Szenarien nebeneinander",
+        "„Too Little Too Late“: Erwärmung und Spannungen steigen",
+        "„Giant Leap“: Wohlbefinden steigt",
+        "Bevölkerung erreicht im „Giant Leap“ früher den Höchststand",
+        "Kehrtwenden: Armut, Ungleichheit, Frauen",
+        "Kehrtwenden: Ernährung, Energie"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 4 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek18-tragfaehigkeit-m04",
+      "titel": "Planetare Grenzen",
+      "frage": "Wie stark darf der Mensch die Erde belasten, ohne dass das Risiko zu groß wird?",
+      "aufbau": [
+        "Kreis mit neun Sektoren, einer je Erdsystemprozess.",
+        "Grüner Innenkreis: sicherer Handlungsraum. Sein Rand ist die planetare Grenze.",
+        "Weiter außen gelb (steigendes Risiko) und rot (hohes Risiko). Je länger der Sektor, desto größer die Belastung.",
+        "Die neun: Klima, Biosphärenintegrität, Landnutzung, Süßwasser, Stickstoff und Phosphor, neue Substanzen, Ozeanversauerung, Ozon, Aerosole."
+      ],
+      "ablauf": [
+        "Für jeden der neun Prozesse wählt man eine Messgröße, z. B. CO₂ in der Luft, damit sich die Belastung vergleichen lässt.",
+        "Die Grenze wird mit Abstand zu gefährlichen Schwellen festgelegt, weil deren genaue Lage unsicher ist. Sie ist also ein Vorsorgewert.",
+        "Die heutige Belastung wird als Sektor eingetragen. Bleibt er im grünen Bereich, ist das Risiko gering.",
+        "Ragt er darüber hinaus, steigt das Risiko, dass sich das Erdsystem stark verändert.",
+        "Die Prozesse beeinflussen sich gegenseitig: Abholzung schadet auch dem Klima und dem Wasserhaushalt. Deshalb genügt es nicht, nur eine Grenze einzuhalten.",
+        "Stand 2026: Sieben von neun Grenzen gelten als überschritten. Nur Ozon und Aerosole liegen weltweit im sicheren Bereich."
+      ],
+      "kernaussage": "Die planetaren Grenzen beschreiben einen sicheren Handlungsraum. Entscheidend ist nicht die Kopfzahl, sondern wie stark Menschen eingreifen.",
+      "annahmen": [
+        "Das Erdsystem bleibt stabil, solange die Grenzen eingehalten werden. Vorbild ist das stabile Klima der letzten rund 10 000 Jahre.",
+        "Jeder Prozess lässt sich mit einer oder zwei Messgrößen beschreiben, sonst könnte man keine Grenze ziehen."
+      ],
+      "grenzen": [
+        "Die Grenzwerte sind unsicher. Überschritten heißt höheres Risiko, nicht dass ein Kipppunkt erreicht ist.",
+        "Weltwerte verdecken regionale Unterschiede. Aerosole belasten manche Regionen stark, obwohl die Grenze weltweit eingehalten wird.",
+        "Das Modell sagt nicht, wer die Belastung verursacht und wer verzichten soll."
+      ],
+      "anwendung": [
+        "Ordne die Umweltprobleme des Raums den neun Prozessen zu.",
+        "Prüfe, welche Grenzen dadurch belastet werden.",
+        "Erkläre Wechselwirkungen zwischen den Prozessen.",
+        "Beurteile Maßnahmen danach, wie viele Grenzen sie entlasten."
+      ],
+      "checkliste": [
+        "Kreis mit neun Sektoren",
+        "grüner Innenkreis als sicherer Bereich",
+        "Rand des Innenkreises als Grenze",
+        "gelb und rot für steigendes und hohes Risiko",
+        "sieben überschritten, darunter Klima, Biosphäre, Süßwasser",
+        "nicht überschritten: Ozon und Aerosole"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 4 (Fachwissen ergänzt)"
+    }
+  ]
 }
