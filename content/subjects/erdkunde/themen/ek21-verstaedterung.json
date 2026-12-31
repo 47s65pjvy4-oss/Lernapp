@@ -73,7 +73,71 @@
         "Typischer Fehler"
       ],
       "quelle": "Stadt_und_Land_komplett.pdf, S. 4; UN World Urbanization Prospects 2018 und 2025 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek21-verstaedterung-k08",
+      "frage": "Zeichne das Modell „Verstädterung im Globalen Süden“ aus dem Kopf und beschrifte es.",
+      "antwort": "• Pull-Faktoren der Stadt\n• Push-Faktoren des Landes\n• Pfeile zur Mitte: Landflucht\n• natürliche Bevölkerungszunahme\n• Folge: starkes Wachstum der Stadt\n• Folgen unten: informelle Arbeit, Wohnungsnot, überlastete Versorgung",
+      "modell": "ek21-verstaedterung-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 3 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek21-verstaedterung-k09",
+      "frage": "Erkläre das Modell „Verstädterung im Globalen Süden“ Schritt für Schritt.",
+      "antwort": "1. Auf dem Land fehlen Einkommen, weil Großgrundbesitz und Maschinen Arbeitsplätze kosten. Armut, Konflikte und Naturgefahren verstärken den Druck.\n2. Die Stadt lockt mit Arbeit, Schulen und Krankenhäusern, weil der Staat oft vor allem dort investiert. Es kommt zur Landflucht.\n3. Zugleich wächst die Stadt aus sich selbst: Die Sterberate sank schneller als die Geburtenrate, und viele Zugezogene sind jung und bekommen Kinder.\n4. Beides zusammen lässt die Bevölkerung schneller wachsen als Arbeitsplätze, Wohnungen und Leitungen.\n5. Weil reguläre Jobs und bezahlbare Wohnungen fehlen, entstehen informelle Arbeit und informelle Siedlungen.",
+      "modell": "ek21-verstaedterung-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 3 (Fachwissen ergänzt)"
     }
   ],
-  "aufgaben": []
+  "aufgaben": [],
+  "modelle": [
+    {
+      "id": "ek21-verstaedterung-m01",
+      "titel": "Verstädterung im Globalen Süden",
+      "frage": "Warum wachsen die Städte im Globalen Süden so schnell, und welche Folgen hat das?",
+      "aufbau": [
+        "Links: Pull-Faktoren der Stadt. Rechts: Push-Faktoren des Landes.",
+        "In der Mitte treffen Landflucht und Bevölkerungszunahme zusammen.",
+        "Unten: Folgen für Arbeit, Wohnen und Versorgung.",
+        "Pfeile führen von beiden Seiten zur Mitte und dann nach unten."
+      ],
+      "ablauf": [
+        "Auf dem Land fehlen Einkommen, weil Großgrundbesitz und Maschinen Arbeitsplätze kosten. Armut, Konflikte und Naturgefahren verstärken den Druck.",
+        "Die Stadt lockt mit Arbeit, Schulen und Krankenhäusern, weil der Staat oft vor allem dort investiert. Es kommt zur Landflucht.",
+        "Zugleich wächst die Stadt aus sich selbst: Die Sterberate sank schneller als die Geburtenrate, und viele Zugezogene sind jung und bekommen Kinder.",
+        "Beides zusammen lässt die Bevölkerung schneller wachsen als Arbeitsplätze, Wohnungen und Leitungen.",
+        "Weil reguläre Jobs und bezahlbare Wohnungen fehlen, entstehen informelle Arbeit und informelle Siedlungen."
+      ],
+      "kernaussage": "Städte wachsen durch Zuwanderung und durch Geburtenüberschuss. Probleme entstehen, wenn Arbeit, Wohnungen und Netze nicht mitwachsen.",
+      "annahmen": [
+        "Menschen ziehen wegen besserer Aussichten in die Stadt, auch wenn diese Hoffnung täuschen kann.",
+        "Stadt und Land unterscheiden sich stark. Ohne dieses Gefälle gäbe es kaum Landflucht."
+      ],
+      "grenzen": [
+        "Das Modell verallgemeinert. In manchen Ländern überwiegt der Zuzug, in anderen der Geburtenüberschuss.",
+        "Es zeigt vor allem Probleme. Städte bieten aber auch Bildung, Märkte und eine billigere Versorgung vieler Menschen."
+      ],
+      "anwendung": [
+        "Sammle Push-Faktoren des Umlands und Pull-Faktoren der Stadt.",
+        "Prüfe mit Zahlen, ob Zuwanderung oder Geburtenüberschuss überwiegt.",
+        "Leite Folgen für Arbeit, Wohnen und Versorgung ab.",
+        "Beurteile Maßnahmen: Setzen sie in der Stadt oder auf dem Land an?"
+      ],
+      "checkliste": [
+        "Pull-Faktoren der Stadt",
+        "Push-Faktoren des Landes",
+        "Pfeile zur Mitte: Landflucht",
+        "natürliche Bevölkerungszunahme",
+        "Folge: starkes Wachstum der Stadt",
+        "Folgen unten: informelle Arbeit, Wohnungsnot, überlastete Versorgung"
+      ],
+      "quelle": "Stadt_und_Land_komplett.pdf, S. 3 (Fachwissen ergänzt)"
+    }
+  ]
 }

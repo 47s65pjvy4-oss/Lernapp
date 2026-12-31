@@ -48,7 +48,7 @@ export default function BausteinSeite({ fach, bereich, themen }: { fach: Fach; b
           beschreibung={
             leer
               ? 'Noch kein Material'
-              : `${t.karten.length} Karten · ${t.aufgaben.length} Aufgaben${t.versuche?.length ? ` · ${t.versuche.length} Versuche` : ''}`
+              : `${t.karten.length} Karten · ${t.aufgaben.length} Aufgaben${t.versuche?.length ? ` · ${t.versuche.length} Versuche` : ''}${t.modelle?.length ? ` · ${t.modelle.length} ${t.modelle.length === 1 ? 'Modell' : 'Modelle'}` : ''}`
           }
           unten={leer ? undefined : <Balken v={verteilung(progress, alleItems([t]).map(itemId))} spur="bg-white/20" />}
           aktion={

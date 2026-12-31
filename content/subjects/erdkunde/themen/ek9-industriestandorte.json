@@ -78,7 +78,160 @@
         "Perspektiven"
       ],
       "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 7 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek9-industriestandorte-k08",
+      "frage": "Zeichne das Modell „Industriestandorttheorie nach Weber“ aus dem Kopf und beschrifte es.",
+      "antwort": "• Dreieck mit Rohstoff A, Rohstoff B und Absatzmarkt\n• Produktion als Punkt im Dreieck\n• Fall 1: rohstofforientiert, Produktion nahe an den Rohstoffen\n• Fall 2: absatzorientiert, Produktion nahe am Markt\n• Grund je Fall: viel Gewichtsverlust oder kaum Gewichtsverlust bzw. Ubiquitäten\n• je ein Beispiel, z. B. Stahl und Getränke",
+      "modell": "ek9-industriestandorte-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 7–8 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek9-industriestandorte-k09",
+      "frage": "Erkläre das Modell „Industriestandorttheorie nach Weber“ Schritt für Schritt.",
+      "antwort": "1. Der Betrieb braucht Rohstoffe von zwei Orten und verkauft an einem dritten. Weil jeder Transport nach Gewicht und Strecke kostet, zieht jede Ecke den Standort zu sich hin.\n2. Man vergleicht das Gewicht der Rohstoffe mit dem Gewicht des Produkts, denn das Schwerere sollte den kürzeren Weg haben.\n3. Bei viel Gewichtsverlustmaterial (Erz, Kohle) liegt das Werk nahe am Rohstoff, weil sonst Abfall mittransportiert würde. Beispiel: Stahl.\n4. Bei Reingewichtsmaterial geht kaum Gewicht verloren, deshalb zieht der Rohstoff weniger stark.\n5. Kommen Ubiquitäten wie Wasser dazu, rückt das Werk zum Absatzmarkt. Wasser gibt es überall, man muss es also nicht weit transportieren. Beispiel: Getränke.\n6. Niedrige Löhne oder Agglomerationsvorteile verschieben den Standort, aber nur, wenn sie mehr sparen, als der zusätzliche Transport kostet.",
+      "modell": "ek9-industriestandorte-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 7–8 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek9-industriestandorte-k10",
+      "frage": "Anwendung: Eine Zementfabrik braucht Kalkstein, der beim Brennen fast die Hälfte seines Gewichts verliert. Eine Limonadenfabrik braucht vor allem Wasser und etwas Sirup. Bestimme für beide den Standort nach Weber und nenne eine mögliche Abweichung.",
+      "antwort": "1. Kalkstein ist Gewichtsverlustmaterial. Die Zementfabrik ist rohstofforientiert und liegt am Steinbruch, weil sonst unnötiges Gewicht transportiert würde.\n2. Wasser ist eine Ubiquität. Die Limonadenfabrik ist absatzorientiert und liegt nahe an der Großstadt, weil das fertige Getränk schwerer ist als der angelieferte Sirup.\n3. Abweichung: Ein Ort mit niedrigeren Löhnen oder vielen Partnerbetrieben kann besser sein, wenn die Ersparnis größer ist als die zusätzlichen Transportkosten.\n4. Beurteilung: Für beide Produkte passt Weber gut, weil sie schwer und je Tonne wenig wert sind.",
+      "modell": "ek9-industriestandorte-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 7–8, fiktives Beispiel (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek9-industriestandorte-k11",
+      "frage": "Zeichne das Modell „Produktlebenszyklus“ aus dem Kopf und beschrifte es.",
+      "antwort": "• Zeitachse mit Einführung, Wachstum, Reife, Schrumpfung\n• Kurve der Erlöse (durchgezogen)\n• Kurve der Kosten (gestrichelt)\n• Verlust am Anfang und am Ende, Gewinn in der Mitte\n• Menge: von kleinen Stückzahlen zur Massenproduktion\n• Standort: Ballungsraum, Umland, Peripherie/Niedriglohnland",
+      "modell": "ek9-industriestandorte-m02",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 8 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek9-industriestandorte-k12",
+      "frage": "Erkläre das Modell „Produktlebenszyklus“ Schritt für Schritt.",
+      "antwort": "1. Einführung: Die Kosten sind höher als die Erlöse, weil Entwicklung und Werbung teuer sind und erst wenige kaufen. Der Standort ist der Ballungsraum, denn dort gibt es Forschung und Fachkräfte.\n2. Wachstum: Die Nachfrage steigt, die Erlöse überholen die Kosten. Für größere Stückzahlen braucht man mehr Fläche, deshalb ist das günstigere Umland attraktiv.\n3. Reife: Das Produkt ist ausgereift und wird in Massen hergestellt. Weil viele Firmen dasselbe anbieten, zählen jetzt billigere Verfahren.\n4. Schrumpfung: Die Nachfrage sinkt, weil der Markt gesättigt ist oder neue Produkte besser sind. Die Erlöse fallen unter die Kosten.\n5. Weil einfache Arbeit genügt und der Preis entscheidet, wandert die Produktion in die Peripherie oder in Niedriglohnländer.\n6. Die Firma kann das Produkt erneuern oder ersetzen. Dann beginnt ein neuer Zyklus.",
+      "modell": "ek9-industriestandorte-m02",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 8 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek9-industriestandorte-k13",
+      "frage": "Anwendung: Eine Firma verkauft seit 15 Jahren einen Wasserkocher. Der Absatz sinkt leicht, viele Anbieter haben fast gleiche Geräte, der Preis entscheidet. Das Werk steht im Umland einer deutschen Großstadt. Wende den Produktlebenszyklus an.",
+      "antwort": "1. Der Absatz sinkt, und es gibt viele gleiche Geräte. Das Produkt steht am Übergang von der Reife zur Schrumpfung.\n2. Die Herstellung ist ausgereift, es genügt einfache Arbeit. Deshalb zählen vor allem die Kosten.\n3. Nach dem Modell wäre jetzt die Peripherie oder ein Niedriglohnland der passende Standort, nicht mehr das Umland.\n4. Optionen: Produktion verlagern, das Gerät erneuern oder durch ein neues Produkt ersetzen.\n5. Beurteilung: Verlagern senkt Kosten, kostet aber Arbeitsplätze. Ein stark automatisiertes Werk kann auch bleiben, weil Löhne dann weniger zählen.",
+      "modell": "ek9-industriestandorte-m02",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 8, fiktives Beispiel (Fachwissen ergänzt)"
     }
   ],
-  "aufgaben": []
+  "aufgaben": [],
+  "modelle": [
+    {
+      "id": "ek9-industriestandorte-m01",
+      "titel": "Industriestandorttheorie nach Weber",
+      "frage": "Wo baut ein Industriebetrieb sein Werk, damit die Transportkosten möglichst niedrig sind?",
+      "aufbau": [
+        "Zwei Standortdreiecke. Die Ecken sind Rohstoff A, Rohstoff B und der Absatzmarkt.",
+        "Im Dreieck liegt die Produktion am Transportkostenminimalpunkt.",
+        "Links: rohstofforientiert, die Produktion liegt nahe an den Rohstoffen.",
+        "Rechts: absatzorientiert, die Produktion liegt nahe am Absatzmarkt."
+      ],
+      "ablauf": [
+        "Der Betrieb braucht Rohstoffe von zwei Orten und verkauft an einem dritten. Weil jeder Transport nach Gewicht und Strecke kostet, zieht jede Ecke den Standort zu sich hin.",
+        "Man vergleicht das Gewicht der Rohstoffe mit dem Gewicht des Produkts, denn das Schwerere sollte den kürzeren Weg haben.",
+        "Bei viel Gewichtsverlustmaterial (Erz, Kohle) liegt das Werk nahe am Rohstoff, weil sonst Abfall mittransportiert würde. Beispiel: Stahl.",
+        "Bei Reingewichtsmaterial geht kaum Gewicht verloren, deshalb zieht der Rohstoff weniger stark.",
+        "Kommen Ubiquitäten wie Wasser dazu, rückt das Werk zum Absatzmarkt. Wasser gibt es überall, man muss es also nicht weit transportieren. Beispiel: Getränke.",
+        "Niedrige Löhne oder Agglomerationsvorteile verschieben den Standort, aber nur, wenn sie mehr sparen, als der zusätzliche Transport kostet."
+      ],
+      "kernaussage": "Der beste Standort liegt dort, wo die gesamten Transportkosten am niedrigsten sind: bei hohem Gewichtsverlust am Rohstoff, sonst eher am Markt.",
+      "annahmen": [
+        "Die Transportkosten hängen nur von Gewicht und Entfernung ab. Nur so lässt sich ein einziger Minimalpunkt bestimmen.",
+        "Rohstoffe und Absatzmarkt liegen an festen Punkten, sonst gäbe es kein Dreieck.",
+        "Der Unternehmer kennt alle Kosten und wählt den billigsten Standort."
+      ],
+      "grenzen": [
+        "Transport ist heute billig, und viele Produkte sind leicht und wissensintensiv. Löhne und Fachkräfte zählen dann mehr.",
+        "Weiche Standortfaktoren und Politik fehlen, obwohl Subventionen oder das Image Entscheidungen beeinflussen.",
+        "Der Lernzettel schreibt, Ubiquitäten beeinflussten den Standort nicht. Genauer: Sie ziehen ihn nicht zu einem Fundort, stärken aber den Absatzmarkt."
+      ],
+      "anwendung": [
+        "Bestimme Rohstoffe, Fundorte und Absatzmarkt.",
+        "Ordne die Rohstoffe ein: Gewichtsverlustmaterial, Reingewichtsmaterial oder Ubiquität.",
+        "Leite daraus ab, ob der Betrieb rohstoff- oder absatzorientiert sein müsste.",
+        "Vergleiche mit dem wirklichen Standort und erkläre Abweichungen mit Löhnen, Agglomeration oder Politik."
+      ],
+      "checkliste": [
+        "Dreieck mit Rohstoff A, Rohstoff B und Absatzmarkt",
+        "Produktion als Punkt im Dreieck",
+        "Fall 1: rohstofforientiert, Produktion nahe an den Rohstoffen",
+        "Fall 2: absatzorientiert, Produktion nahe am Markt",
+        "Grund je Fall: viel Gewichtsverlust oder kaum Gewichtsverlust bzw. Ubiquitäten",
+        "je ein Beispiel, z. B. Stahl und Getränke"
+      ],
+      "bild": "erdkunde/modelle/ek9-m01-weber.png",
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 7–8 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek9-industriestandorte-m02",
+      "titel": "Produktlebenszyklus",
+      "frage": "Warum wandert die Herstellung eines Produkts mit der Zeit an andere Orte?",
+      "aufbau": [
+        "Waagerechte Achse: Zeit mit den Phasen Einführung, Wachstum, Reife und Schrumpfung.",
+        "Durchgezogene Kurve: Erlöse. Gestrichelte Kurve: Kosten. Dazwischen liegt Gewinn oder Verlust.",
+        "Darunter Leisten für Produktion, Innovation und Menge.",
+        "Unterste Leiste: Standort vom Ballungsraum über das Umland zur Peripherie und in Niedriglohnländer."
+      ],
+      "ablauf": [
+        "Einführung: Die Kosten sind höher als die Erlöse, weil Entwicklung und Werbung teuer sind und erst wenige kaufen. Der Standort ist der Ballungsraum, denn dort gibt es Forschung und Fachkräfte.",
+        "Wachstum: Die Nachfrage steigt, die Erlöse überholen die Kosten. Für größere Stückzahlen braucht man mehr Fläche, deshalb ist das günstigere Umland attraktiv.",
+        "Reife: Das Produkt ist ausgereift und wird in Massen hergestellt. Weil viele Firmen dasselbe anbieten, zählen jetzt billigere Verfahren.",
+        "Schrumpfung: Die Nachfrage sinkt, weil der Markt gesättigt ist oder neue Produkte besser sind. Die Erlöse fallen unter die Kosten.",
+        "Weil einfache Arbeit genügt und der Preis entscheidet, wandert die Produktion in die Peripherie oder in Niedriglohnländer.",
+        "Die Firma kann das Produkt erneuern oder ersetzen. Dann beginnt ein neuer Zyklus."
+      ],
+      "kernaussage": "Je älter ein Produkt ist, desto weniger zählt Wissen und desto mehr zählen die Kosten. Deshalb wandert der Standort.",
+      "annahmen": [
+        "Jedes Produkt altert und durchläuft alle Phasen, sonst gäbe es keine feste Abfolge der Standorte.",
+        "Mit der Reife wird die Herstellung einfacher. Nur dann reichen angelernte Arbeitskräfte."
+      ],
+      "grenzen": [
+        "Die Phasen erkennt man oft erst im Rückblick, weil niemand die künftige Nachfrage kennt.",
+        "Manche Produkte altern kaum, weil sie ständig verbessert werden.",
+        "Viele Firmen produzieren von Beginn an weltweit. Dann fehlt die Wanderung."
+      ],
+      "anwendung": [
+        "Prüfe das Produkt: Wie neu ist es, wie entwickeln sich Absatz und Gewinn, wie hoch ist der Lohnanteil?",
+        "Bestimme die Phase.",
+        "Leite den passenden Standort ab und vergleiche ihn mit dem wirklichen.",
+        "Schlage vor, wie die Firma reagieren kann: verlagern, erneuern oder ersetzen."
+      ],
+      "checkliste": [
+        "Zeitachse mit Einführung, Wachstum, Reife, Schrumpfung",
+        "Kurve der Erlöse (durchgezogen)",
+        "Kurve der Kosten (gestrichelt)",
+        "Verlust am Anfang und am Ende, Gewinn in der Mitte",
+        "Menge: von kleinen Stückzahlen zur Massenproduktion",
+        "Standort: Ballungsraum, Umland, Peripherie/Niedriglohnland"
+      ],
+      "bild": "erdkunde/modelle/ek9-m02-produktlebenszyklus.png",
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 8 (Fachwissen ergänzt)"
+    }
+  ]
 }

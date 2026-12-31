@@ -22,6 +22,8 @@ export interface Karte {
   formel?: string
   /** Pfad unter /assets/, z.B. "beispiel/skizze.svg" */
   bild?: string
+  /** ID eines Modells; dessen Bild erscheint auf der Antwortseite. */
+  modell?: string
   tags?: string[]
   links?: WebLink[]
   /** Woher der Inhalt stammt, z.B. "Skript S. 42". Pflicht zum Nachschlagen. */
@@ -66,6 +68,30 @@ export interface Versuch {
   quelle: string
 }
 
+/** Ein Modell oder eine Theorie zum Lernen, Zeichnen und Anwenden. Ohne Bewertung. */
+export interface Modell {
+  /** <themen-id>-m01 usw. Unter dieser ID liegen auch eigene Bilder und Zeichnungen. */
+  id: string
+  titel: string
+  /** Welche Frage das Modell beantwortet. */
+  frage: string
+  /** Was in der Abbildung zu sehen ist: Achsen, Linien, Flächen, Legende. */
+  aufbau: string[]
+  /** Schritte mit Begründung. */
+  ablauf: string[]
+  kernaussage: string
+  /** Leere Listen sind erlaubt, der Abschnitt wird dann ausgeblendet. */
+  annahmen: string[]
+  grenzen: string[]
+  /** Schritte, um das Modell auf ein unbekanntes Raumbeispiel anzuwenden. */
+  anwendung: string[]
+  /** Was in der eigenen Zeichnung vorhanden sein muss. */
+  checkliste: string[]
+  /** Pfad unter /assets/. Fehlt bei Buchabbildungen, die importiert man selbst. */
+  bild?: string
+  quelle: string
+}
+
 /** Pflichtbaustein (vom Lehrplan vorgegeben) oder gewählter Wahlpflichtbaustein. */
 export type Baustein = 'pflicht' | 'wahlpflicht'
 
@@ -91,6 +117,7 @@ export interface Thema {
   karten: Karte[]
   aufgaben: Aufgabe[]
   versuche?: Versuch[]
+  modelle?: Modell[]
 }
 
 export interface FachMeta {

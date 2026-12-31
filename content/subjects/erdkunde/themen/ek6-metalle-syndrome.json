@@ -104,7 +104,74 @@
         "Übertragbarkeit"
       ],
       "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 27 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek6-metalle-syndrome-k11",
+      "frage": "Zeichne das Modell „Syndromkonzept (Raubbausyndrom)“ aus dem Kopf und beschrifte es.",
+      "antwort": "• alle neun Sphären als Felder\n• Biosphäre in der Mitte mit Übernutzung und Schädigung\n• Verbrauch in der Wirtschaft als Auslöser\n• Folgen für Wasser, Klima, Boden und Bevölkerung\n• Pfeile für verstärkende Wirkungen\n• Linien mit Punkt für abschwächende Wirkungen\n• Umweltbewusstsein und strengerer Schutz als Bremse",
+      "modell": "ek6-metalle-syndrome-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 26–27 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek6-metalle-syndrome-k12",
+      "frage": "Erkläre das Modell „Syndromkonzept (Raubbausyndrom)“ Schritt für Schritt.",
+      "antwort": "1. Der Verbrauch von Energie und Rohstoffen wächst (Wirtschaft). Damit steigt der Druck auf Wälder und Meere.\n2. Biologische Ressourcen werden übernutzt, weil mehr entnommen wird, als nachwächst (Biosphäre).\n3. Ökosysteme werden geschädigt und Arten verschwinden, weil Lebensräume verloren gehen.\n4. Das wirkt auf andere Sphären: Ohne Pflanzendecke erodiert der Boden, der Wasserhaushalt verändert sich, und es wird weniger CO₂ gebunden.\n5. Menschen verlieren ihre Lebensgrundlage und wandern in die Städte ab (Bevölkerung).\n6. Sichtbare Schäden stärken das Umweltbewusstsein. Strengerer Schutz und neue Werkstoffe bremsen dann die Übernutzung, das ist die abschwächende Rückkopplung.",
+      "modell": "ek6-metalle-syndrome-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 26–27 (Fachwissen ergänzt)"
     }
   ],
-  "aufgaben": []
+  "aufgaben": [],
+  "modelle": [
+    {
+      "id": "ek6-metalle-syndrome-m01",
+      "titel": "Syndromkonzept (Raubbausyndrom)",
+      "frage": "Wie lassen sich komplizierte Umweltprobleme mit vielen Ursachen und Folgen darstellen?",
+      "aufbau": [
+        "Neun Felder für die Sphären: Hydro-, Atmo-, Pedo- und Biosphäre, Bevölkerung, Wirtschaft, psychosoziale Sphäre, Gesellschaft/Organisation, Wissenschaft/Technik.",
+        "In den Feldern stehen Symptome, z. B. Erosion oder Artenverlust.",
+        "Pfeile zeigen verstärkende Wirkungen, Linien mit Punkt abschwächende.",
+        "Beim Raubbausyndrom liegt der Kern in der Biosphäre."
+      ],
+      "ablauf": [
+        "Der Verbrauch von Energie und Rohstoffen wächst (Wirtschaft). Damit steigt der Druck auf Wälder und Meere.",
+        "Biologische Ressourcen werden übernutzt, weil mehr entnommen wird, als nachwächst (Biosphäre).",
+        "Ökosysteme werden geschädigt und Arten verschwinden, weil Lebensräume verloren gehen.",
+        "Das wirkt auf andere Sphären: Ohne Pflanzendecke erodiert der Boden, der Wasserhaushalt verändert sich, und es wird weniger CO₂ gebunden.",
+        "Menschen verlieren ihre Lebensgrundlage und wandern in die Städte ab (Bevölkerung).",
+        "Sichtbare Schäden stärken das Umweltbewusstsein. Strengerer Schutz und neue Werkstoffe bremsen dann die Übernutzung, das ist die abschwächende Rückkopplung."
+      ],
+      "kernaussage": "Umweltprobleme sind wie Krankheitsbilder: Viele Symptome treten gemeinsam auf und verstärken sich, deshalb reicht eine einzelne Maßnahme selten.",
+      "annahmen": [
+        "Ähnliche Schäden folgen weltweit ähnlichen Mustern. Nur deshalb kann man ein Syndrom auf andere Räume übertragen.",
+        "Natur und Gesellschaft bilden ein gemeinsames System, sonst könnte man sie nicht mit Pfeilen verbinden."
+      ],
+      "grenzen": [
+        "Das Konzept misst nicht, wie stark ein Pfeil wirkt.",
+        "Lokale Besonderheiten fallen weg, weil das Muster allgemein gelten soll.",
+        "Die Zuordnung ist nicht immer eindeutig. Bergbau gehört zum Katanga-Syndrom, nicht zum Raubbausyndrom, wie es die Skizze im Lernzettel zeigt."
+      ],
+      "anwendung": [
+        "Bestimme den Kern des Problems: Was wird übernutzt oder zerstört?",
+        "Ordne Ursachen und Folgen aus dem Material den neun Sphären zu.",
+        "Verbinde sie mit Pfeilen und suche Rückkopplungen.",
+        "Nenne Stellen, an denen Maßnahmen ansetzen, und benenne das Syndrom."
+      ],
+      "checkliste": [
+        "alle neun Sphären als Felder",
+        "Biosphäre in der Mitte mit Übernutzung und Schädigung",
+        "Verbrauch in der Wirtschaft als Auslöser",
+        "Folgen für Wasser, Klima, Boden und Bevölkerung",
+        "Pfeile für verstärkende Wirkungen",
+        "Linien mit Punkt für abschwächende Wirkungen",
+        "Umweltbewusstsein und strengerer Schutz als Bremse"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 26–27 (Fachwissen ergänzt)"
+    }
+  ]
 }

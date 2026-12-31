@@ -98,8 +98,32 @@ function pruefeVersuch(ort, v, themaId) {
   pruefeLinks(ort, v.links)
 }
 
+const modellVerweise = [] // { ort, fachId, id }
+const modelleProFach = new Map() // fachId -> Set der Modell-IDs
+
+function pruefeModell(ort, m, themaId) {
+  if (!m || typeof m !== 'object') return err(ort, 'muss ein Objekt sein')
+  pruefeId(ort, m.id, themaId)
+  if (istText(m.id) && !(m.id.startsWith(`${themaId}-m`) && /^\d{2}$/.test(m.id.slice(themaId.length + 2))))
+    err(ort, `Modell-ID muss "${themaId}-m01" usw. heißen`)
+  for (const f of ['titel', 'frage', 'kernaussage', 'quelle']) {
+    if (!istText(m[f])) err(ort, `fehlendes "${f}"`)
+    pruefeText(`${ort} ${f}`, m[f])
+  }
+  for (const f of ['aufbau', 'ablauf', 'annahmen', 'grenzen', 'anwendung', 'checkliste']) {
+    const darfLeer = ['annahmen', 'grenzen', 'anwendung'].includes(f)
+    if (!Array.isArray(m[f]) || !m[f].every(istText) || (!darfLeer && m[f].length === 0))
+      err(ort, `"${f}" muss eine ${darfLeer ? '' : 'nicht-leere '}Liste von Texten sein`)
+    else m[f].forEach((t) => pruefeText(`${ort} ${f}`, t))
+  }
+  pruefeBild(ort, m.bild)
+  // Andere Formate landen nicht im Offline-Speicher (siehe globPatterns in vite.config.ts).
+  if (istText(m.bild) && !/\.(png|svg)$/.test(m.bild)) err(ort, '"bild" eines Modells muss PNG oder SVG sein')
+}
+
 function pruefeKarte(ort, k, themaId) {
   pruefeId(ort, k.id, themaId)
+  if (k.modell !== undefined && !istText(k.modell)) err(ort, '"modell" muss die ID eines Modells sein')
   if (!istText(k.frage)) err(ort, 'fehlende "frage"')
   if (!istText(k.antwort)) err(ort, 'fehlende "antwort"')
   if (!istText(k.quelle)) err(ort, 'fehlende "quelle"')
@@ -147,6 +171,7 @@ function pruefeAufgabe(ort, a, themaId) {
 let summeKarten = 0
 let summeAufgaben = 0
 let summeVersuche = 0
+let summeModelle = 0
 let summeThemen = 0
 
 if (!fs.existsSync(SUBJECTS)) {
@@ -179,7 +204,7 @@ if (!fs.existsSync(SUBJECTS)) {
       const erwartet = datei.replace(/\.json$/, '')
       if (t.id !== erwartet) err(ort, `"id" ist "${t.id}", Datei heißt "${erwartet}"`)
       gefunden.add(t.id)
-      if (['lernen', 'schwachstellen', 'einstellungen', 'versuche', 'statistik', 'suche'].includes(t.id))
+      if (['lernen', 'schwachstellen', 'einstellungen', 'versuche', 'modelle', 'statistik', 'suche'].includes(t.id))
         err(ort, `"${t.id}" ist als Themen-ID reserviert (App-Pfad)`)
       if (typeof t.id === 'string' && !/^[a-z0-9-]+$/.test(t.id))
         err(ort, `Themen-ID "${t.id}" darf nur a-z, 0-9 und - enthalten (wird Teil der URL)`)
@@ -189,6 +214,15 @@ if (!fs.existsSync(SUBJECTS)) {
       if (t.versuche !== undefined) {
         if (!Array.isArray(t.versuche)) err(ort, '"versuche" muss eine Liste sein')
         else t.versuche.forEach((v, i) => pruefeVersuch(`${ort} versuch ${v?.id ?? i + 1}`, v, t.id))
+      }
+      if (t.modelle !== undefined) {
+        if (!Array.isArray(t.modelle)) err(ort, '"modelle" muss eine Liste sein')
+        else
+          t.modelle.forEach((m, i) => {
+            pruefeModell(`${ort} modell ${m?.id ?? i + 1}`, m, t.id)
+            if (!modelleProFach.has(fachId)) modelleProFach.set(fachId, new Set())
+            modelleProFach.get(fachId).add(m?.id)
+          })
       }
       if (!['pflicht', 'wahlpflicht'].includes(t.baustein))
         err(ort, '"baustein" muss "pflicht" oder "wahlpflicht" sein')
@@ -215,11 +249,15 @@ if (!fs.existsSync(SUBJECTS)) {
       if (!Array.isArray(t.karten)) err(ort, '"karten" muss eine Liste sein (darf leer sein)')
       else t.karten.forEach((k, i) => pruefeKarte(`${ort} karte ${k?.id ?? i + 1}`, k, t.id))
 
+      if (Array.isArray(t.karten))
+        for (const k of t.karten) if (istText(k?.modell)) modellVerweise.push({ ort: `${ort} karte ${k.id}`, fachId, id: k.modell })
+
       if (!Array.isArray(t.aufgaben)) err(ort, '"aufgaben" muss eine Liste sein (darf leer sein)')
       else t.aufgaben.forEach((a, i) => pruefeAufgabe(`${ort} aufgabe ${a?.id ?? i + 1}`, a, t.id))
 
       summeKarten += t.karten?.length ?? 0
       summeAufgaben += t.aufgaben?.length ?? 0
+      summeModelle += Array.isArray(t.modelle) ? t.modelle.length : 0
       summeVersuche += Array.isArray(t.versuche) ? t.versuche.length : 0
     }
 
@@ -229,10 +267,13 @@ if (!fs.existsSync(SUBJECTS)) {
   }
 }
 
+for (const v of modellVerweise)
+  if (!modelleProFach.get(v.fachId)?.has(v.id)) err(v.ort, `"modell" zeigt auf "${v.id}", dieses Modell gibt es nicht`)
+
 for (const w of warnungen) console.log(`  Warnung  ${w}`)
 for (const f of fehler) console.log(`  FEHLER   ${f}`)
 console.log(
-  `\n${summeThemen} Themen, ${summeKarten} Karten, ${summeAufgaben} Aufgaben, ${summeVersuche} Versuche — ` +
+  `\n${summeThemen} Themen, ${summeKarten} Karten, ${summeAufgaben} Aufgaben, ${summeVersuche} Versuche, ${summeModelle} Modelle — ` +
     `${fehler.length} Fehler, ${warnungen.length} Warnungen`,
 )
 process.exit(fehler.length > 0 ? 1 : 0)

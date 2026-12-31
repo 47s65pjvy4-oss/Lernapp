@@ -97,7 +97,202 @@
         "Demographischer Übergang"
       ],
       "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 8"
+    },
+    {
+      "id": "ek19-migration-ursachen-k10",
+      "frage": "Zeichne das Modell „Push-Pull-Modell nach Lee“ aus dem Kopf und beschrifte es.",
+      "antwort": "• Herkunftsort und Zielort als zwei Kreise\n• in beiden Kreisen Plus, Minus und Null\n• Pfeil von der Herkunft zum Ziel\n• intervenierende Hindernisse dazwischen\n• persönliche Faktoren\n• je ein Beispiel für Push und Pull",
+      "modell": "ek19-migration-ursachen-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 6 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek19-migration-ursachen-k11",
+      "frage": "Erkläre das Modell „Push-Pull-Modell nach Lee“ Schritt für Schritt.",
+      "antwort": "1. Ein Mensch bewertet seinen Herkunftsort. Push-Faktoren wie Jobmangel drängen ihn weg, Bindungen wie Familie halten ihn.\n2. Er bewertet den Zielort. Höhere Löhne ziehen an, eine fremde Sprache schreckt ab. Auch das Ziel hat also Plus und Minus.\n3. Er vergleicht beide Orte. Je größer der Vorteil des Ziels, desto stärker der Wunsch zu gehen.\n4. Dann zählen die Hindernisse: Reisekosten, Grenzen und Visaregeln. Sie können die Wanderung verhindern, auch wenn das Ziel besser ist.\n5. Persönliche Faktoren entscheiden mit, weil jeder anders bewertet. Junge Menschen gehen eher, denn sie haben weniger Bindungen und länger etwas vom höheren Lohn.\n6. Sind die Vorteile größer als Hindernisse und Bindungen, wandert er. Sonst bleibt er.",
+      "modell": "ek19-migration-ursachen-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 6 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek19-migration-ursachen-k12",
+      "frage": "Anwendung: In einem fiktiven Bergland verdienen Lehrerinnen und Lehrer umgerechnet 250 Euro im Monat. Im Nachbarland mit anderer Sprache sind es 1 800 Euro, dort fehlen Lehrkräfte. Ein Visum kostet 900 Euro. Eine 26-jährige Lehrkraft geht, eine 50-jährige mit Haus bleibt. Erkläre das mit dem Push-Pull-Modell.",
+      "antwort": "1. Push in der Heimat: sehr niedriger Lohn. Plus in der Heimat: Familie, Sprache, bei der älteren Person auch das Haus.\n2. Pull im Ziel: hoher Lohn und freie Stellen. Minus im Ziel: fremde Sprache.\n3. Hindernisse: Das Visum kostet mehr als drei Monatslöhne, dazu kommt vielleicht die Anerkennung des Abschlusses.\n4. Persönliche Faktoren: Mit 26 hat man weniger Bindungen und profitiert viele Jahre vom höheren Lohn. Mit 50 wiegen Haus und Bindungen schwerer.\n5. Grenze: Kontakte ins Nachbarland könnten die Entscheidung ändern, das Modell zeigt solche Netzwerke nicht.",
+      "modell": "ek19-migration-ursachen-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 6, fiktives Beispiel (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek19-migration-ursachen-k13",
+      "frage": "Zeichne das Modell „Typen internationaler Migration“ aus dem Kopf und beschrifte es.",
+      "antwort": "• vier Typen als Zeilen\n• Spalten: Beziehung, Motive und Zeit, Beispiel\n• Emigration/Immigration: neue Heimat, auf Dauer\n• Remigration: Gastland, Rückkehr geplant\n• Diaspora: Herkunftsidentität bleibt\n• transnational: mehrere Räume zugleich",
+      "modell": "ek19-migration-ursachen-m02",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 7 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek19-migration-ursachen-k14",
+      "frage": "Erkläre das Modell „Typen internationaler Migration“ Schritt für Schritt.",
+      "antwort": "1. Emigration/Immigration: Menschen verlassen ihre Heimat auf Dauer. Weil sie bleiben wollen, wird das Ziel zur neuen Heimat. Beispiel: Auswanderung nach Übersee im 19. Jahrhundert.\n2. Remigration: Die Rückkehr ist von Anfang an geplant, weil man nur für eine Zeit Geld verdienen will. Das Ziel bleibt Gastland. Beispiel: Gastarbeiter mit Rückkehrabsicht.\n3. Diaspora-Migration: Die Gruppe hält an ihrer Herkunft fest, weil Religion oder Vertreibung sie verbinden. Zum Gastland bleibt Abstand.\n4. Transnationale Migration: Menschen leben in mehreren Räumen zugleich, weil billige Reisen und Internet das ermöglichen. Beispiel: polnische Pflegekräfte in Deutschland.\n5. Die Typen gehen ineinander über, weil sich Pläne ändern: Aus einem Aufenthalt auf Zeit wird oft ein Leben auf Dauer.",
+      "modell": "ek19-migration-ursachen-m02",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 7 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek19-migration-ursachen-k15",
+      "frage": "Zeichne das Modell „Translokaler Alltag“ aus dem Kopf und beschrifte es.",
+      "antwort": "• Herkunftsort, Arbeitsort und Zielort\n• Doppelpfeile zwischen den Orten\n• Menschen und Geld an den Pfeilen\n• Wissen, Ideen und Ressourcen an den Pfeilen\n• Staatsgrenze, die überschritten wird",
+      "modell": "ek19-migration-ursachen-m03",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 7 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek19-migration-ursachen-k16",
+      "frage": "Erkläre das Modell „Translokaler Alltag“ Schritt für Schritt.",
+      "antwort": "1. Ein Familienmitglied arbeitet an einem anderen Ort, weil es dort mehr verdient.\n2. Es schickt Geld nach Hause. Die Familie bezahlt damit Essen, Schule oder ein Haus, denn vor Ort fehlt Einkommen.\n3. Aus der Heimat kommen Betreuung, Unterstützung und Besuche zurück, weil die Bindung bestehen bleibt.\n4. Auch Wissen und Ideen wandern mit. Sie verändern beide Orte, z. B. durch neue Betriebe oder Lebensstile.\n5. Weitere Verwandte ziehen nach, weil Kontakte Kosten und Risiken senken. So wird aus einer Wanderung ein dauerhaftes Netz.",
+      "modell": "ek19-migration-ursachen-m03",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 7 (Fachwissen ergänzt)"
     }
   ],
-  "aufgaben": []
+  "aufgaben": [],
+  "modelle": [
+    {
+      "id": "ek19-migration-ursachen-m01",
+      "titel": "Push-Pull-Modell nach Lee",
+      "frage": "Warum wandern manche Menschen aus, während andere in derselben Lage bleiben?",
+      "aufbau": [
+        "Links der Herkunftsort, rechts der Zielort, beide als Kreis.",
+        "In beiden Kreisen stehen Plus (anziehend), Minus (abstoßend) und Null (unwichtig).",
+        "Dazwischen liegen die intervenierenden Hindernisse, z. B. Entfernung, Kosten und Gesetze.",
+        "Dazu kommen persönliche Faktoren wie Alter, Familie und Informationen."
+      ],
+      "ablauf": [
+        "Ein Mensch bewertet seinen Herkunftsort. Push-Faktoren wie Jobmangel drängen ihn weg, Bindungen wie Familie halten ihn.",
+        "Er bewertet den Zielort. Höhere Löhne ziehen an, eine fremde Sprache schreckt ab. Auch das Ziel hat also Plus und Minus.",
+        "Er vergleicht beide Orte. Je größer der Vorteil des Ziels, desto stärker der Wunsch zu gehen.",
+        "Dann zählen die Hindernisse: Reisekosten, Grenzen und Visaregeln. Sie können die Wanderung verhindern, auch wenn das Ziel besser ist.",
+        "Persönliche Faktoren entscheiden mit, weil jeder anders bewertet. Junge Menschen gehen eher, denn sie haben weniger Bindungen und länger etwas vom höheren Lohn.",
+        "Sind die Vorteile größer als Hindernisse und Bindungen, wandert er. Sonst bleibt er."
+      ],
+      "kernaussage": "Push drängt, Pull zieht, aber erst Hindernisse und die persönliche Bewertung entscheiden, ob jemand wandert.",
+      "annahmen": [
+        "Menschen können frei entscheiden und abwägen. Bei Flucht stimmt das kaum.",
+        "Sie kennen das Ziel gut genug, um es zu bewerten. Oft beruht das Bild nur auf Erzählungen."
+      ],
+      "grenzen": [
+        "Das Modell sagt nicht vorher, wie viele Menschen wann wandern, weil die Bewertung persönlich ist.",
+        "Netzwerke fehlen, obwohl Verwandte am Ziel Kosten und Risiken senken.",
+        "Ursachen wie koloniale Beziehungen oder globale Ungleichheit bleiben im Hintergrund."
+      ],
+      "anwendung": [
+        "Sammle für Herkunft und Ziel je Plus- und Minuspunkte.",
+        "Ergänze die Hindernisse dazwischen.",
+        "Bedenke, für wen sie gelten: Alter, Familie, Geld, Informationen.",
+        "Begründe die Entscheidung und nenne, was das Modell nicht erklärt."
+      ],
+      "checkliste": [
+        "Herkunftsort und Zielort als zwei Kreise",
+        "in beiden Kreisen Plus, Minus und Null",
+        "Pfeil von der Herkunft zum Ziel",
+        "intervenierende Hindernisse dazwischen",
+        "persönliche Faktoren",
+        "je ein Beispiel für Push und Pull"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 6 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek19-migration-ursachen-m02",
+      "titel": "Typen internationaler Migration",
+      "frage": "Wie stark bleiben Migranten mit ihrer Herkunft verbunden, und wie sehr werden sie im Ziel heimisch?",
+      "aufbau": [
+        "Tabelle mit vier Zeilen: Emigration/Immigration, Remigration, Diaspora-Migration, transnationale Migration.",
+        "Spalten: Beziehung zu Herkunft und Ziel, Motive und Zeit, Beispiel."
+      ],
+      "ablauf": [
+        "Emigration/Immigration: Menschen verlassen ihre Heimat auf Dauer. Weil sie bleiben wollen, wird das Ziel zur neuen Heimat. Beispiel: Auswanderung nach Übersee im 19. Jahrhundert.",
+        "Remigration: Die Rückkehr ist von Anfang an geplant, weil man nur für eine Zeit Geld verdienen will. Das Ziel bleibt Gastland. Beispiel: Gastarbeiter mit Rückkehrabsicht.",
+        "Diaspora-Migration: Die Gruppe hält an ihrer Herkunft fest, weil Religion oder Vertreibung sie verbinden. Zum Gastland bleibt Abstand.",
+        "Transnationale Migration: Menschen leben in mehreren Räumen zugleich, weil billige Reisen und Internet das ermöglichen. Beispiel: polnische Pflegekräfte in Deutschland.",
+        "Die Typen gehen ineinander über, weil sich Pläne ändern: Aus einem Aufenthalt auf Zeit wird oft ein Leben auf Dauer."
+      ],
+      "kernaussage": "Migration reicht vom einmaligen Umzug bis zum Leben in mehreren Ländern. Entscheidend sind die Bindungen, nicht nur die Strecke.",
+      "annahmen": [
+        "Bindung an Herkunft und Ziel lässt sich unterscheiden. Darauf beruht die Einteilung.",
+        "Jeder Mensch passt zu einem Typ. Das vereinfacht, damit man vergleichen kann."
+      ],
+      "grenzen": [
+        "Es sind Idealtypen. In Wirklichkeit wechseln Menschen den Typ oder passen zu mehreren.",
+        "Der Lernzettel nennt Diaspora-Migration kurz- bis mittelfristig. Sie kann aber über viele Generationen bestehen."
+      ],
+      "anwendung": [
+        "Prüfe die Dauer und ob eine Rückkehr geplant ist.",
+        "Beschreibe die Bindung an Herkunft und Ziel.",
+        "Ordne den Typ zu und begründe ihn.",
+        "Nenne, was den Typ verändern könnte, z. B. Familiennachzug."
+      ],
+      "checkliste": [
+        "vier Typen als Zeilen",
+        "Spalten: Beziehung, Motive und Zeit, Beispiel",
+        "Emigration/Immigration: neue Heimat, auf Dauer",
+        "Remigration: Gastland, Rückkehr geplant",
+        "Diaspora: Herkunftsidentität bleibt",
+        "transnational: mehrere Räume zugleich"
+      ],
+      "bild": "erdkunde/modelle/ek19-m02-migrationstypen.png",
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 7 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek19-migration-ursachen-m03",
+      "titel": "Translokaler Alltag",
+      "frage": "Wie leben Familien, die über mehrere Orte und Länder verteilt sind?",
+      "aufbau": [
+        "Drei Orte: Herkunftsort, Arbeitsort und Zielort.",
+        "Doppelpfeile zwischen allen Orten.",
+        "An den Pfeilen steht, was kreist: Menschen, Geld, Ressourcen, Wissen und Ideen.",
+        "Eine Grenze trennt die Orte, der Alltag verläuft über sie hinweg."
+      ],
+      "ablauf": [
+        "Ein Familienmitglied arbeitet an einem anderen Ort, weil es dort mehr verdient.",
+        "Es schickt Geld nach Hause. Die Familie bezahlt damit Essen, Schule oder ein Haus, denn vor Ort fehlt Einkommen.",
+        "Aus der Heimat kommen Betreuung, Unterstützung und Besuche zurück, weil die Bindung bestehen bleibt.",
+        "Auch Wissen und Ideen wandern mit. Sie verändern beide Orte, z. B. durch neue Betriebe oder Lebensstile.",
+        "Weitere Verwandte ziehen nach, weil Kontakte Kosten und Risiken senken. So wird aus einer Wanderung ein dauerhaftes Netz."
+      ],
+      "kernaussage": "Der Alltag findet nicht an einem Ort statt, sondern in einem Netz aus mehreren Orten.",
+      "annahmen": [],
+      "grenzen": [
+        "Wie stark die Verbindungen sind, lässt sich kaum messen, weil viele Kontakte und Zahlungen privat sind.",
+        "Nicht alle Migranten leben so. Wer nicht frei reisen darf, kann den Kontakt nur begrenzt halten."
+      ],
+      "anwendung": [
+        "Bestimme die Orte und wer wo lebt.",
+        "Trage ein, was zwischen ihnen fließt, und in welche Richtung.",
+        "Nenne Hindernisse, z. B. Visaregeln oder Kosten.",
+        "Beurteile Vorteile und Belastungen für die Familie und beide Orte."
+      ],
+      "checkliste": [
+        "Herkunftsort, Arbeitsort und Zielort",
+        "Doppelpfeile zwischen den Orten",
+        "Menschen und Geld an den Pfeilen",
+        "Wissen, Ideen und Ressourcen an den Pfeilen",
+        "Staatsgrenze, die überschritten wird"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Bevoelkerung_komplett.pdf, S. 7 (Fachwissen ergänzt)"
+    }
+  ]
 }

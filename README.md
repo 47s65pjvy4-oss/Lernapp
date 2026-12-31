@@ -53,6 +53,8 @@ Regeln:
 - Optional pro Thema: `versuche` (Ziel, Aufbau, Ablauf, Ergebnis). Sie erscheinen im Tab
   *Versuche* und auf der Seite *Versuche*. Karten, Aufgaben und Versuche können `links` haben
   (`https://` Pflicht).
+- Optional pro Thema: `modelle` (Aufbau, Ablauf, Kernaussage, Grenzen, Checkliste) für den Tab *Modelle*.
+  Eine Karte zeigt mit `"modell": "<modell-id>"` dessen Bild auf der Antwortseite.
 - `"grundlagen": true` markiert Themen der Einführungsphase: eigener Bereich „Grundlagen üben“,
   standardmäßig nicht ausgewählt.
 

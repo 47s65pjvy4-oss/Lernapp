@@ -121,7 +121,202 @@
         "Dilemma"
       ],
       "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 28"
+    },
+    {
+      "id": "ek15-globalisierung-k12",
+      "frage": "Zeichne das Modell „Komparative Kostenvorteile nach Ricardo“ aus dem Kopf und beschrifte es.",
+      "antwort": "• Tabelle mit zwei Ländern und zwei Gütern\n• Großbritannien: 100 Arbeiter für Tuch, 120 für Wein\n• Portugal: 90 Arbeiter für Tuch, 80 für Wein\n• Spezialisierung: Großbritannien Tuch, Portugal Wein\n• Mengen danach: 2200 Rollen und 2125 Fass\n• Gewinn: +200 Rollen und +125 Fass",
+      "modell": "ek15-globalisierung-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 25–26 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek15-globalisierung-k13",
+      "frage": "Erkläre das Modell „Komparative Kostenvorteile nach Ricardo“ Schritt für Schritt.",
+      "antwort": "1. Portugal braucht für beide Güter weniger Arbeiter. Es hat also bei beiden einen absoluten Vorteil.\n2. Entscheidend ist aber der Vergleich im Land: Ein Fass Wein kostet Portugal die Arbeit von rund 0,9 Rollen Tuch, Großbritannien 1,2 Rollen. Portugals Vorteil ist beim Wein am größten.\n3. Portugal spezialisiert sich auf Wein, weil es dort am wenigsten auf Tuch verzichten muss. Großbritannien stellt nur Tuch her, weil sein Nachteil dort kleiner ist.\n4. Mit denselben Arbeitern entstehen nun 2200 Rollen Tuch (220 : 100) und 2125 Fass Wein (170 : 80), weil jeder das tut, was er vergleichsweise gut kann.\n5. Das sind 200 Rollen und 125 Fass mehr als vorher. Durch Tausch können beide Länder mehr verbrauchen.",
+      "modell": "ek15-globalisierung-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 25–26 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek15-globalisierung-k14",
+      "frage": "Zeichne das Modell „Typen globaler Warenketten“ aus dem Kopf und beschrifte es.",
+      "antwort": "• zwei Ketten nebeneinander: produzenten- und käuferdominiert\n• Lead Firm jeweils oben: Hersteller, Marke/Händler\n• Trennlinie: Globaler Norden und Globaler Süden\n• Zulieferer mit Teilen links, austauschbare Fabriken rechts\n• Pfeile nach unten für Macht\n• Machtquelle: Technik oder Design und Absatz\n• Beispiele: Auto und Mode",
+      "modell": "ek15-globalisierung-m02",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 27 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek15-globalisierung-k15",
+      "frage": "Erkläre das Modell „Typen globaler Warenketten“ Schritt für Schritt.",
+      "antwort": "1. Eine Lead Firm teilt die Herstellung auf viele Länder auf, weil Löhne verschieden sind und Transport billig ist.\n2. Produzentendominiert: Der Hersteller beherrscht die schwierige Technik. Deshalb kann er seinen Zulieferern Vorgaben machen. Beispiel: Auto.\n3. Käuferdominiert: Marke oder Händler kontrollieren Design und Absatz. Weil das Nähen einfach ist, sind die Fabriken austauschbar. Beispiel: Mode.\n4. Weil die Lead Firm jederzeit wechseln kann, drückt sie die Preise.\n5. Die Fabrik spart an Lohn, Sicherheit und Umwelt, weil sie sonst den Auftrag verliert.\n6. Auch Staaten lockern Auflagen, um Aufträge zu halten. So entsteht das race to the bottom.",
+      "modell": "ek15-globalisierung-m02",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 27 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek15-globalisierung-k16",
+      "frage": "Zeichne das Modell „Verkehrsnetze: Point-to-Point und Hub-and-Spoke“ aus dem Kopf und beschrifte es.",
+      "antwort": "• zwei Netze nebeneinander\n• links direkte Linien zwischen vielen Orten\n• rechts zwei Hubs mit dicker Verbindung\n• kleine Orte nur über Zubringer am Hub\n• Beschriftung: Hub, Spoke/Feeder",
+      "modell": "ek15-globalisierung-m03",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 24–25 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek15-globalisierung-k17",
+      "frage": "Erkläre das Modell „Verkehrsnetze: Point-to-Point und Hub-and-Spoke“ Schritt für Schritt.",
+      "antwort": "1. Bei Point-to-Point fährt man direkt. Das geht schnell, braucht aber sehr viele Verbindungen.\n2. Viele dieser Verbindungen sind schlecht ausgelastet, weil zwischen zwei kleinen Orten wenig Verkehr ist.\n3. Bei Hub-and-Spoke sammeln Zubringer den Verkehr und bringen ihn zum Hub, weil dort viele Ziele zusammenkommen.\n4. Zwischen den Hubs fahren große Schiffe oder Flugzeuge. Sie sind voll, deshalb kostet jeder Container weniger.\n5. Am Ziel-Hub wird wieder auf Zubringer verteilt.\n6. Dadurch gewinnen die Hubs an Bedeutung, weil sich dort Umschlag, Lager und Firmen ansiedeln.",
+      "modell": "ek15-globalisierung-m03",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 24–25 (Fachwissen ergänzt)"
     }
   ],
-  "aufgaben": []
+  "aufgaben": [],
+  "modelle": [
+    {
+      "id": "ek15-globalisierung-m01",
+      "titel": "Komparative Kostenvorteile nach Ricardo",
+      "frage": "Warum lohnt sich Handel auch dann, wenn ein Land alles billiger herstellen kann?",
+      "aufbau": [
+        "Tabelle mit zwei Ländern (Großbritannien, Portugal) und zwei Gütern (Tuch, Wein).",
+        "In den Feldern steht, wie viele Arbeiter für 1000 Einheiten nötig sind: Großbritannien 100 und 120, Portugal 90 und 80.",
+        "Letzte Spalte: Menge nach der Spezialisierung. Unterste Zeile: Summe."
+      ],
+      "ablauf": [
+        "Portugal braucht für beide Güter weniger Arbeiter. Es hat also bei beiden einen absoluten Vorteil.",
+        "Entscheidend ist aber der Vergleich im Land: Ein Fass Wein kostet Portugal die Arbeit von rund 0,9 Rollen Tuch, Großbritannien 1,2 Rollen. Portugals Vorteil ist beim Wein am größten.",
+        "Portugal spezialisiert sich auf Wein, weil es dort am wenigsten auf Tuch verzichten muss. Großbritannien stellt nur Tuch her, weil sein Nachteil dort kleiner ist.",
+        "Mit denselben Arbeitern entstehen nun 2200 Rollen Tuch (220 : 100) und 2125 Fass Wein (170 : 80), weil jeder das tut, was er vergleichsweise gut kann.",
+        "Das sind 200 Rollen und 125 Fass mehr als vorher. Durch Tausch können beide Länder mehr verbrauchen."
+      ],
+      "kernaussage": "Nicht der absolute, sondern der relative Vorteil zählt: Wenn sich jedes Land auf seine Stärke spezialisiert, entsteht insgesamt mehr.",
+      "annahmen": [
+        "Arbeiter können im Land die Branche wechseln, aber nicht auswandern. Sonst gingen alle nach Portugal.",
+        "Transport und Zölle kosten nichts. Hohe Kosten würden den Gewinn aufzehren.",
+        "Arbeit ist der einzige Kostenfaktor, deshalb reicht die Zahl der Arbeiter zum Vergleich."
+      ],
+      "grenzen": [
+        "Das Modell sagt nicht, wer wie viel vom Gewinn bekommt. Das hängt von Preisen und Macht ab.",
+        "Wer sich auf Rohstoffe spezialisiert, kann abhängig bleiben, weil Preise schwanken und wenig Technik entsteht.",
+        "Ähnliche Länder handeln mit ähnlichen Gütern, z. B. Autos. Das erklärt Ricardo nicht, weil es dort um Vielfalt geht."
+      ],
+      "anwendung": [
+        "Stelle die Kosten beider Länder für beide Güter in einer Tabelle auf.",
+        "Berechne für jedes Land, wie viel vom anderen Gut eine Einheit kostet.",
+        "Ordne jedem Land das Gut mit dem niedrigeren Verzicht zu.",
+        "Berechne den Mehrertrag und beurteile, wer davon profitiert."
+      ],
+      "checkliste": [
+        "Tabelle mit zwei Ländern und zwei Gütern",
+        "Großbritannien: 100 Arbeiter für Tuch, 120 für Wein",
+        "Portugal: 90 Arbeiter für Tuch, 80 für Wein",
+        "Spezialisierung: Großbritannien Tuch, Portugal Wein",
+        "Mengen danach: 2200 Rollen und 2125 Fass",
+        "Gewinn: +200 Rollen und +125 Fass"
+      ],
+      "bild": "erdkunde/modelle/ek15-m01-ricardo.png",
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 25–26 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek15-globalisierung-m02",
+      "titel": "Typen globaler Warenketten",
+      "frage": "Wer hat in einer weltweiten Produktionskette die Macht?",
+      "aufbau": [
+        "Links die produzentendominierte Kette, rechts die käuferdominierte Kette.",
+        "Oben jeweils die Lead Firm im Globalen Norden.",
+        "Unten Zulieferer oder Fabriken im Globalen Süden, getrennt durch eine Linie.",
+        "Pfeile von oben nach unten zeigen Macht: Vorgaben zu Preis, Qualität und Lieferzeit."
+      ],
+      "ablauf": [
+        "Eine Lead Firm teilt die Herstellung auf viele Länder auf, weil Löhne verschieden sind und Transport billig ist.",
+        "Produzentendominiert: Der Hersteller beherrscht die schwierige Technik. Deshalb kann er seinen Zulieferern Vorgaben machen. Beispiel: Auto.",
+        "Käuferdominiert: Marke oder Händler kontrollieren Design und Absatz. Weil das Nähen einfach ist, sind die Fabriken austauschbar. Beispiel: Mode.",
+        "Weil die Lead Firm jederzeit wechseln kann, drückt sie die Preise.",
+        "Die Fabrik spart an Lohn, Sicherheit und Umwelt, weil sie sonst den Auftrag verliert.",
+        "Auch Staaten lockern Auflagen, um Aufträge zu halten. So entsteht das race to the bottom."
+      ],
+      "kernaussage": "Macht hat, wer das Knappe kontrolliert: bei Autos die Technik, bei Mode Marke und Absatz.",
+      "annahmen": [
+        "Eine einzelne Firma steuert die ganze Kette, sonst ließe sich keine Lead Firm bestimmen.",
+        "Fabriken in der Massenproduktion sind leicht ersetzbar. Darauf beruht der Preisdruck."
+      ],
+      "grenzen": [
+        "Viele Ketten sind Mischformen, z. B. Elektronik mit starker Marke und schwieriger Technik.",
+        "Norden und Süden sind zu grob getrennt. Firmen aus China steuern inzwischen selbst Ketten.",
+        "Staaten, Gewerkschaften und Kunden fehlen, obwohl sie Regeln durchsetzen können."
+      ],
+      "anwendung": [
+        "Zeichne die Schritte vom Rohstoff bis zum Verkauf mit ihren Ländern.",
+        "Bestimme die Lead Firm und worauf ihre Macht beruht.",
+        "Ordne die Kette einem Typ zu.",
+        "Beurteile die Folgen für die Fabriken und nenne Auswege, z. B. Lieferkettengesetze."
+      ],
+      "checkliste": [
+        "zwei Ketten nebeneinander: produzenten- und käuferdominiert",
+        "Lead Firm jeweils oben: Hersteller, Marke/Händler",
+        "Trennlinie: Globaler Norden und Globaler Süden",
+        "Zulieferer mit Teilen links, austauschbare Fabriken rechts",
+        "Pfeile nach unten für Macht",
+        "Machtquelle: Technik oder Design und Absatz",
+        "Beispiele: Auto und Mode"
+      ],
+      "bild": "erdkunde/modelle/ek15-m02-warenketten.png",
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 27 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek15-globalisierung-m03",
+      "titel": "Verkehrsnetze: Point-to-Point und Hub-and-Spoke",
+      "frage": "Warum laufen so viele Waren und Reisende über wenige große Knoten?",
+      "aufbau": [
+        "Links Point-to-Point: Viele Orte sind direkt miteinander verbunden.",
+        "Rechts Hub-and-Spoke: zwei große Knoten (Hubs) mit einer starken Verbindung.",
+        "Kleinere Orte hängen über Zubringer (Spokes, bei Schiffen Feeder) am Hub."
+      ],
+      "ablauf": [
+        "Bei Point-to-Point fährt man direkt. Das geht schnell, braucht aber sehr viele Verbindungen.",
+        "Viele dieser Verbindungen sind schlecht ausgelastet, weil zwischen zwei kleinen Orten wenig Verkehr ist.",
+        "Bei Hub-and-Spoke sammeln Zubringer den Verkehr und bringen ihn zum Hub, weil dort viele Ziele zusammenkommen.",
+        "Zwischen den Hubs fahren große Schiffe oder Flugzeuge. Sie sind voll, deshalb kostet jeder Container weniger.",
+        "Am Ziel-Hub wird wieder auf Zubringer verteilt.",
+        "Dadurch gewinnen die Hubs an Bedeutung, weil sich dort Umschlag, Lager und Firmen ansiedeln."
+      ],
+      "kernaussage": "Bündelung über Hubs macht Verkehr billiger, aber die großen Knoten werden mächtig und verletzlich.",
+      "annahmen": [
+        "Große Fahrzeuge sind je Einheit billiger als kleine. Nur dann lohnt sich das Bündeln.",
+        "Umladen kostet wenig. Beim Seeverkehr sorgt dafür der Container."
+      ],
+      "grenzen": [
+        "Fällt ein Hub oder Kanal aus, stockt der Verkehr in vielen Regionen gleichzeitig.",
+        "Umwege kosten Zeit. Bei starker Nachfrage lohnt sich deshalb doch die Direktverbindung.",
+        "Der Lernzettel nennt rund 90 % der Tonnage auf See. Nach neueren Angaben sind es gut 80 % der Handelsmenge."
+      ],
+      "anwendung": [
+        "Suche auf der Karte Knoten und Zubringer.",
+        "Bestimme, welches der beiden Netze vorliegt.",
+        "Erkläre den Vorteil mit Auslastung und Kosten.",
+        "Beurteile die Folgen für Hub und kleinere Orte und das Risiko eines Ausfalls."
+      ],
+      "checkliste": [
+        "zwei Netze nebeneinander",
+        "links direkte Linien zwischen vielen Orten",
+        "rechts zwei Hubs mit dicker Verbindung",
+        "kleine Orte nur über Zubringer am Hub",
+        "Beschriftung: Hub, Spoke/Feeder"
+      ],
+      "bild": "erdkunde/modelle/ek15-m03-verkehrsnetze.png",
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 24–25 (Fachwissen ergänzt)"
+    }
+  ]
 }

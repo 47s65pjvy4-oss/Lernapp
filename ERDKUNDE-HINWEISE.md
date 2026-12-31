@@ -248,3 +248,75 @@ Korrekturen gegenüber dem Lernzettel:
   Die Grenze von 10 000 m² stammt vom Land, nicht vom Gericht.
 - Nicht verwendet: Summen der EU-Förderung (S. 9–10, Preisstand unklar), Gütermengen (S. 11, Einheit unklar),
   Hauspreise bei Berlin (S. 4, von 2019), Einwohnerrichtwerte der zentralen Orte (S. 13, je Land verschieden).
+
+## Modelle
+
+Modelle stehen im passenden Thema im Feld `modelle`, die App zeigt sie im Reiter "Modelle" und unter `/erdkunde/modelle`.
+
+- `id`: `<themen-id>-m01` und fortlaufend. Nie ändern, daran hängen eigene Bilder und Zeichnungen auf dem Gerät.
+- Pflicht: `titel`, `frage`, `aufbau`, `ablauf`, `kernaussage`, `grenzen`, `anwendung`, `checkliste`, `quelle`. `annahmen` darf leer sein.
+  Der Ablauf begründet jeden Schritt. Anwendung 3 bis 4 Schritte, Checkliste 4 bis 7 Punkte, Annahmen und Grenzen je 2 bis 3.
+- `bild` nur für selbst gezeichnete Schaubilder und gesetzte Tabellen aus den Lernzetteln, als PNG unter
+  `public/assets/erdkunde/modelle/`. Kein JPG, das wird offline nicht gespeichert.
+- Buchfotos und Scans kommen nie ins Repository, dann bleibt `bild` weg. Ich importiere sie in den Einstellungen unter
+  "Eigene Bilder" oder im Reiter "Modelle". Sie bleiben in IndexedDB auf dem Gerät.
+- Karten bekommen mit `modell` die ID des Modells, dessen Bild auf der Antwortseite steht. Tag: `Modell`.
+- Pro Modell zwei Karten: "Zeichne das Modell …" (Antwort: Checkliste) und "Erkläre das Modell … Schritt für Schritt." (Antwort: Ablauf).
+  Der Knopf "Zeichnen" erscheint nur bei Fragen, die mit "Zeichne das Modell" beginnen. Checkliste und Kartenantwort immer gemeinsam ändern.
+- Karten mit Tag `Modell` dürfen länger als drei Sätze sein und zählen nicht zur Obergrenze der Unterthemen.
+- Raumbeispiele in Karten mit "Anwendung:" sind fiktiv.
+
+| Baustein | ID | Modell | PDF-Seite | Abbildung |
+|---|---|---|---|---|
+| Ressourcen | `ek1-agrarstruktur-m01` | Thünensche Ringe | 4–5 | `ek1-m01-thuenen.png` |
+| Ressourcen | `ek1-agrarstruktur-m02` | Globales Ernährungssystem | 2 | Buchscan (Buch S. 176) |
+| Ressourcen | `ek4-zukunft-landwirtschaft-m01` | Entwicklungsmodell der Anbausysteme | 16 | Buchscan (Buch S. 198, M3) |
+| Ressourcen | `ek4-zukunft-landwirtschaft-m02` | Möglichst geschlossener Betriebskreislauf | 16–17 | Buchscan (Buch S. 197, M1) |
+| Ressourcen | `ek5-fossile-rohstoffe-m01` | Hubbert-Kurve (Peak Oil) | 22 | `ek5-m01-hubbert.png` |
+| Ressourcen | `ek6-metalle-syndrome-m01` | Syndromkonzept (Raubbausyndrom) | 26–27 | Buchscan (Buch S. 211, M13) |
+| Wirtschaft | `ek8-sektoren-strukturwandel-m01` | Sektorenmodell nach Fourastié | 1–2 | `ek8-m01-fourastie.png` |
+| Wirtschaft | `ek9-industriestandorte-m01` | Industriestandorttheorie nach Weber | 7–8 | `ek9-m01-weber.png` |
+| Wirtschaft | `ek9-industriestandorte-m02` | Produktlebenszyklus | 8 | `ek9-m02-produktlebenszyklus.png` |
+| Wirtschaft | `ek11-innovation-cluster-m01` | Lange Wellen nach Kondratjew | 10 | `ek11-m01-kondratjew.png` |
+| Wirtschaft | `ek11-innovation-cluster-m02` | Clustermodell nach Porter | 12 | `ek11-m02-porter.png` |
+| Wirtschaft | `ek12-dienstleistungen-m01` | Standortmuster von Dienstleistern | 15 | `ek12-m01-standortmuster.png` |
+| Wirtschaft | `ek13-handel-global-cities-m01` | Global Cities nach Bronger | 19 | `ek13-m01-global-cities.png` |
+| Wirtschaft | `ek14-tourismus-m01` | Lebenszyklus eines Tourismusortes nach Butler | 23 | `ek14-m01-butler.png` |
+| Wirtschaft | `ek15-globalisierung-m01` | Komparative Kostenvorteile nach Ricardo | 25–26 | `ek15-m01-ricardo.png` |
+| Wirtschaft | `ek15-globalisierung-m02` | Typen globaler Warenketten | 27 | `ek15-m02-warenketten.png` |
+| Wirtschaft | `ek15-globalisierung-m03` | Verkehrsnetze: Point-to-Point und Hub-and-Spoke | 24–25 | `ek15-m03-verkehrsnetze.png` |
+| Bevölkerung | `ek16-demographischer-uebergang-m01` | Demographischer Übergang | 2 | Buchscan (Buch S. 305, M6) |
+| Bevölkerung | `ek16-demographischer-uebergang-m02` | Demographisches Vergleichsdiagramm | 2 | fehlt im PDF (Buch M4) |
+| Bevölkerung | `ek17-altersstruktur-m01` | Grundformen des Altersaufbaus | 3 | Buchscan (Buch S. 306, M8) |
+| Bevölkerung | `ek18-tragfaehigkeit-m01` | Bevölkerung und Nahrung nach Malthus | 4 | fehlt im PDF (keine Vorlage) |
+| Bevölkerung | `ek18-tragfaehigkeit-m02` | Grenzen des Wachstums (Meadows) | 4 | fehlt im PDF (Buch M14) |
+| Bevölkerung | `ek18-tragfaehigkeit-m03` | Earth for All | 4 | fehlt im PDF (Buch M17) |
+| Bevölkerung | `ek18-tragfaehigkeit-m04` | Planetare Grenzen | 4 | fehlt im PDF (Buch M18) |
+| Bevölkerung | `ek19-migration-ursachen-m01` | Push-Pull-Modell nach Lee | 6 | Buchscan (Buch S. 315, M1) |
+| Bevölkerung | `ek19-migration-ursachen-m02` | Typen internationaler Migration | 7 | `ek19-m02-migrationstypen.png` |
+| Bevölkerung | `ek19-migration-ursachen-m03` | Translokaler Alltag | 7 | fehlt im PDF (Buch M3) |
+| Stadt und Land | `ek21-verstaedterung-m01` | Verstädterung im Globalen Süden | 3 | Buchscan (Buch S. 327, M1) |
+| Stadt und Land | `ek22-stadtentwicklung-m01` | Phasenmodell der Stadtregion | 16, 31 | Buchscan (Buch S. 343, M2 und S. 361, M13/M14) |
+| Stadt und Land | `ek23-stadtmodelle-m01` | Die deutsche Stadt | 16 | Buchscan (Buch S. 345, M5) |
+| Stadt und Land | `ek23-stadtmodelle-m02` | Die islamisch-orientalische Stadt | 17–18 | Buchscan (Buch S. 347, M8) |
+| Stadt und Land | `ek23-stadtmodelle-m03` | Die lateinamerikanische Stadt | 19–20 | Buchscan (Buch S. 348–349, M11/M12) |
+| Stadt und Land | `ek23-stadtmodelle-m04` | Die nordamerikanische Stadt | 21–22 | Buchscan (Buch S. 351, M18/M19) |
+| Stadt und Land | `ek24-segregation-gentrifizierung-m01` | Phasenmodell der Gentrifizierung | 28–29 | Buchscan (Buch S. 359, M11) |
+| Stadt und Land | `ek24-segregation-gentrifizierung-m02` | Fragmentierte Stadt | 27 | Buchscan (Buch S. 359, M9) |
+| Raumplanung | `ek27-planung-grundlagen-m01` | Gegenstromprinzip | 6 | `ek27-m01-gegenstrom.png` |
+| Raumplanung | `ek27-planung-grundlagen-m02` | Schrumpfungsspirale | 2 | `ek27-m02-schrumpfungsspirale.png` |
+| Raumplanung | `ek28-bund-eu-foerderung-m01` | Polarisationstheorie (Wachstumspole) | 13–14 | `ek28-m01-polarisation.png` |
+| Raumplanung | `ek29-land-region-gemeinde-m01` | Zentrale Orte nach Christaller | 12–13 | `ek29-m01-christaller.png` |
+| Raumplanung | `ek29-land-region-gemeinde-m02` | Entwicklungsachsen | 12 | fehlt im PDF (keine Vorlage) |
+| Raumplanung | `ek29-land-region-gemeinde-m03` | Planungs- und Politikzyklus der Klimaanpassung | 16 | `ek29-m03-planungszyklus.png` |
+
+Fehler in den Abbildungen und Texten, im Modell richtiggestellt:
+
+- Ressourcen S. 27: Die eigene Skizze nennt Bergbau in Australien Raubbausyndrom. Bergbau gehört zum Katanga-Syndrom, deshalb nicht verwendet.
+- Wirtschaft S. 7: Ubiquitäten haben doch Einfluss, sie stärken den Absatzmarkt.
+- Wirtschaft S. 19: Global Cities sind ein Netzwerk, nicht die oberste Stufe der zentralen Orte.
+- Wirtschaft S. 23: Die Abbildung zeigt sieben Phasen, Butler nennt sechs.
+- Wirtschaft S. 25: Gut 80 % der Handelsmenge laufen über See, nicht 90 %.
+- Raumplanung S. 14: Die Abbildung zeigt nur positive Kreisläufe, die Entzugseffekte stehen im Text.
+- Nicht aufgenommen, weil es Wirkungsgefüge oder Leitbilder sind: Strukturwandel (Wirtschaft S. 2), Montankrise (S. 5),
+  Smart Grid, Dorfformen, Welthandelsschere.

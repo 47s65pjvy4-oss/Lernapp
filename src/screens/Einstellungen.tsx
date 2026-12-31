@@ -1,4 +1,5 @@
 import { useRef, useState } from 'react'
+import EigeneBilder from '../components/EigeneBilder'
 import SyncPanel from '../components/SyncPanel'
 import ThemeSchalter from '../components/ThemeSchalter'
 import TrackerPanel from '../components/TrackerPanel'
@@ -100,6 +101,8 @@ export default function Einstellungen() {
           </p>
         )}
       </section>
+
+      <EigeneBilder />
 
       <section className="mt-12">
         <h2 className="font-medium">Zurücksetzen</h2>

@@ -77,7 +77,70 @@
         "Disparitäten"
       ],
       "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 16–17"
+    },
+    {
+      "id": "ek12-dienstleistungen-k08",
+      "frage": "Zeichne das Modell „Standortmuster von Dienstleistern“ aus dem Kopf und beschrifte es.",
+      "antwort": "• eine Großstadt und zwei kleinere Städte in jeder der drei Karten\n• Netzmuster: gleiche Punkte überall\n• Hierarchiemuster: großer Punkt nur in der Großstadt, kleine überall\n• Clustermuster: Punkte eng beieinander\n• je ein Beispiel: Bäckerei, Spezialangebot, Medien/Finanzen",
+      "modell": "ek12-dienstleistungen-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 15 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek12-dienstleistungen-k09",
+      "frage": "Erkläre das Modell „Standortmuster von Dienstleistern“ Schritt für Schritt.",
+      "antwort": "1. Netzmuster: Alltagsangebote brauchen nur wenige Kunden und werden oft genutzt. Weil niemand dafür weit fährt, verteilen sich die Anbieter gleichmäßig nach der Bevölkerung.\n2. Hierarchiemuster: Je seltener ein Angebot gebraucht wird, desto mehr Menschen müssen im Einzugsbereich wohnen. Deshalb gibt es Spezialangebote nur in der Großstadt.\n3. Einfache Angebote desselben Bereichs gibt es trotzdem überall, weil dafür wenige Kunden reichen. So entsteht eine Rangfolge der Orte.\n4. Clustermuster: Anbieter wie Medien oder Finanzfirmen arbeiten eng zusammen. Persönliche Kontakte und gemeinsame Fachkräfte sind ihnen wichtiger als die Nähe zu allen Kunden, deshalb ballen sie sich.",
+      "modell": "ek12-dienstleistungen-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 15 (Fachwissen ergänzt)"
     }
   ],
-  "aufgaben": []
+  "aufgaben": [],
+  "modelle": [
+    {
+      "id": "ek12-dienstleistungen-m01",
+      "titel": "Standortmuster von Dienstleistern",
+      "frage": "Warum gibt es Bäckereien überall, ein Opernhaus aber nur in der Großstadt?",
+      "aufbau": [
+        "Drei Karten mit einer Großstadt und zwei kleineren Städten (rot = dicht besiedelt).",
+        "Netzmuster: viele gleiche Punkte überall, wo Menschen wohnen.",
+        "Hierarchiemuster: ein großer Punkt in der Großstadt, mittlere in den Städten, kleine überall.",
+        "Clustermuster: Punkte dicht beieinander, viele Orte bleiben leer."
+      ],
+      "ablauf": [
+        "Netzmuster: Alltagsangebote brauchen nur wenige Kunden und werden oft genutzt. Weil niemand dafür weit fährt, verteilen sich die Anbieter gleichmäßig nach der Bevölkerung.",
+        "Hierarchiemuster: Je seltener ein Angebot gebraucht wird, desto mehr Menschen müssen im Einzugsbereich wohnen. Deshalb gibt es Spezialangebote nur in der Großstadt.",
+        "Einfache Angebote desselben Bereichs gibt es trotzdem überall, weil dafür wenige Kunden reichen. So entsteht eine Rangfolge der Orte.",
+        "Clustermuster: Anbieter wie Medien oder Finanzfirmen arbeiten eng zusammen. Persönliche Kontakte und gemeinsame Fachkräfte sind ihnen wichtiger als die Nähe zu allen Kunden, deshalb ballen sie sich."
+      ],
+      "kernaussage": "Häufig gebrauchte Dienste folgen den Menschen, seltene brauchen zentrale Orte, und vernetzte Dienste suchen die Nähe zueinander.",
+      "annahmen": [
+        "Kunden wählen möglichst kurze Wege. Nur dann bestimmt der Einzugsbereich den Standort.",
+        "Dienste werden vor Ort genutzt, sonst wäre die Lage zu den Kunden egal."
+      ],
+      "grenzen": [
+        "Online-Angebote lösen viele Dienste vom Standort, z. B. Bankgeschäfte.",
+        "Bodenpreis, Bebauungsplan und Verkehr fehlen. Ein Möbelhaus liegt deshalb oft am Stadtrand statt in der City."
+      ],
+      "anwendung": [
+        "Prüfe, wie oft das Angebot gebraucht wird und wie viele Kunden es braucht.",
+        "Prüfe, ob die Anbieter auf enge Zusammenarbeit angewiesen sind.",
+        "Ordne das passende Muster zu und vergleiche es mit der Karte.",
+        "Erkläre Abweichungen mit Bodenpreis, Erreichbarkeit oder Planung."
+      ],
+      "checkliste": [
+        "eine Großstadt und zwei kleinere Städte in jeder der drei Karten",
+        "Netzmuster: gleiche Punkte überall",
+        "Hierarchiemuster: großer Punkt nur in der Großstadt, kleine überall",
+        "Clustermuster: Punkte eng beieinander",
+        "je ein Beispiel: Bäckerei, Spezialangebot, Medien/Finanzen"
+      ],
+      "bild": "erdkunde/modelle/ek12-m01-standortmuster.png",
+      "quelle": "Erdkunde_Lernzettel_Wirtschaft_komplett.pdf, S. 15 (Fachwissen ergänzt)"
+    }
+  ]
 }

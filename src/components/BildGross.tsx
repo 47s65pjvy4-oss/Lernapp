@@ -6,17 +6,21 @@ const knopf =
   'grid size-11 cursor-pointer place-items-center rounded-full border border-black/15 bg-white text-xl leading-none text-black shadow-md disabled:cursor-default disabled:text-black/30'
 
 /** Aufgabenbild in voller Breite. Antippen öffnet es bildschirmfüllend und zoombar. */
-export function BildGross({ pfad }: { pfad?: string }) {
-  const [offen, setOffen] = useState(false)
+export function BildGross({ pfad, className = 'my-4' }: { pfad?: string; className?: string }) {
   if (!pfad) return null
-  const src = `${import.meta.env.BASE_URL}assets/${pfad}`
+  return <BildQuelle src={`${import.meta.env.BASE_URL}assets/${pfad}`} className={className} />
+}
+
+/** Wie BildGross, aber mit fertiger Adresse (z. B. data:-URL eines eigenen Bildes). */
+export function BildQuelle({ src, className = 'my-4' }: { src: string; className?: string }) {
+  const [offen, setOffen] = useState(false)
   return (
     <>
       <button
         type="button"
         onClick={() => setOffen(true)}
         aria-label="Bild vergrößern"
-        className="my-4 block w-full cursor-zoom-in rounded-xl bg-white p-2"
+        className={`block w-full cursor-zoom-in rounded-xl bg-white p-2 ${className}`}
       >
         <img src={src} alt="" className="block h-auto w-full" />
       </button>

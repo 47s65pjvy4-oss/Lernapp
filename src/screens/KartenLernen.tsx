@@ -1,15 +1,17 @@
 import { useCallback, useEffect, useState, type KeyboardEvent as ReactKeyboardEvent, type ReactNode } from 'react'
 import { motion, MotionConfig } from 'framer-motion'
-import { Trash2 } from 'lucide-react'
+import { PenLine, Trash2 } from 'lucide-react'
 import { useParams, useSearchParams } from 'react-router-dom'
 import { Formel, Text } from '../components/Mathe'
+import { ModellBild } from '../components/ModellBild'
 import { WebLinks } from '../components/Versuch'
 import { MarkeKnopf, NotizFeld } from '../components/Notiz'
 import { Bild, knopfPrimaer, knopfSekundaer, NichtGefunden, Punkt, Quelle, StufenKnoepfe } from '../components/ui'
+import { Zeichnen } from '../components/Zeichnen'
 import { ZurueckLink } from '../components/ZurueckLink'
 import { aktuelleAuswahl } from '../lib/auswahl'
 import { bausteinUrl } from '../lib/bausteine'
-import { findeFach, kartenItems } from '../lib/content'
+import { findeFach, findeModell, kartenItems } from '../lib/content'
 import { datumVon, proTag, logStore } from '../lib/log'
 import { loescheKarte, stelleKarteWiederHer } from '../lib/eigene'
 import { zieleStore } from '../lib/einstellungen'
@@ -82,6 +84,9 @@ function Lernrunde({ fach }: { fach: Fach }) {
   // Ein durch Löschen geleerter Stapel ist ein Rundenende, kein leeres Thema.
   const [hatGeloescht, setHatGeloescht] = useState(false)
 
+  // Liegt die Zeichenfläche gerade über der Karte?
+  const [zeichnet, setZeichnet] = useState(false)
+
   const item = stapel[pos]
   const karte = item?.art === 'karte' ? item.karte : undefined
   const fertig = pos >= stapel.length
@@ -152,6 +157,8 @@ function Lernrunde({ fach }: { fach: Fach }) {
   useEffect(() => {
     function taste(e: KeyboardEvent) {
       if (e.metaKey || e.ctrlKey || e.altKey) return
+      // Ein bildschirmfüllendes Bild oder die Zeichenfläche liegt darüber und hat eigene Tasten.
+      if (document.querySelector('dialog[open]')) return
       // Beim Tippen einer Notiz sollen Ziffern und Leertaste nichts bewerten.
       if ((e.target as HTMLElement | null)?.closest('textarea, input')) return
       if (e.key === 'Escape') return geheZurueck(zurueck)
@@ -223,6 +230,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
   // ---- Karte ----------------------------------------------------------------
 
   const stufe = stufeVon(aktuellerStand(), karte.id)
+  const zumZeichnen = karte.frage.startsWith('Zeichne das Modell') ? findeModell(karte.modell) : undefined
   const seite = karte.umgekehrt && istRueckwaerts(richtung, karte.id, pos) ? karte.umgekehrt : karte
 
   return (
@@ -264,6 +272,20 @@ function Lernrunde({ fach }: { fach: Fach }) {
               <h1 className="mt-6 text-xl leading-snug font-medium whitespace-pre-line text-balance sm:text-2xl">
                 <Text>{seite.frage}</Text>
               </h1>
+              {zumZeichnen && (
+                <button
+                  type="button"
+                  onClick={(e) => {
+                    e.stopPropagation()
+                    setZeichnet(true)
+                  }}
+                  onKeyDown={behalteTaste}
+                  className={`${knopfSekundaer} mt-6 gap-2 self-start`}
+                >
+                  <PenLine className="size-4" aria-hidden="true" />
+                  Zeichnen
+                </button>
+              )}
             </div>
 
             {/* Rückseite */}
@@ -271,7 +293,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
               aria-hidden={!offen}
               onClick={(e) => {
                 // Knöpfe, Notizfeld und Links behalten ihre eigene Funktion.
-                if (!(e.target as HTMLElement).closest('button, a, textarea, label, input')) setOffen(false)
+                if (!(e.target as HTMLElement).closest('button, a, textarea, label, input, dialog')) setOffen(false)
               }}
               className={`flip-face flex min-h-[22rem] flex-col rounded-3xl border border-line bg-surface p-6 shadow-lg shadow-black/10 sm:p-8 ${
                 offen ? 'cursor-pointer' : 'pointer-events-none'
@@ -291,6 +313,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
                 <Text>{seite.antwort}</Text>
                 {karte.formel && <Formel tex={karte.formel} className="mt-3" />}
                 <Bild pfad={karte.bild} />
+                <ModellBild id={karte.modell} />
                 <WebLinks links={karte.links} />
                 <Quelle>{karte.quelle}</Quelle>
               </div>
@@ -315,6 +338,20 @@ function Lernrunde({ fach }: { fach: Fach }) {
           </motion.div>
         </div>
       </MotionConfig>
+
+      {/* Außerhalb der Karte, damit sie sich beim Zeichnen nicht umdreht. */}
+      {zeichnet && zumZeichnen && (
+        <Zeichnen
+          modell={zumZeichnen}
+          fertigText="Weiter zur Bewertung"
+          onZu={(verglichen) => {
+            setZeichnet(false)
+            if (!verglichen) return
+            setOffen(true)
+            setGesehen(true)
+          }}
+        />
+      )}
 
       <div className="sticky bottom-0 bg-linear-to-t from-bg/90 to-transparent pt-4 pb-[calc(env(safe-area-inset-bottom)+1.25rem)]">
         {meldung && <div className="mb-2">{meldung}</div>}

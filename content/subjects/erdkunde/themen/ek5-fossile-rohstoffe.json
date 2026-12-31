@@ -77,7 +77,72 @@
         "Perspektiven"
       ],
       "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 24–25"
+    },
+    {
+      "id": "ek5-fossile-rohstoffe-k08",
+      "frage": "Zeichne das Modell „Hubbert-Kurve (Peak Oil)“ aus dem Kopf und beschrifte es.",
+      "antwort": "• Achsen: Zeit und Fördermenge\n• symmetrische Glockenkurve\n• Fördermaximum (Peak Oil) markiert\n• Anstieg links, Rückgang rechts\n• Plateauphase rund um das Maximum\n• gestrichelte Abweichung: USA mit Fracking",
+      "modell": "ek5-fossile-rohstoffe-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 22 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek5-fossile-rohstoffe-k09",
+      "frage": "Erkläre das Modell „Hubbert-Kurve (Peak Oil)“ Schritt für Schritt.",
+      "antwort": "1. Am Anfang steigt die Förderung, weil zuerst die großen, leicht erreichbaren Lager erschlossen werden.\n2. Rund um das Maximum schwankt sie kaum (Plateauphase), weil neue Quellen die erschöpften gerade noch ersetzen.\n3. Am Fördermaximum ist etwa die Hälfte der Menge gefördert. Deshalb heißt es auch depletion mid-point.\n4. Danach geht die Förderung zurück, weil die restlichen Lager kleiner und schwerer zu erreichen sind.\n5. Wächst die Nachfrage weiter, entsteht eine Lücke zum Angebot, und die Preise steigen.",
+      "modell": "ek5-fossile-rohstoffe-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 22 (Fachwissen ergänzt)"
     }
   ],
-  "aufgaben": []
+  "aufgaben": [],
+  "modelle": [
+    {
+      "id": "ek5-fossile-rohstoffe-m01",
+      "titel": "Hubbert-Kurve (Peak Oil)",
+      "frage": "Wie entwickelt sich die Förderung eines endlichen Rohstoffs, und wann wird es kritisch?",
+      "aufbau": [
+        "Waagerechte Achse: Zeit. Senkrechte Achse: Fördermenge.",
+        "Glockenkurve mit Anstieg, Fördermaximum (Peak Oil) und Rückgang.",
+        "Die Fläche unter der Kurve ist die gesamte Menge, die gefördert werden kann.",
+        "Gestrichelt: die wirkliche Entwicklung in den USA mit neuem Anstieg durch Fracking."
+      ],
+      "ablauf": [
+        "Am Anfang steigt die Förderung, weil zuerst die großen, leicht erreichbaren Lager erschlossen werden.",
+        "Rund um das Maximum schwankt sie kaum (Plateauphase), weil neue Quellen die erschöpften gerade noch ersetzen.",
+        "Am Fördermaximum ist etwa die Hälfte der Menge gefördert. Deshalb heißt es auch depletion mid-point.",
+        "Danach geht die Förderung zurück, weil die restlichen Lager kleiner und schwerer zu erreichen sind.",
+        "Wächst die Nachfrage weiter, entsteht eine Lücke zum Angebot, und die Preise steigen."
+      ],
+      "kernaussage": "Kritisch ist nicht der letzte Tropfen, sondern das Maximum: Ab dort kann das Angebot einer steigenden Nachfrage nicht mehr folgen.",
+      "annahmen": [
+        "Die förderbare Menge steht fest. Nur dann lässt sich aus der Kurve ein Maximum berechnen.",
+        "Technik und Preise ändern sich nicht grundlegend, sonst könnten neue Lager nutzbar werden."
+      ],
+      "grenzen": [
+        "Höhere Preise und neue Technik vergrößern die förderbare Menge. In den USA stieg die Förderung durch Fracking von 333 auf 713 Mio. t (2010 bis 2020).",
+        "Das Modell betrachtet nur das Angebot. Möglich ist auch, dass zuerst die Nachfrage sinkt, etwa durch E-Autos."
+      ],
+      "anwendung": [
+        "Kläre den Bezug: Lagerstätte, Land oder Welt.",
+        "Beschreibe die Förderkurve und ordne sie ein: Anstieg, Plateau oder Rückgang.",
+        "Prüfe Abweichungen durch neue Funde, Technik, Preise oder Politik.",
+        "Leite Folgen ab: Preise, Abhängigkeit, Suche nach Ersatz."
+      ],
+      "checkliste": [
+        "Achsen: Zeit und Fördermenge",
+        "symmetrische Glockenkurve",
+        "Fördermaximum (Peak Oil) markiert",
+        "Anstieg links, Rückgang rechts",
+        "Plateauphase rund um das Maximum",
+        "gestrichelte Abweichung: USA mit Fracking"
+      ],
+      "bild": "erdkunde/modelle/ek5-m01-hubbert.png",
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 22 (Fachwissen ergänzt)"
+    }
+  ]
 }

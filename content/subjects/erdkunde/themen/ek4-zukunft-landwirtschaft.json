@@ -98,7 +98,136 @@
         "Quellenkritik"
       ],
       "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 20"
+    },
+    {
+      "id": "ek4-zukunft-landwirtschaft-k10",
+      "frage": "Zeichne das Modell „Entwicklungsmodell der Anbausysteme“ aus dem Kopf und beschrifte es.",
+      "antwort": "• Achsen: Produktivität und Nachhaltigkeit\n• konventionelle Systeme oben links\n• Kleinbauern (Low-Input) unten\n• indigene und traditionelle Systeme weiter rechts\n• Systeme im Übergang in der Mitte\n• agrarökologische und nachhaltige Systeme rechts oben\n• Pfeile mit Auslösern, z. B. biologische Prozesse, lokales Wissen, staatliche Unterstützung",
+      "modell": "ek4-zukunft-landwirtschaft-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 16 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek4-zukunft-landwirtschaft-k11",
+      "frage": "Erkläre das Modell „Entwicklungsmodell der Anbausysteme“ Schritt für Schritt.",
+      "antwort": "1. Konventionelle Systeme sind produktiv, aber nicht nachhaltig, weil sie viel Dünger, Pestizide und Energie einsetzen.\n2. Mit gutem Management, Bodenschutz und weniger Chemie kommen sie in den Übergang, weil die Umweltbelastung sinkt.\n3. Danach ersetzen biologische Prozesse und Vielfalt den Zukauf von außen. So werden sie zu agrarökologischen Systemen.\n4. Kleinbauern und traditionelle Systeme starten mit geringer Produktivität, weil Kapital und Technik fehlen.\n5. Staatliche Unterstützung hilft ihnen, die Erträge zu steigern. Lokales Wissen kommt dazu, weil es an den Standort angepasst ist.\n6. Beide Wege treffen sich, weil agrarökologische Systeme Ertrag und Schutz der Grundlagen verbinden.",
+      "modell": "ek4-zukunft-landwirtschaft-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 16 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek4-zukunft-landwirtschaft-k12",
+      "frage": "Zeichne das Modell „Möglichst geschlossener Betriebskreislauf“ aus dem Kopf und beschrifte es.",
+      "antwort": "• Pflanzen und Felder\n• betriebseigenes Futter\n• Tiere, Zahl an die Fläche gebunden\n• Mist und Kompost als eigener Dünger\n• Pfeile als geschlossener Kreis\n• Regeln am Rand: Fruchtfolge, Leguminosen, keine Gentechnik",
+      "modell": "ek4-zukunft-landwirtschaft-m02",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 16–17"
+    },
+    {
+      "id": "ek4-zukunft-landwirtschaft-k13",
+      "frage": "Erkläre das Modell „Möglichst geschlossener Betriebskreislauf“ Schritt für Schritt.",
+      "antwort": "1. Auf den Feldern wächst eigenes Futter. So muss kaum Futter mit fremden Nährstoffen zugekauft werden.\n2. Das Futter ernährt die Tiere. Weil die Fläche das Futter begrenzt, begrenzt sie auch die Zahl der Tiere.\n3. Mist und Kompost kommen zurück auf die Felder und erhalten die Fruchtbarkeit des Bodens.\n4. Leguminosen wie Klee oder Lupine binden Stickstoff aus der Luft und ersetzen so Mineraldünger.\n5. Vielseitige Fruchtfolgen bremsen Schädlinge, weil diese nicht jedes Jahr dieselbe Pflanze vorfinden.\n6. Der fruchtbare Boden liefert die nächste Ernte, und der Kreislauf beginnt neu.",
+      "modell": "ek4-zukunft-landwirtschaft-m02",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 16–17"
     }
   ],
-  "aufgaben": []
+  "aufgaben": [],
+  "modelle": [
+    {
+      "id": "ek4-zukunft-landwirtschaft-m01",
+      "titel": "Entwicklungsmodell der Anbausysteme",
+      "frage": "Wie kann Landwirtschaft zugleich produktiv und nachhaltig werden?",
+      "aufbau": [
+        "Waagerechte Achse: von nicht nachhaltig bis nachhaltig. Senkrechte Achse: von geringer bis hoher Produktivität.",
+        "Oben links stehen konventionelle Systeme, unten Kleinbauern mit Low-Input-Systemen und weiter rechts indigene, traditionelle Systeme.",
+        "In der Mitte liegen Systeme im Übergang. Rechts oben folgen agrarökologische und schließlich nachhaltige Systeme.",
+        "Auf den Pfeilen steht, was den Wandel auslöst."
+      ],
+      "ablauf": [
+        "Konventionelle Systeme sind produktiv, aber nicht nachhaltig, weil sie viel Dünger, Pestizide und Energie einsetzen.",
+        "Mit gutem Management, Bodenschutz und weniger Chemie kommen sie in den Übergang, weil die Umweltbelastung sinkt.",
+        "Danach ersetzen biologische Prozesse und Vielfalt den Zukauf von außen. So werden sie zu agrarökologischen Systemen.",
+        "Kleinbauern und traditionelle Systeme starten mit geringer Produktivität, weil Kapital und Technik fehlen.",
+        "Staatliche Unterstützung hilft ihnen, die Erträge zu steigern. Lokales Wissen kommt dazu, weil es an den Standort angepasst ist.",
+        "Beide Wege treffen sich, weil agrarökologische Systeme Ertrag und Schutz der Grundlagen verbinden."
+      ],
+      "kernaussage": "Es gibt nicht den einen Weg: Konventionelle Betriebe müssen nachhaltiger werden, Kleinbauern produktiver. Das Ziel ist dasselbe.",
+      "annahmen": [
+        "Produktivität und Nachhaltigkeit lassen sich gleichzeitig erreichen. Ohne diese Annahme gäbe es das Ziel rechts oben nicht.",
+        "Betriebe können sich umstellen, wenn Wissen und Unterstützung da sind."
+      ],
+      "grenzen": [
+        "Das Modell nennt keine Zahlen, deshalb bleibt offen, wie hoch die Erträge am Ende sind.",
+        "Es zeigt nicht, dass Betriebe in der Umstellungszeit weniger ernten und verdienen können.",
+        "Staatliche Unterstützung steht nur bei Kleinbauern und traditionellen Systemen, nicht bei den konventionellen (Angabe im Lernzettel korrigiert)."
+      ],
+      "anwendung": [
+        "Ordne den Betrieb oder die Region nach Produktivität und Nachhaltigkeit ein.",
+        "Prüfe, welcher Weg passt: weniger Chemie oder mehr Ertrag.",
+        "Nenne passende Maßnahmen von den Pfeilen und wer sie bezahlt.",
+        "Beurteile Hindernisse wie Kapital, Wissen und Absatz."
+      ],
+      "checkliste": [
+        "Achsen: Produktivität und Nachhaltigkeit",
+        "konventionelle Systeme oben links",
+        "Kleinbauern (Low-Input) unten",
+        "indigene und traditionelle Systeme weiter rechts",
+        "Systeme im Übergang in der Mitte",
+        "agrarökologische und nachhaltige Systeme rechts oben",
+        "Pfeile mit Auslösern, z. B. biologische Prozesse, lokales Wissen, staatliche Unterstützung"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 16 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek4-zukunft-landwirtschaft-m02",
+      "titel": "Möglichst geschlossener Betriebskreislauf",
+      "frage": "Wie kann ein Hof wirtschaften, ohne viele Nährstoffe zuzukaufen oder Überschüsse zu erzeugen?",
+      "aufbau": [
+        "Ein Kreislauf aus vier Stationen: Pflanzen, betriebseigene Futtermittel, Tiere, betriebseigener organischer Dünger.",
+        "In der Mitte stehen die Verbote: keine Gentechnik, möglichst keine Antibiotika.",
+        "Außen stehen die Regeln: vielseitige Fruchtfolge, vorbeugender Pflanzenschutz, artgerechte und flächengebundene Tierhaltung."
+      ],
+      "ablauf": [
+        "Auf den Feldern wächst eigenes Futter. So muss kaum Futter mit fremden Nährstoffen zugekauft werden.",
+        "Das Futter ernährt die Tiere. Weil die Fläche das Futter begrenzt, begrenzt sie auch die Zahl der Tiere.",
+        "Mist und Kompost kommen zurück auf die Felder und erhalten die Fruchtbarkeit des Bodens.",
+        "Leguminosen wie Klee oder Lupine binden Stickstoff aus der Luft und ersetzen so Mineraldünger.",
+        "Vielseitige Fruchtfolgen bremsen Schädlinge, weil diese nicht jedes Jahr dieselbe Pflanze vorfinden.",
+        "Der fruchtbare Boden liefert die nächste Ernte, und der Kreislauf beginnt neu."
+      ],
+      "kernaussage": "Weil Tierzahl und Fläche gekoppelt sind, bleiben die Nährstoffe im Betrieb und es entsteht kaum Überschuss.",
+      "annahmen": [
+        "Der Hof hat Ackerbau und Tiere, denn sonst fehlen Futter oder Dünger.",
+        "Die eigene Fläche reicht für das Futter der Tiere."
+      ],
+      "grenzen": [
+        "Ganz geschlossen ist der Kreislauf nie, weil mit den verkauften Produkten Nährstoffe den Hof verlassen. Deshalb heißt es „möglichst“.",
+        "Die Erträge liegen im Mittel 19 bis 25 % niedriger, für dieselbe Menge braucht man also mehr Fläche."
+      ],
+      "anwendung": [
+        "Suche die Stationen: Woher kommt das Futter, wohin geht der Mist?",
+        "Markiere, wo der Kreislauf offen ist, z. B. bei Importfutter.",
+        "Leite die Folgen ab, z. B. Gülleüberschuss und Nitrat im Grundwasser.",
+        "Schlage vor, wie man den Kreislauf weiter schließen kann."
+      ],
+      "checkliste": [
+        "Pflanzen und Felder",
+        "betriebseigenes Futter",
+        "Tiere, Zahl an die Fläche gebunden",
+        "Mist und Kompost als eigener Dünger",
+        "Pfeile als geschlossener Kreis",
+        "Regeln am Rand: Fruchtfolge, Leguminosen, keine Gentechnik"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 16–17"
+    }
+  ]
 }
