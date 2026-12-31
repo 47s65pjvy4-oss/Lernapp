@@ -86,7 +86,145 @@
         "Ursache"
       ],
       "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 5"
+    },
+    {
+      "id": "ek1-agrarstruktur-k09",
+      "frage": "Zeichne das Modell „Thünensche Ringe“ aus dem Kopf und beschrifte es.",
+      "antwort": "• Achsen: Entfernung vom Markt und Lagerente\n• Markt am Nullpunkt\n• drei fallende Linien, Gemüse am steilsten, Roggen am flachsten\n• Schnittpunkte der Linien als Ringgrenzen\n• Ringfolge von innen nach außen: Gemüse, Kartoffeln, Roggen\n• Formel: Lagerente = Marktpreis − Produktionskosten − Transportkosten",
+      "modell": "ek1-agrarstruktur-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 4–5 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek1-agrarstruktur-k10",
+      "frage": "Erkläre das Modell „Thünensche Ringe“ Schritt für Schritt.",
+      "antwort": "1. Am Markt fallen keine Transportkosten an. Die Lagerente ist dort am höchsten, denn sie ist Marktpreis minus Produktionskosten minus Transportkosten.\n2. Mit der Entfernung sinkt die Lagerente jedes Produkts, weil jeder Kilometer Geld kostet.\n3. Bei Gemüse fällt sie besonders schnell, weil es viel wiegt und leicht verdirbt. Bei Roggen fällt sie langsam, weil er sich billig transportieren lässt.\n4. An jedem Ort baut der Landwirt das Produkt mit der höchsten Lagerente an, weil er seinen Gewinn maximieren will.\n5. Wo sich zwei Linien schneiden, wechselt das beste Produkt. Dort liegt die Grenze zwischen zwei Ringen.\n6. Sinken die Transportkosten, rücken die Ringe nach außen, weil sich der Anbau auch weiter entfernt lohnt.",
+      "modell": "ek1-agrarstruktur-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 4–5 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek1-agrarstruktur-k11",
+      "frage": "Anwendung: Eine Hafenstadt in einem fiktiven Land wächst schnell. Direkt am Stadtrand wachsen Tomaten in Gewächshäusern, in 60 km Entfernung Mais. An der neuen Schnellstraße gibt es aber auch in 80 km Entfernung noch Gemüse. Erkläre die Nutzung mit den Thünenschen Ringen.",
+      "antwort": "1. Der Markt ist die Hafenstadt.\n2. Tomaten sind leicht verderblich und teuer zu transportieren. Ihre Lagerente fällt schnell, deshalb liegen sie nah am Markt.\n3. Mais lässt sich billig transportieren und lohnt sich noch in 60 km Entfernung.\n4. Die Schnellstraße senkt Zeit und Kosten. Die Gemüsezone wird dort länger, aus dem Ring wird ein Streifen entlang der Straße.\n5. Beurteilung: Die Transportlogik passt. Die Annahme gleicher Wege überall ist aber verletzt, und ob Boden oder Bewässerung mitwirken, müsste man prüfen.",
+      "modell": "ek1-agrarstruktur-m01",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 4–5, fiktives Beispiel (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek1-agrarstruktur-k12",
+      "frage": "Zeichne das Modell „Globales Ernährungssystem“ aus dem Kopf und beschrifte es.",
+      "antwort": "• Produktion mit Erzeugern und Nutzfläche\n• Verarbeitung und Transport in der Mitte\n• Konsumenten mit ihrem Bedarf\n• Pfeil für Lebensmittel zum Konsumenten\n• Pfeil für Kapital zurück zum Erzeuger\n• Wasser und Energie für alle Stufen\n• äußere Einflüsse: Umwelt, Technik, Politik, Demographie",
+      "modell": "ek1-agrarstruktur-m02",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 2 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek1-agrarstruktur-k13",
+      "frage": "Erkläre das Modell „Globales Ernährungssystem“ Schritt für Schritt.",
+      "antwort": "1. Die Erzeuger nutzen Land, Wasser und Energie, weil ohne diese Grundlagen nichts wächst.\n2. Die Ernten gehen über Verarbeitung und Transport zu den Konsumenten, weil Anbau und Verbrauch meist an verschiedenen Orten liegen.\n3. Kapital fließt in die Gegenrichtung zurück, weil die Konsumenten bezahlen. Damit finanzieren die Betriebe die nächste Ernte.\n4. Umwelt, Technik und Politik verändern das Angebot, zum Beispiel weil Dürre oder neue Sorten die Erträge beeinflussen.\n5. Bevölkerungszahl und Konsumwünsche verändern den Bedarf. Mehr Fleischkonsum etwa braucht mehr Futterfläche.\n6. Weil alle Teile verbunden sind, wirkt jede Änderung auf das ganze System.",
+      "modell": "ek1-agrarstruktur-m02",
+      "tags": [
+        "Modell"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 2 (Fachwissen ergänzt)"
     }
   ],
-  "aufgaben": []
+  "aufgaben": [],
+  "modelle": [
+    {
+      "id": "ek1-agrarstruktur-m01",
+      "titel": "Thünensche Ringe",
+      "frage": "Warum wird rund um einen Marktort in jeder Entfernung etwas anderes angebaut?",
+      "aufbau": [
+        "Waagerechte Achse: Entfernung vom Markt. Senkrechte Achse: Lagerente, also der Reinertrag je Fläche.",
+        "Drei fallende Linien: Gemüse (steil), Kartoffeln (mittel), Roggen (flach). Wie steil die Linie fällt, zeigen die Transportkosten.",
+        "Unter dem Diagramm liegen die Ringe: 1. Gemüse, 2. Kartoffeln, 3. Roggen. Von oben gesehen sind es Kreise um den Markt."
+      ],
+      "ablauf": [
+        "Am Markt fallen keine Transportkosten an. Die Lagerente ist dort am höchsten, denn sie ist Marktpreis minus Produktionskosten minus Transportkosten.",
+        "Mit der Entfernung sinkt die Lagerente jedes Produkts, weil jeder Kilometer Geld kostet.",
+        "Bei Gemüse fällt sie besonders schnell, weil es viel wiegt und leicht verdirbt. Bei Roggen fällt sie langsam, weil er sich billig transportieren lässt.",
+        "An jedem Ort baut der Landwirt das Produkt mit der höchsten Lagerente an, weil er seinen Gewinn maximieren will.",
+        "Wo sich zwei Linien schneiden, wechselt das beste Produkt. Dort liegt die Grenze zwischen zwei Ringen.",
+        "Sinken die Transportkosten, rücken die Ringe nach außen, weil sich der Anbau auch weiter entfernt lohnt."
+      ],
+      "kernaussage": "Die Entfernung zum Markt bestimmt über die Transportkosten, welche Nutzung sich an einem Ort am meisten lohnt.",
+      "annahmen": [
+        "Homogene Fläche: Boden, Klima und Wege sind überall gleich. Nur so bleibt die Entfernung als einziger Unterschied übrig.",
+        "Ein einziger Marktort und Transportkosten, die gleichmäßig mit der Entfernung steigen. Sonst entstünden keine Kreise.",
+        "Der Landwirt handelt als Homo oeconomicus. Er wählt also immer die Nutzung mit dem höchsten Reinertrag."
+      ],
+      "grenzen": [
+        "Transport ist heute schnell und billig, deshalb zählt die Entfernung weniger (Erdbeeren aus Spanien).",
+        "Boden, Klima und Politik fehlen, obwohl sie den Anbau oft stärker prägen als die Marktnähe.",
+        "Die Abbildung zeigt nur drei Produkte. Thünen selbst unterschied mehr Ringe, zum Beispiel auch einen für Holz."
+      ],
+      "anwendung": [
+        "Bestimme den Markt: Stadt, Hafen oder Verarbeitungsbetrieb.",
+        "Ordne die Nutzungen nach ihrer Entfernung und prüfe, wie teuer ihr Transport ist.",
+        "Suche Abweichungen von den Ringen, zum Beispiel an Straßen, Flüssen oder auf guten Böden.",
+        "Erkläre die Abweichungen und beurteile, ob die Transportkosten hier noch entscheiden."
+      ],
+      "checkliste": [
+        "Achsen: Entfernung vom Markt und Lagerente",
+        "Markt am Nullpunkt",
+        "drei fallende Linien, Gemüse am steilsten, Roggen am flachsten",
+        "Schnittpunkte der Linien als Ringgrenzen",
+        "Ringfolge von innen nach außen: Gemüse, Kartoffeln, Roggen",
+        "Formel: Lagerente = Marktpreis − Produktionskosten − Transportkosten"
+      ],
+      "bild": "erdkunde/modelle/ek1-m01-thuenen.png",
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 4–5 (Fachwissen ergänzt)"
+    },
+    {
+      "id": "ek1-agrarstruktur-m02",
+      "titel": "Globales Ernährungssystem",
+      "frage": "Wie hängen Erzeugung, Verarbeitung und Verbrauch von Lebensmitteln zusammen?",
+      "aufbau": [
+        "Links die landwirtschaftliche Produktion mit Erzeugern und Nutzfläche, rechts der Nahrungsmittelbedarf mit den Konsumenten.",
+        "Dazwischen Lebensmittelindustrie und Transport.",
+        "Pfeile für Lebensmittel, Abfall, Wasser, Energie und Kapital.",
+        "Am Rand die Einflüsse: Umwelt, Klimawandel, Technik, Politik, Werte und Demographie."
+      ],
+      "ablauf": [
+        "Die Erzeuger nutzen Land, Wasser und Energie, weil ohne diese Grundlagen nichts wächst.",
+        "Die Ernten gehen über Verarbeitung und Transport zu den Konsumenten, weil Anbau und Verbrauch meist an verschiedenen Orten liegen.",
+        "Kapital fließt in die Gegenrichtung zurück, weil die Konsumenten bezahlen. Damit finanzieren die Betriebe die nächste Ernte.",
+        "Umwelt, Technik und Politik verändern das Angebot, zum Beispiel weil Dürre oder neue Sorten die Erträge beeinflussen.",
+        "Bevölkerungszahl und Konsumwünsche verändern den Bedarf. Mehr Fleischkonsum etwa braucht mehr Futterfläche.",
+        "Weil alle Teile verbunden sind, wirkt jede Änderung auf das ganze System."
+      ],
+      "kernaussage": "Lebensmittel fließen zum Konsumenten, Kapital fließt zurück, und jede Änderung an einer Stelle wirkt auf alle anderen.",
+      "annahmen": [],
+      "grenzen": [
+        "Mengen fehlen. Man sieht nicht, welcher Strom groß und welcher klein ist.",
+        "Machtverhältnisse fehlen, obwohl zum Beispiel wenige Handelsketten die Preise stark beeinflussen."
+      ],
+      "anwendung": [
+        "Trage für den Raum ein, wer erzeugt, verarbeitet und verbraucht.",
+        "Verfolge die Ströme: Was wird importiert, was exportiert, wohin fließt das Geld?",
+        "Wähle eine Veränderung (z. B. Dürre) und verfolge ihre Wirkung durch das System.",
+        "Beurteile, wer die Folgen trägt."
+      ],
+      "checkliste": [
+        "Produktion mit Erzeugern und Nutzfläche",
+        "Verarbeitung und Transport in der Mitte",
+        "Konsumenten mit ihrem Bedarf",
+        "Pfeil für Lebensmittel zum Konsumenten",
+        "Pfeil für Kapital zurück zum Erzeuger",
+        "Wasser und Energie für alle Stufen",
+        "äußere Einflüsse: Umwelt, Technik, Politik, Demographie"
+      ],
+      "quelle": "Lernzettel_Ressourcen_Gesamt.pdf, S. 2 (Fachwissen ergänzt)"
+    }
+  ]
 }
