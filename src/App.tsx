@@ -12,6 +12,7 @@ import { useSeitenwechsel } from './lib/verlauf'
 import AufgabeDetail from './screens/AufgabeDetail'
 import Einstellungen from './screens/Einstellungen'
 import KartenLernen from './screens/KartenLernen'
+import Modelle from './screens/Modelle'
 import Schwachstellen from './screens/Schwachstellen'
 import Statistik from './screens/Statistik'
 import Suche from './screens/Suche'
@@ -69,6 +70,7 @@ export default function App() {
               <Route path="/:fach/lernen" element={<LernenNeu />} />
               <Route path="/:fach/schwachstellen" element={<Schwachstellen />} />
               <Route path="/:fach/versuche" element={<Versuche />} />
+              <Route path="/:fach/modelle" element={<Modelle />} />
               <Route path="/:fach/statistik" element={<Statistik />} />
               <Route path="/:fach/suche" element={<Suche />} />
               <Route path="/:fach/:thema" element={<ThemaSeite />} />

@@ -3,6 +3,7 @@ import { motion, MotionConfig } from 'framer-motion'
 import { Trash2 } from 'lucide-react'
 import { useParams, useSearchParams } from 'react-router-dom'
 import { Formel, Text } from '../components/Mathe'
+import { ModellBild } from '../components/Modell'
 import { WebLinks } from '../components/Versuch'
 import { MarkeKnopf, NotizFeld } from '../components/Notiz'
 import { Bild, knopfPrimaer, knopfSekundaer, NichtGefunden, Punkt, Quelle, StufenKnoepfe } from '../components/ui'
@@ -152,6 +153,8 @@ function Lernrunde({ fach }: { fach: Fach }) {
   useEffect(() => {
     function taste(e: KeyboardEvent) {
       if (e.metaKey || e.ctrlKey || e.altKey) return
+      // Ein bildschirmfüllendes Bild oder die Zeichenfläche liegt darüber und hat eigene Tasten.
+      if (document.querySelector('dialog[open]')) return
       // Beim Tippen einer Notiz sollen Ziffern und Leertaste nichts bewerten.
       if ((e.target as HTMLElement | null)?.closest('textarea, input')) return
       if (e.key === 'Escape') return geheZurueck(zurueck)
@@ -271,7 +274,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
               aria-hidden={!offen}
               onClick={(e) => {
                 // Knöpfe, Notizfeld und Links behalten ihre eigene Funktion.
-                if (!(e.target as HTMLElement).closest('button, a, textarea, label, input')) setOffen(false)
+                if (!(e.target as HTMLElement).closest('button, a, textarea, label, input, dialog')) setOffen(false)
               }}
               className={`flip-face flex min-h-[22rem] flex-col rounded-3xl border border-line bg-surface p-6 shadow-lg shadow-black/10 sm:p-8 ${
                 offen ? 'cursor-pointer' : 'pointer-events-none'
@@ -291,6 +294,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
                 <Text>{seite.antwort}</Text>
                 {karte.formel && <Formel tex={karte.formel} className="mt-3" />}
                 <Bild pfad={karte.bild} />
+                <ModellBild id={karte.modell} />
                 <WebLinks links={karte.links} />
                 <Quelle>{karte.quelle}</Quelle>
               </div>

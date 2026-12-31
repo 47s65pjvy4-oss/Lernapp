@@ -1,5 +1,5 @@
 import { eigeneStore, istWeg, type EigeneStand } from './eigene'
-import type { Fach, FachMeta, LernItem, Thema } from '../types'
+import type { Fach, FachMeta, LernItem, Modell, Thema } from '../types'
 
 // Alle Inhalte werden beim Build eingebunden, damit die App offline vollständig ist.
 const metaDateien = import.meta.glob<FachMeta>('../../content/subjects/*/meta.json', {
@@ -86,6 +86,14 @@ export function findeFach(id: string | undefined): Fach | undefined {
 
 export function findeThema(fach: Fach | undefined, id: string | undefined): Thema | undefined {
   return fach?.themen.find((t) => t.id === id)
+}
+
+const modelle = new Map<string, Modell>(
+  basis.flatMap((f) => f.themen.flatMap((t) => (t.modelle ?? []).map((m) => [m.id, m] as [string, Modell]))),
+)
+
+export function findeModell(id: string | undefined): Modell | undefined {
+  return id === undefined ? undefined : modelle.get(id)
 }
 
 export function kartenItems(themen: Thema[]): LernItem[] {

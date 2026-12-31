@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { Formel, Text } from '../components/Mathe'
 import { MarkeKnopf, NotizFeld, NotizHinweis } from '../components/Notiz'
+import { ModellBild, ModellListe } from '../components/Modell'
 import { VersuchListe, WebLinks } from '../components/Versuch'
 import {
   Balken,
@@ -70,7 +71,7 @@ function KarteNeu({ fach, thema }: { fach: string; thema: string }) {
   )
 }
 
-type Tab = 'karten' | 'aufgaben' | 'versuche' | 'lehrplan'
+type Tab = 'karten' | 'aufgaben' | 'versuche' | 'modelle' | 'lehrplan'
 
 export default function ThemaSeite() {
   const params = useParams()
@@ -92,8 +93,10 @@ export default function ThemaSeite() {
         : 'lehrplan'
   const gewuenscht = sp.get('tab')
   const versuche = thema.versuche ?? []
+  const modelle = thema.modelle ?? []
   const tabs: [Tab, string, number | null][] = [
     ['karten', 'Karten', thema.karten.length],
+    ...(modelle.length > 0 ? [['modelle', 'Modelle', modelle.length] as [Tab, string, number]] : []),
     ['aufgaben', 'Aufgaben', thema.aufgaben.length],
     ...(versuche.length > 0 ? [['versuche', 'Versuche', versuche.length] as [Tab, string, number]] : []),
     ['lehrplan', 'Lehrplan', null],
@@ -138,6 +141,8 @@ export default function ThemaSeite() {
 
       {tab === 'lehrplan' ? (
         <LehrplanAnsicht lehrplan={thema.lehrplan} />
+      ) : tab === 'modelle' ? (
+        <ModellListe modelle={modelle} />
       ) : tab === 'versuche' ? (
         <VersuchListe versuche={versuche} />
       ) : tab === 'karten' ? (
@@ -197,9 +202,10 @@ export default function ThemaSeite() {
                     </svg>
                   </summary>
                   <div className="pt-3 pl-5 text-muted">
-                    <Text>{k.antwort}</Text>
+                    <Text className="whitespace-pre-line">{k.antwort}</Text>
                     {k.formel && <Formel tex={k.formel} className="text-ink" />}
                     <Bild pfad={k.bild} />
+                    <ModellBild id={k.modell} />
                     <WebLinks links={k.links} />
                     <Quelle>{k.quelle}</Quelle>
                     <div className="mt-3 flex items-center gap-2">

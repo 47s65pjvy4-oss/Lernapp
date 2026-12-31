@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { BarChart3, FlaskConical, House, Search, Settings, Target, type LucideIcon } from 'lucide-react'
+import { BarChart3, FlaskConical, House, Search, Settings, Shapes, Target, type LucideIcon } from 'lucide-react'
 import { faecher } from '../lib/content'
 import { letztesFach, merkeFach } from '../lib/fachwahl'
 import { datumVon, proTag, serie, useLog } from '../lib/log'
@@ -24,18 +24,22 @@ function useNavigationsziele() {
   const imFach = faecher.find((f) => f.id === erster)?.id
   const fach = imFach ?? faecher.find((f) => f.id === letztesFach())?.id ?? faecher[0]?.id
   const seite = imFach ? zweiter : erster
-  const mitVersuchen = faecher.find((f) => f.id === (imFach ?? fach))?.themen.some((t) => (t.versuche?.length ?? 0) > 0) ?? false
-  const unterseiten = ['statistik', 'suche', 'versuche', 'schwachstellen', 'einstellungen']
+  const themen = faecher.find((f) => f.id === (imFach ?? fach))?.themen ?? []
+  const mitVersuchen = themen.some((t) => (t.versuche?.length ?? 0) > 0)
+  const mitModellen = themen.some((t) => (t.modelle?.length ?? 0) > 0)
+  const unterseiten = ['statistik', 'suche', 'versuche', 'modelle', 'schwachstellen', 'einstellungen']
 
   const ziele: Ziel[] = [
     { to: `/${fach}`, label: 'Übersicht', kurz: 'Übersicht', Icon: House, aktiv: !!imFach && !unterseiten.includes(seite ?? '') },
     { to: `/${fach}/statistik`, label: 'Statistik', kurz: 'Statistik', Icon: BarChart3, aktiv: seite === 'statistik' },
     { to: `/${fach}/suche`, label: 'Suche', kurz: 'Suche', Icon: Search, aktiv: seite === 'suche' },
     { to: `/${fach}/versuche`, label: 'Versuche', kurz: 'Versuche', Icon: FlaskConical, aktiv: seite === 'versuche' },
+    { to: `/${fach}/modelle`, label: 'Modelle', kurz: 'Modelle', Icon: Shapes, aktiv: seite === 'modelle' },
     { to: `/${fach}/schwachstellen`, label: 'Schwachstellen', kurz: 'Schwächen', Icon: Target, aktiv: seite === 'schwachstellen' },
     { to: '/einstellungen', label: 'Einstellungen', kurz: 'Optionen', Icon: Settings, aktiv: seite === 'einstellungen' },
   ]
-  return { ziele: ziele.filter((z) => mitVersuchen || z.label !== 'Versuche'), imFach, inLernrunde: seite === 'lernen' }
+  const zeigen = (z: Ziel) => (z.label !== 'Versuche' || mitVersuchen) && (z.label !== 'Modelle' || mitModellen)
+  return { ziele: ziele.filter(zeigen), imFach, inLernrunde: seite === 'lernen' }
 }
 
 const pille = 'absolute inset-0 rounded-[15px] border border-accent/35 bg-accent-soft'

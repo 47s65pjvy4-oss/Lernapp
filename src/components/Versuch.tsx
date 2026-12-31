@@ -46,7 +46,7 @@ export function WebLinks({ links, className = '' }: { links?: WebLink[]; classNa
   )
 }
 
-function Abschnitt({ titel, children }: { titel: string; children: ReactNode }) {
+export function Abschnitt({ titel, children }: { titel: string; children: ReactNode }) {
   return (
     <div className="mt-5 first:mt-0">
       <h3 className="text-xs font-medium tracking-wider text-muted uppercase">{titel}</h3>
