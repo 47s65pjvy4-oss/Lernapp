@@ -1,81 +1,12 @@
-import { useRef, useState } from 'react'
-import { bilder, setzeBild } from '../lib/bilder'
-import { findeModell } from '../lib/content'
+import { useState } from 'react'
+import { zeichnungen } from '../lib/zeichnung'
 import type { Modell } from '../types'
-import { BildGross, BildQuelle } from './BildGross'
 import { Text } from './Mathe'
-import { Quelle } from './ui'
+import { BildMitVorrang, kleinerKnopf } from './ModellBild'
+import { knopfPrimaer, Quelle } from './ui'
 import { Abschnitt } from './Versuch'
-
-const kleinerKnopf =
-  'inline-flex min-h-11 cursor-pointer items-center rounded-full border border-line bg-surface px-4 text-sm font-medium transition active:scale-[0.98] disabled:opacity-40'
-
-/** Bild eines Modells. Das eigene Bild auf diesem Gerät hat Vorrang vor dem mitgelieferten. */
-function BildMitVorrang({ modell: m, bearbeiten, className }: { modell: Modell; bearbeiten: boolean; className: string }) {
-  const eigenes = bilder.use(m.id)
-  const datei = useRef<HTMLInputElement>(null)
-  const [fehler, setFehler] = useState<string | null>(null)
-  // Noch nicht gelesen: nichts zeigen, sonst blitzt das falsche Bild auf.
-  if (eigenes === undefined) return null
-
-  async function versuche(tu: () => Promise<void>) {
-    setFehler(null)
-    try {
-      await tu()
-    } catch (e) {
-      setFehler(e instanceof Error && e.message ? e.message : 'Das Bild konnte nicht gespeichert werden.')
-    }
-  }
-
-  const leer = !eigenes && !m.bild
-  return (
-    <div className={className}>
-      {eigenes ? <BildQuelle src={eigenes} className="" /> : <BildGross pfad={m.bild} className="" />}
-      {(bearbeiten || leer) && (
-        <div className={leer ? 'flex flex-col items-center gap-3 rounded-xl border border-dashed border-line-strong px-4 py-8' : 'mt-2 flex flex-wrap gap-2'}>
-          {leer && <p className="text-muted">Noch kein Bild</p>}
-          <button type="button" className={kleinerKnopf} onClick={() => datei.current?.click()}>
-            {eigenes ? 'Bild ersetzen' : leer ? 'Bild hinzufügen' : 'Eigenes Bild hinzufügen'}
-          </button>
-          {eigenes && (
-            <button
-              type="button"
-              className={kleinerKnopf}
-              onClick={() => {
-                if (confirm('Dein Bild zu diesem Modell entfernen?')) void versuche(() => bilder.entferne(m.id))
-              }}
-            >
-              Bild entfernen
-            </button>
-          )}
-          <input
-            ref={datei}
-            type="file"
-            accept="image/png,image/jpeg,image/webp"
-            hidden
-            aria-label={`Bild zu ${m.titel}`}
-            onChange={(e) => {
-              const f = e.target.files?.[0]
-              e.target.value = ''
-              if (f) void versuche(() => setzeBild(m.id, f))
-            }}
-          />
-        </div>
-      )}
-      {fehler && (
-        <p role="alert" className="mt-2 text-sm text-s1">
-          {fehler}
-        </p>
-      )}
-    </div>
-  )
-}
-
-/** Bild eines Modells auf der Antwortseite einer Karte. */
-export function ModellBild({ id }: { id?: string }) {
-  const modell = findeModell(id)
-  return modell ? <BildMitVorrang key={modell.id} modell={modell} bearbeiten={false} className="my-4" /> : null
-}
+import { Zeichnen } from './Zeichnen'
+import { ZeichnungBild } from './ZeichnungBild'
 
 function Punkte({ titel, punkte }: { titel: string; punkte: string[] }) {
   if (punkte.length === 0) return null
@@ -111,10 +42,57 @@ function Schritte({ titel, schritte }: { titel: string; schritte: string[] }) {
   )
 }
 
+const datum = new Intl.DateTimeFormat('de-DE', { dateStyle: 'medium', timeStyle: 'short' })
+
+/** Knopf zum Zeichnen und darunter die letzte Zeichnung. Bewertet wird hier nichts. */
+function ZeichenBereich({ modell: m }: { modell: Modell }) {
+  const letzte = zeichnungen.use(m.id)
+  const [offen, setOffen] = useState<'neu' | 'weiter' | null>(null)
+  const [fehler, setFehler] = useState(false)
+  return (
+    <div className="mb-5">
+      <button type="button" className={knopfPrimaer} onClick={() => setOffen('neu')}>
+        Zeichnen
+      </button>
+      {letzte && (
+        <section className="mt-4">
+          <p className="mb-2 text-sm text-muted">Letzte Zeichnung, {datum.format(letzte.t)}</p>
+          <ZeichnungBild zeichnung={letzte} name={m.titel} />
+          <div className="mt-2 flex flex-wrap gap-2">
+            <button type="button" className={kleinerKnopf} onClick={() => setOffen('weiter')}>
+              Weiterzeichnen
+            </button>
+            <button
+              type="button"
+              className={kleinerKnopf}
+              onClick={() => {
+                if (!confirm('Deine letzte Zeichnung zu diesem Modell löschen?')) return
+                zeichnungen.entferne(m.id).then(
+                  () => setFehler(false),
+                  () => setFehler(true),
+                )
+              }}
+            >
+              Zeichnung löschen
+            </button>
+          </div>
+        </section>
+      )}
+      {fehler && (
+        <p role="alert" className="mt-2 text-sm text-s1">
+          Die Zeichnung konnte nicht gelöscht werden.
+        </p>
+      )}
+      {offen && <Zeichnen modell={m} weiter={offen === 'weiter'} fertigText="Fertig" onZu={() => setOffen(null)} />}
+    </div>
+  )
+}
+
 function ModellInhalt({ modell: m }: { modell: Modell }) {
   return (
     <div className="leading-relaxed">
-      <BildMitVorrang modell={m} bearbeiten className="mb-5" />
+      <BildMitVorrang modell={m} bearbeiten className="mb-4" />
+      <ZeichenBereich modell={m} />
       <Abschnitt titel="Frage">
         <Text>{m.frage}</Text>
       </Abschnitt>

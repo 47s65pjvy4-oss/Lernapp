@@ -2,7 +2,8 @@ import { useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { Formel, Text } from '../components/Mathe'
 import { MarkeKnopf, NotizFeld, NotizHinweis } from '../components/Notiz'
-import { ModellBild, ModellListe } from '../components/Modell'
+import { ModellListe } from '../components/Modell'
+import { ModellBild } from '../components/ModellBild'
 import { VersuchListe, WebLinks } from '../components/Versuch'
 import {
   Balken,

@@ -1,16 +1,17 @@
 import { useCallback, useEffect, useState, type KeyboardEvent as ReactKeyboardEvent, type ReactNode } from 'react'
 import { motion, MotionConfig } from 'framer-motion'
-import { Trash2 } from 'lucide-react'
+import { PenLine, Trash2 } from 'lucide-react'
 import { useParams, useSearchParams } from 'react-router-dom'
 import { Formel, Text } from '../components/Mathe'
-import { ModellBild } from '../components/Modell'
+import { ModellBild } from '../components/ModellBild'
 import { WebLinks } from '../components/Versuch'
 import { MarkeKnopf, NotizFeld } from '../components/Notiz'
 import { Bild, knopfPrimaer, knopfSekundaer, NichtGefunden, Punkt, Quelle, StufenKnoepfe } from '../components/ui'
+import { Zeichnen } from '../components/Zeichnen'
 import { ZurueckLink } from '../components/ZurueckLink'
 import { aktuelleAuswahl } from '../lib/auswahl'
 import { bausteinUrl } from '../lib/bausteine'
-import { findeFach, kartenItems } from '../lib/content'
+import { findeFach, findeModell, kartenItems } from '../lib/content'
 import { datumVon, proTag, logStore } from '../lib/log'
 import { loescheKarte, stelleKarteWiederHer } from '../lib/eigene'
 import { zieleStore } from '../lib/einstellungen'
@@ -82,6 +83,9 @@ function Lernrunde({ fach }: { fach: Fach }) {
   const [geloescht, setGeloescht] = useState<{ item: LernItem; pos: number } | null>(null)
   // Ein durch Löschen geleerter Stapel ist ein Rundenende, kein leeres Thema.
   const [hatGeloescht, setHatGeloescht] = useState(false)
+
+  // Liegt die Zeichenfläche gerade über der Karte?
+  const [zeichnet, setZeichnet] = useState(false)
 
   const item = stapel[pos]
   const karte = item?.art === 'karte' ? item.karte : undefined
@@ -226,6 +230,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
   // ---- Karte ----------------------------------------------------------------
 
   const stufe = stufeVon(aktuellerStand(), karte.id)
+  const zumZeichnen = karte.frage.startsWith('Zeichne das Modell') ? findeModell(karte.modell) : undefined
   const seite = karte.umgekehrt && istRueckwaerts(richtung, karte.id, pos) ? karte.umgekehrt : karte
 
   return (
@@ -267,6 +272,20 @@ function Lernrunde({ fach }: { fach: Fach }) {
               <h1 className="mt-6 text-xl leading-snug font-medium whitespace-pre-line text-balance sm:text-2xl">
                 <Text>{seite.frage}</Text>
               </h1>
+              {zumZeichnen && (
+                <button
+                  type="button"
+                  onClick={(e) => {
+                    e.stopPropagation()
+                    setZeichnet(true)
+                  }}
+                  onKeyDown={behalteTaste}
+                  className={`${knopfSekundaer} mt-6 gap-2 self-start`}
+                >
+                  <PenLine className="size-4" aria-hidden="true" />
+                  Zeichnen
+                </button>
+              )}
             </div>
 
             {/* Rückseite */}
@@ -319,6 +338,20 @@ function Lernrunde({ fach }: { fach: Fach }) {
           </motion.div>
         </div>
       </MotionConfig>
+
+      {/* Außerhalb der Karte, damit sie sich beim Zeichnen nicht umdreht. */}
+      {zeichnet && zumZeichnen && (
+        <Zeichnen
+          modell={zumZeichnen}
+          fertigText="Weiter zur Bewertung"
+          onZu={(verglichen) => {
+            setZeichnet(false)
+            if (!verglichen) return
+            setOffen(true)
+            setGesehen(true)
+          }}
+        />
+      )}
 
       <div className="sticky bottom-0 bg-linear-to-t from-bg/90 to-transparent pt-4 pb-[calc(env(safe-area-inset-bottom)+1.25rem)]">
         {meldung && <div className="mb-2">{meldung}</div>}

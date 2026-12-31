@@ -58,7 +58,7 @@ export async function setzeBild(id: string, datei: File) {
       url = c.toDataURL('image/jpeg', 0.9)
     }
   }
-  await dauerhaft()
+  void dauerhaft()
   await bilder.setze({ [id]: url })
 }
 
@@ -97,7 +97,7 @@ export async function importiereBilder(text: string): Promise<ImportErgebnis> {
     ergebnis.uebernommen++
   }
   if (ergebnis.uebernommen > 0) {
-    await dauerhaft()
+    void dauerhaft()
     await bilder.setze(gut)
   }
   return ergebnis
